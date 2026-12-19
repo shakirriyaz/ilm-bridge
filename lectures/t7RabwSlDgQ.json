@@ -1,0 +1,3642 @@
+{
+ "id": "t7RabwSlDgQ",
+ "title": "Al-Aqidah al-Wasitiyyah – Lesson 19 – Sh. Sulayman al-Ruhayli",
+ "segments": [
+  {
+   "s": 0.2,
+   "e": 25.5,
+   "ar": "اتقوا الله الذي تساءلون به والأرحام إن الله كان عليكم رقيبًا يا أيها الذين آمنوا اتقوا الله وقولوا قولًا سديدًا يصلح لكم أعمالكم ويغفر لكم ذنوبكم ومن يطع الله ورسوله فقد فاز فوزًا عظيما",
+   "en": "\"Fear Allah, through whom you ask one another, and the wombs. Indeed Allah is ever, over you, an Observer. O you who believe, fear Allah and speak a word of appropriate justice. He will amend for you your deeds and forgive you your sins. And whoever obeys Allah and His Messenger has certainly achieved a great triumph.\""
+  },
+  {
+   "s": 25.5,
+   "e": 30.8,
+   "ar": "أما بعد فإن أحسن الحديث كتاب الله",
+   "en": "To proceed: indeed the best speech is the Book of Allah,"
+  },
+  {
+   "s": 30.8,
+   "e": 35.4,
+   "ar": "وخير الهدى هدى محمد صلى الله عليه وسلم",
+   "en": "and the best guidance is the guidance of Muhammad, peace and blessings be upon him,"
+  },
+  {
+   "s": 35.4,
+   "e": 38.3,
+   "ar": "وشر الأمور محدثاتها",
+   "en": "and the worst of matters are the newly invented ones,"
+  },
+  {
+   "s": 38.3,
+   "e": 43.4,
+   "ar": "وكل محدثة بدعة وكل بدعة ضلالة",
+   "en": "every innovation is a bid'ah, and every bid'ah is misguidance,"
+  },
+  {
+   "s": 43.4,
+   "e": 46.3,
+   "ar": "وكل ضلالة في النار",
+   "en": "and every misguidance is in the Fire."
+  },
+  {
+   "s": 46.3,
+   "e": 50.0,
+   "ar": "ثم يا معاشر الفضلاء",
+   "en": "Then, O noble gathering of the virtuous,"
+  },
+  {
+   "s": 50.0,
+   "e": 61.7,
+   "ar": "نُعاود مجالسنا في دروسنا الحضورية في مسجد رسولنا صلى الله عليه وسلم",
+   "en": "we resume our gatherings in our in-person lessons in the mosque of our Messenger, peace and blessings be upon him,"
+  },
+  {
+   "s": 61.7,
+   "e": 71.7,
+   "ar": "بعد فجر السبت بعد انقطاع دام لسنتين بسبب هذه الجائحة",
+   "en": "after Saturday dawn, after an interruption that lasted two years because of this pandemic"
+  },
+  {
+   "s": 71.7,
+   "e": 78.6,
+   "ar": "وانتشار هذا الفيروس كورونا كوفيد تسعة عشر",
+   "en": "and the spread of this virus, corona, COVID-19,"
+  },
+  {
+   "s": 78.6,
+   "e": 93.0,
+   "ar": "والذي اقتضى إجراءات احترازية شديدة حفاظا على أرواح الناس وعلى عافيتهم",
+   "en": "which required strict precautionary measures to protect people's lives and well-being,"
+  },
+  {
+   "s": 93.0,
+   "e": 98.8,
+   "ar": "فنحمد الله عز وجل أن يسر هذا الرجوع",
+   "en": "so we praise Allah, the Mighty and Majestic, for facilitating this return,"
+  },
+  {
+   "s": 98.8,
+   "e": 104.1,
+   "ar": "ونسأله سبحانه وتعالى أن يُتم النعمة",
+   "en": "and we ask Him, glorified and exalted is He, to complete the blessing"
+  },
+  {
+   "s": 104.1,
+   "e": 109.0,
+   "ar": "بزوال شر هذا الوباء",
+   "en": "with the removal of the evil of this epidemic"
+  },
+  {
+   "s": 109.0,
+   "e": 113.7,
+   "ar": "وعودة الناس إلى حياتهم الطبيعية",
+   "en": "and the return of people to their normal lives."
+  },
+  {
+   "s": 113.7,
+   "e": 118.2,
+   "ar": "دروسنا في فجر السبت كما تعلمون",
+   "en": "Our lessons at Saturday dawn, as you know,"
+  },
+  {
+   "s": 118.2,
+   "e": 123.0,
+   "ar": "في شرح كتاب العقيدة الواسطية",
+   "en": "are in explaining the book al-'Aqidah al-Wasitiyyah"
+  },
+  {
+   "s": 123.0,
+   "e": 127.6,
+   "ar": "لشيخ الإسلام ابن تيمية رحمه الله عز وجل",
+   "en": "by Shaykh al-Islam Ibn Taymiyyah, may Allah, the Mighty and Majestic, have mercy on him,"
+  },
+  {
+   "s": 127.6,
+   "e": 134.6,
+   "ar": "هذا الكتاب الصغير في حجمه العظيم في نفعه",
+   "en": "this book small in size, great in benefit,"
+  },
+  {
+   "s": 135.1,
+   "e": 143.6,
+   "ar": "وهذا الكتاب كما تقدم له سبعة مقاصد جليلة عظيمة",
+   "en": "and this book, as preceded, has seven majestic, great objectives,"
+  },
+  {
+   "s": 144.3,
+   "e": 155.9,
+   "ar": "يستحق الواحد منها أن يبدل المسلم الغالي والنفيس للوصول إليه والحصول عليه",
+   "en": "each one of which deserves that a Muslim spend what is dear and precious to reach and attain it,"
+  },
+  {
+   "s": 155.9,
+   "e": 164.3,
+   "ar": "فكيف وقد جُمِعت السبعة وقُرِّبَت وقُرِّرت في هذا الكتاب الصغير",
+   "en": "so how about when all seven have been gathered, brought near and established in this small book?"
+  },
+  {
+   "s": 164.3,
+   "e": 171.0,
+   "ar": "أما أولُها فهو بيانُ عقيدة السلف الصالح",
+   "en": "The first of them is to explain the creed of the righteous Salaf,"
+  },
+  {
+   "s": 171.0,
+   "e": 176.9,
+   "ar": "رضوانُ الله عليهم التي اتفقت كلمتُهم عليها",
+   "en": "may Allah be pleased with them, upon which their word agreed,"
+  },
+  {
+   "s": 176.9,
+   "e": 194.0,
+   "ar": "وأما ثانيها فهو بيان أن هذه العقيدة موافقة للكتاب ومطابقة للقرآن لفظاً ومعناء",
+   "en": "the second is to show that this creed agrees with the Book and matches the Quran in wording and meaning,"
+  },
+  {
+   "s": 194.0,
+   "e": 203.9,
+   "ar": "فأهل السنة والجماعة يقولون في عقيدتهم ما قاله ربهم سبحانه وتعالى",
+   "en": "so Ahl al-Sunnah wa'l-Jama'ah say in their creed what their Lord, glorified and exalted is He, said,"
+  },
+  {
+   "s": 203.9,
+   "e": 210.8,
+   "ar": "لا يعتدون في الألفاظ ولا يغيرون ولا يحرفون",
+   "en": "they do not transgress in the wordings, nor change, nor distort,"
+  },
+  {
+   "s": 210.8,
+   "e": 217.1,
+   "ar": "ولا يمثلون ولا يشبهون ولا يكيفون",
+   "en": "nor make likenesses, nor liken, nor describe how,"
+  },
+  {
+   "s": 217.1,
+   "e": 226.8,
+   "ar": "فمن عاب شيئا من عقيدة السلف فإنما يعيب كلام الله",
+   "en": "so whoever finds fault with anything of the creed of the Salaf is only finding fault with the speech of Allah,"
+  },
+  {
+   "s": 226.8,
+   "e": 230.1,
+   "ar": "والعياذ بالله من سوء الحال",
+   "en": "and we seek refuge in Allah from a bad state,"
+  },
+  {
+   "s": 230.1,
+   "e": 246.1,
+   "ar": "وأما ثالثها فهو بيان أن عقيدة السلف مطابقة وموافقة لكلام رسولنا صلى الله عليه وسلم",
+   "en": "the third is to show that the creed of the Salaf matches and agrees with the speech of our Messenger, peace and blessings be upon him,"
+  },
+  {
+   "s": 246.1,
+   "e": 260.0,
+   "ar": "لفظاً ومعنى فهم يأخذون ألفاظهم في عقيدتهم من كلام رسول الله صلى الله عليه وسلم",
+   "en": "in wording and meaning, for they take their wordings in their creed from the speech of the Messenger of Allah, peace and blessings be upon him,"
+  },
+  {
+   "s": 260.0,
+   "e": 267.6,
+   "ar": "ويفهمونها كما أراد رسول الله صلى الله عليه وسلم",
+   "en": "and understand them as the Messenger of Allah, peace and blessings be upon him, intended,"
+  },
+  {
+   "s": 267.6,
+   "e": 271.5,
+   "ar": "وأما رابعها",
+   "en": "the fourth"
+  },
+  {
+   "s": 271.5,
+   "e": 275.3,
+   "ar": "فهو بيان أن هذه العقيدة",
+   "en": "is to show that this creed"
+  },
+  {
+   "s": 275.3,
+   "e": 279.7,
+   "ar": "مطابقة للعقل السليم",
+   "en": "matches sound reason,"
+  },
+  {
+   "s": 279.7,
+   "e": 283.9,
+   "ar": "فالعقل السليم الصحيح",
+   "en": "for sound, correct reason"
+  },
+  {
+   "s": 283.9,
+   "e": 288.3,
+   "ar": "تطابقه هذه العقيدة",
+   "en": "is matched by this creed"
+  },
+  {
+   "s": 288.3,
+   "e": 292.4,
+   "ar": "وتوافقه هذه العقيدة",
+   "en": "and agrees with this creed,"
+  },
+  {
+   "s": 292.4,
+   "e": 297.9,
+   "ar": "وأما خامسها",
+   "en": "the fifth"
+  },
+  {
+   "s": 297.9,
+   "e": 302.1,
+   "ar": "فهو بيان أن هذه العقيدة",
+   "en": "is to show that this creed"
+  },
+  {
+   "s": 302.1,
+   "e": 306.6,
+   "ar": "موافقة للفطرة السوية",
+   "en": "agrees with the sound natural disposition,"
+  },
+  {
+   "s": 306.6,
+   "e": 309.4,
+   "ar": "فليس في عقيدة السلف",
+   "en": "for there is not in the creed of the Salaf"
+  },
+  {
+   "s": 309.4,
+   "e": 315.6,
+   "ar": "حرف واحد تنفر منه الفطرة السوية",
+   "en": "a single letter from which the sound fitrah recoils,"
+  },
+  {
+   "s": 315.6,
+   "e": 323.8,
+   "ar": "بل هذه العقيدة مطابقة للفطر السوية",
+   "en": "rather this creed matches the sound natural dispositions,"
+  },
+  {
+   "s": 323.8,
+   "e": 338.4,
+   "ar": "وأما سادسها فهو بيان أن هذه العقيدة قد أجمع عليها صحابة رسول الله صلى الله عليه وسلم",
+   "en": "the sixth is to show that this creed was unanimously agreed upon by the Companions of the Messenger of Allah, peace and blessings be upon him,"
+  },
+  {
+   "s": 338.4,
+   "e": 341.9,
+   "ar": "وأئمة المسلمين",
+   "en": "and the imams of the Muslims,"
+  },
+  {
+   "s": 341.9,
+   "e": 348.9,
+   "ar": "فهذه العقيدة عليها إجماع الصحابة",
+   "en": "for this creed has the consensus of the Companions"
+  },
+  {
+   "s": 349.5,
+   "e": 354.9,
+   "ar": "والأئمة الكبار المعتمدين عند الأمة",
+   "en": "and the great imams relied upon by the Ummah,"
+  },
+  {
+   "s": 354.9,
+   "e": 362.0,
+   "ar": "ولا تجد فيها خلافاً عندهم ولو في حرف",
+   "en": "and you find among them no disagreement over it, not even in a letter,"
+  },
+  {
+   "s": 362.0,
+   "e": 370.3,
+   "ar": "ومن أراد أن يأتي بشيء من المخالفة فيها عنهم",
+   "en": "and whoever wishes to bring anything contrary to it from them"
+  },
+  {
+   "s": 370.3,
+   "e": 375.7,
+   "ar": "فإنه يُتعِبُ نفسه ويُضيعُ وقته",
+   "en": "tires himself and wastes his time,"
+  },
+  {
+   "s": 375.7,
+   "e": 378.8,
+   "ar": "ولو حرثَ البرَّ والبحر",
+   "en": "even if he ploughs the land and the sea"
+  },
+  {
+   "s": 378.8,
+   "e": 387.7,
+   "ar": "وقضى عمره كلَّه ما جاء بحرفٍ مُخالِفٍ صحيحٍ عنهم",
+   "en": "and spends his whole life, he will not bring a single authentic contrary letter from them,"
+  },
+  {
+   "s": 387.7,
+   "e": 394.6,
+   "ar": "وأما سابعُها فهو بيانُ أن هذه العقيدة",
+   "en": "and the seventh is to show that in this creed"
+  },
+  {
+   "s": 394.6,
+   "e": 399.5,
+   "ar": "فيها الوسطية الحقَّة كاملة",
+   "en": "is the true, complete moderation,"
+  },
+  {
+   "s": 399.5,
+   "e": 402.8,
+   "ar": "وكيف لا تكون فيها الوسطية",
+   "en": "and how could there not be moderation in it,"
+  },
+  {
+   "s": 402.8,
+   "e": 408.7,
+   "ar": "وقد تقدم ما تقدم من كونها من كلام الله",
+   "en": "when it has preceded that it is from the speech of Allah"
+  },
+  {
+   "s": 408.7,
+   "e": 414.4,
+   "ar": "ومن كلام رسول الله صلى الله عليه وسلم",
+   "en": "and from the speech of the Messenger of Allah, peace and blessings be upon him?"
+  },
+  {
+   "s": 414.4,
+   "e": 419.1,
+   "ar": "فأهل السنة والجماعة في عقيدتهم",
+   "en": "So Ahl al-Sunnah wa'l-Jama'ah in their creed"
+  },
+  {
+   "s": 419.1,
+   "e": 427.6,
+   "ar": "وسط بين الأطراف التي أخطأت الصراط المستقيم",
+   "en": "are in the middle between the extremes that missed the straight path,"
+  },
+  {
+   "s": 427.6,
+   "e": 431.1,
+   "ar": "وهم على صراط ربهم سائرون",
+   "en": "and they walk upon the path of their Lord"
+  },
+  {
+   "s": 431.1,
+   "e": 437.5,
+   "ar": "وعلى سبيل رسولهم صلى الله عليه وسلم سائرون",
+   "en": "and walk upon the way of their Messenger, peace and blessings be upon him."
+  },
+  {
+   "s": 437.5,
+   "e": 441.8,
+   "ar": "هذه المقاصد السبعة العظيمة",
+   "en": "These seven great objectives"
+  },
+  {
+   "s": 441.8,
+   "e": 447.2,
+   "ar": "متوفرة ومحققة في هذا الكتاب",
+   "en": "are present and realized in this book"
+  },
+  {
+   "s": 447.2,
+   "e": 451.2,
+   "ar": "الصغير حجما العظيم نفعا",
+   "en": "small in size, great in benefit,"
+  },
+  {
+   "s": 451.2,
+   "e": 458.0,
+   "ar": "وقد تقدم شرح بعض مباحثي هذا الكتاب",
+   "en": "and the explanation of some of the topics of this book has preceded,"
+  },
+  {
+   "s": 458.0,
+   "e": 467.0,
+   "ar": "ولا زلنا مع الآيات التي أوردها الشيخ رحمه الله عز وجل",
+   "en": "and we are still with the verses the Shaykh, may Allah, the Mighty and Majestic, have mercy on him, cited,"
+  },
+  {
+   "s": 467.0,
+   "e": 473.8,
+   "ar": "وفيها كما قلنا عقيدة السلف بألفاظها",
+   "en": "and in them, as we said, is the creed of the Salaf in its wordings,"
+  },
+  {
+   "s": 473.8,
+   "e": 479.3,
+   "ar": "وقد مررنا بعدد من المباحث",
+   "en": "and we have passed by a number of topics,"
+  },
+  {
+   "s": 479.3,
+   "e": 486.4,
+   "ar": "وكان آخر الكلام متعلقاً بطريقة القرآن",
+   "en": "and the last of the speech related to the method of the Quran"
+  },
+  {
+   "s": 486.4,
+   "e": 491.9,
+   "ar": "بالنفي في باب الأسماء والصفات",
+   "en": "in negation in the chapter of names and attributes,"
+  },
+  {
+   "s": 491.9,
+   "e": 501.2,
+   "ar": "ووقفنا عند رأس ما يتعلق بالاستواء",
+   "en": "and we stopped at the start of what relates to the rising over the Throne,"
+  },
+  {
+   "s": 501.2,
+   "e": 504.3,
+   "ar": "فيتفضل الإبن نور الدين",
+   "en": "so may the son Nur al-Din,"
+  },
+  {
+   "s": 504.3,
+   "e": 508.0,
+   "ar": "وفقه الله عز وجل والسامعين",
+   "en": "may Allah, the Mighty and Majestic, grant success to him and the listeners, kindly"
+  },
+  {
+   "s": 508.0,
+   "e": 511.6,
+   "ar": "يقرأ لنا من حيث وقفنا",
+   "en": "read for us from where we stopped."
+  },
+  {
+   "s": 511.6,
+   "e": 541.1,
+   "ar": "نعم",
+   "en": "Yes."
+  },
+  {
+   "s": 541.1,
+   "e": 544.0,
+   "ar": "مراد الشيخ",
+   "en": "The Shaykh means"
+  },
+  {
+   "s": 544.0,
+   "e": 549.3,
+   "ar": "أن استواء الرحمن على العرش",
+   "en": "that al-Rahman's rising over the Throne"
+  },
+  {
+   "s": 549.3,
+   "e": 553.3,
+   "ar": "ورد في هذه المواضع السبعة",
+   "en": "came in these seven places"
+  },
+  {
+   "s": 553.3,
+   "e": 558.0,
+   "ar": "من كتاب ربنا سبحانه وتعالى",
+   "en": "in the Book of our Lord, glorified and exalted is He,"
+  },
+  {
+   "s": 558.0,
+   "e": 561.4,
+   "ar": "وعندنا هنا أمران",
+   "en": "and we have here two matters:"
+  },
+  {
+   "s": 561.4,
+   "e": 565.1,
+   "ar": "الأمر الأول هو العرش",
+   "en": "the first matter is the Throne ('arsh)"
+  },
+  {
+   "s": 565.1,
+   "e": 570.5,
+   "ar": "والأمر الثاني هو الاستواء",
+   "en": "and the second is rising over it (istiwa')."
+  },
+  {
+   "s": 570.5,
+   "e": 573.7,
+   "ar": "والعرش في لغة العرب",
+   "en": "The 'arsh in the language of the Arabs"
+  },
+  {
+   "s": 573.7,
+   "e": 576.4,
+   "ar": "هو سرير الملك",
+   "en": "is the king's seat,"
+  },
+  {
+   "s": 576.4,
+   "e": 580.7,
+   "ar": "أو هو كرسي الملك",
+   "en": "or the king's chair."
+  },
+  {
+   "s": 580.7,
+   "e": 585.9,
+   "ar": "قال تعالى ولها عرش عظيم",
+   "en": "The Exalted said: \"And she has a great throne.\" (27:23)"
+  },
+  {
+   "s": 585.9,
+   "e": 591.7,
+   "ar": "فهي ملكة لها عرش عظيم",
+   "en": "She is a queen who has a great throne,"
+  },
+  {
+   "s": 591.7,
+   "e": 593.8,
+   "ar": "لها سرير للملك",
+   "en": "a royal seat"
+  },
+  {
+   "s": 593.8,
+   "e": 595.9,
+   "ar": "تجلس عليه",
+   "en": "upon which she sits,"
+  },
+  {
+   "s": 595.9,
+   "e": 599.8,
+   "ar": "وقال تعالى عن يوسف عليه السلام",
+   "en": "and the Exalted said about Yusuf, peace be upon him:"
+  },
+  {
+   "s": 600.4,
+   "e": 604.0,
+   "ar": "ورفع أبويه على العرش",
+   "en": "\"And he raised his parents upon the throne.\" (12:100)"
+  },
+  {
+   "s": 604.0,
+   "e": 607.7,
+   "ar": "وأما عرش الرحمن",
+   "en": "As for the Throne of al-Rahman,"
+  },
+  {
+   "s": 607.7,
+   "e": 614.2,
+   "ar": "فهو سرير ذو قوائم",
+   "en": "it is a seat with legs,"
+  },
+  {
+   "s": 614.2,
+   "e": 617.2,
+   "ar": "مخلوق عظيم",
+   "en": "a great creation"
+  },
+  {
+   "s": 617.2,
+   "e": 619.8,
+   "ar": "الله ربه",
+   "en": "whose Lord is Allah,"
+  },
+  {
+   "s": 619.8,
+   "e": 622.9,
+   "ar": "لا يقدر قدره إلا الله",
+   "en": "none can estimate its magnitude except Allah,"
+  },
+  {
+   "s": 622.9,
+   "e": 625.7,
+   "ar": "سبحانه وتعالى",
+   "en": "glorified and exalted is He."
+  },
+  {
+   "s": 625.7,
+   "e": 634.5,
+   "ar": "هذا الذي دلت عليه أدلة الكتاب والسنة",
+   "en": "This is what the evidences of the Book and Sunnah indicate."
+  },
+  {
+   "s": 634.5,
+   "e": 640.2,
+   "ar": "قال تعالى وهو رب العرش العظيم",
+   "en": "The Exalted said: \"And He is Lord of the great Throne.\" (9:129)"
+  },
+  {
+   "s": 640.2,
+   "e": 645.0,
+   "ar": "فالله عز وجل رب العرش",
+   "en": "So Allah, the Mighty and Majestic, is Lord of the Throne,"
+  },
+  {
+   "s": 645.0,
+   "e": 647.0,
+   "ar": "إذن العرش مربوك",
+   "en": "so the Throne has a Lord over it,"
+  },
+  {
+   "s": 647.0,
+   "e": 649.9,
+   "ar": "والمربوب مخلوق",
+   "en": "and what has a Lord is created,"
+  },
+  {
+   "s": 649.9,
+   "e": 657.4,
+   "ar": "فهو مخلوق عظيم من مخلوقات الله عز وجل",
+   "en": "so it is a great creation among the creations of Allah, the Mighty and Majestic,"
+  },
+  {
+   "s": 657.4,
+   "e": 660.9,
+   "ar": "وهو رب العرش العظيم",
+   "en": "and He is Lord of the great Throne,"
+  },
+  {
+   "s": 660.9,
+   "e": 664.6,
+   "ar": "فهو أعظم المخلوقات",
+   "en": "so it is the greatest of creations,"
+  },
+  {
+   "s": 664.6,
+   "e": 670.4,
+   "ar": "أعظم المخلوقات هو العرش",
+   "en": "the greatest of creations is the Throne,"
+  },
+  {
+   "s": 670.4,
+   "e": 674.6,
+   "ar": "وعند جماعة من أهل العلم",
+   "en": "and according to a group of the people of knowledge,"
+  },
+  {
+   "s": 674.6,
+   "e": 678.3,
+   "ar": "وهو الراجح إن شاء الله عز وجل",
+   "en": "and it is the preponderant view if Allah, the Mighty and Majestic, wills,"
+  },
+  {
+   "s": 678.3,
+   "e": 681.3,
+   "ar": "هو أول المخلوقات",
+   "en": "it is the first of creations,"
+  },
+  {
+   "s": 681.3,
+   "e": 685.4,
+   "ar": "هو أول المخلوقات",
+   "en": "it is the first of creations,"
+  },
+  {
+   "s": 685.4,
+   "e": 688.1,
+   "ar": "وقال تعالى",
+   "en": "and the Exalted said:"
+  },
+  {
+   "s": 688.1,
+   "e": 691.6,
+   "ar": "فتعالى الله الملك الحق",
+   "en": "\"So exalted is Allah, the True King;"
+  },
+  {
+   "s": 691.6,
+   "e": 697.2,
+   "ar": "لا إله إلا هو رب العرش الكريم",
+   "en": "there is no god but Him, Lord of the noble Throne.\" (23:116)"
+  },
+  {
+   "s": 697.2,
+   "e": 703.6,
+   "ar": "فالله عز وجل رب العرش الكريم",
+   "en": "So Allah, the Mighty and Majestic, is Lord of the noble Throne,"
+  },
+  {
+   "s": 703.6,
+   "e": 709.1,
+   "ar": "والكريم هو البهي الحسن",
+   "en": "and \"noble\" (karim) means splendid and beautiful,"
+  },
+  {
+   "s": 709.1,
+   "e": 711.6,
+   "ar": "البهي الحسن",
+   "en": "splendid and beautiful,"
+  },
+  {
+   "s": 712.2,
+   "e": 724.6,
+   "ar": "فجمع العرش بين العظمة في الاتساع والعلو والحسن الباهر والبهاء الظاهر",
+   "en": "so the Throne combines greatness in expanse and height with dazzling beauty and manifest splendor,"
+  },
+  {
+   "s": 724.6,
+   "e": 741.6,
+   "ar": "جمع العرش بين العظمة في الاتساع والعلو والحسن الباهر والبهاء الظاهر",
+   "en": "the Throne combines greatness in expanse and height with dazzling beauty and manifest splendor,"
+  },
+  {
+   "s": 741.6,
+   "e": 759.1,
+   "ar": "وقال تعالى ذو العرش المجيد بخفض الدال على قراءة حمزة والكساء فيكون المجيد هنا نعتا للعرش",
+   "en": "and the Exalted said \"Owner of the Glorious Throne,\" with a kasrah on the dal in the reading of Hamzah and al-Kisa'i, so \"glorious\" (al-majid) here is a description of the Throne,"
+  },
+  {
+   "s": 759.1,
+   "e": 772.5,
+   "ar": "نعتن للعرش والمجد كما قال العلماء",
+   "en": "a description of the Throne, and glory (majd), as the scholars said,"
+  },
+  {
+   "s": 772.5,
+   "e": 776.4,
+   "ar": "هو سعة الأوصاف وعظمتها",
+   "en": "is vastness and greatness of qualities,"
+  },
+  {
+   "s": 776.4,
+   "e": 781.4,
+   "ar": "هو سعة الأوصاف وعظمتها",
+   "en": "is vastness and greatness of qualities,"
+  },
+  {
+   "s": 781.4,
+   "e": 787.1,
+   "ar": "فالله عز وجل أضاف العرش إليه",
+   "en": "so Allah, the Mighty and Majestic, attributed the Throne to Himself"
+  },
+  {
+   "s": 787.1,
+   "e": 791.5,
+   "ar": "ووصفه بهذه الصفات العظيمة",
+   "en": "and described it with these great descriptions,"
+  },
+  {
+   "s": 791.5,
+   "e": 797.1,
+   "ar": "والعرش كما قلنا له قوائم",
+   "en": "and the Throne, as we said, has legs,"
+  },
+  {
+   "s": 797.1,
+   "e": 807.9,
+   "ar": "ففي حديث النفخ في الصور والصعق يوم القيامة",
+   "en": "for in the hadith of the blowing of the Horn and the swoon on the Day of Resurrection"
+  },
+  {
+   "s": 807.9,
+   "e": 813.8,
+   "ar": "أخبر النبي صلى الله عليه وسلم",
+   "en": "the Prophet, peace and blessings be upon him, informed"
+  },
+  {
+   "s": 813.8,
+   "e": 826.3,
+   "ar": "أن موسى عليه السلام يكون يعني ممسكاً بقائمة من قوائم العرش",
+   "en": "that Musa, peace be upon him, will be holding one of the legs of the Throne,"
+  },
+  {
+   "s": 826.3,
+   "e": 832.1,
+   "ar": "والحديث عند البخاري في الصحيح",
+   "en": "and the hadith is in al-Bukhari in the Sahih,"
+  },
+  {
+   "s": 832.9,
+   "e": 836.3,
+   "ar": "يقول النبي صلى الله عليه وسلم",
+   "en": "the Prophet, peace and blessings be upon him, says:"
+  },
+  {
+   "s": 836.3,
+   "e": 840.4,
+   "ar": "فأكون أول من تنشق عنه الأرض",
+   "en": "\"I will be the first for whom the earth splits open,"
+  },
+  {
+   "s": 840.4,
+   "e": 848.2,
+   "ar": "فإذا أنا بموسى آخذ بقائمة من قوائم العرش",
+   "en": "and there I will find Musa holding one of the legs of the Throne.\""
+  },
+  {
+   "s": 848.2,
+   "e": 854.2,
+   "ar": "فدل ذلك على أن العرش له قوائم",
+   "en": "So that indicates that the Throne has legs,"
+  },
+  {
+   "s": 854.2,
+   "e": 864.9,
+   "ar": "وهذا العرش العظيم تحمله الملائكة",
+   "en": "and this great Throne is carried by the angels."
+  },
+  {
+   "s": 864.9,
+   "e": 877.4,
+   "ar": "قال تعالى وَيَحْمِلُ عَرْشَ رَبِّكَ فَوْقَهُمْ يَوْمَئِذٍ ثَمَانِيَةٍ",
+   "en": "The Exalted said: \"And eight will carry the Throne of your Lord above them that Day.\" (69:17)"
+  },
+  {
+   "s": 877.4,
+   "e": 885.7,
+   "ar": "فيحمل عرش ربنا سبحانه وتعالى يوم القيامة ثمانية",
+   "en": "So eight will carry the Throne of our Lord, glorified and exalted is He, on the Day of Resurrection,"
+  },
+  {
+   "s": 885.7,
+   "e": 891.5,
+   "ar": "والراجح أنهم ثمانية من الملائكة",
+   "en": "and the preponderant view is that they are eight angels,"
+  },
+  {
+   "s": 891.5,
+   "e": 898.5,
+   "ar": "ليسوا ثمانية صفوف وإنما ثمانية من الملائكة",
+   "en": "not eight rows, but eight angels,"
+  },
+  {
+   "s": 898.5,
+   "e": 903.8,
+   "ar": "وخلقتهم خلقة عظيمة",
+   "en": "and their creation is a tremendous creation,"
+  },
+  {
+   "s": 903.8,
+   "e": 908.8,
+   "ar": "ففي الحديث قال النبي صلى الله عليه وسلم",
+   "en": "for in the hadith the Prophet, peace and blessings be upon him, said:"
+  },
+  {
+   "s": 908.8,
+   "e": 918.1,
+   "ar": "أذن لي أن أحدث عن ملك من ملائكة الله من حملة العرش",
+   "en": "\"I have been permitted to speak about one of Allah's angels among the bearers of the Throne:"
+  },
+  {
+   "s": 918.1,
+   "e": 928.2,
+   "ar": "إنما بين شحمة أذنه إلى عاتقه مسيرة سبعمائة عام",
+   "en": "between his earlobe and his shoulder is a journey of seven hundred years,"
+  },
+  {
+   "s": 928.2,
+   "e": 933.4,
+   "ar": "إنما بين شحمة أذنه إلى عاتقه",
+   "en": "between his earlobe and his shoulder"
+  },
+  {
+   "s": 933.4,
+   "e": 937.1,
+   "ar": "مسيرة سبعمائة عام",
+   "en": "is a journey of seven hundred years.\""
+  },
+  {
+   "s": 937.1,
+   "e": 943.3,
+   "ar": "رواه أبو داود وصححه الألباني",
+   "en": "Narrated by Abu Dawud and graded authentic by al-Albani."
+  },
+  {
+   "s": 943.3,
+   "e": 946.4,
+   "ar": "وأما قبل يوم القيامة",
+   "en": "And as for before the Day of Resurrection,"
+  },
+  {
+   "s": 946.4,
+   "e": 950.4,
+   "ar": "فالملائكة تحمله",
+   "en": "the angels carry it."
+  },
+  {
+   "s": 950.4,
+   "e": 956.8,
+   "ar": "قال تعالى الذين يحملون العرش ومن حوله",
+   "en": "The Exalted said: \"Those who carry the Throne and those around it,\" (40:7)"
+  },
+  {
+   "s": 956.8,
+   "e": 962.8,
+   "ar": "لكن كم عددهم اختلف السلف في هذا",
+   "en": "but how many are they? The Salaf differed over this:"
+  },
+  {
+   "s": 962.8,
+   "e": 966.0,
+   "ar": "منهم من قال عددهم ثمانية",
+   "en": "some said their number is eight"
+  },
+  {
+   "s": 966.0,
+   "e": 969.9,
+   "ar": "ومنهم من قال عددهم أربعة",
+   "en": "and some said their number is four,"
+  },
+  {
+   "s": 969.9,
+   "e": 973.0,
+   "ar": "وليس في المسألة نص",
+   "en": "and there is no text on the matter,"
+  },
+  {
+   "s": 973.0,
+   "e": 982.8,
+   "ar": "لكن على يقين من أنه يحمل وتحمله الملائكة",
+   "en": "but we are certain that it is carried and the angels carry it,"
+  },
+  {
+   "s": 982.8,
+   "e": 989.0,
+   "ar": "وأن عدد حملة العرش يوم القيامة ثمانية",
+   "en": "and that the number of the bearers of the Throne on the Day of Resurrection is eight,"
+  },
+  {
+   "s": 989.0,
+   "e": 1000.1,
+   "ar": "أما قبل ذلك فليس هناك نص في عدد الملائكة التي تحمل العرش",
+   "en": "but before that there is no text on the number of angels who carry the Throne,"
+  },
+  {
+   "s": 1000.1,
+   "e": 1005.5,
+   "ar": "والعرش هو أثقل المخلوقات وزنا",
+   "en": "and the Throne is the heaviest of creations in weight,"
+  },
+  {
+   "s": 1006.5,
+   "e": 1012.7,
+   "ar": "ولذلك قال النبي صلى الله عليه وسلم لجويرية",
+   "en": "and therefore the Prophet, peace and blessings be upon him, said to Juwayriyah,"
+  },
+  {
+   "s": 1012.7,
+   "e": 1014.1,
+   "ar": "رضي الله عنها",
+   "en": "may Allah be pleased with her:"
+  },
+  {
+   "s": 1014.1,
+   "e": 1020.3,
+   "ar": "لقد قلت بعدك أربع كلمات ثلاث مرات",
+   "en": "\"I said after you four words three times;"
+  },
+  {
+   "s": 1020.3,
+   "e": 1025.4,
+   "ar": "لو وزنت بما قلت منذ اليوم",
+   "en": "if they were weighed against what you have said since the start of the day,"
+  },
+  {
+   "s": 1025.4,
+   "e": 1029.1,
+   "ar": "لوزنتهن سبحان الله",
+   "en": "they would outweigh them: Glory be to Allah"
+  },
+  {
+   "s": 1029.1,
+   "e": 1033.1,
+   "ar": "وبحمده عدد خلقه",
+   "en": "and praise be to Him, by the number of His creation,"
+  },
+  {
+   "s": 1033.1,
+   "e": 1038.0,
+   "ar": "ورضى نفسه وزنة عرشه",
+   "en": "His own good pleasure and the weight of His Throne.\""
+  },
+  {
+   "s": 1038.0,
+   "e": 1054.5,
+   "ar": "فهو هنا يذكر المنتهى من كل وصف",
+   "en": "So here he mentions the utmost of every description,"
+  },
+  {
+   "s": 1054.5,
+   "e": 1058.6,
+   "ar": "والمنتهى من الوزن هو العرش",
+   "en": "and the utmost in weight is the Throne,"
+  },
+  {
+   "s": 1058.6,
+   "e": 1061.4,
+   "ar": "وزنة عرشه",
+   "en": "\"and the weight of His Throne,\""
+  },
+  {
+   "s": 1061.4,
+   "e": 1068.0,
+   "ar": "فدل ذلك على أنه أثقل المخلوقات",
+   "en": "so that indicates that it is the heaviest of creations,"
+  },
+  {
+   "s": 1068.0,
+   "e": 1074.4,
+   "ar": "وربنا سبحانه وتعالى له عوضع القدمين",
+   "en": "and our Lord, glorified and exalted is He, has a place of the two feet,"
+  },
+  {
+   "s": 1074.4,
+   "e": 1079.4,
+   "ar": "والله سبحانه وتعالى قال في الكرسي",
+   "en": "and Allah, glorified and exalted is He, said about the Kursi:"
+  },
+  {
+   "s": 1080.9,
+   "e": 1084.5,
+   "ar": "واسع كرسيه السماوات والأرض",
+   "en": "\"His Kursi extends over the heavens and the earth.\" (2:255)"
+  },
+  {
+   "s": 1084.5,
+   "e": 1091.7,
+   "ar": "وأما العرش فلا يقدر قدره إلا الله",
+   "en": "As for the Throne, none can estimate its magnitude except Allah,"
+  },
+  {
+   "s": 1091.7,
+   "e": 1099.5,
+   "ar": "كما ثبت ذلك عن ابن عباس رضي الله عنهما",
+   "en": "as is established from Ibn 'Abbas, may Allah be pleased with them both,"
+  },
+  {
+   "s": 1099.5,
+   "e": 1111.1,
+   "ar": "وكان عرش الله عز وجل قبل خلق السماوات والأرض على الماء",
+   "en": "and the Throne of Allah, the Mighty and Majestic, before the creation of the heavens and the earth was upon water,"
+  },
+  {
+   "s": 1111.1,
+   "e": 1118.6,
+   "ar": "وهذا ماء مخصوص غير ماء البحر الذي خلق مع السماوات والأرض",
+   "en": "and this is a particular water, not the water of the sea that was created with the heavens and the earth."
+  },
+  {
+   "s": 1118.6,
+   "e": 1128.7,
+   "ar": "كان عرش ربنا سبحانه وتعالى قبل خلق السماوات والأرض على الماء",
+   "en": "The Throne of our Lord, glorified and exalted is He, before the creation of the heavens and the earth was upon water."
+  },
+  {
+   "s": 1128.7,
+   "e": 1140.5,
+   "ar": "قال تعالى هو الذي خلق السماوات والأرض في ستة أيام وكان عرشه على الماء",
+   "en": "The Exalted said: \"It is He who created the heavens and the earth in six days, and His Throne was upon water.\" (11:7)"
+  },
+  {
+   "s": 1140.5,
+   "e": 1152.8,
+   "ar": "قال الطبري وكان عرشه على الماء قبل أن يخلق السماوات والأرض وما فيهن",
+   "en": "Al-Tabari said: His Throne was upon water before He created the heavens and the earth and what is in them,"
+  },
+  {
+   "s": 1152.8,
+   "e": 1158.0,
+   "ar": "وروا عن مجاهد في قول الله عز وجل",
+   "en": "and they narrated from Mujahid about the saying of Allah, the Mighty and Majestic,"
+  },
+  {
+   "s": 1158.0,
+   "e": 1160.4,
+   "ar": "وكان عرشه على الماء",
+   "en": "\"and His Throne was upon water,\""
+  },
+  {
+   "s": 1160.4,
+   "e": 1163.8,
+   "ar": "أي قبل أن يخلق شيئا",
+   "en": "that is, before He created anything,"
+  },
+  {
+   "s": 1163.8,
+   "e": 1170.1,
+   "ar": "وأما بعد خلق السماوات والأرض",
+   "en": "and as for after the creation of the heavens and the earth,"
+  },
+  {
+   "s": 1170.1,
+   "e": 1174.9,
+   "ar": "فالعرش أقرب المخلوقات إلى الله",
+   "en": "the Throne is the closest of creations to Allah,"
+  },
+  {
+   "s": 1174.9,
+   "e": 1179.5,
+   "ar": "لأن الله عز وجل مستوى عليه",
+   "en": "because Allah, the Mighty and Majestic, rose over it,"
+  },
+  {
+   "s": 1179.5,
+   "e": 1183.3,
+   "ar": "فهو أقرب المخلوقات إلى الله",
+   "en": "so it is the closest of creations to Allah,"
+  },
+  {
+   "s": 1183.3,
+   "e": 1189.8,
+   "ar": "وحملة العرش هم أقرب الملائكة إلى الله",
+   "en": "and the bearers of the Throne are the closest of the angels to Allah,"
+  },
+  {
+   "s": 1189.8,
+   "e": 1195.0,
+   "ar": "أقرب من غيرهم من الملائكة",
+   "en": "closer than the other angels,"
+  },
+  {
+   "s": 1195.0,
+   "e": 1198.3,
+   "ar": "ولذلك قال النبي صلى الله عليه وسلم",
+   "en": "and therefore the Prophet, peace and blessings be upon him, said:"
+  },
+  {
+   "s": 1198.3,
+   "e": 1203.1,
+   "ar": "ولكن ربنا تبارك وتعالى اسمه",
+   "en": "\"But our Lord, blessed and exalted is His name,"
+  },
+  {
+   "s": 1203.8,
+   "e": 1208.2,
+   "ar": "إذا قضى أمراً سبح حملة العرش",
+   "en": "when He decrees a matter, the bearers of the Throne glorify,"
+  },
+  {
+   "s": 1208.2,
+   "e": 1215.1,
+   "ar": "ثم سبح أهل السماء الذين يلونهم",
+   "en": "then the inhabitants of the heaven who are next to them glorify,"
+  },
+  {
+   "s": 1215.1,
+   "e": 1221.1,
+   "ar": "حتى يبلغ التسبيح هذه السماء الدنيا",
+   "en": "until the glorification reaches this lowest heaven,"
+  },
+  {
+   "s": 1221.8,
+   "e": 1231.4,
+   "ar": "ثم قال الذين يلون حملة العرش لحملة العرش",
+   "en": "then those next to the bearers of the Throne say to the bearers of the Throne:"
+  },
+  {
+   "s": 1231.4,
+   "e": 1240.0,
+   "ar": "ماذا قال ربكم الحديث والحديث عند مسلم في الصحيح",
+   "en": "'What did your Lord say?'\" The hadith; and the hadith is in Muslim in the Sahih."
+  },
+  {
+   "s": 1240.0,
+   "e": 1246.2,
+   "ar": "والعرش بعد خلق السماوات والأرض أعلى المخلوقات",
+   "en": "And the Throne after the creation of the heavens and the earth is the highest of creations,"
+  },
+  {
+   "s": 1246.2,
+   "e": 1250.5,
+   "ar": "أعلى المخلوقات",
+   "en": "the highest of creations,"
+  },
+  {
+   "s": 1250.5,
+   "e": 1256.4,
+   "ar": "وفي الحديث فإذا سألتم فاسألوا الله الفردوس",
+   "en": "and in the hadith: \"So if you ask, ask Allah for al-Firdaws,"
+  },
+  {
+   "s": 1256.4,
+   "e": 1262.0,
+   "ar": "فإنه أوسط الجنة وأعلى الجنة",
+   "en": "for it is the middle of Paradise and the highest of Paradise.\""
+  },
+  {
+   "s": 1262.0,
+   "e": 1265.0,
+   "ar": "الوسط هنا يخوى بمعنى الفضل",
+   "en": "\"Middle\" here carries the meaning of excellence:"
+  },
+  {
+   "s": 1265.0,
+   "e": 1270.4,
+   "ar": "أوسط الجنة يعني أفضل الجنة",
+   "en": "\"the middle of Paradise\" means the best of Paradise,"
+  },
+  {
+   "s": 1270.4,
+   "e": 1273.8,
+   "ar": "وأعلى الجنة",
+   "en": "\"and the highest of Paradise,"
+  },
+  {
+   "s": 1273.8,
+   "e": 1277.1,
+   "ar": "وفوقه عرش الرحمن",
+   "en": "and above it is the Throne of al-Rahman,"
+  },
+  {
+   "s": 1277.1,
+   "e": 1279.6,
+   "ar": "وفوقه عرش الرحمن",
+   "en": "and above it is the Throne of al-Rahman.\""
+  },
+  {
+   "s": 1279.6,
+   "e": 1282.0,
+   "ar": "رواها البخاري في الصحيح",
+   "en": "Narrated by al-Bukhari in the Sahih."
+  },
+  {
+   "s": 1282.0,
+   "e": 1284.1,
+   "ar": "قال ابن أبي زمنين",
+   "en": "Ibn Abi Zamanayn said:"
+  },
+  {
+   "s": 1284.1,
+   "e": 1287.0,
+   "ar": "ومن قول أهل السنة",
+   "en": "\"And among the saying of Ahl al-Sunnah"
+  },
+  {
+   "s": 1287.0,
+   "e": 1291.4,
+   "ar": "أن الله عز وجل خلق العرش",
+   "en": "is that Allah, the Mighty and Majestic, created the Throne"
+  },
+  {
+   "s": 1291.4,
+   "e": 1294.6,
+   "ar": "واختصه بالعلو",
+   "en": "and singled it out with highness"
+  },
+  {
+   "s": 1294.6,
+   "e": 1299.4,
+   "ar": "والارتفاع فوق جميع ما خلق",
+   "en": "and elevation above all that He created,"
+  },
+  {
+   "s": 1299.4,
+   "e": 1304.4,
+   "ar": "فوق جميع ما خلق",
+   "en": "above all that He created.\""
+  },
+  {
+   "s": 1304.4,
+   "e": 1309.8,
+   "ar": "هذا ما يتعلق بالعرش باختصار",
+   "en": "This is what relates to the Throne briefly,"
+  },
+  {
+   "s": 1309.8,
+   "e": 1317.9,
+   "ar": "وأما الاستواء",
+   "en": "and as for the rising over it (istiwa'),"
+  },
+  {
+   "s": 1317.9,
+   "e": 1320.7,
+   "ar": "فعادة أهل العلم",
+   "en": "the habit of the people of knowledge"
+  },
+  {
+   "s": 1320.7,
+   "e": 1325.3,
+   "ar": "أنهم يذكرون صفة الاستواء",
+   "en": "is that they mention the attribute of rising,"
+  },
+  {
+   "s": 1325.3,
+   "e": 1332.7,
+   "ar": "والعلو والمعية والنزول معا",
+   "en": "highness, companionship and descent together,"
+  },
+  {
+   "s": 1332.7,
+   "e": 1346.1,
+   "ar": "يذكرون صفة الاستواء والعلو والمعية والنزول معا",
+   "en": "they mention the attribute of rising, highness, companionship and descent together,"
+  },
+  {
+   "s": 1346.1,
+   "e": 1352.2,
+   "ar": "وكلها صفات لا يخالف بعضها",
+   "en": "and all of them are attributes that do not contradict one another,"
+  },
+  {
+   "s": 1352.2,
+   "e": 1357.6,
+   "ar": "بعضا كما سيأتينا إن شاء الله عز وجل",
+   "en": "as will come to us if Allah, the Mighty and Majestic, wills,"
+  },
+  {
+   "s": 1357.6,
+   "e": 1361.1,
+   "ar": "إذا فهمت على مراد الله",
+   "en": "if understood according to Allah's intent"
+  },
+  {
+   "s": 1361.1,
+   "e": 1365.3,
+   "ar": "وعلى مراد رسوله صلى الله عليه وسلم",
+   "en": "and the intent of His Messenger, peace and blessings be upon him,"
+  },
+  {
+   "s": 1365.3,
+   "e": 1369.0,
+   "ar": "وقد بدأ الشيخ رحمه الله عز وجل",
+   "en": "and the Shaykh, may Allah, the Mighty and Majestic, have mercy on him, began"
+  },
+  {
+   "s": 1369.0,
+   "e": 1371.4,
+   "ar": "بصفة الاستواء",
+   "en": "with the attribute of rising,"
+  },
+  {
+   "s": 1371.4,
+   "e": 1375.6,
+   "ar": "وهي ثابتة في القرآن نصا",
+   "en": "and it is established in the Quran by explicit text"
+  },
+  {
+   "s": 1375.6,
+   "e": 1378.2,
+   "ar": "في سبعة مواضع",
+   "en": "in seven places,"
+  },
+  {
+   "s": 1378.2,
+   "e": 1381.3,
+   "ar": "فهي قطعية الثبوت",
+   "en": "so it is definitively established,"
+  },
+  {
+   "s": 1381.3,
+   "e": 1384.6,
+   "ar": "لا يمكن إنكارها",
+   "en": "it cannot be denied,"
+  },
+  {
+   "s": 1384.6,
+   "e": 1391.1,
+   "ar": "وواضحة المعنى يتعذر تأويلها",
+   "en": "and it is clear in meaning, its reinterpretation being impossible,"
+  },
+  {
+   "s": 1391.1,
+   "e": 1396.2,
+   "ar": "قطعية الثبوت لا يمكن إنكارها",
+   "en": "definitively established, it cannot be denied,"
+  },
+  {
+   "s": 1396.2,
+   "e": 1402.2,
+   "ar": "وواضحة المعنى يتعذر تأويلها",
+   "en": "and clear in meaning, its reinterpretation being impossible,"
+  },
+  {
+   "s": 1402.2,
+   "e": 1407.2,
+   "ar": "وقد جاءت تفسيرات السلف رضوان الله عليهم",
+   "en": "and the explanations of the Salaf, may Allah be pleased with them, came"
+  },
+  {
+   "s": 1407.2,
+   "e": 1411.3,
+   "ar": "لاستوى بألفاظ أربعة",
+   "en": "for \"istawa\" in four words,"
+  },
+  {
+   "s": 1411.3,
+   "e": 1420.0,
+   "ar": "والسلف أعلم بالنصوص وأعلم باللغة",
+   "en": "and the Salaf are more knowledgeable of the texts and more knowledgeable of the language,"
+  },
+  {
+   "s": 1421.0,
+   "e": 1433.8,
+   "ar": "ففسروا استواء بعلا وارتفع وصعد واستقر",
+   "en": "so they explained \"istawa\" as: became high, rose, ascended and settled,"
+  },
+  {
+   "s": 1433.8,
+   "e": 1442.9,
+   "ar": "ونحن نؤمن باستواء الله عز وجل كما أخبر الله",
+   "en": "and we believe in the rising of Allah, the Mighty and Majestic, as Allah informed,"
+  },
+  {
+   "s": 1442.9,
+   "e": 1447.4,
+   "ar": "وبالمعاني التي قالها السلف",
+   "en": "and in the meanings the Salaf stated,"
+  },
+  {
+   "s": 1447.4,
+   "e": 1455.0,
+   "ar": "على ما يليق بجلال ربنا وجماله وكماله",
+   "en": "as befits the majesty, beauty and perfection of our Lord,"
+  },
+  {
+   "s": 1455.0,
+   "e": 1460.7,
+   "ar": "لا نؤول ولا نشبه",
+   "en": "we do not reinterpret and we do not liken,"
+  },
+  {
+   "s": 1460.7,
+   "e": 1468.6,
+   "ar": "فلا يرد على أذهاننا تشبيه ربنا بشيء من خلقه",
+   "en": "and no likening of our Lord to anything of His creation enters our minds,"
+  },
+  {
+   "s": 1468.6,
+   "e": 1471.4,
+   "ar": "فليس كمثله شيء",
+   "en": "for there is nothing like Him,"
+  },
+  {
+   "s": 1471.4,
+   "e": 1475.4,
+   "ar": "ولا نحرف المعاني",
+   "en": "and we do not distort the meanings,"
+  },
+  {
+   "s": 1475.4,
+   "e": 1477.9,
+   "ar": "ولا نكيف",
+   "en": "and we do not describe how,"
+  },
+  {
+   "s": 1477.9,
+   "e": 1482.8,
+   "ar": "فالكيف لم يأتي به المنقول",
+   "en": "for the \"how\" was not brought by the transmitted texts"
+  },
+  {
+   "s": 1482.8,
+   "e": 1488.3,
+   "ar": "ولا تدركه العقول",
+   "en": "and is not grasped by minds,"
+  },
+  {
+   "s": 1488.3,
+   "e": 1493.1,
+   "ar": "فليس لنا خير في الخوض فيه",
+   "en": "so there is no good for us in delving into it,"
+  },
+  {
+   "s": 1493.1,
+   "e": 1496.0,
+   "ar": "وهذه قاعدة يا إخوة",
+   "en": "and this is a principle, brothers:"
+  },
+  {
+   "s": 1496.0,
+   "e": 1498.2,
+   "ar": "الأمور الغيبية",
+   "en": "in matters of the unseen"
+  },
+  {
+   "s": 1498.2,
+   "e": 1503.0,
+   "ar": "نثبت ما دل عليه النص",
+   "en": "we affirm what the text indicates"
+  },
+  {
+   "s": 1503.0,
+   "e": 1507.6,
+   "ar": "ونمسك عما وراء ذلك",
+   "en": "and refrain from what is beyond that,"
+  },
+  {
+   "s": 1507.6,
+   "e": 1516.8,
+   "ar": "ولو كان لنا خير في أن نعلم شيئا لعلمنا الله",
+   "en": "and if there were good for us in knowing something, Allah would have taught us,"
+  },
+  {
+   "s": 1516.8,
+   "e": 1522.7,
+   "ar": "فإذا لم يرد البيان من ربنا في كتابه",
+   "en": "so if the clarification did not come from our Lord in His Book"
+  },
+  {
+   "s": 1523.3,
+   "e": 1528.9,
+   "ar": "ولا على لسان رسوله صلى الله عليه وسلم في الأمور الغيبية",
+   "en": "or on the tongue of His Messenger, peace and blessings be upon him, about matters of the unseen,"
+  },
+  {
+   "s": 1528.9,
+   "e": 1534.6,
+   "ar": "علمنا أن الخير في عدم الخوض في ذلك",
+   "en": "we know that the good is in not delving into that,"
+  },
+  {
+   "s": 1534.6,
+   "e": 1539.5,
+   "ar": "فلا نسأل كيف",
+   "en": "so we do not ask \"how.\""
+  },
+  {
+   "s": 1539.5,
+   "e": 1543.1,
+   "ar": "لو سألنا سائل",
+   "en": "If a questioner asked us:"
+  },
+  {
+   "s": 1543.1,
+   "e": 1546.3,
+   "ar": "هل استوى ربنا على العرش قلنا نعم",
+   "en": "did our Lord rise over the Throne? We would say yes,"
+  },
+  {
+   "s": 1546.3,
+   "e": 1550.6,
+   "ar": "لكن لو قال لنا كيف",
+   "en": "but if he said to us \"how?\""
+  },
+  {
+   "s": 1550.6,
+   "e": 1554.1,
+   "ar": "فإنا نسجره عن هذا السؤال",
+   "en": "then we rebuke him for this question,"
+  },
+  {
+   "s": 1554.1,
+   "e": 1558.6,
+   "ar": "كما فعل السلف الصالح",
+   "en": "as the righteous Salaf did,"
+  },
+  {
+   "s": 1558.6,
+   "e": 1562.3,
+   "ar": "رضوان الله عليهم",
+   "en": "may Allah be pleased with them,"
+  },
+  {
+   "s": 1562.3,
+   "e": 1565.5,
+   "ar": "فلم يؤثر عن السلف الصالح",
+   "en": "for it is not reported from the righteous Salaf"
+  },
+  {
+   "s": 1565.5,
+   "e": 1569.1,
+   "ar": "السؤال عن الكيفية",
+   "en": "that they asked about the how,"
+  },
+  {
+   "s": 1569.1,
+   "e": 1571.4,
+   "ar": "فالسؤال عنه بدعة",
+   "en": "so asking about it is an innovation,"
+  },
+  {
+   "s": 1571.4,
+   "e": 1574.0,
+   "ar": "أعني الكيفية",
+   "en": "I mean the how,"
+  },
+  {
+   "s": 1574.0,
+   "e": 1578.5,
+   "ar": "ولذلك لما سئل الإمام ربيعة",
+   "en": "and therefore when Imam Rabi'ah was asked,"
+  },
+  {
+   "s": 1578.5,
+   "e": 1582.6,
+   "ar": "وهو شيخ الإمام مالك رحم الله الجميع",
+   "en": "and he is the teacher of Imam Malik, may Allah have mercy on them all,"
+  },
+  {
+   "s": 1582.6,
+   "e": 1585.3,
+   "ar": "عن قوله تعالى",
+   "en": "about the saying of the Exalted:"
+  },
+  {
+   "s": 1585.3,
+   "e": 1590.3,
+   "ar": "الرحمن على العرش استوى كيف استوى",
+   "en": "\"Al-Rahman rose over the Throne,\" how did He rise?"
+  },
+  {
+   "s": 1590.3,
+   "e": 1596.4,
+   "ar": "فقال الاستواء غير مجهول",
+   "en": "He said: \"The rising is not unknown,"
+  },
+  {
+   "s": 1596.4,
+   "e": 1600.5,
+   "ar": "والكيف غير معقول",
+   "en": "the how is not comprehensible,"
+  },
+  {
+   "s": 1600.5,
+   "e": 1604.0,
+   "ar": "ومن الله الرسالة",
+   "en": "from Allah is the message,"
+  },
+  {
+   "s": 1604.0,
+   "e": 1607.4,
+   "ar": "وعلى الرسول البلاغ",
+   "en": "upon the Messenger is the conveying,"
+  },
+  {
+   "s": 1607.4,
+   "e": 1611.7,
+   "ar": "وعلينا التصديق",
+   "en": "and upon us is to believe.\""
+  },
+  {
+   "s": 1611.7,
+   "e": 1616.0,
+   "ar": "رواه اللالكائي وابن قدامة",
+   "en": "Narrated by al-Lalaka'i and Ibn Qudamah,"
+  },
+  {
+   "s": 1616.0,
+   "e": 1619.1,
+   "ar": "وقال شيخ الإسلام ثابت عن ربيعة",
+   "en": "and Shaykh al-Islam said it is established from Rabi'ah,"
+  },
+  {
+   "s": 1619.1,
+   "e": 1622.1,
+   "ar": "وهذا كلام عظيم جليل",
+   "en": "and this is a great, majestic statement."
+  },
+  {
+   "s": 1622.1,
+   "e": 1625.3,
+   "ar": "قال رحمه الله",
+   "en": "He, may Allah have mercy on him, said:"
+  },
+  {
+   "s": 1625.3,
+   "e": 1628.2,
+   "ar": "الاستواء غير مجهول",
+   "en": "\"The rising is not unknown,\""
+  },
+  {
+   "s": 1628.2,
+   "e": 1630.2,
+   "ar": "يعني في معنى",
+   "en": "that is, in meaning,"
+  },
+  {
+   "s": 1630.2,
+   "e": 1634.1,
+   "ar": "لا في لغة العرب ولا في لسان السلف",
+   "en": "neither in the language of the Arabs nor on the tongue of the Salaf,"
+  },
+  {
+   "s": 1634.1,
+   "e": 1638.0,
+   "ar": "فهو معلوم المعنى",
+   "en": "so its meaning is known,"
+  },
+  {
+   "s": 1638.0,
+   "e": 1642.6,
+   "ar": "والكيف غير معقول",
+   "en": "\"and the how is not comprehensible\":"
+  },
+  {
+   "s": 1642.6,
+   "e": 1646.1,
+   "ar": "ما جاء به النقل ولا يدركه العقل",
+   "en": "what the transmission did not bring and reason does not grasp."
+  },
+  {
+   "s": 1646.1,
+   "e": 1651.1,
+   "ar": "قال ومن الله الرسالة",
+   "en": "He said: \"And from Allah is the message,\""
+  },
+  {
+   "s": 1651.1,
+   "e": 1660.4,
+   "ar": "فالله أرسل الرسول بكل خير لنا",
+   "en": "for Allah sent the Messenger with every good for us,"
+  },
+  {
+   "s": 1660.4,
+   "e": 1664.7,
+   "ar": "وعلى الرسول البلاغ",
+   "en": "\"and upon the Messenger is the conveying,\""
+  },
+  {
+   "s": 1664.7,
+   "e": 1668.3,
+   "ar": "والرسول صلى الله عليه وسلم بلغنا أن الرحمن على العرش استوى",
+   "en": "and the Messenger, peace and blessings be upon him, conveyed to us that al-Rahman rose over the Throne"
+  },
+  {
+   "s": 1668.3,
+   "e": 1672.4,
+   "ar": "لكن لم يبلغنا كيف استوى",
+   "en": "but did not convey to us how He rose,"
+  },
+  {
+   "s": 1672.4,
+   "e": 1678.4,
+   "ar": "وعلينا التصدق أن نصدق ما في كتاب الله",
+   "en": "\"and upon us is to believe\": to believe what is in the Book of Allah"
+  },
+  {
+   "s": 1678.4,
+   "e": 1684.2,
+   "ar": "وما في سنة رسول الله صلى الله عليه وسلم",
+   "en": "and what is in the Sunnah of the Messenger of Allah, peace and blessings be upon him."
+  },
+  {
+   "s": 1684.2,
+   "e": 1688.5,
+   "ar": "ولما جاء رجل إلى الإمام مالك رحمه الله",
+   "en": "And when a man came to Imam Malik, may Allah have mercy on him,"
+  },
+  {
+   "s": 1688.5,
+   "e": 1694.7,
+   "ar": "فقال يا أبا عبد الله الرحمن على العرش استوى",
+   "en": "and said: \"O Abu 'Abdillah, al-Rahman rose over the Throne,"
+  },
+  {
+   "s": 1694.7,
+   "e": 1696.5,
+   "ar": "كيف استوى",
+   "en": "how did He rise?\""
+  },
+  {
+   "s": 1696.5,
+   "e": 1707.8,
+   "ar": "أصابته الرحضاء وعرق رحمه الله عز وجل",
+   "en": "sweat overcame him and he perspired, may Allah, the Mighty and Majestic, have mercy on him,"
+  },
+  {
+   "s": 1707.8,
+   "e": 1713.5,
+   "ar": "لعظم هذا السؤال فإنه سؤال مبتدى محدد",
+   "en": "due to the gravity of this question, for it is the question of a newly invented innovator,"
+  },
+  {
+   "s": 1713.5,
+   "e": 1723.7,
+   "ar": "لم يعرف عن السلف ثم قال له الكيف غير معقول",
+   "en": "not known from the Salaf. Then he said to him: \"The how is not comprehensible,"
+  },
+  {
+   "s": 1723.7,
+   "e": 1730.9,
+   "ar": "والاستواء غير مجهول والإيمان به واجب",
+   "en": "the rising is not unknown, believing in it is obligatory"
+  },
+  {
+   "s": 1730.9,
+   "e": 1734.0,
+   "ar": "والسؤال عنه بدعة",
+   "en": "and asking about it is an innovation,"
+  },
+  {
+   "s": 1734.0,
+   "e": 1738.1,
+   "ar": "فإني أخاف أن تكون ضالا",
+   "en": "and I fear that you are misguided,\""
+  },
+  {
+   "s": 1738.1,
+   "e": 1742.3,
+   "ar": "وأمر بإخراجه",
+   "en": "and he ordered him to be removed,"
+  },
+  {
+   "s": 1742.3,
+   "e": 1748.6,
+   "ar": "وهو بمعنى ما قاله شيخه ربيعة",
+   "en": "and it is in the meaning of what his teacher Rabi'ah said."
+  },
+  {
+   "s": 1748.6,
+   "e": 1752.9,
+   "ar": "فالسؤال عن الكيف بدعة",
+   "en": "So asking about the how is an innovation"
+  },
+  {
+   "s": 1752.9,
+   "e": 1760.0,
+   "ar": "يأنه لم يأتي عن السلف الصالح",
+   "en": "because it did not come from the righteous Salaf,"
+  },
+  {
+   "s": 1760.0,
+   "e": 1762.3,
+   "ar": "رضوان الله عليهم",
+   "en": "may Allah be pleased with them,"
+  },
+  {
+   "s": 1762.3,
+   "e": 1764.5,
+   "ar": "فصحابة رسول الله صلى الله عليه وسلم",
+   "en": "for the Companions of the Messenger of Allah, peace and blessings be upon him,"
+  },
+  {
+   "s": 1764.5,
+   "e": 1767.5,
+   "ar": "صحابة رسول الله صلى الله عليه وسلم",
+   "en": "the Companions of the Messenger of Allah, peace and blessings be upon him,"
+  },
+  {
+   "s": 1767.5,
+   "e": 1768.9,
+   "ar": "وهم يسمعون القرآن",
+   "en": "while they heard the Quran"
+  },
+  {
+   "s": 1768.9,
+   "e": 1773.4,
+   "ar": "ويسمعون السنة من رسول الله صلى الله عليه وسلم",
+   "en": "and heard the Sunnah from the Messenger of Allah, peace and blessings be upon him,"
+  },
+  {
+   "s": 1773.4,
+   "e": 1776.9,
+   "ar": "لم يسأل واحد منهم رسول الله صلى الله عليه وسلم",
+   "en": "not one of them asked the Messenger of Allah, peace and blessings be upon him,"
+  },
+  {
+   "s": 1776.9,
+   "e": 1778.2,
+   "ar": "فقال كيف استوى",
+   "en": "and said \"how did He rise?\""
+  },
+  {
+   "s": 1778.2,
+   "e": 1783.1,
+   "ar": "فالسؤال عن البدعة والخوض",
+   "en": "So asking about innovation and delving"
+  },
+  {
+   "s": 1783.1,
+   "e": 1788.4,
+   "ar": "فيما لم تدل عليه النصوص من الأمور الغيبية",
+   "en": "into matters of the unseen that the texts did not indicate"
+  },
+  {
+   "s": 1788.4,
+   "e": 1789.4,
+   "ar": "سبب للضلال",
+   "en": "is a cause of misguidance."
+  },
+  {
+   "s": 1789.4,
+   "e": 1797.1,
+   "ar": "هذا الذي عليه سلف الأمة",
+   "en": "This is what the predecessors of the Ummah were upon."
+  },
+  {
+   "s": 1797.1,
+   "e": 1809.5,
+   "ar": "ثم حدث أمر محدث من المخالفين لما عليه السلف",
+   "en": "Then an innovated matter arose from those who opposed what the Salaf were upon,"
+  },
+  {
+   "s": 1809.5,
+   "e": 1814.9,
+   "ar": "فأولوا الاستواء",
+   "en": "and they reinterpreted the rising"
+  },
+  {
+   "s": 1814.9,
+   "e": 1819.4,
+   "ar": "وقالوا معنى استواء استولاء",
+   "en": "and said the meaning of \"istawa\" is conquest (istila')."
+  },
+  {
+   "s": 1819.4,
+   "e": 1824.4,
+   "ar": "قلنا لهم السلف قالوا على",
+   "en": "We said to them: the Salaf said: became high,"
+  },
+  {
+   "s": 1824.4,
+   "e": 1828.1,
+   "ar": "وارتفع أصعد واستقر",
+   "en": "rose, ascended and settled."
+  },
+  {
+   "s": 1828.1,
+   "e": 1830.0,
+   "ar": "قالوا لا",
+   "en": "They said: no."
+  },
+  {
+   "s": 1830.0,
+   "e": 1835.6,
+   "ar": "معنى استواء استولاء",
+   "en": "the meaning of \"istawa\" is conquest,"
+  },
+  {
+   "s": 1835.6,
+   "e": 1845.9,
+   "ar": "وسبب هذا التأويل يا إخوة التشبيه",
+   "en": "and the cause of this reinterpretation, brothers, is likening:"
+  },
+  {
+   "s": 1845.9,
+   "e": 1853.4,
+   "ar": "هم عندما سمعوا استوى انقادح التشبيه في أذهانهم",
+   "en": "when they heard \"istawa,\" the likening flared up in their minds,"
+  },
+  {
+   "s": 1853.4,
+   "e": 1857.8,
+   "ar": "فأرادوا الفرار من هذا",
+   "en": "so they wanted to flee from it"
+  },
+  {
+   "s": 1857.8,
+   "e": 1861.3,
+   "ar": "فقالوا استوى بمعنى استولى",
+   "en": "and said \"istawa\" means \"conquered\" (istawla),"
+  },
+  {
+   "s": 1861.3,
+   "e": 1865.0,
+   "ar": "فوقعوا في التحريف والتشبيه",
+   "en": "so they fell into distortion and likening,"
+  },
+  {
+   "s": 1865.0,
+   "e": 1871.0,
+   "ar": "وقعوا في التحريف والتشبيه",
+   "en": "they fell into distortion and likening,"
+  },
+  {
+   "s": 1871.0,
+   "e": 1875.0,
+   "ar": "وقعوا في التشبيه ابتداءً وانتهاءً",
+   "en": "they fell into likening at the start and at the end:"
+  },
+  {
+   "s": 1875.0,
+   "e": 1880.3,
+   "ar": "وقعوا في التشبيه ابتداءً عندما سمعوا جملة استواء",
+   "en": "they fell into likening at the start when they heard the phrase of rising,"
+  },
+  {
+   "s": 1880.3,
+   "e": 1883.7,
+   "ar": "فشبهوا الله بخلقه",
+   "en": "so they likened Allah to His creation,"
+  },
+  {
+   "s": 1883.7,
+   "e": 1888.7,
+   "ar": "فحرفوا استواء إلى استولاء",
+   "en": "so they distorted \"istawa\" to \"istawla,\""
+  },
+  {
+   "s": 1888.7,
+   "e": 1894.5,
+   "ar": "وفي قولهم استولاء تشبيه لله عز وجل بخلقه",
+   "en": "and in their saying \"istawla\" is a likening of Allah, the Mighty and Majestic, to His creation,"
+  },
+  {
+   "s": 1894.5,
+   "e": 1902.1,
+   "ar": "مع ما في هذا من اللوازم الباطلة",
+   "en": "along with the false implications this carries,"
+  },
+  {
+   "s": 1902.7,
+   "e": 1905.8,
+   "ar": "فهو مناف للأسلوب العربي",
+   "en": "for it contradicts the Arabic style,"
+  },
+  {
+   "s": 1905.8,
+   "e": 1916.3,
+   "ar": "فاستوى إذا عدي بعلى نص في العلو والارتفاع",
+   "en": "since \"istawa\" when followed by \"'ala\" (over) is explicit in highness and elevation,"
+  },
+  {
+   "s": 1916.3,
+   "e": 1930.1,
+   "ar": "فهو يأبل معنى الذي ذكروه",
+   "en": "so it rejects the meaning they mentioned,"
+  },
+  {
+   "s": 1930.1,
+   "e": 1933.8,
+   "ar": "وهو باطل في نفسه أيضا",
+   "en": "and it is also false in itself,"
+  },
+  {
+   "s": 1933.8,
+   "e": 1937.8,
+   "ar": "فإنه لو كان معنى استوى",
+   "en": "for if the meaning of \"istawa\""
+  },
+  {
+   "s": 1937.8,
+   "e": 1939.8,
+   "ar": "استولى",
+   "en": "were \"conquered,\""
+  },
+  {
+   "s": 1939.8,
+   "e": 1942.2,
+   "ar": "لما خص العرش بذلك",
+   "en": "the Throne would not have been singled out for that,"
+  },
+  {
+   "s": 1942.2,
+   "e": 1949.2,
+   "ar": "فإن الله عز وجل مالك كل المخلوقات",
+   "en": "for Allah, the Mighty and Majestic, is the owner of all creations,"
+  },
+  {
+   "s": 1949.2,
+   "e": 1953.3,
+   "ar": "لكن بالإجماع",
+   "en": "but by consensus"
+  },
+  {
+   "s": 1953.3,
+   "e": 1959.4,
+   "ar": "لا يقال في حق ربنا استوى إلا على العرش",
+   "en": "it is not said regarding our Lord \"He rose\" except over the Throne:"
+  },
+  {
+   "s": 1959.4,
+   "e": 1963.5,
+   "ar": "ما يقال استوى على السماوات",
+   "en": "it is not said \"He rose over the heavens,\""
+  },
+  {
+   "s": 1963.5,
+   "e": 1964.6,
+   "ar": "استوى على الأرض",
+   "en": "\"rose over the earth,\""
+  },
+  {
+   "s": 1964.6,
+   "e": 1967.1,
+   "ar": "استوى على الشجر استوى على كذا",
+   "en": "\"rose over the trees,\" \"rose over such and such,\""
+  },
+  {
+   "s": 1967.1,
+   "e": 1968.5,
+   "ar": "استوى على البحر",
+   "en": "\"rose over the sea,\""
+  },
+  {
+   "s": 1968.5,
+   "e": 1970.2,
+   "ar": "بالإجماع",
+   "en": "by consensus;"
+  },
+  {
+   "s": 1970.2,
+   "e": 1975.4,
+   "ar": "إنما يقال في حق ربنا استوى على العرش",
+   "en": "it is only said regarding our Lord \"He rose over the Throne,\""
+  },
+  {
+   "s": 1975.4,
+   "e": 1983.0,
+   "ar": "فدل ذلك على أن تأويلهم باطل",
+   "en": "so that indicates that their reinterpretation is false."
+  },
+  {
+   "s": 1983.0,
+   "e": 1988.2,
+   "ar": "ثم أيضا الاستلاء يدل على المغالبة",
+   "en": "Then also, conquest indicates a contest,"
+  },
+  {
+   "s": 1988.2,
+   "e": 1996.3,
+   "ar": "وأن هناك والعياذ بالله من غالب الله على العرش",
+   "en": "and that there was, Allah forbid, someone who contended with Allah over the Throne"
+  },
+  {
+   "s": 1996.3,
+   "e": 1998.6,
+   "ar": "حتى استولى الله على العرش",
+   "en": "until Allah gained mastery over the Throne;"
+  },
+  {
+   "s": 1998.6,
+   "e": 2004.8,
+   "ar": "تعالى الله عما يقولون علواً كبيراً",
+   "en": "exalted is Allah greatly above what they say."
+  },
+  {
+   "s": 2004.8,
+   "e": 2011.0,
+   "ar": "ومع سقوط هذا التأويل وبطلانه",
+   "en": "And despite the collapse and falsity of this reinterpretation,"
+  },
+  {
+   "s": 2011.0,
+   "e": 2018.3,
+   "ar": "بحث أهله عن مستند في العربية لتلامه",
+   "en": "its holders searched for a support in Arabic for their speech,"
+  },
+  {
+   "s": 2018.3,
+   "e": 2026.8,
+   "ar": "فأخذوا يسألون أهل العربية وأمة العربية عن هذا المعنى",
+   "en": "so they began asking the Arabic experts and the nation of Arabic about this meaning,"
+  },
+  {
+   "s": 2026.8,
+   "e": 2037.6,
+   "ar": "بل طلبوا صراحة من بعض أئمة العربية تخريج هذا المعنى ولو على لغة من لغات العرب",
+   "en": "indeed they openly asked some of the imams of Arabic to derive this meaning, even according to one dialect of the Arabs."
+  },
+  {
+   "s": 2037.6,
+   "e": 2045.4,
+   "ar": "اعتقدوا ثم أرادوا أن يثبتوا",
+   "en": "They believed, then wanted to prove,"
+  },
+  {
+   "s": 2046.2,
+   "e": 2049.0,
+   "ar": "ما وجدهم في لغة العرب",
+   "en": "what they did not find in the language of the Arabs,"
+  },
+  {
+   "s": 2049.0,
+   "e": 2050.4,
+   "ar": "ذهبوا إلى أئمة العربية",
+   "en": "so they went to the imams of Arabic"
+  },
+  {
+   "s": 2051.4,
+   "e": 2059.4,
+   "ar": "يطلبون منهم أن يخرجوا لهم هذا المعنى في لغة العرب",
+   "en": "asking them to derive for them this meaning in the language of the Arabs."
+  },
+  {
+   "s": 2060.4,
+   "e": 2066.1,
+   "ar": "فهذا ابن أبي دؤات",
+   "en": "Here is Ibn Abi Du'ad:"
+  },
+  {
+   "s": 2066.1,
+   "e": 2069.3,
+   "ar": "ما وجدهم في لغة العرب",
+   "en": "what he did not find in the language of the Arabs,"
+  },
+  {
+   "s": 2069.3,
+   "e": 2071.1,
+   "ar": "ذهبوا إلى أئمة العربية",
+   "en": "they went to the imams of Arabic,"
+  },
+  {
+   "s": 2071.1,
+   "e": 2075.3,
+   "ar": "يطول لهم أن يخرجوا لهم",
+   "en": "asking them to derive for them"
+  },
+  {
+   "s": 2075.3,
+   "e": 2079.5,
+   "ar": "هذا المعنى في لغة ابن العربي",
+   "en": "this meaning in the language; Ibn al-A'rabi,"
+  },
+  {
+   "s": 2079.5,
+   "e": 2084.8,
+   "ar": "أن يطلب له في بعض لغات العربي",
+   "en": "that he should find for him, in some of the dialects of the Arabs"
+  },
+  {
+   "s": 2084.8,
+   "e": 2090.6,
+   "ar": "ومعانيها استوى بمعنى الفتن",
+   "en": "and their meanings, \"istawa\" meaning \"conquered,\""
+  },
+  {
+   "s": 2090.6,
+   "e": 2091.9,
+   "ar": "ورغوث المؤولة",
+   "en": "for the reinterpreters' sake."
+  },
+  {
+   "s": 2091.9,
+   "e": 2094.4,
+   "ar": "فقال له ابن الأعرابي",
+   "en": "So Ibn al-A'rabi was asked."
+  },
+  {
+   "s": 2094.4,
+   "e": 2096.4,
+   "ar": "أراد من الإمام اللغوي",
+   "en": "He wanted from the linguistic imam,"
+  },
+  {
+   "s": 2096.4,
+   "e": 2098.0,
+   "ar": "ابن الأعرابي",
+   "en": "Ibn al-A'rabi,"
+  },
+  {
+   "s": 2098.0,
+   "e": 2103.1,
+   "ar": "أن يطلب له في بعض الغات العرابي",
+   "en": "to find for him in some of the dialects of the Arabs"
+  },
+  {
+   "s": 2103.1,
+   "e": 2109.0,
+   "ar": "ومعانيها استواب معنى الظاهرين",
+   "en": "and their meanings \"istawa\" with the meaning of prevailing."
+  },
+  {
+   "s": 2109.0,
+   "e": 2112.2,
+   "ar": "فقال له ابن الأعرابي",
+   "en": "So Ibn al-A'rabi said to him."
+  },
+  {
+   "s": 2112.2,
+   "e": 2114.8,
+   "ar": "فأتاه رجل",
+   "en": "A man came to him,"
+  },
+  {
+   "s": 2114.8,
+   "e": 2118.7,
+   "ar": "ورجح بعض العلماء أنه ابن أبي دؤات",
+   "en": "and some scholars held it more likely that it was Ibn Abi Du'ad."
+  },
+  {
+   "s": 2118.7,
+   "e": 2120.5,
+   "ar": "والله ما يكون هذا",
+   "en": "\"By Allah, this does not exist.\""
+  },
+  {
+   "s": 2120.5,
+   "e": 2123.8,
+   "ar": "فقال ما معنى قول الله تعالى",
+   "en": "He asked: \"What is the meaning of the saying of Allah the Exalted:"
+  },
+  {
+   "s": 2123.8,
+   "e": 2126.4,
+   "ar": "الرحمن على العرش استوى",
+   "en": "'Al-Rahman rose over the Throne'?\""
+  },
+  {
+   "s": 2126.4,
+   "e": 2128.8,
+   "ar": "كنا عند ابن أعابي",
+   "en": "We were with Ibn al-A'rabi"
+  },
+  {
+   "s": 2128.8,
+   "e": 2132.2,
+   "ar": "فأتاه رجل على عرشه",
+   "en": "when a man came to him: \"over His Throne,\""
+  },
+  {
+   "s": 2132.2,
+   "e": 2134.1,
+   "ar": "ورجح بعض العلماء أخبر",
+   "en": "and some scholars held it likely, he reported,"
+  },
+  {
+   "s": 2134.1,
+   "e": 2137.6,
+   "ar": "فقال يا أبا عبد الله",
+   "en": "so he said: \"O Abu 'Abdillah,"
+  },
+  {
+   "s": 2137.6,
+   "e": 2139.6,
+   "ar": "ليس هذا معنى",
+   "en": "this is not the meaning:"
+  },
+  {
+   "s": 2139.6,
+   "e": 2142.2,
+   "ar": "الرحمن على العرش استوى",
+   "en": "'Al-Rahman rose over the Throne.'\""
+  },
+  {
+   "s": 2142.2,
+   "e": 2145.1,
+   "ar": "فقال هو على هذا معنى",
+   "en": "He said: \"It is upon this meaning.\""
+  },
+  {
+   "s": 2145.1,
+   "e": 2147.6,
+   "ar": "إنما معنى استولى",
+   "en": "\"Its meaning is only 'conquered.'\""
+  },
+  {
+   "s": 2147.6,
+   "e": 2149.5,
+   "ar": "كما أخبر",
+   "en": "As he informed."
+  },
+  {
+   "s": 2149.5,
+   "e": 2150.5,
+   "ar": "فقال له",
+   "en": "So he said to him,"
+  },
+  {
+   "s": 2150.5,
+   "e": 2152.9,
+   "ar": "فقال يا أبا عبد الله",
+   "en": "he said: \"O Abu 'Abdillah,"
+  },
+  {
+   "s": 2152.9,
+   "e": 2154.3,
+   "ar": "ما أنت وهذا معناه",
+   "en": "who are you to say what its meaning is,"
+  },
+  {
+   "s": 2154.3,
+   "e": 2159.9,
+   "ar": "ما أنت وهذا معناه",
+   "en": "who are you to say what its meaning is,"
+  },
+  {
+   "s": 2159.9,
+   "e": 2161.1,
+   "ar": "إنما معناه",
+   "en": "its meaning is only...\""
+  },
+  {
+   "s": 2161.1,
+   "e": 2163.7,
+   "ar": "لا يقال استولى على الشيء",
+   "en": "\"It is not said 'he conquered (istawla) a thing'"
+  },
+  {
+   "s": 2163.7,
+   "e": 2164.9,
+   "ar": "إلا أنه",
+   "en": "except that...\""
+  },
+  {
+   "s": 2164.9,
+   "e": 2165.8,
+   "ar": "أسكت",
+   "en": "\"Be silent,"
+  },
+  {
+   "s": 2165.8,
+   "e": 2168.3,
+   "ar": "ما أنت وهذا",
+   "en": "what do you know of this?"
+  },
+  {
+   "s": 2168.3,
+   "e": 2170.2,
+   "ar": "فإذا غلب أهلهما",
+   "en": "When one of two parties prevails"
+  },
+  {
+   "s": 2170.2,
+   "e": 2172.0,
+   "ar": "قيل استولى",
+   "en": "it is said 'he conquered,'"
+  },
+  {
+   "s": 2172.0,
+   "e": 2173.2,
+   "ar": "ما أنت وهذا",
+   "en": "what do you know of this?\""
+  },
+  {
+   "s": 2173.2,
+   "e": 2175.8,
+   "ar": "فلما لم يجد شيء من العربية",
+   "en": "So when they found nothing in Arabic:"
+  },
+  {
+   "s": 2175.8,
+   "e": 2177.4,
+   "ar": "استولى على الشيء",
+   "en": "\"'conquered a thing'"
+  },
+  {
+   "s": 2177.4,
+   "e": 2180.3,
+   "ar": "إلا أن يكون له مضادا",
+   "en": "only if he has an opponent.\""
+  },
+  {
+   "s": 2180.3,
+   "e": 2181.8,
+   "ar": "ذهبوا إلى بيت",
+   "en": "They went to a verse of poetry"
+  },
+  {
+   "s": 2181.8,
+   "e": 2182.5,
+   "ar": "مصنوع",
+   "en": "that was fabricated:"
+  },
+  {
+   "s": 2182.5,
+   "e": 2183.5,
+   "ar": "أحدهما",
+   "en": "\"one of the two...\""
+  },
+  {
+   "s": 2183.5,
+   "e": 2185.4,
+   "ar": "قيل استولى",
+   "en": "it is said \"conquered.\""
+  },
+  {
+   "s": 2185.4,
+   "e": 2189.3,
+   "ar": "فلما لم يجدوا شيئا من العراق",
+   "en": "So when they found nothing from Iraq,"
+  },
+  {
+   "s": 2189.3,
+   "e": 2191.5,
+   "ar": "ولو لغة",
+   "en": "not even a dialect,"
+  },
+  {
+   "s": 2191.5,
+   "e": 2195.2,
+   "ar": "ذهبوا إلى بيت مصنوع",
+   "en": "they went to a fabricated verse:"
+  },
+  {
+   "s": 2195.2,
+   "e": 2201.5,
+   "ar": "استوى بشر على العراق",
+   "en": "\"Bishr rose over Iraq"
+  },
+  {
+   "s": 2201.5,
+   "e": 2203.9,
+   "ar": "من غير سيف",
+   "en": "without a sword"
+  },
+  {
+   "s": 2203.9,
+   "e": 2205.6,
+   "ar": "أو دم مهراقي",
+   "en": "or shed blood,\""
+  },
+  {
+   "s": 2205.6,
+   "e": 2209.1,
+   "ar": "وقالوا استوى هنا بمعنى",
+   "en": "and they said \"istawa\" here means"
+  },
+  {
+   "s": 2209.1,
+   "e": 2210.7,
+   "ar": "استولى",
+   "en": "\"conquered,\""
+  },
+  {
+   "s": 2210.7,
+   "e": 2213.3,
+   "ar": "لأنه لا يمكن أن يكون بمعنى على",
+   "en": "because it cannot possibly mean \"rose over,\""
+  },
+  {
+   "s": 2213.3,
+   "e": 2217.8,
+   "ar": "فهو بمعنى استولى",
+   "en": "so it means \"conquered.\""
+  },
+  {
+   "s": 2217.8,
+   "e": 2222.2,
+   "ar": "قلنا لهم لمن هذا البيت",
+   "en": "We said to them: whose verse is this?"
+  },
+  {
+   "s": 2222.2,
+   "e": 2225.1,
+   "ar": "وهم يعرفون أن الشعر",
+   "en": "And they know that poetry"
+  },
+  {
+   "s": 2225.1,
+   "e": 2229.3,
+   "ar": "لا يحتج به إلا إذا كان له صاحب",
+   "en": "is not used as proof unless it has an author."
+  },
+  {
+   "s": 2229.3,
+   "e": 2234.5,
+   "ar": "فما وجدوا أحدا من المسلمين ينسبون إليه هذا البيت",
+   "en": "So they did not find any Muslim to whom they could attribute this verse,"
+  },
+  {
+   "s": 2234.5,
+   "e": 2238.5,
+   "ar": "فنسبوه إلى الأخطى للنصران",
+   "en": "so they attributed it to al-Akhtal the Christian,"
+  },
+  {
+   "s": 2238.5,
+   "e": 2242.0,
+   "ar": "وهو ليس من كلامه",
+   "en": "though it is not his speech"
+  },
+  {
+   "s": 2242.0,
+   "e": 2245.2,
+   "ar": "وليس في ديوانه",
+   "en": "and not in his collected poems,"
+  },
+  {
+   "s": 2245.2,
+   "e": 2248.8,
+   "ar": "ومع ذلك هو نصراني",
+   "en": "and besides, he is a Christian,"
+  },
+  {
+   "s": 2248.8,
+   "e": 2251.3,
+   "ar": "لا يؤخذ منه الدين",
+   "en": "from whom religion is not taken,"
+  },
+  {
+   "s": 2251.3,
+   "e": 2257.8,
+   "ar": "وفوق هذا هو ليس من أهل الاحتجاج في اللغة",
+   "en": "and above this, he is not among those whose language is used as proof:"
+  },
+  {
+   "s": 2257.8,
+   "e": 2261.8,
+   "ar": "لا يحتج بكلامه في اللغة",
+   "en": "his speech is not used as proof in the language,"
+  },
+  {
+   "s": 2261.8,
+   "e": 2268.1,
+   "ar": "فهذا احتجاج بارد صاقط",
+   "en": "so this is a feeble, worthless argument."
+  },
+  {
+   "s": 2268.1,
+   "e": 2271.6,
+   "ar": "ولو سلمنا جدلا",
+   "en": "And even if we granted for the sake of argument"
+  },
+  {
+   "s": 2271.6,
+   "e": 2274.4,
+   "ar": "أن في البيت حجة",
+   "en": "that the verse is a proof,"
+  },
+  {
+   "s": 2274.4,
+   "e": 2279.7,
+   "ar": "فإنه يقال استوى هنا بمعنى استولى",
+   "en": "it would be said that \"istawa\" here means \"conquered\""
+  },
+  {
+   "s": 2279.7,
+   "e": 2283.7,
+   "ar": "لأنه يتعذر أن يكون بمعنى على",
+   "en": "because it cannot possibly mean \"rose over,\""
+  },
+  {
+   "s": 2283.7,
+   "e": 2296.4,
+   "ar": "وهذا كأويل وليس كذلك في كلام ربنا",
+   "en": "and this is a reinterpretation, and it is not so in the speech of our Lord,"
+  },
+  {
+   "s": 2296.4,
+   "e": 2300.2,
+   "ar": "سبحانه وتعالى",
+   "en": "glorified and exalted is He,"
+  },
+  {
+   "s": 2300.2,
+   "e": 2304.6,
+   "ar": "وإنك لا تعجب عجبا شديدا",
+   "en": "and you cannot but be greatly astonished"
+  },
+  {
+   "s": 2304.6,
+   "e": 2309.2,
+   "ar": "كيف يلعب الشيطان بهؤلاء الناس",
+   "en": "at how Satan plays with these people:"
+  },
+  {
+   "s": 2309.2,
+   "e": 2311.7,
+   "ar": "يتركون كلام الله",
+   "en": "they leave the speech of Allah,"
+  },
+  {
+   "s": 2311.7,
+   "e": 2316.8,
+   "ar": "وكلام رسول الله صلى الله عليه وسلم",
+   "en": "the speech of the Messenger of Allah, peace and blessings be upon him,"
+  },
+  {
+   "s": 2316.8,
+   "e": 2322.4,
+   "ar": "وفهم الصحابة الذين هم عرب أقحاح",
+   "en": "the understanding of the Companions, who are pure Arabs,"
+  },
+  {
+   "s": 2322.4,
+   "e": 2326.3,
+   "ar": "وفهم أئمة العربية",
+   "en": "and the understanding of the imams of Arabic,"
+  },
+  {
+   "s": 2326.3,
+   "e": 2332.7,
+   "ar": "ويذهبون إلى بيت لا يعلم له قائل",
+   "en": "and go to a verse with no known author,"
+  },
+  {
+   "s": 2332.7,
+   "e": 2333.8,
+   "ar": "مصنوع",
+   "en": "fabricated,"
+  },
+  {
+   "s": 2333.8,
+   "e": 2335.4,
+   "ar": "مكذوب",
+   "en": "falsely ascribed,"
+  },
+  {
+   "s": 2335.4,
+   "e": 2341.9,
+   "ar": "يحتجون به ويحملون عليه المعنى",
+   "en": "which they use as proof and carry the meaning upon it,"
+  },
+  {
+   "s": 2341.9,
+   "e": 2345.7,
+   "ar": "وفوق كل ما تقدم",
+   "en": "and above all that preceded,"
+  },
+  {
+   "s": 2345.7,
+   "e": 2349.4,
+   "ar": "نقول لهم تقولون",
+   "en": "we say to them: you say"
+  },
+  {
+   "s": 2349.4,
+   "e": 2351.8,
+   "ar": "الرحمن على العرش استوى",
+   "en": "\"Al-Rahman rose over the Throne\""
+  },
+  {
+   "s": 2351.8,
+   "e": 2354.5,
+   "ar": "يعني الرحمن على العرش استولى",
+   "en": "means \"al-Rahman conquered the Throne\";"
+  },
+  {
+   "s": 2354.5,
+   "e": 2358.9,
+   "ar": "هل هو كاستيلاء المخلوقين",
+   "en": "is it like the conquest of created beings,"
+  },
+  {
+   "s": 2358.9,
+   "e": 2363.0,
+   "ar": "أم هو استيلاء يليق بجلاله",
+   "en": "or is it a conquest befitting His majesty?"
+  },
+  {
+   "s": 2363.0,
+   "e": 2366.6,
+   "ar": "فإن قالوا كاستيلاء المخلوقين",
+   "en": "If they say: like the conquest of created beings,"
+  },
+  {
+   "s": 2366.6,
+   "e": 2368.0,
+   "ar": "قلنا شبهتم",
+   "en": "we say: you have likened,"
+  },
+  {
+   "s": 2368.0,
+   "e": 2370.6,
+   "ar": "وما فررتم منه",
+   "en": "and that from which you fled"
+  },
+  {
+   "s": 2370.6,
+   "e": 2373.2,
+   "ar": "وقعتم فيه بأعظم",
+   "en": "you have fallen into something greater,"
+  },
+  {
+   "s": 2373.2,
+   "e": 2379.6,
+   "ar": "وإن قالوا هو استيلاء يليق بجلاء",
+   "en": "and if they say: it is a conquest befitting His majesty,"
+  },
+  {
+   "s": 2379.6,
+   "e": 2381.6,
+   "ar": "تقولون استوى استواء يليق بجلاء",
+   "en": "then say \"He rose with a rising befitting His majesty\""
+  },
+  {
+   "s": 2381.6,
+   "e": 2385.6,
+   "ar": "كما قلتم هنا",
+   "en": "as you said here,"
+  },
+  {
+   "s": 2385.6,
+   "e": 2387.6,
+   "ar": "قولوا في الأصل",
+   "en": "say it about the original"
+  },
+  {
+   "s": 2387.6,
+   "e": 2391.6,
+   "ar": "الذي هو في الكتاب والسنة",
+   "en": "which is in the Book and the Sunnah."
+  },
+  {
+   "s": 2391.6,
+   "e": 2395.9,
+   "ar": "فتقرر وأنا اختصرت الكلام اختصارا وجمعته",
+   "en": "So it is established (and I have greatly condensed and summarized the speech)"
+  },
+  {
+   "s": 2395.9,
+   "e": 2401.9,
+   "ar": "أن معنى استواء هو ما أجمع عليه السلف",
+   "en": "that the meaning of istiwa' is what the righteous Salaf, may Allah be pleased with them,"
+  },
+  {
+   "s": 2401.9,
+   "e": 2404.8,
+   "ar": "الصالح رضوان الله عليهم",
+   "en": "agreed upon:"
+  },
+  {
+   "s": 2404.8,
+   "e": 2411.5,
+   "ar": "على واستقر بنصوص الكتاب والسنة",
+   "en": "\"became high\" and \"settled,\" by the texts of the Book and the Sunnah,"
+  },
+  {
+   "s": 2411.5,
+   "e": 2417.9,
+   "ar": "وإجماع الصحابة وإطباق أئمة اللغة",
+   "en": "the consensus of the Companions and the agreement of the imams of the language,"
+  },
+  {
+   "s": 2417.9,
+   "e": 2428.3,
+   "ar": "فلا طريقة لتأويل هذه الصفة",
+   "en": "so there is no way to reinterpret this attribute"
+  },
+  {
+   "s": 2428.3,
+   "e": 2433.3,
+   "ar": "بما أولها به المؤولون",
+   "en": "with what the reinterpreters reinterpreted it with,"
+  },
+  {
+   "s": 2433.3,
+   "e": 2444.0,
+   "ar": "وقد سرد شيخ الإسلام بن تيمية رحمه الله",
+   "en": "and Shaykh al-Islam Ibn Taymiyyah, may Allah have mercy on him, listed"
+  },
+  {
+   "s": 2444.0,
+   "e": 2451.0,
+   "ar": "الآيات التي جاء فيها استواء الرحمن على العرش",
+   "en": "the verses in which al-Rahman's rising over the Throne came,"
+  },
+  {
+   "s": 2451.0,
+   "e": 2462.3,
+   "ar": "وهذا يدل دلالة واضحة على ما كان عليه السلف الصالح",
+   "en": "and this indicates clearly the creed the righteous Salaf,"
+  },
+  {
+   "s": 2462.3,
+   "e": 2468.8,
+   "ar": "رضوان الله عليهم من عقيدة في هذه الصفة",
+   "en": "may Allah be pleased with them, held regarding this attribute."
+  },
+  {
+   "s": 2468.8,
+   "e": 2476.0,
+   "ar": "طيب لعلنا نقف عند هذا الموطن",
+   "en": "Good, perhaps we stop at this point"
+  },
+  {
+   "s": 2476.8,
+   "e": 2483.3,
+   "ar": "ونرجع إن شاء الله عز وجل إلى الآيات في الدرس القادم",
+   "en": "and return, if Allah, the Mighty and Majestic, wills, to the verses in the next lesson"
+  },
+  {
+   "s": 2483.3,
+   "e": 2484.8,
+   "ar": "لنقف معها قليلا",
+   "en": "to pause with them a little"
+  },
+  {
+   "s": 2484.8,
+   "e": 2487.4,
+   "ar": "قبل أن ننتقل إلى صفة",
+   "en": "before moving to the attribute"
+  },
+  {
+   "s": 2487.4,
+   "e": 2489.5,
+   "ar": "العلو",
+   "en": "of highness,"
+  },
+  {
+   "s": 2489.5,
+   "e": 2491.7,
+   "ar": "وبعد أن نفرغ",
+   "en": "and after we finish,"
+  },
+  {
+   "s": 2491.7,
+   "e": 2493.3,
+   "ar": "إن شاء الله من الكلام عن",
+   "en": "if Allah wills, speaking about"
+  },
+  {
+   "s": 2493.3,
+   "e": 2496.0,
+   "ar": "صفة العلو",
+   "en": "the attribute of highness,"
+  },
+  {
+   "s": 2496.0,
+   "e": 2497.7,
+   "ar": "وصفة المعية",
+   "en": "the attribute of companionship"
+  },
+  {
+   "s": 2497.7,
+   "e": 2498.9,
+   "ar": "وصفة النزول",
+   "en": "and the attribute of descent,"
+  },
+  {
+   "s": 2498.9,
+   "e": 2502.1,
+   "ar": "نربط بين هذه الصفات",
+   "en": "we connect these attributes"
+  },
+  {
+   "s": 2502.1,
+   "e": 2503.5,
+   "ar": "ربطا",
+   "en": "with a connection"
+  },
+  {
+   "s": 2503.5,
+   "e": 2505.0,
+   "ar": "شرعيا",
+   "en": "that is"
+  },
+  {
+   "s": 2505.0,
+   "e": 2507.1,
+   "ar": "كما دلت عليه الآيات",
+   "en": "according to the Shari'ah, as the verses"
+  },
+  {
+   "s": 2507.1,
+   "e": 2509.2,
+   "ar": "والأحاديث",
+   "en": "and hadiths indicated"
+  },
+  {
+   "s": 2509.2,
+   "e": 2511.3,
+   "ar": "في إرسلة",
+   "en": "in a continuous flow,"
+  },
+  {
+   "s": 2511.3,
+   "e": 2515.6,
+   "ar": "ولعلنا نجيب عن بعض الأسئلة",
+   "en": "and perhaps we answer some of the questions."
+  },
+  {
+   "s": 2515.6,
+   "e": 2541.1,
+   "ar": "رحمه الله وغفر له ولسائر أموات المسلمين",
+   "en": "May Allah have mercy on him and forgive him and all the dead of the Muslims."
+  },
+  {
+   "s": 2541.1,
+   "e": 2548.7,
+   "ar": "يقول الأخ إن أخاً لهم كان مريضاً يحتاج إلى علاج",
+   "en": "The brother says: a brother of theirs was sick and needed treatment,"
+  },
+  {
+   "s": 2548.7,
+   "e": 2555.3,
+   "ar": "فجمعوا له مالاً من التبرعات لعلاجه",
+   "en": "so they gathered money for him from donations for his treatment,"
+  },
+  {
+   "s": 2555.3,
+   "e": 2561.8,
+   "ar": "ثم مات هذا الأخ قبل أن يعالج",
+   "en": "then this brother died before being treated,"
+  },
+  {
+   "s": 2561.8,
+   "e": 2564.7,
+   "ar": "وبقي هذا المال",
+   "en": "and this money remained,"
+  },
+  {
+   "s": 2564.7,
+   "e": 2574.1,
+   "ar": "فهل هذا المال ميراث يكون للورثة أو لا",
+   "en": "so is this money an inheritance for the heirs or not?"
+  },
+  {
+   "s": 2574.1,
+   "e": 2574.9,
+   "ar": "والجواب",
+   "en": "The answer:"
+  },
+  {
+   "s": 2574.9,
+   "e": 2579.0,
+   "ar": "إن كان الذين دفعوا هذا المال",
+   "en": "if those who paid this money"
+  },
+  {
+   "s": 2579.0,
+   "e": 2583.6,
+   "ar": "دفعوه له",
+   "en": "paid it to him"
+  },
+  {
+   "s": 2583.6,
+   "e": 2586.9,
+   "ar": "لينتفع به",
+   "en": "for him to benefit from,"
+  },
+  {
+   "s": 2586.9,
+   "e": 2589.8,
+   "ar": "فقد ملكوه",
+   "en": "then they gave him ownership of it"
+  },
+  {
+   "s": 2589.8,
+   "e": 2592.6,
+   "ar": "وصار ملكا له",
+   "en": "and it became his property,"
+  },
+  {
+   "s": 2592.6,
+   "e": 2596.2,
+   "ar": "فكما أنه",
+   "en": "so just as"
+  },
+  {
+   "s": 2596.2,
+   "e": 2598.4,
+   "ar": "يملكه",
+   "en": "he would own it"
+  },
+  {
+   "s": 2598.4,
+   "e": 2602.3,
+   "ar": "لو لم يرد أن يتعالج به وهو حي",
+   "en": "if he did not want to be treated with it while alive,"
+  },
+  {
+   "s": 2602.3,
+   "e": 2606.9,
+   "ar": "فإنه يكون من ماله الذي يورث",
+   "en": "it is part of his wealth that is inherited"
+  },
+  {
+   "s": 2606.9,
+   "e": 2609.2,
+   "ar": "إذا مات",
+   "en": "if he dies."
+  },
+  {
+   "s": 2609.2,
+   "e": 2611.5,
+   "ar": "أما",
+   "en": "But"
+  },
+  {
+   "s": 2611.5,
+   "e": 2615.2,
+   "ar": "إذا كان الذين تبرعوا",
+   "en": "if those who donated"
+  },
+  {
+   "s": 2615.2,
+   "e": 2619.7,
+   "ar": "قد تبرعوا بالمال فقط لعلاجه",
+   "en": "donated the money only for his treatment,"
+  },
+  {
+   "s": 2619.7,
+   "e": 2625.3,
+   "ar": "فجعلوه موقوفا على علاجه",
+   "en": "so they made it dedicated to his treatment"
+  },
+  {
+   "s": 2625.3,
+   "e": 2627.1,
+   "ar": "فقط",
+   "en": "only,"
+  },
+  {
+   "s": 2627.1,
+   "e": 2632.6,
+   "ar": "فهنا يصرف المال في علاجه",
+   "en": "then the money is spent on his treatment,"
+  },
+  {
+   "s": 2632.6,
+   "e": 2635.7,
+   "ar": "فإن مات قبل أن يعالج به",
+   "en": "and if he dies before being treated with it,"
+  },
+  {
+   "s": 2635.7,
+   "e": 2640.1,
+   "ar": "إن أمكن أن يرجع إلى المتبرعين",
+   "en": "if it can be returned to the donors,"
+  },
+  {
+   "s": 2640.1,
+   "e": 2641.3,
+   "ar": "رجع إليهم",
+   "en": "it is returned to them"
+  },
+  {
+   "s": 2641.3,
+   "e": 2643.0,
+   "ar": "في هذا",
+   "en": "in this case,"
+  },
+  {
+   "s": 2643.0,
+   "e": 2645.0,
+   "ar": "وإن لم يمكن",
+   "en": "and if that is not possible,"
+  },
+  {
+   "s": 2645.0,
+   "e": 2650.2,
+   "ar": "يصرف في مثل الفعل الذي دفع المال من أجله",
+   "en": "it is spent on the like of the act for which the money was paid,"
+  },
+  {
+   "s": 2650.2,
+   "e": 2654.0,
+   "ar": "وهو علاج مريض مسلم",
+   "en": "which is the treatment of a sick Muslim"
+  },
+  {
+   "s": 2654.0,
+   "e": 2658.5,
+   "ar": "يحتاج إلى العلاج ولا يملك المال",
+   "en": "who needs treatment and does not have the money."
+  },
+  {
+   "s": 2658.5,
+   "e": 2673.8,
+   "ar": "يقول السائل",
+   "en": "The questioner says"
+  },
+  {
+   "s": 2673.8,
+   "e": 2678.2,
+   "ar": "إنه يعرض سلعا لا يملكها",
+   "en": "that he lists goods he does not own"
+  },
+  {
+   "s": 2678.2,
+   "e": 2682.8,
+   "ar": "على صفحة في المواقع",
+   "en": "on a page on websites,"
+  },
+  {
+   "s": 2682.8,
+   "e": 2685.5,
+   "ar": "يعرضها للناس",
+   "en": "offering them to people,"
+  },
+  {
+   "s": 2685.5,
+   "e": 2689.1,
+   "ar": "فإذا جاء عميل يريدها",
+   "en": "and if a customer comes wanting one,"
+  },
+  {
+   "s": 2689.1,
+   "e": 2691.6,
+   "ar": "ذهب واشتراها",
+   "en": "he goes, buys it"
+  },
+  {
+   "s": 2691.6,
+   "e": 2696.1,
+   "ar": "وباعها له",
+   "en": "and sells it to him;"
+  },
+  {
+   "s": 2696.1,
+   "e": 2698.3,
+   "ar": "فهل هذا جائز الجواب",
+   "en": "so is this permissible? The answer:"
+  },
+  {
+   "s": 2698.3,
+   "e": 2700.2,
+   "ar": "إن كان",
+   "en": "if"
+  },
+  {
+   "s": 2700.2,
+   "e": 2701.5,
+   "ar": "الذي تفعله",
+   "en": "what you do"
+  },
+  {
+   "s": 2701.5,
+   "e": 2704.1,
+   "ar": "من باب العرض",
+   "en": "is by way of listing"
+  },
+  {
+   "s": 2704.1,
+   "e": 2707.3,
+   "ar": "والخبر",
+   "en": "and informing"
+  },
+  {
+   "s": 2707.3,
+   "e": 2708.7,
+   "ar": "بالسلعة",
+   "en": "about the goods,"
+  },
+  {
+   "s": 2708.7,
+   "e": 2711.4,
+   "ar": "ولا تعقد",
+   "en": "and you do not conclude"
+  },
+  {
+   "s": 2711.4,
+   "e": 2712.2,
+   "ar": "العقد",
+   "en": "the contract,"
+  },
+  {
+   "s": 2712.2,
+   "e": 2714.4,
+   "ar": "عقد البيع",
+   "en": "the contract of sale,"
+  },
+  {
+   "s": 2714.4,
+   "e": 2717.5,
+   "ar": "إلا بعد أن تشتري",
+   "en": "except after you buy"
+  },
+  {
+   "s": 2717.5,
+   "e": 2718.2,
+   "ar": "السلعة",
+   "en": "the goods,"
+  },
+  {
+   "s": 2718.2,
+   "e": 2721.2,
+   "ar": "فإذا اشتريت السلعة",
+   "en": "so if you bought the goods,"
+  },
+  {
+   "s": 2721.2,
+   "e": 2723.7,
+   "ar": "بعت واشتريت",
+   "en": "sold and bought,"
+  },
+  {
+   "s": 2723.7,
+   "e": 2727.2,
+   "ar": "وربحت بعد أن ضمنت",
+   "en": "and profited after you bore the liability,"
+  },
+  {
+   "s": 2727.2,
+   "e": 2730.7,
+   "ar": "فهذا جائز",
+   "en": "then this is permissible,"
+  },
+  {
+   "s": 2730.7,
+   "e": 2732.6,
+   "ar": "أما",
+   "en": "but"
+  },
+  {
+   "s": 2732.6,
+   "e": 2736.3,
+   "ar": "إن كنت تبيع وتشتري",
+   "en": "if you sell and buy,"
+  },
+  {
+   "s": 2736.3,
+   "e": 2741.2,
+   "ar": "وتعرف الربح وتعقده",
+   "en": "know the profit and conclude it"
+  },
+  {
+   "s": 2742.1,
+   "e": 2746.7,
+   "ar": "قبل أن تشتري السلعة وتضمنها",
+   "en": "before buying the goods and bearing their liability"
+  },
+  {
+   "s": 2746.7,
+   "e": 2748.2,
+   "ar": "وتكون في ملكك",
+   "en": "and their being in your ownership,"
+  },
+  {
+   "s": 2748.2,
+   "e": 2750.1,
+   "ar": "فهذا لا يجوز",
+   "en": "then this is not permissible"
+  },
+  {
+   "s": 2750.1,
+   "e": 2754.7,
+   "ar": "ويكون من باب بيع مالا تملك",
+   "en": "and falls under selling what you do not own."
+  },
+  {
+   "s": 2754.7,
+   "e": 2767.3,
+   "ar": "وضع الكمامة على الفم",
+   "en": "Putting the mask on the mouth,"
+  },
+  {
+   "s": 2767.3,
+   "e": 2774.9,
+   "ar": "أو تغطية الفم والأنف عموما",
+   "en": "or covering the mouth and nose in general"
+  },
+  {
+   "s": 2774.9,
+   "e": 2780.3,
+   "ar": "من غير حاجة مكروه عند أهل العلم",
+   "en": "without need, is disliked with the people of knowledge,"
+  },
+  {
+   "s": 2780.3,
+   "e": 2789.1,
+   "ar": "أما تغطية الفم أو الأنف",
+   "en": "but covering the mouth or nose"
+  },
+  {
+   "s": 2789.1,
+   "e": 2791.9,
+   "ar": "في الصلاة عند الحاجة",
+   "en": "in prayer when there is need"
+  },
+  {
+   "s": 2791.9,
+   "e": 2793.0,
+   "ar": "فجائز",
+   "en": "is permissible,"
+  },
+  {
+   "s": 2793.0,
+   "e": 2795.7,
+   "ar": "ولذلك أمر",
+   "en": "and therefore he commanded"
+  },
+  {
+   "s": 2795.7,
+   "e": 2799.2,
+   "ar": "من أصابه التثاؤب",
+   "en": "whoever is overcome by yawning"
+  },
+  {
+   "s": 2799.2,
+   "e": 2800.8,
+   "ar": "في الصلاة",
+   "en": "in prayer"
+  },
+  {
+   "s": 2800.8,
+   "e": 2803.4,
+   "ar": "أن يقضي ما استطع",
+   "en": "to hold it back as much as he can,"
+  },
+  {
+   "s": 2803.4,
+   "e": 2808.1,
+   "ar": "وإلا يضع يده على فيه",
+   "en": "otherwise to put his hand on his mouth,"
+  },
+  {
+   "s": 2808.1,
+   "e": 2812.1,
+   "ar": "وهذه تغطية للفم",
+   "en": "and this is covering the mouth,"
+  },
+  {
+   "s": 2812.1,
+   "e": 2815.1,
+   "ar": "فإذا وجدت الحاجة",
+   "en": "so if the need exists"
+  },
+  {
+   "s": 2815.1,
+   "e": 2816.4,
+   "ar": "سقطت الكراهة",
+   "en": "the dislike falls away,"
+  },
+  {
+   "s": 2816.4,
+   "e": 2818.7,
+   "ar": "إذا وجدت الحاجة",
+   "en": "if the need exists"
+  },
+  {
+   "s": 2818.7,
+   "e": 2821.1,
+   "ar": "سقطت الكراهة",
+   "en": "the dislike falls away,"
+  },
+  {
+   "s": 2821.1,
+   "e": 2825.4,
+   "ar": "والحاجة هنا متحققة",
+   "en": "and the need here is realized,"
+  },
+  {
+   "s": 2825.4,
+   "e": 2829.3,
+   "ar": "فلا كراهة مطلقا",
+   "en": "so there is no dislike at all"
+  },
+  {
+   "s": 2829.3,
+   "e": 2833.4,
+   "ar": "في الصلاة بالكمامة",
+   "en": "in prayer with the mask,"
+  },
+  {
+   "s": 2833.4,
+   "e": 2836.8,
+   "ar": "لا بالنسبة لتغطية الفم",
+   "en": "neither with regard to covering the mouth"
+  },
+  {
+   "s": 2836.8,
+   "e": 2839.7,
+   "ar": "ولا بالنسبة لتغطية الأنف",
+   "en": "nor with regard to covering the nose,"
+  },
+  {
+   "s": 2839.7,
+   "e": 2844.6,
+   "ar": "وإن كان الأحناف قد تشددوا في تغطية الأنف أكثر من غيرهم",
+   "en": "though the Hanafis were stricter about covering the nose than others,"
+  },
+  {
+   "s": 2844.6,
+   "e": 2847.0,
+   "ar": "وأكثر من تغطية الفم",
+   "en": "and more than about covering the mouth,"
+  },
+  {
+   "s": 2847.0,
+   "e": 2864.2,
+   "ar": "لكن الأمر يعني عند الجمهور وهو الذي تدل عليه الأدلة أنه لا حرجاء في تقطية الفم والأنف في الصلاة عند الحاجة",
+   "en": "but the matter, according to the majority, and it is what the evidences indicate, is that there is no harm in covering the mouth and nose in prayer when needed."
+  },
+  {
+   "s": 2864.2,
+   "e": 2864.7,
+   "ar": "نعم",
+   "en": "Yes."
+  },
+  {
+   "s": 2864.7,
+   "e": 2882.2,
+   "ar": "طعام الذي يكون في يوم العيد",
+   "en": "Food that is eaten on the day of 'Eid"
+  },
+  {
+   "s": 2882.2,
+   "e": 2886.8,
+   "ar": "وهو يؤكل في يوم العيد وفي غيره",
+   "en": "and is eaten on the day of 'Eid and at other times,"
+  },
+  {
+   "s": 2886.8,
+   "e": 2891.1,
+   "ar": "لكنهم يزيدون الكميات في أيام العيد",
+   "en": "but they increase the quantities in the days of 'Eid,"
+  },
+  {
+   "s": 2891.1,
+   "e": 2892.6,
+   "ar": "فلا حرج من أكله",
+   "en": "there is no harm in eating it:"
+  },
+  {
+   "s": 2892.6,
+   "e": 2896.4,
+   "ar": "يأكله الإنسان على أنه طعام",
+   "en": "a person eats it as food,"
+  },
+  {
+   "s": 2896.4,
+   "e": 2900.9,
+   "ar": "أما ما يصنع للعيد",
+   "en": "but as for what is made specifically for an 'Eid (festival),"
+  },
+  {
+   "s": 2900.9,
+   "e": 2906.3,
+   "ar": "فإنه لا يجوز أكله",
+   "en": "it is not permissible to eat it,"
+  },
+  {
+   "s": 2906.3,
+   "e": 2920.2,
+   "ar": "لكن يعني إذا قدم هذا الطعام للإنسان",
+   "en": "but if this food is offered to a person"
+  },
+  {
+   "s": 2920.2,
+   "e": 2923.9,
+   "ar": "وخشي الفتنة أو خشي الأذى",
+   "en": "and he fears trouble or fears harm,"
+  },
+  {
+   "s": 2923.9,
+   "e": 2928.3,
+   "ar": "فإنه يأخذه ولا يأكله",
+   "en": "then he takes it and does not eat it"
+  },
+  {
+   "s": 2928.3,
+   "e": 2933.9,
+   "ar": "ويقدمه إلى دابة أو نحوها",
+   "en": "and gives it to an animal or the like."
+  },
+  {
+   "s": 2933.9,
+   "e": 2934.5,
+   "ar": "نعم",
+   "en": "Yes."
+  },
+  {
+   "s": 2934.5,
+   "e": 2959.5,
+   "ar": "يجوز تقديم خدمة مالية محظة بمقابل",
+   "en": "Is it permissible to offer a purely financial service in return for a fee?"
+  },
+  {
+   "s": 2959.5,
+   "e": 2963.3,
+   "ar": "وإلا كان ذلك ربا",
+   "en": "...otherwise that would be riba."
+  },
+  {
+   "s": 2963.3,
+   "e": 2965.6,
+   "ar": "فإذا لم يكن لك من عمل",
+   "en": "So if you do no work"
+  },
+  {
+   "s": 2965.6,
+   "e": 2969.9,
+   "ar": "سوى تقديم الخدمة المالية",
+   "en": "other than offering the financial service,"
+  },
+  {
+   "s": 2969.9,
+   "e": 2974.4,
+   "ar": "التي هي تعجيل الراتب",
+   "en": "which is advancing the salary:"
+  },
+  {
+   "s": 2974.4,
+   "e": 2980.7,
+   "ar": "فإذا كان الراتب ينزل في 30 من الشهر",
+   "en": "if the salary comes on the 30th of the month"
+  },
+  {
+   "s": 2980.7,
+   "e": 2983.8,
+   "ar": "تقدمه في يوم 25",
+   "en": "and you advance it on the 25th,"
+  },
+  {
+   "s": 2983.8,
+   "e": 2985.2,
+   "ar": "مثلا",
+   "en": "for example,"
+  },
+  {
+   "s": 2985.2,
+   "e": 2990.8,
+   "ar": "فإن هذا نوع من السلف",
+   "en": "then this is a kind of loan,"
+  },
+  {
+   "s": 2990.8,
+   "e": 2994.8,
+   "ar": "ولا يجوز لك أن تأخذ مقابلا له",
+   "en": "and it is not permissible for you to take anything in return for it,"
+  },
+  {
+   "s": 2994.8,
+   "e": 2996.3,
+   "ar": "ولو درهما واحدة",
+   "en": "not even one dirham."
+  },
+  {
+   "s": 2996.3,
+   "e": 3002.4,
+   "ar": "هذه قاعدة",
+   "en": "This is a principle:"
+  },
+  {
+   "s": 3002.4,
+   "e": 3007.0,
+   "ar": "إذا كانت الخدمة مالية محضة",
+   "en": "if the service is purely financial,"
+  },
+  {
+   "s": 3007.0,
+   "e": 3013.2,
+   "ar": "يعني إعطاء مال محض",
+   "en": "that is, giving pure money,"
+  },
+  {
+   "s": 3013.2,
+   "e": 3018.6,
+   "ar": "فإنه لا يجوز أخذ مقابل لهذا الإعطاء",
+   "en": "it is not permissible to take anything in return for this giving,"
+  },
+  {
+   "s": 3018.6,
+   "e": 3021.8,
+   "ar": "وإلا كان ذلك ربا",
+   "en": "otherwise that would be riba,"
+  },
+  {
+   "s": 3021.8,
+   "e": 3023.6,
+   "ar": "ولعل في هذا كفاية",
+   "en": "and perhaps this is sufficient,"
+  },
+  {
+   "s": 3023.6,
+   "e": 3025.5,
+   "ar": "والله تعالى أعلى وأعلم",
+   "en": "and Allah the Exalted is Highest and knows best,"
+  },
+  {
+   "s": 3025.5,
+   "e": 3027.1,
+   "ar": "وصلى الله على نبينا",
+   "en": "and may Allah send blessings upon our Prophet."
+  }
+ ]
+}

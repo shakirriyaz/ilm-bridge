@@ -1,0 +1,4440 @@
+{
+ "id": "IdSqIP-y7_U",
+ "title": "Al-Aqidah al-Wasitiyyah – Lesson 38 – Sh. Sulayman al-Ruhayli",
+ "segments": [
+  {
+   "s": 0.0,
+   "e": 20.7,
+   "ar": "السلام عليكم ورحمة الله وبركاته. الحمد لله رب العالمين والصلاة والسلام الأتمان الأكملان على المبعوث رحمة للعالمين وعلى آله وصحبه أجمعين.",
+   "en": "Peace be upon you and the mercy of Allah and His blessings. Praise be to Allah, Lord of the worlds, and the most perfect blessings and peace upon the one sent as a mercy to the worlds, and upon his family and all his Companions."
+  },
+  {
+   "s": 20.7,
+   "e": 29.7,
+   "ar": "أما بعد فمعاشر الفضلاء نواصل شرحنا لكتاب العقيدة الواسطية",
+   "en": "To proceed: O noble gathering, we continue our explanation of the book al-'Aqidah al-Wasitiyyah"
+  },
+  {
+   "s": 30.5,
+   "e": 35.3,
+   "ar": "لشيخ الإسلام ابن تيمية رحمه الله عز وجل",
+   "en": "of Shaykh al-Islam Ibn Taymiyyah, may Allah the Mighty and Majestic have mercy on him,"
+  },
+  {
+   "s": 35.3,
+   "e": 45.8,
+   "ar": "ولازلنا مع عقيدة أهل السنة والجماعة في الإيمان باليوم الآخر",
+   "en": "and we are still with the creed of Ahl al-Sunnah wa'l-Jama'ah in faith in the Last Day."
+  },
+  {
+   "s": 45.8,
+   "e": 57.6,
+   "ar": "وقد علمنا وتيقنا أن منهج أهل السنة والجماعة في العقيدة كلها واحد",
+   "en": "And we have learned and become certain that the method of Ahl al-Sunnah wa'l-Jama'ah in all of creed is one:"
+  },
+  {
+   "s": 57.6,
+   "e": 63.0,
+   "ar": "فهم يؤمنون بما جاء في كتاب الله",
+   "en": "they believe in what came in the Book of Allah"
+  },
+  {
+   "s": 63.0,
+   "e": 68.7,
+   "ar": "وما ثبت عن رسول الله صلى الله عليه وسلم",
+   "en": "and what is established from the Messenger of Allah, peace and blessings be upon him,"
+  },
+  {
+   "s": 68.7,
+   "e": 72.4,
+   "ar": "بفهم سلف الأمة",
+   "en": "with the understanding of the predecessors of the Ummah,"
+  },
+  {
+   "s": 72.4,
+   "e": 79.7,
+   "ar": "وعلى رأسهم صحابة رسول الله صلى الله عليه وسلم",
+   "en": "headed by the Companions of the Messenger of Allah, peace and blessings be upon him;"
+  },
+  {
+   "s": 79.7,
+   "e": 84.5,
+   "ar": "لا يفرقون بين الكتاب والسنة",
+   "en": "they do not separate between the Book and the Sunnah,"
+  },
+  {
+   "s": 84.5,
+   "e": 89.2,
+   "ar": "فالكل وحي من الله عز وجل",
+   "en": "for all is revelation from Allah the Mighty and Majestic,"
+  },
+  {
+   "s": 89.2,
+   "e": 96.9,
+   "ar": "ولا يفرقون بين أخبار النبي صلى الله عليه وسلم الثابتة",
+   "en": "and they do not separate between the established reports of the Prophet, peace and blessings be upon him;"
+  },
+  {
+   "s": 96.9,
+   "e": 103.9,
+   "ar": "فكل ما ثبت عن رسولنا وإمامنا صلى الله عليه وسلم",
+   "en": "so everything established from our Messenger and Imam, peace and blessings be upon him,"
+  },
+  {
+   "s": 103.9,
+   "e": 110.4,
+   "ar": "حق لا مرية فيه ولا شك فيه",
+   "en": "is truth in which there is no doubt and no uncertainty,"
+  },
+  {
+   "s": 110.4,
+   "e": 114.8,
+   "ar": "ويفهمون النصوص بخير فهم",
+   "en": "and they understand the texts with the best understanding,"
+  },
+  {
+   "s": 114.8,
+   "e": 118.6,
+   "ar": "بفهم سلف الأمة",
+   "en": "the understanding of the predecessors of the Ummah,"
+  },
+  {
+   "s": 118.6,
+   "e": 125.7,
+   "ar": "وعلى رأسهم من علمهم رسول الله صلى الله عليه وسلم",
+   "en": "headed by those whom the Messenger of Allah, peace and blessings be upon him, taught"
+  },
+  {
+   "s": 125.7,
+   "e": 130.4,
+   "ar": "ورباهم رسول الله صلى الله عليه وسلم",
+   "en": "and whom the Messenger of Allah, peace and blessings be upon him, raised."
+  },
+  {
+   "s": 130.4,
+   "e": 141.0,
+   "ar": "وهذه العقيدة لا تخالف المعقول بحمد الله",
+   "en": "And this creed, praise be to Allah, does not contradict reason"
+  },
+  {
+   "s": 141.0,
+   "e": 145.5,
+   "ar": "وتوافق الفطر",
+   "en": "and agrees with the natural disposition (fitrah),"
+  },
+  {
+   "s": 145.5,
+   "e": 150.7,
+   "ar": "وفيها الطمأنينة وفيها اليسر",
+   "en": "and in it is tranquility and in it is ease."
+  },
+  {
+   "s": 150.7,
+   "e": 157.3,
+   "ar": "وقد تقدم الكلام عن عقيدة أهل السنة والجماعة",
+   "en": "And the discussion has preceded on the creed of Ahl al-Sunnah wa'l-Jama'ah"
+  },
+  {
+   "s": 157.3,
+   "e": 160.1,
+   "ar": "في القيامة الصغرى",
+   "en": "about the lesser resurrection"
+  },
+  {
+   "s": 160.1,
+   "e": 164.3,
+   "ar": "وما يكون في الحياة البرزخية",
+   "en": "and what happens in the barzakh life,"
+  },
+  {
+   "s": 164.3,
+   "e": 172.1,
+   "ar": "وشرعنا في الكلام عن القيامة القبرى",
+   "en": "and we began the discussion on the greater resurrection,"
+  },
+  {
+   "s": 172.1,
+   "e": 186.2,
+   "ar": "وقدمنا ما يكون قبل بعث الناس من قبورهم",
+   "en": "and we presented what happens before people are raised from their graves,"
+  },
+  {
+   "s": 186.2,
+   "e": 192.0,
+   "ar": "ونكمل اليوم إن شاء الله عز وجل",
+   "en": "and today we complete, if Allah the Mighty and Majestic wills,"
+  },
+  {
+   "s": 192.0,
+   "e": 196.1,
+   "ar": "ما يتعلق بهذا",
+   "en": "what is related to this."
+  },
+  {
+   "s": 196.1,
+   "e": 199.8,
+   "ar": "فيتفضل الإبن نور الدين",
+   "en": "So let our son Nur al-Din,"
+  },
+  {
+   "s": 199.8,
+   "e": 202.3,
+   "ar": "وفقه الله والسامعين",
+   "en": "may Allah grant success to him and to the listeners,"
+  },
+  {
+   "s": 202.3,
+   "e": 206.4,
+   "ar": "يقرأ لنا من حيث وقفنا",
+   "en": "read to us from where we stopped."
+  },
+  {
+   "s": 206.4,
+   "e": 209.8,
+   "ar": "الحمد لله رب العالمين",
+   "en": "Praise be to Allah, Lord of the worlds,"
+  },
+  {
+   "s": 209.8,
+   "e": 214.7,
+   "ar": "الصلاة والسلام على نبينا محمد وعلى آله وصحبه أجمعين",
+   "en": "blessings and peace upon our Prophet Muhammad and upon his family and all his Companions."
+  },
+  {
+   "s": 214.7,
+   "e": 215.3,
+   "ar": "أما بعد",
+   "en": "To proceed:"
+  },
+  {
+   "s": 215.3,
+   "e": 218.5,
+   "ar": "اللهم اغفر لنا ولشيخنا والسامعين",
+   "en": "O Allah, forgive us, our shaykh and the listeners."
+  },
+  {
+   "s": 218.5,
+   "e": 223.1,
+   "ar": "قال شيخ الإسلام بن تيمية رحمه الله تعالى",
+   "en": "Shaykh al-Islam Ibn Taymiyyah, may Allah the Exalted have mercy on him, said"
+  },
+  {
+   "s": 223.1,
+   "e": 224.8,
+   "ar": "في العقيدة الواسطية",
+   "en": "in al-'Aqidah al-Wasitiyyah:"
+  },
+  {
+   "s": 224.8,
+   "e": 232.7,
+   "ar": "فتعاد الأرواح إلى الأجساد وتقوم القيامة التي أخبر الله تعالى بها في كتابه",
+   "en": "\"Then the souls are returned to the bodies and the Resurrection occurs which Allah the Exalted informed of in His Book"
+  },
+  {
+   "s": 232.7,
+   "e": 238.9,
+   "ar": "وعلى لسان رسوله صلى الله عليه وسلم وأجمع عليها المسلمون",
+   "en": "and on the tongue of His Messenger, peace and blessings be upon him, and the Muslims agreed upon.\""
+  },
+  {
+   "s": 238.9,
+   "e": 250.6,
+   "ar": "نعم بعث الناس من قبورهم وقيامهم لربهم سبحانه وتعالى",
+   "en": "Yes, the raising of people from their graves and their standing before their Lord, glorified and exalted is He,"
+  },
+  {
+   "s": 250.6,
+   "e": 256.2,
+   "ar": "أمر دل عليه القرآن",
+   "en": "is a matter indicated by the Qur'an,"
+  },
+  {
+   "s": 256.2,
+   "e": 259.8,
+   "ar": "ودلت عليه السنة",
+   "en": "indicated by the Sunnah,"
+  },
+  {
+   "s": 259.8,
+   "e": 263.6,
+   "ar": "وأجمع عليه المسلمون",
+   "en": "and agreed upon by the Muslims;"
+  },
+  {
+   "s": 263.6,
+   "e": 266.8,
+   "ar": "فما من مسلم",
+   "en": "so there is no Muslim"
+  },
+  {
+   "s": 266.8,
+   "e": 271.4,
+   "ar": "إلا وهو يعتقد اعتقادا جازما",
+   "en": "who does not hold with firm certainty"
+  },
+  {
+   "s": 271.4,
+   "e": 275.6,
+   "ar": "أنه سيبعث",
+   "en": "that he will be resurrected"
+  },
+  {
+   "s": 275.6,
+   "e": 281.8,
+   "ar": "وأنه سيلاقي ربه سبحانه وتعالى",
+   "en": "and that he will meet his Lord, glorified and exalted is He."
+  },
+  {
+   "s": 281.8,
+   "e": 288.6,
+   "ar": "والبعث قد دلت عليه أدلة كثيرة",
+   "en": "And the resurrection is indicated by many evidences."
+  },
+  {
+   "s": 288.6,
+   "e": 297.7,
+   "ar": "فمن القرآن جاءت الدلالة على البعث",
+   "en": "From the Qur'an the indication of the resurrection came"
+  },
+  {
+   "s": 297.7,
+   "e": 304.7,
+   "ar": "في أول آية في القرآن فيها أمر ونهي",
+   "en": "in the first verse in the Qur'an containing a command and a prohibition,"
+  },
+  {
+   "s": 304.7,
+   "e": 309.2,
+   "ar": "حيث جاء في تلك الآية العظيمة",
+   "en": "where in that great verse came"
+  },
+  {
+   "s": 309.2,
+   "e": 311.6,
+   "ar": "الأمر بالتوحيد",
+   "en": "the command of monotheism;"
+  },
+  {
+   "s": 311.6,
+   "e": 317.3,
+   "ar": "فأول أمر أمرنا الله به في كتابه",
+   "en": "so the first command Allah commanded us with in His Book"
+  },
+  {
+   "s": 317.3,
+   "e": 321.1,
+   "ar": "هو الأمر بالتوحيد",
+   "en": "is the command of monotheism,"
+  },
+  {
+   "s": 321.1,
+   "e": 326.5,
+   "ar": "وذلك أن التوحيد أساس كل خير",
+   "en": "and that is because monotheism is the foundation of every good"
+  },
+  {
+   "s": 326.5,
+   "e": 329.5,
+   "ar": "ومفتاح كل خير",
+   "en": "and the key to every good,"
+  },
+  {
+   "s": 329.5,
+   "e": 333.5,
+   "ar": "ولا يكون الشيء خيراً",
+   "en": "and nothing is good"
+  },
+  {
+   "s": 333.5,
+   "e": 336.1,
+   "ar": "إلا إذا قام على التوحيد",
+   "en": "unless it is built on monotheism;"
+  },
+  {
+   "s": 336.1,
+   "e": 340.7,
+   "ar": "وأول نهي في القرآن",
+   "en": "and the first prohibition in the Qur'an"
+  },
+  {
+   "s": 340.7,
+   "e": 343.8,
+   "ar": "هو النهي عن الشرك",
+   "en": "is the prohibition of polytheism;"
+  },
+  {
+   "s": 343.8,
+   "e": 347.1,
+   "ar": "فالشرك هو الظلم العظيم",
+   "en": "polytheism is the great wrong"
+  },
+  {
+   "s": 347.1,
+   "e": 349.9,
+   "ar": "والذنب الكبير",
+   "en": "and the great sin"
+  },
+  {
+   "s": 349.9,
+   "e": 356.4,
+   "ar": "الذي لا يغفره الله عز وجل لمن مات عليه",
+   "en": "that Allah the Mighty and Majestic does not forgive for whoever dies upon it."
+  },
+  {
+   "s": 356.4,
+   "e": 360.7,
+   "ar": "وذلك في قول الله عز وجل",
+   "en": "And that is in the saying of Allah the Mighty and Majestic:"
+  },
+  {
+   "s": 360.7,
+   "e": 368.2,
+   "ar": "يا أيها الناس عبدوا ربكم الذي خلقكم والذين من قبلكم لعلكم تتقون",
+   "en": "\"O mankind, worship your Lord, who created you and those before you, that you may become mindful of Him,"
+  },
+  {
+   "s": 368.2,
+   "e": 374.2,
+   "ar": "الذي جعل لكم الأرض فراشاً والسماء بناءاً",
+   "en": "who made for you the earth a bed and the sky a ceiling,"
+  },
+  {
+   "s": 374.2,
+   "e": 377.4,
+   "ar": "وأنزل من السماء ماءاً",
+   "en": "and sent down from the sky rain"
+  },
+  {
+   "s": 377.4,
+   "e": 380.7,
+   "ar": "فأخرج به من الثمرات رزقاً لكم",
+   "en": "and brought forth thereby fruits as provision for you;"
+  },
+  {
+   "s": 380.7,
+   "e": 384.2,
+   "ar": "فلا تجعلوا لله أنداداً",
+   "en": "so do not make for Allah rivals"
+  },
+  {
+   "s": 384.2,
+   "e": 386.3,
+   "ar": "وأنتم تعلمون",
+   "en": "while you know.\""
+  },
+  {
+   "s": 386.3,
+   "e": 388.4,
+   "ar": "سبحان الله",
+   "en": "Glory be to Allah!"
+  },
+  {
+   "s": 388.4,
+   "e": 391.2,
+   "ar": "أين الأدلة على البعث",
+   "en": "Where are the evidences for the resurrection"
+  },
+  {
+   "s": 391.2,
+   "e": 393.6,
+   "ar": "في هذه الآية",
+   "en": "in this verse?"
+  },
+  {
+   "s": 393.6,
+   "e": 397.3,
+   "ar": "وما مناسبة هذه الدلالة",
+   "en": "And what is the connection of this indication?"
+  },
+  {
+   "s": 397.3,
+   "e": 412.3,
+   "ar": "أما المناسبة فهي الدلالة على أن الجزاء على امتثال الأوامر واجتناب النواهي إنما يكون يوم القيامة",
+   "en": "As for the connection, it is the indication that recompense for obeying the commands and avoiding the prohibitions happens only on the Day of Resurrection,"
+  },
+  {
+   "s": 412.3,
+   "e": 431.2,
+   "ar": "وأما الدلالة فقد أوضحها الشيخ محمد الأمين الشنقيطي صاحب أضواء البيان رحمه الله عز وجل رحمة واسعة",
+   "en": "and as for the indication, Shaykh Muhammad al-Amin al-Shinqiti, author of Adwa' al-Bayan, may Allah the Mighty and Majestic have wide mercy on him, clarified it,"
+  },
+  {
+   "s": 431.2,
+   "e": 436.0,
+   "ar": "حيث قال عند كلامه عن هذه الآية",
+   "en": "where he said in his discussion of this verse:"
+  },
+  {
+   "s": 436.0,
+   "e": 440.5,
+   "ar": "أشار الله عز وجل في هذه الآية",
+   "en": "Allah the Mighty and Majestic pointed in this verse"
+  },
+  {
+   "s": 440.5,
+   "e": 444.1,
+   "ar": "إلى ثلاثة براهين",
+   "en": "to three proofs"
+  },
+  {
+   "s": 444.1,
+   "e": 452.5,
+   "ar": "من براهين البعث بعد الموت",
+   "en": "of the proofs of the resurrection after death,"
+  },
+  {
+   "s": 452.5,
+   "e": 457.8,
+   "ar": "وهي مفصلة في آيات أخر",
+   "en": "and they are detailed in other verses."
+  },
+  {
+   "s": 457.8,
+   "e": 462.8,
+   "ar": "الأول خلق خلق الناس",
+   "en": "The first is the creation of people,"
+  },
+  {
+   "s": 462.8,
+   "e": 472.0,
+   "ar": "الخلق الأول للناس",
+   "en": "the first creation of people,"
+  },
+  {
+   "s": 472.0,
+   "e": 475.1,
+   "ar": "وأشار إليه بقوله",
+   "en": "and He pointed to it in His saying:"
+  },
+  {
+   "s": 475.1,
+   "e": 480.8,
+   "ar": "أعبدوا ربكم الذي خلقكم والذين من قبلكم",
+   "en": "\"Worship your Lord, who created you and those before you,\""
+  },
+  {
+   "s": 480.8,
+   "e": 490.5,
+   "ar": "لأن الإيجاد الأول أعظم برهان على الإيجاد الثاني",
+   "en": "because the first bringing into existence is the greatest proof of the second bringing into existence,"
+  },
+  {
+   "s": 490.5,
+   "e": 500.0,
+   "ar": "فإن الإيجاد الثاني أيسر من الإيجاد الأول",
+   "en": "for the second bringing into existence is easier than the first;"
+  },
+  {
+   "s": 500.0,
+   "e": 508.7,
+   "ar": "والذي كان قادرا على إيجاد الإنسان من العدم",
+   "en": "and He who was able to bring man into existence from nothing"
+  },
+  {
+   "s": 508.7,
+   "e": 514.9,
+   "ar": "فإنه سبحانه وتعالى قادر على أن يعيده",
+   "en": "is, glorified and exalted is He, able to bring him back."
+  },
+  {
+   "s": 514.9,
+   "e": 522.1,
+   "ar": "إذن خلقك أيها الإنسان أولا",
+   "en": "So your creation, O human, at first"
+  },
+  {
+   "s": 522.1,
+   "e": 529.0,
+   "ar": "أعظم برهان على أنك ستبعث",
+   "en": "is the greatest proof that you will be resurrected"
+  },
+  {
+   "s": 529.0,
+   "e": 533.8,
+   "ar": "وأن الله سبحانه وتعالى قادر",
+   "en": "and that Allah, glorified and exalted is He, is able"
+  },
+  {
+   "s": 533.8,
+   "e": 540.9,
+   "ar": "على إحيائك وبناء جسدك",
+   "en": "to give you life and build your body"
+  },
+  {
+   "s": 540.9,
+   "e": 547.8,
+   "ar": "لتبعث لتلقى الله سبحانه وتعالى",
+   "en": "so that you are resurrected to meet Allah, glorified and exalted is He."
+  },
+  {
+   "s": 547.8,
+   "e": 551.6,
+   "ar": "يقول الشيخ لأن الإيجاد الأول",
+   "en": "The Shaykh says: because the first bringing into existence"
+  },
+  {
+   "s": 551.6,
+   "e": 555.7,
+   "ar": "أعظم برهان على الإيجاد الثاني",
+   "en": "is the greatest proof of the second bringing into existence,"
+  },
+  {
+   "s": 555.7,
+   "e": 560.9,
+   "ar": "وقد أوضح ذلك في آيات كثيرة",
+   "en": "and He clarified that in many verses,"
+  },
+  {
+   "s": 560.9,
+   "e": 563.5,
+   "ar": "كقوله تعالى",
+   "en": "like His saying, the Exalted:"
+  },
+  {
+   "s": 563.5,
+   "e": 568.4,
+   "ar": "وهو الذي يبدأ الخلق ثم يعيده",
+   "en": "\"And He is the One who begins creation, then repeats it,"
+  },
+  {
+   "s": 568.4,
+   "e": 571.0,
+   "ar": "وهو أهون عليه",
+   "en": "and it is easier for Him,\""
+  },
+  {
+   "s": 571.0,
+   "e": 576.6,
+   "ar": "أي أن الإعادة أهون عليه من البدء",
+   "en": "meaning that the repetition is easier for Him than the beginning,"
+  },
+  {
+   "s": 576.6,
+   "e": 580.9,
+   "ar": "وهذا أمر لا شك فيه",
+   "en": "and this is a matter in which there is no doubt;"
+  },
+  {
+   "s": 580.9,
+   "e": 585.3,
+   "ar": "وقوله سبحانه وتعالى",
+   "en": "and His saying, glorified and exalted is He:"
+  },
+  {
+   "s": 585.3,
+   "e": 589.0,
+   "ar": "كما بدأنا أول خلق نعيده",
+   "en": "\"As We began the first creation, We will repeat it,\""
+  },
+  {
+   "s": 589.0,
+   "e": 596.1,
+   "ar": "وكقوله قل يحييها الذي أنشأها أول مرة",
+   "en": "and like His saying: \"Say: He will give them life who produced them the first time.\""
+  },
+  {
+   "s": 596.1,
+   "e": 599.4,
+   "ar": "هذا البرهان الأول",
+   "en": "This is the first proof,"
+  },
+  {
+   "s": 599.4,
+   "e": 604.5,
+   "ar": "وقد تعلقت به آيات كثيرة في كتاب الله",
+   "en": "and many verses in the Book of Allah relate to it,"
+  },
+  {
+   "s": 604.5,
+   "e": 607.1,
+   "ar": "سبحانه وتعالى",
+   "en": "glorified and exalted is He."
+  },
+  {
+   "s": 607.1,
+   "e": 609.9,
+   "ar": "قال الشيخ رحمه الله",
+   "en": "The Shaykh, may Allah have mercy on him, said:"
+  },
+  {
+   "s": 609.9,
+   "e": 617.0,
+   "ar": "البرهان الثاني خلق السماوات والأرض",
+   "en": "The second proof is the creation of the heavens and the earth,"
+  },
+  {
+   "s": 617.0,
+   "e": 620.9,
+   "ar": "المشار إليه بقوله",
+   "en": "pointed to in His saying:"
+  },
+  {
+   "s": 620.9,
+   "e": 626.9,
+   "ar": "الذي جعل لكم الأرض فراشا والسماء بناءا",
+   "en": "\"who made for you the earth a bed and the sky a ceiling,\""
+  },
+  {
+   "s": 627.7,
+   "e": 632.9,
+   "ar": "لأنهما من أعظم المخلوقات",
+   "en": "because they are among the greatest of creations,"
+  },
+  {
+   "s": 633.5,
+   "e": 638.0,
+   "ar": "ومن قدر على خلق الأعظم",
+   "en": "and whoever is able to create the greatest"
+  },
+  {
+   "s": 638.0,
+   "e": 643.5,
+   "ar": "فهو على غيره قادر من باب أولى",
+   "en": "is able to create other than it, all the more so."
+  },
+  {
+   "s": 643.5,
+   "e": 648.4,
+   "ar": "الذي خلق هذه السماوات التي نراها",
+   "en": "He who created these heavens that we see,"
+  },
+  {
+   "s": 648.4,
+   "e": 652.5,
+   "ar": "السماء الدنيا وما فوقها",
+   "en": "the lowest heaven and what is above it,"
+  },
+  {
+   "s": 652.5,
+   "e": 653.9,
+   "ar": "بغير عمد",
+   "en": "without pillars,"
+  },
+  {
+   "s": 653.9,
+   "e": 659.5,
+   "ar": "ولو كررنا النظر إليها مرارا",
+   "en": "and if we repeated looking at them many times"
+  },
+  {
+   "s": 659.5,
+   "e": 661.7,
+   "ar": "لما رأينا إلا حسن",
+   "en": "we would see only beauty;"
+  },
+  {
+   "s": 661.7,
+   "e": 665.2,
+   "ar": "فلا نرى فيها فطورا",
+   "en": "we see in them no cracks,"
+  },
+  {
+   "s": 665.2,
+   "e": 666.6,
+   "ar": "ولا انبعاجا",
+   "en": "no bulges,"
+  },
+  {
+   "s": 666.6,
+   "e": 668.1,
+   "ar": "ولا ميلانا",
+   "en": "no tilting"
+  },
+  {
+   "s": 668.1,
+   "e": 669.4,
+   "ar": "ولا عجاجا",
+   "en": "and no dust:"
+  },
+  {
+   "s": 669.4,
+   "e": 673.8,
+   "ar": "الذي خلق هذه السماوات",
+   "en": "He who created these heavens"
+  },
+  {
+   "s": 673.8,
+   "e": 678.9,
+   "ar": "قادر على أن يعيد هذا الإنسان الضعيف",
+   "en": "is able to restore this weak human;"
+  },
+  {
+   "s": 678.9,
+   "e": 683.1,
+   "ar": "الذي خلق الأرض ومدها",
+   "en": "He who created the earth and spread it"
+  },
+  {
+   "s": 683.1,
+   "e": 685.6,
+   "ar": "ودحاها",
+   "en": "and extended it"
+  },
+  {
+   "s": 685.6,
+   "e": 689.6,
+   "ar": "وأخرج منها ماءها ومرعاها",
+   "en": "and brought out of it its water and pasture"
+  },
+  {
+   "s": 689.6,
+   "e": 696.4,
+   "ar": "قادر على أن يعيد خلق هذا الإنسان",
+   "en": "is able to repeat the creation of this human."
+  },
+  {
+   "s": 696.4,
+   "e": 705.9,
+   "ar": "قال الشيخ وأوضح الله تعالى هذا البرهان في آيات كثيرة",
+   "en": "The Shaykh said: And Allah the Exalted clarified this proof in many verses,"
+  },
+  {
+   "s": 705.9,
+   "e": 713.7,
+   "ar": "كقوله تعالى لخلق السماوات والأرض أكبر من خلق الناس",
+   "en": "like His saying, the Exalted: \"The creation of the heavens and the earth is greater than the creation of mankind,\""
+  },
+  {
+   "s": 713.7,
+   "e": 725.2,
+   "ar": "وكقوله أوليس الذي خلق السماوات والأرض بقادر على أن يخلق مثلهم",
+   "en": "and like His saying: \"Is not He who created the heavens and the earth able to create the likes of them?\""
+  },
+  {
+   "s": 725.2,
+   "e": 730.3,
+   "ar": "إلى غير ذلك من الآيات",
+   "en": "and other verses."
+  },
+  {
+   "s": 730.3,
+   "e": 732.7,
+   "ar": "فهذا برهان عظيم",
+   "en": "So this is a great proof:"
+  },
+  {
+   "s": 732.7,
+   "e": 735.4,
+   "ar": "إذا نظرت إلى السماء",
+   "en": "if you look at the sky,"
+  },
+  {
+   "s": 735.4,
+   "e": 739.0,
+   "ar": "وإذا نظرت إلى الأرض",
+   "en": "if you look at the earth,"
+  },
+  {
+   "s": 739.0,
+   "e": 742.4,
+   "ar": "وإذا نظرت إلى الأفلاك",
+   "en": "if you look at the celestial orbits"
+  },
+  {
+   "s": 742.4,
+   "e": 749.2,
+   "ar": "ورأيت ما فيها من انتظام",
+   "en": "and see the order in them,"
+  },
+  {
+   "s": 749.2,
+   "e": 752.7,
+   "ar": "أدركت يقينا",
+   "en": "you realize with certainty"
+  },
+  {
+   "s": 752.7,
+   "e": 757.4,
+   "ar": "أن ربك سبحانه وتعالى قادر",
+   "en": "that your Lord, glorified and exalted is He, is able"
+  },
+  {
+   "s": 757.4,
+   "e": 760.5,
+   "ar": "على أن يعيد خلقك",
+   "en": "to restore your creation,"
+  },
+  {
+   "s": 760.5,
+   "e": 766.9,
+   "ar": "ولا يرتاب في هذا عاقل",
+   "en": "and no one of sense doubts this."
+  },
+  {
+   "s": 766.9,
+   "e": 770.1,
+   "ar": "فهذا برهان عظيم",
+   "en": "So this is a great proof"
+  },
+  {
+   "s": 770.1,
+   "e": 774.1,
+   "ar": "تدخل تحته أدلة كثيرة",
+   "en": "under which fall many evidences"
+  },
+  {
+   "s": 774.1,
+   "e": 776.3,
+   "ar": "وآيات كثيرة",
+   "en": "and many verses."
+  },
+  {
+   "s": 776.3,
+   "e": 780.7,
+   "ar": "قال الشيخ والبرهان الثالث",
+   "en": "The Shaykh said: And the third proof"
+  },
+  {
+   "s": 780.7,
+   "e": 785.5,
+   "ar": "إحياء الأرض بعد موتها",
+   "en": "is giving life to the earth after its death,"
+  },
+  {
+   "s": 785.5,
+   "e": 790.8,
+   "ar": "فإنه من أعظم الأدلة على البعث",
+   "en": "for it is among the greatest evidences of the resurrection."
+  },
+  {
+   "s": 790.8,
+   "e": 792.1,
+   "ar": "سبحان الله",
+   "en": "Glory be to Allah!"
+  },
+  {
+   "s": 792.1,
+   "e": 796.4,
+   "ar": "الله سبحانه وتعالى",
+   "en": "Allah, glorified and exalted is He,"
+  },
+  {
+   "s": 796.4,
+   "e": 799.3,
+   "ar": "يوجد النبات",
+   "en": "brings plants into being"
+  },
+  {
+   "s": 799.3,
+   "e": 802.2,
+   "ar": "ويخرج النبات",
+   "en": "and brings the plants forth,"
+  },
+  {
+   "s": 802.2,
+   "e": 805.9,
+   "ar": "ثم يصبح هشيما",
+   "en": "then they become dry stubble,"
+  },
+  {
+   "s": 805.9,
+   "e": 808.4,
+   "ar": "متكسرا",
+   "en": "broken;"
+  },
+  {
+   "s": 808.4,
+   "e": 811.5,
+   "ar": "ثم إذا شاء الله",
+   "en": "then, when Allah wills,"
+  },
+  {
+   "s": 811.5,
+   "e": 815.0,
+   "ar": "أنزل عليه الماء فأحيا",
+   "en": "He sends down water upon it and it comes to life."
+  },
+  {
+   "s": 815.0,
+   "e": 824.0,
+   "ar": "لو ذهبت إلى الصحراء أو كنت من أهل الصحراء",
+   "en": "If you went to the desert or were of the people of the desert"
+  },
+  {
+   "s": 824.0,
+   "e": 832.7,
+   "ar": "ترى هذا بيناً تخضر الأرض وتظهر أنواع الأعشاب التي تعرفها",
+   "en": "you would see this clearly: the earth turns green and the kinds of herbs you know appear"
+  },
+  {
+   "s": 833.4,
+   "e": 844.1,
+   "ar": "وتزدان الأرض بها ثم بعد مدة تيبس وتتكسر",
+   "en": "and the earth is adorned with them, then after a while they dry and break,"
+  },
+  {
+   "s": 844.1,
+   "e": 849.0,
+   "ar": "ثم ينزل الله المطر",
+   "en": "then Allah sends down the rain"
+  },
+  {
+   "s": 849.0,
+   "e": 852.7,
+   "ar": "فتخضر الأعشاب تنمو",
+   "en": "and the herbs turn green and grow"
+  },
+  {
+   "s": 853.6,
+   "e": 854.7,
+   "ar": "كما كانت",
+   "en": "as they were,"
+  },
+  {
+   "s": 855.4,
+   "e": 859.0,
+   "ar": "ثم تيبس وتتكسر",
+   "en": "then they dry and break,"
+  },
+  {
+   "s": 859.0,
+   "e": 860.8,
+   "ar": "فينزل الله المطر",
+   "en": "so Allah sends down the rain"
+  },
+  {
+   "s": 860.8,
+   "e": 861.7,
+   "ar": "ثم تنمو",
+   "en": "then they grow;"
+  },
+  {
+   "s": 866.1,
+   "e": 868.1,
+   "ar": "وهذه آية عظيمة",
+   "en": "and this is a great sign"
+  },
+  {
+   "s": 868.6,
+   "e": 871.5,
+   "ar": "على الإعادة",
+   "en": "of the repetition"
+  },
+  {
+   "s": 872.5,
+   "e": 875.5,
+   "ar": "وتدل على البعث",
+   "en": "and indicates the resurrection."
+  },
+  {
+   "s": 876.1,
+   "e": 879.0,
+   "ar": "قال الشيخ رحمه الله",
+   "en": "The Shaykh, may Allah have mercy on him, said:"
+  },
+  {
+   "s": 879.0,
+   "e": 882.8,
+   "ar": "كما أشار له هنا بقوله",
+   "en": "as He pointed to it here in His saying:"
+  },
+  {
+   "s": 882.8,
+   "e": 890.1,
+   "ar": "وأنزل من السماء ماء فأخرج به من الثمرات رزقا لكم",
+   "en": "\"and sent down from the sky rain and brought forth thereby fruits as provision for you,\""
+  },
+  {
+   "s": 890.1,
+   "e": 894.1,
+   "ar": "وأوضحه في آيات كثيرة",
+   "en": "and He clarified it in many verses,"
+  },
+  {
+   "s": 894.1,
+   "e": 900.9,
+   "ar": "كقوله ومن آياته أنك ترى الأرض خاشعة",
+   "en": "like His saying: \"And among His signs is that you see the earth barren,"
+  },
+  {
+   "s": 900.9,
+   "e": 906.0,
+   "ar": "فإذا أنزلنا عليها الماء تزت وربت",
+   "en": "but when We send down upon it water, it stirs and swells;"
+  },
+  {
+   "s": 906.0,
+   "e": 911.0,
+   "ar": "إن الذي أحياها لمحي الموتى",
+   "en": "indeed He who gave it life is the Giver of life to the dead;"
+  },
+  {
+   "s": 911.0,
+   "e": 913.7,
+   "ar": "إنه على كل شيء قدير",
+   "en": "indeed He is over all things competent.\""
+  },
+  {
+   "s": 913.7,
+   "e": 917.0,
+   "ar": "هذه الآية العظيمة",
+   "en": "This great verse"
+  },
+  {
+   "s": 917.0,
+   "e": 920.0,
+   "ar": "تدل العاقل دلالة واضحة",
+   "en": "indicates to the sensible person a clear indication"
+  },
+  {
+   "s": 920.5,
+   "e": 924.5,
+   "ar": "على أن الله مدبر",
+   "en": "that Allah is the Disposer"
+  },
+  {
+   "s": 924.5,
+   "e": 929.1,
+   "ar": "وعلى أنه على كل شيء قدير",
+   "en": "and that He is over all things competent;"
+  },
+  {
+   "s": 929.1,
+   "e": 933.0,
+   "ar": "وما دام أنه على كل شيء قدير",
+   "en": "and as long as He is over all things competent"
+  },
+  {
+   "s": 933.0,
+   "e": 935.4,
+   "ar": "وقد أخبرك",
+   "en": "and has informed you"
+  },
+  {
+   "s": 935.4,
+   "e": 937.6,
+   "ar": "أنه سيبعثك",
+   "en": "that He will resurrect you,"
+  },
+  {
+   "s": 937.6,
+   "e": 941.7,
+   "ar": "فكيف لا تؤمن بهذا",
+   "en": "how can you not believe this?"
+  },
+  {
+   "s": 941.7,
+   "e": 949.0,
+   "ar": "وكقوله سبحانه وتعالى",
+   "en": "And like His saying, glorified and exalted is He:"
+  },
+  {
+   "s": 949.0,
+   "e": 952.0,
+   "ar": "وأحيينا به بلدة ميتة",
+   "en": "\"and We gave life thereby to a dead land;"
+  },
+  {
+   "s": 952.0,
+   "e": 953.6,
+   "ar": "كذلك الخروج",
+   "en": "thus is the coming forth,\""
+  },
+  {
+   "s": 953.6,
+   "e": 958.1,
+   "ar": "يعني كذلك خروجكم من قبوركم",
+   "en": "meaning thus is your coming forth from your graves,"
+  },
+  {
+   "s": 958.1,
+   "e": 963.4,
+   "ar": "إلى غير ذلك من الآيات",
+   "en": "and other verses."
+  },
+  {
+   "s": 963.4,
+   "e": 969.1,
+   "ar": "ومقصودي بإراد كلام الشيخ الأمين",
+   "en": "And my aim in citing the words of Shaykh al-Amin"
+  },
+  {
+   "s": 969.1,
+   "e": 971.2,
+   "ar": "رحمه الله عز وجل",
+   "en": "may Allah the Mighty and Majestic have mercy on him,"
+  },
+  {
+   "s": 971.2,
+   "e": 972.5,
+   "ar": "أمران",
+   "en": "is two matters."
+  },
+  {
+   "s": 972.5,
+   "e": 974.9,
+   "ar": "الأمر الأول",
+   "en": "The first matter:"
+  },
+  {
+   "s": 974.9,
+   "e": 976.0,
+   "ar": "أن ندرك",
+   "en": "that we realize"
+  },
+  {
+   "s": 976.0,
+   "e": 979.3,
+   "ar": "أن العلم",
+   "en": "that knowledge"
+  },
+  {
+   "s": 979.3,
+   "e": 981.6,
+   "ar": "لا بد",
+   "en": "must"
+  },
+  {
+   "s": 981.6,
+   "e": 983.3,
+   "ar": "فيه من الرجوع",
+   "en": "involve returning"
+  },
+  {
+   "s": 983.3,
+   "e": 984.4,
+   "ar": "إلى العلماء",
+   "en": "to the scholars,"
+  },
+  {
+   "s": 984.4,
+   "e": 987.2,
+   "ar": "فإن العلماء",
+   "en": "for the scholars"
+  },
+  {
+   "s": 987.2,
+   "e": 988.7,
+   "ar": "يفهمون",
+   "en": "understand"
+  },
+  {
+   "s": 988.7,
+   "e": 991.2,
+   "ar": "ويستنبطون",
+   "en": "and derive"
+  },
+  {
+   "s": 991.2,
+   "e": 993.6,
+   "ar": "ما لا يدركه",
+   "en": "what a person cannot grasp"
+  },
+  {
+   "s": 993.6,
+   "e": 995.6,
+   "ar": "الإنسان بنفسه",
+   "en": "by himself;"
+  },
+  {
+   "s": 995.6,
+   "e": 999.4,
+   "ar": "فالعلماء يدلونه",
+   "en": "the scholars guide him,"
+  },
+  {
+   "s": 999.4,
+   "e": 1001.3,
+   "ar": "فإذا دله العلماء",
+   "en": "and when the scholars guide him"
+  },
+  {
+   "s": 1001.3,
+   "e": 1002.4,
+   "ar": "فهم",
+   "en": "he understands"
+  },
+  {
+   "s": 1002.4,
+   "e": 1004.1,
+   "ar": "وعرف",
+   "en": "and comes to know."
+  },
+  {
+   "s": 1004.1,
+   "e": 1007.2,
+   "ar": "فهذه الآيات",
+   "en": "So these verses,"
+  },
+  {
+   "s": 1007.2,
+   "e": 1008.4,
+   "ar": "كلنا نقرأها",
+   "en": "all of us read them,"
+  },
+  {
+   "s": 1008.4,
+   "e": 1012.7,
+   "ar": "هي في أوائل البقرة",
+   "en": "they are at the beginning of al-Baqarah,"
+  },
+  {
+   "s": 1012.7,
+   "e": 1015.2,
+   "ar": "كلنا نقرأها",
+   "en": "all of us read them,"
+  },
+  {
+   "s": 1015.2,
+   "e": 1017.4,
+   "ar": "لكن لربما",
+   "en": "but perhaps"
+  },
+  {
+   "s": 1017.4,
+   "e": 1019.2,
+   "ar": "ما عنا",
+   "en": "we do not have"
+  },
+  {
+   "s": 1019.2,
+   "e": 1020.6,
+   "ar": "في أذهاننا",
+   "en": "in our minds"
+  },
+  {
+   "s": 1020.6,
+   "e": 1022.9,
+   "ar": "ما أشار إليه الشيخ هنا",
+   "en": "what the Shaykh pointed to here"
+  },
+  {
+   "s": 1022.9,
+   "e": 1025.3,
+   "ar": "من الدلالات",
+   "en": "of the indications"
+  },
+  {
+   "s": 1025.3,
+   "e": 1027.2,
+   "ar": "على البعث",
+   "en": "for the resurrection."
+  },
+  {
+   "s": 1027.2,
+   "e": 1034.1,
+   "ar": "وأنت ترى من نفسك أنك تجلس عند العالم أو عند الشيخ",
+   "en": "And you see in yourself that you sit with the scholar or with the Shaykh"
+  },
+  {
+   "s": 1034.1,
+   "e": 1040.2,
+   "ar": "فيذكر فوائد ما تفطنت لها من قبل",
+   "en": "and he mentions benefits you had not noticed before,"
+  },
+  {
+   "s": 1040.2,
+   "e": 1046.1,
+   "ar": "وإذا دلك عليها الشيخ رأيت أنها واضحة",
+   "en": "and when the Shaykh points them out to you, you see that they are clear,"
+  },
+  {
+   "s": 1046.1,
+   "e": 1051.0,
+   "ar": "بينة بدلالة الشيخ",
+   "en": "evident by the Shaykh's guidance."
+  },
+  {
+   "s": 1051.0,
+   "e": 1057.5,
+   "ar": "فالناس بحاجة إلى العلماء",
+   "en": "So people need the scholars,"
+  },
+  {
+   "s": 1057.5,
+   "e": 1059.8,
+   "ar": "الربانيين",
+   "en": "the rabbani ones,"
+  },
+  {
+   "s": 1059.8,
+   "e": 1065.5,
+   "ar": "الذين يأخذون علمهم بطريق صحيح",
+   "en": "who take their knowledge by a sound way,"
+  },
+  {
+   "s": 1065.5,
+   "e": 1069.7,
+   "ar": "فعلمهم مبني على الكتاب والسنة",
+   "en": "so their knowledge is built on the Book and the Sunnah"
+  },
+  {
+   "s": 1069.7,
+   "e": 1074.4,
+   "ar": "ومأخوذ بالتلقي",
+   "en": "and taken by reception,"
+  },
+  {
+   "s": 1074.4,
+   "e": 1080.2,
+   "ar": "حتى يصل بسلسلة النور إلى رسول الله",
+   "en": "until it reaches, by a chain of light, the Messenger of Allah,"
+  },
+  {
+   "s": 1080.2,
+   "e": 1084.0,
+   "ar": "صلى الله عليه وسلم",
+   "en": "peace and blessings be upon him."
+  },
+  {
+   "s": 1084.0,
+   "e": 1088.2,
+   "ar": "فالعلماء لهم فضلهم",
+   "en": "The scholars have their virtue"
+  },
+  {
+   "s": 1088.2,
+   "e": 1090.6,
+   "ar": "ولهم شأنهم",
+   "en": "and their standing,"
+  },
+  {
+   "s": 1090.6,
+   "e": 1097.2,
+   "ar": "والله قسم العلم بين العلماء",
+   "en": "and Allah divided knowledge among the scholars"
+  },
+  {
+   "s": 1097.2,
+   "e": 1100.2,
+   "ar": "كما قسم الأرزاق بين العباد",
+   "en": "as He divided provisions among the servants,"
+  },
+  {
+   "s": 1100.2,
+   "e": 1108.0,
+   "ar": "ولذلك يشير العلماء إلى أن طالب العلم",
+   "en": "and for that the scholars point out that the student of knowledge"
+  },
+  {
+   "s": 1108.0,
+   "e": 1113.0,
+   "ar": "لا ينبغي أن يختصر على شيخ واحد",
+   "en": "should not limit himself to one shaykh"
+  },
+  {
+   "s": 1113.0,
+   "e": 1115.2,
+   "ar": "في علم واحد",
+   "en": "in one knowledge,"
+  },
+  {
+   "s": 1115.2,
+   "e": 1117.4,
+   "ar": "بل",
+   "en": "but rather"
+  },
+  {
+   "s": 1117.4,
+   "e": 1120.7,
+   "ar": "يأخذ من العلماء",
+   "en": "takes from the scholars,"
+  },
+  {
+   "s": 1120.7,
+   "e": 1122.2,
+   "ar": "الأبرار",
+   "en": "the righteous,"
+  },
+  {
+   "s": 1122.2,
+   "e": 1124.5,
+   "ar": "والعلماء الذين",
+   "en": "and the scholars who"
+  },
+  {
+   "s": 1124.5,
+   "e": 1126.7,
+   "ar": "شهد لهم",
+   "en": "are testified for"
+  },
+  {
+   "s": 1126.7,
+   "e": 1128.4,
+   "ar": "بأنهم أهل",
+   "en": "that they are worthy"
+  },
+  {
+   "s": 1128.4,
+   "e": 1130.1,
+   "ar": "أن يؤخذ",
+   "en": "of being taken"
+  },
+  {
+   "s": 1130.1,
+   "e": 1131.7,
+   "ar": "عنهم",
+   "en": "from."
+  },
+  {
+   "s": 1131.7,
+   "e": 1135.0,
+   "ar": "والأمر الثاني",
+   "en": "And the second matter:"
+  },
+  {
+   "s": 1135.0,
+   "e": 1136.9,
+   "ar": "الدلالة",
+   "en": "the indication"
+  },
+  {
+   "s": 1136.9,
+   "e": 1138.6,
+   "ar": "على الكليات",
+   "en": "of the general categories"
+  },
+  {
+   "s": 1138.6,
+   "e": 1140.1,
+   "ar": "الدالة على البعث",
+   "en": "that indicate the resurrection,"
+  },
+  {
+   "s": 1140.1,
+   "e": 1142.5,
+   "ar": "وتحتها أدلة",
+   "en": "and under them are"
+  },
+  {
+   "s": 1142.5,
+   "e": 1144.2,
+   "ar": "كثيرة",
+   "en": "many evidences."
+  },
+  {
+   "s": 1144.2,
+   "e": 1146.4,
+   "ar": "فهذه ثلاث كليات",
+   "en": "So these are three general categories:"
+  },
+  {
+   "s": 1146.4,
+   "e": 1151.4,
+   "ar": "خلق الإنسان أولا",
+   "en": "the creation of man at first,"
+  },
+  {
+   "s": 1151.4,
+   "e": 1153.9,
+   "ar": "وهذه تحتها أدلة كثيرة",
+   "en": "and under this are many evidences;"
+  },
+  {
+   "s": 1153.9,
+   "e": 1160.7,
+   "ar": "وخلق السماوات والأرض والكون",
+   "en": "and the creation of the heavens, the earth and the universe,"
+  },
+  {
+   "s": 1160.7,
+   "e": 1163.9,
+   "ar": "وهذه تحتها أدلة كثيرة",
+   "en": "and under this are many evidences;"
+  },
+  {
+   "s": 1163.9,
+   "e": 1168.5,
+   "ar": "وإحياء الأرض بعد موتها",
+   "en": "and giving life to the earth after its death,"
+  },
+  {
+   "s": 1168.5,
+   "e": 1174.7,
+   "ar": "وهذه تحتها أدلة كثيرة",
+   "en": "and under this are many evidences."
+  },
+  {
+   "s": 1174.7,
+   "e": 1178.7,
+   "ar": "ومن الأدلة على البعث",
+   "en": "And among the evidences for the resurrection"
+  },
+  {
+   "s": 1178.7,
+   "e": 1184.9,
+   "ar": "التصريح المؤكد بالبعث",
+   "en": "is the emphatic declaration of the resurrection,"
+  },
+  {
+   "s": 1184.9,
+   "e": 1188.1,
+   "ar": "كقول الله عز وجل",
+   "en": "like the saying of Allah the Mighty and Majestic:"
+  },
+  {
+   "s": 1188.1,
+   "e": 1191.9,
+   "ar": "قل بلى وربي لتبعثن",
+   "en": "\"Say: Yes, by my Lord, you will surely be resurrected.\""
+  },
+  {
+   "s": 1191.9,
+   "e": 1196.0,
+   "ar": "فهذا تصريح بالبعث",
+   "en": "This is a declaration of the resurrection"
+  },
+  {
+   "s": 1196.0,
+   "e": 1200.2,
+   "ar": "مؤكد باليمين",
+   "en": "emphasized with an oath,"
+  },
+  {
+   "s": 1200.2,
+   "e": 1205.7,
+   "ar": "وقوله سبحانه وتعالى",
+   "en": "and His saying, glorified and exalted is He:"
+  },
+  {
+   "s": 1205.7,
+   "e": 1208.8,
+   "ar": "والموتى يبعثهم الله",
+   "en": "\"and the dead, Allah will resurrect them.\""
+  },
+  {
+   "s": 1208.8,
+   "e": 1224.6,
+   "ar": "ومن الأدلة أن الله سبحانه وتعالى نزه نفسه عن العبث",
+   "en": "And among the evidences is that Allah, glorified and exalted is He, declared Himself exalted above futility,"
+  },
+  {
+   "s": 1224.6,
+   "e": 1232.0,
+   "ar": "فالناس ما خلقوا عبثاً ورب الكعبة",
+   "en": "so people were not created in vain, by the Lord of the Ka'bah,"
+  },
+  {
+   "s": 1232.0,
+   "e": 1236.4,
+   "ar": "وإنما خلقوا لعبادة الله",
+   "en": "but were created to worship Allah;"
+  },
+  {
+   "s": 1236.4,
+   "e": 1242.6,
+   "ar": "وما دام أنهم خلقوا لعبادة الله فلابد من جزاء",
+   "en": "and since they were created to worship Allah there must be recompense,"
+  },
+  {
+   "s": 1242.6,
+   "e": 1248.6,
+   "ar": "وما دام أنه لا بد من جزاء فلابد من بعث",
+   "en": "and since there must be recompense there must be a resurrection;"
+  },
+  {
+   "s": 1248.6,
+   "e": 1256.9,
+   "ar": "ولذلك قال الله عز وجل أفحسبتم أنما خلقناكم عبثا",
+   "en": "and for that Allah the Mighty and Majestic said: \"Did you think that We created you in vain"
+  },
+  {
+   "s": 1256.9,
+   "e": 1261.0,
+   "ar": "وأنكم إلينا لا ترجعون",
+   "en": "and that you would not be returned to Us?\""
+  },
+  {
+   "s": 1261.0,
+   "e": 1271.6,
+   "ar": "ومن الأدلة من السنة ما جاء عن أبي هريرة رضي الله عنه",
+   "en": "And among the evidences from the Sunnah is what came from Abu Hurayrah, may Allah be pleased with him,"
+  },
+  {
+   "s": 1271.6,
+   "e": 1281.3,
+   "ar": "قال كان النبي صلى الله عليه وسلم بارزا يوما للناس",
+   "en": "he said: The Prophet, peace and blessings be upon him, was one day out in the open among the people,"
+  },
+  {
+   "s": 1281.3,
+   "e": 1285.7,
+   "ar": "فأتاه جبريل عليه السلام",
+   "en": "and Jibril, peace be upon him, came to him"
+  },
+  {
+   "s": 1285.7,
+   "e": 1288.7,
+   "ar": "فقال ما الإيمان",
+   "en": "and said, \"What is faith?\""
+  },
+  {
+   "s": 1288.7,
+   "e": 1296.0,
+   "ar": "قال أن تؤمن بالله وملائكته وكتبه",
+   "en": "He said, \"That you believe in Allah, His angels, His books,"
+  },
+  {
+   "s": 1296.0,
+   "e": 1300.2,
+   "ar": "وبلقائه ورسله",
+   "en": "the meeting with Him and His messengers,"
+  },
+  {
+   "s": 1300.2,
+   "e": 1303.3,
+   "ar": "وتؤمن بالبعث",
+   "en": "and you believe in the resurrection,\""
+  },
+  {
+   "s": 1303.3,
+   "e": 1304.8,
+   "ar": "متفق عليه",
+   "en": "agreed upon."
+  },
+  {
+   "s": 1304.8,
+   "e": 1309.5,
+   "ar": "فتؤمن بلقاء الله",
+   "en": "So you believe in the meeting with Allah"
+  },
+  {
+   "s": 1309.5,
+   "e": 1313.8,
+   "ar": "وتؤمن بالبعث",
+   "en": "and you believe in the resurrection."
+  },
+  {
+   "s": 1313.8,
+   "e": 1318.1,
+   "ar": "وما جاء عن أبي هريرة رضي الله عنه",
+   "en": "And what came from Abu Hurayrah, may Allah be pleased with him,"
+  },
+  {
+   "s": 1318.1,
+   "e": 1321.6,
+   "ar": "عن النبي صلى الله عليه وسلم قال",
+   "en": "that the Prophet, peace and blessings be upon him, said:"
+  },
+  {
+   "s": 1321.6,
+   "e": 1323.9,
+   "ar": "قال الله",
+   "en": "\"Allah said:"
+  },
+  {
+   "s": 1323.9,
+   "e": 1326.7,
+   "ar": "كذبني ابن آدم",
+   "en": "The son of Adam denied Me"
+  },
+  {
+   "s": 1326.7,
+   "e": 1330.1,
+   "ar": "ولم يكن له ذلك",
+   "en": "and had no right to do so,"
+  },
+  {
+   "s": 1330.1,
+   "e": 1333.4,
+   "ar": "وشتمن ابن آدم",
+   "en": "and the son of Adam insulted Me"
+  },
+  {
+   "s": 1333.4,
+   "e": 1336.2,
+   "ar": "ولم يكن له ذلك",
+   "en": "and had no right to do so."
+  },
+  {
+   "s": 1336.2,
+   "e": 1339.9,
+   "ar": "أما تكذيبه إياي",
+   "en": "As for his denying Me,"
+  },
+  {
+   "s": 1339.9,
+   "e": 1345.2,
+   "ar": "فقوله لن يعيدني كما بدأني",
+   "en": "it is his saying, 'He will not restore me as He began me';"
+  },
+  {
+   "s": 1345.2,
+   "e": 1351.5,
+   "ar": "وأما شتمه إياي",
+   "en": "and as for his insulting Me,"
+  },
+  {
+   "s": 1351.5,
+   "e": 1355.8,
+   "ar": "فقوله اتخذ الله ولدا",
+   "en": "it is his saying, 'Allah has taken a son,'"
+  },
+  {
+   "s": 1355.8,
+   "e": 1358.2,
+   "ar": "وأنا الأحد الصمد",
+   "en": "while I am the One, the Eternal Refuge,"
+  },
+  {
+   "s": 1358.2,
+   "e": 1362.3,
+   "ar": "الذي لم ألد ولم أولد",
+   "en": "who has not begotten and was not begotten,"
+  },
+  {
+   "s": 1362.3,
+   "e": 1365.5,
+   "ar": "ولم يكن لي كفوا أحد",
+   "en": "and there is none comparable to Me,\""
+  },
+  {
+   "s": 1365.5,
+   "e": 1367.9,
+   "ar": "رواه البخاري في الصحيح",
+   "en": "narrated by al-Bukhari in the Sahih."
+  },
+  {
+   "s": 1367.9,
+   "e": 1378.5,
+   "ar": "والبعث كما قلنا قد اتفق عليه جميع المسلمين بجميع فرقهم",
+   "en": "And the resurrection, as we said, is agreed upon by all Muslims in all their sects."
+  },
+  {
+   "s": 1378.5,
+   "e": 1387.8,
+   "ar": "قال ابن حزم رحمه الله",
+   "en": "Ibn Hazm, may Allah have mercy on him, said:"
+  },
+  {
+   "s": 1387.8,
+   "e": 1396.5,
+   "ar": "اتفق جميع أهل القبلة على تنابذ فرقهم",
+   "en": "All the people of the qiblah agreed, despite the mutual rejection of their sects,"
+  },
+  {
+   "s": 1396.5,
+   "e": 1405.4,
+   "ar": "على القول بالبعث في القيامة",
+   "en": "on saying the resurrection in the Hereafter,"
+  },
+  {
+   "s": 1405.4,
+   "e": 1409.8,
+   "ar": "وعلى تكفير من أنكر ذلك",
+   "en": "and on declaring a disbeliever whoever denies that,"
+  },
+  {
+   "s": 1409.8,
+   "e": 1416.3,
+   "ar": "وعلى تكفير من أنكر ذلك",
+   "en": "and on declaring a disbeliever whoever denies that."
+  },
+  {
+   "s": 1416.3,
+   "e": 1420.0,
+   "ar": "هناك شذاذ من الفلاسفة وأمثالهم",
+   "en": "There are a few outliers among the philosophers and their like"
+  },
+  {
+   "s": 1420.0,
+   "e": 1423.1,
+   "ar": "من أنكروا البعث أصلاً",
+   "en": "who denied the resurrection altogether"
+  },
+  {
+   "s": 1424.2,
+   "e": 1427.1,
+   "ar": "أو أنكروا بعث الأجساد",
+   "en": "or denied the resurrection of the bodies"
+  },
+  {
+   "s": 1427.1,
+   "e": 1429.2,
+   "ar": "وقالوا إن البعث للأرواح",
+   "en": "and said the resurrection is for the souls;"
+  },
+  {
+   "s": 1429.2,
+   "e": 1433.8,
+   "ar": "وقد أجمع المسلمون على بطلان هذا",
+   "en": "and the Muslims are united on the invalidity of this"
+  },
+  {
+   "s": 1433.8,
+   "e": 1437.5,
+   "ar": "وعلى كفر من أنكر البعث",
+   "en": "and on the disbelief of whoever denies the resurrection."
+  },
+  {
+   "s": 1437.5,
+   "e": 1443.3,
+   "ar": "وقال الإمام بن باز رحمه الله عز وجل",
+   "en": "And Imam Ibn Baz, may Allah the Mighty and Majestic have mercy on him, said:"
+  },
+  {
+   "s": 1443.3,
+   "e": 1447.2,
+   "ar": "لو أنكر البعث بعد الموت",
+   "en": "If he denied the resurrection after death"
+  },
+  {
+   "s": 1447.2,
+   "e": 1450.2,
+   "ar": "أو أنكر الجنة",
+   "en": "or denied Paradise"
+  },
+  {
+   "s": 1450.2,
+   "e": 1452.9,
+   "ar": "أو أنكر النار",
+   "en": "or denied the Fire,"
+  },
+  {
+   "s": 1452.9,
+   "e": 1455.1,
+   "ar": "كفر بإجماع المسلمين",
+   "en": "he is a disbeliever by the consensus of the Muslims;"
+  },
+  {
+   "s": 1455.1,
+   "e": 1458.4,
+   "ar": "لو أنكر البعث بعد الموت",
+   "en": "if he denied the resurrection after death"
+  },
+  {
+   "s": 1458.4,
+   "e": 1461.2,
+   "ar": "أو أنكر الجنة",
+   "en": "or denied Paradise"
+  },
+  {
+   "s": 1461.2,
+   "e": 1463.5,
+   "ar": "أو أنكر النار",
+   "en": "or denied the Fire,"
+  },
+  {
+   "s": 1463.5,
+   "e": 1467.2,
+   "ar": "كفر بإجماع المسلمين",
+   "en": "he is a disbeliever by the consensus of the Muslims."
+  },
+  {
+   "s": 1467.2,
+   "e": 1474.3,
+   "ar": "فتحصل لنا برهان ما ذكره الشيخ رحمه الله عز وجل",
+   "en": "So we have attained the proof of what the Shaykh, may Allah the Mighty and Majestic have mercy on him, mentioned,"
+  },
+  {
+   "s": 1474.3,
+   "e": 1479.7,
+   "ar": "من أن القيامة الكبرى والبعث",
+   "en": "that the greater resurrection and the resurrection"
+  },
+  {
+   "s": 1479.7,
+   "e": 1485.0,
+   "ar": "قد دل عليه القرآن بطرق كثيرة",
+   "en": "are indicated by the Qur'an in many ways"
+  },
+  {
+   "s": 1485.0,
+   "e": 1492.0,
+   "ar": "ودلت عليه سنة سيد ولد عدنان صلى الله عليه وسلم",
+   "en": "and indicated by the Sunnah of the master of the children of 'Adnan, peace and blessings be upon him,"
+  },
+  {
+   "s": 1492.0,
+   "e": 1495.5,
+   "ar": "وأجمع عليه المسلمون",
+   "en": "and the Muslims are united upon it."
+  },
+  {
+   "s": 1495.5,
+   "e": 1496.1,
+   "ar": "نعم",
+   "en": "Yes."
+  },
+  {
+   "s": 1496.1,
+   "e": 1498.7,
+   "ar": "قال رحمه الله",
+   "en": "He, may Allah have mercy on him, said:"
+  },
+  {
+   "s": 1498.7,
+   "e": 1501.7,
+   "ar": "فيقوم الناس من قبورهم لرب العالمين",
+   "en": "\"So people stand from their graves for the Lord of the worlds,"
+  },
+  {
+   "s": 1501.7,
+   "e": 1504.2,
+   "ar": "حفاتا عراتا غرلا",
+   "en": "barefoot, naked and uncircumcised,"
+  },
+  {
+   "s": 1504.2,
+   "e": 1506.8,
+   "ar": "وتدن منهم الشمس",
+   "en": "and the sun is brought near them"
+  },
+  {
+   "s": 1506.8,
+   "e": 1508.5,
+   "ar": "ويلجمهم العرب",
+   "en": "and the sweat bridles them.\""
+  },
+  {
+   "s": 1508.5,
+   "e": 1508.7,
+   "ar": "نعم",
+   "en": "Yes,"
+  },
+  {
+   "s": 1508.7,
+   "e": 1513.0,
+   "ar": "يخرج الناس أجمعون",
+   "en": "all people come out,"
+  },
+  {
+   "s": 1513.0,
+   "e": 1516.4,
+   "ar": "الأولون والآخرون",
+   "en": "the first and the last,"
+  },
+  {
+   "s": 1516.4,
+   "e": 1519.6,
+   "ar": "من قبورهم",
+   "en": "from their graves"
+  },
+  {
+   "s": 1519.6,
+   "e": 1523.3,
+   "ar": "ومما",
+   "en": "and from what"
+  },
+  {
+   "s": 1523.3,
+   "e": 1528.8,
+   "ar": "كانوا فيه",
+   "en": "they were in,"
+  },
+  {
+   "s": 1528.8,
+   "e": 1532.1,
+   "ar": "ولو كانوا في قعان البحار",
+   "en": "even if they were in the depths of the seas"
+  },
+  {
+   "s": 1532.1,
+   "e": 1536.5,
+   "ar": "أو في بطون السباع",
+   "en": "or in the bellies of beasts of prey;"
+  },
+  {
+   "s": 1536.5,
+   "e": 1540.1,
+   "ar": "لا يبقى منهم أحد",
+   "en": "none of them remains"
+  },
+  {
+   "s": 1540.1,
+   "e": 1543.7,
+   "ar": "ولا يغيب منهم أحد",
+   "en": "and none of them is absent."
+  },
+  {
+   "s": 1543.7,
+   "e": 1547.4,
+   "ar": "قال الله عز وجل",
+   "en": "Allah the Mighty and Majestic said:"
+  },
+  {
+   "s": 1547.4,
+   "e": 1553.9,
+   "ar": "وحشرناهم فلم نغادر منهم أحدا",
+   "en": "\"And We gathered them and did not leave out any one of them,\""
+  },
+  {
+   "s": 1553.9,
+   "e": 1560.5,
+   "ar": "وأحد نكره في سياق النفي",
+   "en": "and \"any one\" is indefinite in the context of negation,"
+  },
+  {
+   "s": 1560.5,
+   "e": 1562.4,
+   "ar": "فتعم",
+   "en": "so it is general."
+  },
+  {
+   "s": 1562.4,
+   "e": 1565.2,
+   "ar": "وقال سبحانه",
+   "en": "And He, glorified is He, said:"
+  },
+  {
+   "s": 1566.0,
+   "e": 1573.2,
+   "ar": "قل إن الأولين والآخرين لمجموعون إلى ميقات يوم معلوم",
+   "en": "\"Say: Indeed the former and the latter will be gathered for the appointment of a known Day.\""
+  },
+  {
+   "s": 1573.9,
+   "e": 1578.5,
+   "ar": "وقال النبي صلى الله عليه وسلم",
+   "en": "And the Prophet, peace and blessings be upon him, said:"
+  },
+  {
+   "s": 1578.5,
+   "e": 1583.3,
+   "ar": "يجمع الله الأولين والآخرين",
+   "en": "\"Allah will gather the first and the last"
+  },
+  {
+   "s": 1583.3,
+   "e": 1586.9,
+   "ar": "في صعيد واحد",
+   "en": "on one plain,\""
+  },
+  {
+   "s": 1586.9,
+   "e": 1589.3,
+   "ar": "متفق عليه",
+   "en": "agreed upon."
+  },
+  {
+   "s": 1589.3,
+   "e": 1592.5,
+   "ar": "فتبعثر القبور",
+   "en": "So the graves are overturned"
+  },
+  {
+   "s": 1592.5,
+   "e": 1598.1,
+   "ar": "ويخرج من فيها",
+   "en": "and those in them come out:"
+  },
+  {
+   "s": 1598.1,
+   "e": 1605.2,
+   "ar": "فإذا هم من الأجداث إلى ربهم ينسلون",
+   "en": "\"and at once from the graves to their Lord they hasten,\""
+  },
+  {
+   "s": 1605.8,
+   "e": 1608.6,
+   "ar": "أن يسرعون",
+   "en": "meaning they hurry,"
+  },
+  {
+   "s": 1608.6,
+   "e": 1612.2,
+   "ar": "كأنهم إلى نصب يوفضون",
+   "en": "\"as if toward a goal they rush,\""
+  },
+  {
+   "s": 1612.9,
+   "e": 1615.2,
+   "ar": "فكأنهم يسيرون",
+   "en": "as if they are walking"
+  },
+  {
+   "s": 1615.2,
+   "e": 1619.2,
+   "ar": "إلى علامة وضعت لهم",
+   "en": "to a sign set up for them,"
+  },
+  {
+   "s": 1619.2,
+   "e": 1622.2,
+   "ar": "كأنهم جراد منتشر",
+   "en": "\"as if they were scattered locusts,\""
+  },
+  {
+   "s": 1622.8,
+   "e": 1627.2,
+   "ar": "يخرجون مهطعين",
+   "en": "coming out rushing ahead,"
+  },
+  {
+   "s": 1627.2,
+   "e": 1629.5,
+   "ar": "مسرعين",
+   "en": "hurrying,"
+  },
+  {
+   "s": 1629.5,
+   "e": 1634.2,
+   "ar": "في ذل وخوف شديد",
+   "en": "in humiliation and intense fear,"
+  },
+  {
+   "s": 1634.8,
+   "e": 1637.3,
+   "ar": "ورؤوسهم مرفوعة",
+   "en": "their heads raised,"
+  },
+  {
+   "s": 1637.3,
+   "e": 1641.5,
+   "ar": "لا تنظر يمينا ولا شمالا",
+   "en": "looking neither right nor left,"
+  },
+  {
+   "s": 1641.5,
+   "e": 1646.2,
+   "ar": "كأنه قد وضعت لهم علامة",
+   "en": "as if a sign had been set for them"
+  },
+  {
+   "s": 1647.2,
+   "e": 1652.2,
+   "ar": "ينظرون إليها ويسارعون إليها",
+   "en": "which they look at and hasten to,"
+  },
+  {
+   "s": 1652.8,
+   "e": 1655.2,
+   "ar": "وأفئدتهم هواء",
+   "en": "and their hearts are empty;"
+  },
+  {
+   "s": 1655.9,
+   "e": 1659.2,
+   "ar": "والهول شديد",
+   "en": "the terror is severe"
+  },
+  {
+   "s": 1660.0,
+   "e": 1662.0,
+   "ar": "والخوف عظيم",
+   "en": "and the fear is great,"
+  },
+  {
+   "s": 1662.0,
+   "e": 1666.2,
+   "ar": "يموجون كالفراش المبثوث",
+   "en": "they surge like scattered moths,"
+  },
+  {
+   "s": 1667.0,
+   "e": 1673.5,
+   "ar": "وملك يدعوهم إلى الحضور للحساب",
+   "en": "and an angel calls them to come for the reckoning;"
+  },
+  {
+   "s": 1673.5,
+   "e": 1676.4,
+   "ar": "يسمعون صوته",
+   "en": "they hear his voice"
+  },
+  {
+   "s": 1676.4,
+   "e": 1681.4,
+   "ar": "ويتبعونه لا عوج له",
+   "en": "and follow him without crookedness,"
+  },
+  {
+   "s": 1681.4,
+   "e": 1684.8,
+   "ar": "فلا يحيدون عنه يمينا",
+   "en": "so they do not deviate from him to the right"
+  },
+  {
+   "s": 1684.8,
+   "e": 1688.4,
+   "ar": "ولا يحيدون عنه شمالا",
+   "en": "and do not deviate from him to the left."
+  },
+  {
+   "s": 1688.4,
+   "e": 1693.9,
+   "ar": "وتخشع الأصوات هيبة للرحمن",
+   "en": "And the voices are humbled in awe of the Most Merciful,"
+  },
+  {
+   "s": 1693.9,
+   "e": 1698.8,
+   "ar": "وخوفا وفزعا",
+   "en": "out of fear and dread,"
+  },
+  {
+   "s": 1698.8,
+   "e": 1704.5,
+   "ar": "فلا يسمع إذك مع شدة الإضطراب",
+   "en": "so nothing is heard, despite the intense turmoil"
+  },
+  {
+   "s": 1704.5,
+   "e": 1707.1,
+   "ar": "وكثرة الناس",
+   "en": "and the multitude of people,"
+  },
+  {
+   "s": 1707.1,
+   "e": 1710.9,
+   "ar": "إلا صوت خفيف خفي",
+   "en": "except a faint, hidden sound,"
+  },
+  {
+   "s": 1710.9,
+   "e": 1713.2,
+   "ar": "هو صوت",
+   "en": "which is the sound"
+  },
+  {
+   "s": 1713.2,
+   "e": 1717.1,
+   "ar": "مشي الأقدام إلى المحشر",
+   "en": "of the footsteps walking to the place of gathering."
+  },
+  {
+   "s": 1717.1,
+   "e": 1720.7,
+   "ar": "وهناك",
+   "en": "And there"
+  },
+  {
+   "s": 1720.7,
+   "e": 1723.4,
+   "ar": "أولياء الله",
+   "en": "are the friends of Allah,"
+  },
+  {
+   "s": 1723.4,
+   "e": 1726.0,
+   "ar": "أهل التوحيد",
+   "en": "the people of monotheism,"
+  },
+  {
+   "s": 1726.0,
+   "e": 1728.7,
+   "ar": "أهل الاستقامة",
+   "en": "the people of uprightness,"
+  },
+  {
+   "s": 1728.7,
+   "e": 1732.8,
+   "ar": "أهل التقوى",
+   "en": "the people of mindfulness of Allah:"
+  },
+  {
+   "s": 1732.8,
+   "e": 1736.0,
+   "ar": "لا يقلقهم الفزع الأكبر",
+   "en": "the greatest terror does not disturb them,"
+  },
+  {
+   "s": 1736.0,
+   "e": 1744.4,
+   "ar": "وتتلقاهم الملائكة بالبشرى",
+   "en": "and the angels meet them with glad tidings:"
+  },
+  {
+   "s": 1744.4,
+   "e": 1748.1,
+   "ar": "هذا يومكم الذي كنتم توعدون",
+   "en": "\"This is your Day which you were promised.\""
+  },
+  {
+   "s": 1748.1,
+   "e": 1751.7,
+   "ar": "آمنتم به في الدنيا",
+   "en": "You believed in it in the world"
+  },
+  {
+   "s": 1751.7,
+   "e": 1754.4,
+   "ar": "فخفتم ربكم",
+   "en": "and feared your Lord,"
+  },
+  {
+   "s": 1754.4,
+   "e": 1758.9,
+   "ar": "فتأمنون فيه",
+   "en": "so you are secure in it,"
+  },
+  {
+   "s": 1758.9,
+   "e": 1762.0,
+   "ar": "فإن الله لا يجمع",
+   "en": "for Allah does not combine"
+  },
+  {
+   "s": 1762.0,
+   "e": 1766.4,
+   "ar": "على عبده خوفان",
+   "en": "two fears upon His servant."
+  },
+  {
+   "s": 1766.4,
+   "e": 1769.0,
+   "ar": "آمنتم",
+   "en": "You believed"
+  },
+  {
+   "s": 1769.0,
+   "e": 1773.1,
+   "ar": "بالبعث وبيوم القيامة",
+   "en": "in the resurrection and the Day of Resurrection"
+  },
+  {
+   "s": 1773.1,
+   "e": 1776.4,
+   "ar": "فخفتم ربكم في دنياكم",
+   "en": "and feared your Lord in your world,"
+  },
+  {
+   "s": 1776.4,
+   "e": 1779.3,
+   "ar": "فأمنكم",
+   "en": "so He gave you security"
+  },
+  {
+   "s": 1779.3,
+   "e": 1781.9,
+   "ar": "في أخراكم",
+   "en": "in your Hereafter;"
+  },
+  {
+   "s": 1781.9,
+   "e": 1788.1,
+   "ar": "فلا خوف عليكم",
+   "en": "so there is no fear upon you"
+  },
+  {
+   "s": 1788.1,
+   "e": 1791.5,
+   "ar": "ولا حزن يغشاكم",
+   "en": "and no grief covers you,"
+  },
+  {
+   "s": 1791.5,
+   "e": 1796.0,
+   "ar": "وتبشرهم الملائكة",
+   "en": "and the angels give them glad tidings"
+  },
+  {
+   "s": 1796.0,
+   "e": 1798.6,
+   "ar": "بما أمامهم",
+   "en": "of what is before them."
+  },
+  {
+   "s": 1798.6,
+   "e": 1804.1,
+   "ar": "ويحشر المتقون إلى الرحمن وفدا",
+   "en": "\"The Day We will gather the mindful to the Most Merciful as a delegation,\""
+  },
+  {
+   "s": 1804.1,
+   "e": 1808.8,
+   "ar": "يحشرون مكرمين",
+   "en": "they are gathered honored,"
+  },
+  {
+   "s": 1808.8,
+   "e": 1812.0,
+   "ar": "يفيدون على كريم",
+   "en": "arriving as a delegation to the Generous One,"
+  },
+  {
+   "s": 1812.0,
+   "e": 1815.4,
+   "ar": "سبحانه وتعالى",
+   "en": "glorified and exalted is He;"
+  },
+  {
+   "s": 1815.4,
+   "e": 1818.0,
+   "ar": "يفيدون إلى الرحمن",
+   "en": "they arrive to the Most Merciful"
+  },
+  {
+   "s": 1818.0,
+   "e": 1821.3,
+   "ar": "وقلوبهم ممتلئة",
+   "en": "with hearts full"
+  },
+  {
+   "s": 1821.3,
+   "e": 1824.7,
+   "ar": "رجاء برحمة الله",
+   "en": "of hope for the mercy of Allah,"
+  },
+  {
+   "s": 1824.7,
+   "e": 1827.8,
+   "ar": "سبحانه وتعالى",
+   "en": "glorified and exalted is He;"
+  },
+  {
+   "s": 1827.8,
+   "e": 1830.9,
+   "ar": "يرجون رحمته",
+   "en": "they hope for His mercy"
+  },
+  {
+   "s": 1830.9,
+   "e": 1834.9,
+   "ar": "ويرجون الفوز",
+   "en": "and hope to succeed"
+  },
+  {
+   "s": 1834.9,
+   "e": 1837.8,
+   "ar": "بجناته ورضوانه",
+   "en": "with His gardens and His pleasure,"
+  },
+  {
+   "s": 1837.8,
+   "e": 1840.9,
+   "ar": "واثقين بفضله سبحانه",
+   "en": "confident in His bounty, glorified is He."
+  },
+  {
+   "s": 1841.7,
+   "e": 1846.9,
+   "ar": "وأما الكفار",
+   "en": "And as for the disbelievers,"
+  },
+  {
+   "s": 1847.5,
+   "e": 1852.4,
+   "ar": "فإنهم يساقون سوقا",
+   "en": "they are driven,"
+  },
+  {
+   "s": 1852.4,
+   "e": 1854.3,
+   "ar": "عطاشا",
+   "en": "thirsty,"
+  },
+  {
+   "s": 1855.1,
+   "e": 1858.4,
+   "ar": "في ذل وصغار",
+   "en": "in humiliation and disgrace"
+  },
+  {
+   "s": 1858.4,
+   "e": 1861.2,
+   "ar": "وشدة خوف",
+   "en": "and intense fear:"
+  },
+  {
+   "s": 1861.2,
+   "e": 1866.2,
+   "ar": "ونسوق المجرمين إلى جهنم وردا",
+   "en": "\"And We will drive the criminals to Hell in thirst.\""
+  },
+  {
+   "s": 1866.2,
+   "e": 1870.4,
+   "ar": "يساقون يمشون",
+   "en": "They are driven, they walk,"
+  },
+  {
+   "s": 1870.4,
+   "e": 1873.7,
+   "ar": "لكن لا على أرجلهم",
+   "en": "but not on their feet"
+  },
+  {
+   "s": 1873.7,
+   "e": 1877.7,
+   "ar": "وإنما على وجوههم",
+   "en": "but on their faces:"
+  },
+  {
+   "s": 1877.7,
+   "e": 1883.0,
+   "ar": "ونحشرهم يوم القيامة على وجوههم",
+   "en": "\"And We will gather them on the Day of Resurrection on their faces,"
+  },
+  {
+   "s": 1883.0,
+   "e": 1885.9,
+   "ar": "عمياً",
+   "en": "blind,"
+  },
+  {
+   "s": 1885.9,
+   "e": 1891.0,
+   "ar": "وبكماً وصماً",
+   "en": "mute and deaf.\""
+  },
+  {
+   "s": 1891.0,
+   "e": 1894.1,
+   "ar": "والذي أقدرهم على المشي في الدنيا",
+   "en": "And He who enabled them to walk in the world"
+  },
+  {
+   "s": 1894.1,
+   "e": 1897.3,
+   "ar": "على أرجلهم",
+   "en": "on their feet"
+  },
+  {
+   "s": 1897.3,
+   "e": 1902.0,
+   "ar": "يقدرهم يوم القيامة",
+   "en": "enables them on the Day of Resurrection"
+  },
+  {
+   "s": 1902.0,
+   "e": 1904.6,
+   "ar": "على أن يمشوا منكسين",
+   "en": "to walk upside down"
+  },
+  {
+   "s": 1904.6,
+   "e": 1907.2,
+   "ar": "على وجوههم",
+   "en": "on their faces,"
+  },
+  {
+   "s": 1907.2,
+   "e": 1909.9,
+   "ar": "إذ لالا لهم",
+   "en": "because of their humiliation:"
+  },
+  {
+   "s": 1909.9,
+   "e": 1915.8,
+   "ar": "أمروا أن يسجدوا لله فأبوا",
+   "en": "they were commanded to prostrate to Allah and refused,"
+  },
+  {
+   "s": 1915.8,
+   "e": 1922.5,
+   "ar": "فيذلهم الله يوم القيامة",
+   "en": "so Allah humbles them on the Day of Resurrection"
+  },
+  {
+   "s": 1922.5,
+   "e": 1926.3,
+   "ar": "بأن يمشوا منكسين",
+   "en": "by their walking bowed down,"
+  },
+  {
+   "s": 1926.3,
+   "e": 1932.1,
+   "ar": "يمشون على وجوههم",
+   "en": "walking on their faces."
+  },
+  {
+   "s": 1932.1,
+   "e": 1935.7,
+   "ar": "جاء عن أنس بن مالك",
+   "en": "It came from Anas ibn Malik,"
+  },
+  {
+   "s": 1935.7,
+   "e": 1937.8,
+   "ar": "رضي الله عنه",
+   "en": "may Allah be pleased with him,"
+  },
+  {
+   "s": 1937.8,
+   "e": 1947.1,
+   "ar": "أن رجلا قال يا نبي الله يحشر الكافر على وجهه يوم القيامة",
+   "en": "that a man said, \"O Prophet of Allah, will the disbeliever be gathered on his face on the Day of Resurrection?\""
+  },
+  {
+   "s": 1947.1,
+   "e": 1950.8,
+   "ar": "فقال صلى الله عليه وسلم",
+   "en": "He, peace and blessings be upon him, said:"
+  },
+  {
+   "s": 1950.8,
+   "e": 1961.7,
+   "ar": "أليس الذي أمشاه على الرجلين في الدنيا قادرا على أن يمشيه على وجهه يوم القيامة",
+   "en": "\"Is not the One who made him walk on two feet in the world able to make him walk on his face on the Day of Resurrection?\""
+  },
+  {
+   "s": 1961.7,
+   "e": 1968.5,
+   "ar": "كان قتاده رحمه الله إذا روى هذا الحديث",
+   "en": "Qatadah, may Allah have mercy on him, when he narrated this hadith"
+  },
+  {
+   "s": 1968.5,
+   "e": 1971.1,
+   "ar": "يقول بلى ورب العزة",
+   "en": "would say, \"Yes, by the Lord of Might,"
+  },
+  {
+   "s": 1971.1,
+   "e": 1973.5,
+   "ar": "إنه لقادر",
+   "en": "He is able.\""
+  },
+  {
+   "s": 1973.5,
+   "e": 1976.9,
+   "ar": "والحديث رواه البخاري",
+   "en": "The hadith was narrated by al-Bukhari"
+  },
+  {
+   "s": 1976.9,
+   "e": 1979.4,
+   "ar": "في الصحيح",
+   "en": "in the Sahih."
+  },
+  {
+   "s": 1979.4,
+   "e": 1983.5,
+   "ar": "يخشر الناس جميعا",
+   "en": "All people are gathered"
+  },
+  {
+   "s": 1983.5,
+   "e": 1986.2,
+   "ar": "حفاتا",
+   "en": "barefoot,"
+  },
+  {
+   "s": 1986.2,
+   "e": 1989.0,
+   "ar": "لا ينتعلون شيئا",
+   "en": "wearing no footwear,"
+  },
+  {
+   "s": 1989.0,
+   "e": 1991.3,
+   "ar": "لا نعلا ولا خفا",
+   "en": "no sandal and no leather sock,"
+  },
+  {
+   "s": 1991.3,
+   "e": 1994.0,
+   "ar": "عراتا",
+   "en": "naked,"
+  },
+  {
+   "s": 1994.0,
+   "e": 1997.0,
+   "ar": "لا يلبسون شيئا",
+   "en": "wearing nothing,"
+  },
+  {
+   "s": 1997.0,
+   "e": 1998.8,
+   "ar": "غرلا",
+   "en": "uncircumcised (ghurl),"
+  },
+  {
+   "s": 1998.8,
+   "e": 2001.8,
+   "ar": "غير مختونين",
+   "en": "not circumcised."
+  },
+  {
+   "s": 2001.8,
+   "e": 2003.8,
+   "ar": "سبحان الله",
+   "en": "Glory be to Allah:"
+  },
+  {
+   "s": 2003.8,
+   "e": 2006.3,
+   "ar": "حتى تلك القطعة",
+   "en": "even that piece"
+  },
+  {
+   "s": 2006.3,
+   "e": 2009.3,
+   "ar": "التي تغلف الذكر",
+   "en": "that covers the male organ"
+  },
+  {
+   "s": 2009.3,
+   "e": 2012.6,
+   "ar": "وتقطع عند الختان",
+   "en": "and is cut off in circumcision"
+  },
+  {
+   "s": 2012.6,
+   "e": 2016.2,
+   "ar": "ترد إلى موضعها",
+   "en": "is returned to its place."
+  },
+  {
+   "s": 2016.2,
+   "e": 2023.7,
+   "ar": "عن ابن عباس رضي الله عنهما",
+   "en": "From Ibn 'Abbas, may Allah be pleased with them both,"
+  },
+  {
+   "s": 2023.7,
+   "e": 2027.5,
+   "ar": "عن النبي صلى الله عليه وسلم",
+   "en": "from the Prophet, peace and blessings be upon him,"
+  },
+  {
+   "s": 2027.5,
+   "e": 2028.5,
+   "ar": "أنه قال",
+   "en": "that he said:"
+  },
+  {
+   "s": 2028.5,
+   "e": 2031.3,
+   "ar": "إنكم محشورون",
+   "en": "\"Indeed you will be gathered"
+  },
+  {
+   "s": 2031.3,
+   "e": 2033.3,
+   "ar": "حفاتاً",
+   "en": "barefoot,"
+  },
+  {
+   "s": 2033.3,
+   "e": 2035.3,
+   "ar": "عراتاً",
+   "en": "naked,"
+  },
+  {
+   "s": 2036.0,
+   "e": 2037.3,
+   "ar": "غرلاً",
+   "en": "uncircumcised,\""
+  },
+  {
+   "s": 2037.3,
+   "e": 2039.0,
+   "ar": "ثم قرأ",
+   "en": "then he recited:"
+  },
+  {
+   "s": 2039.0,
+   "e": 2041.2,
+   "ar": "كما بدأنا",
+   "en": "\"As We began"
+  },
+  {
+   "s": 2041.2,
+   "e": 2043.3,
+   "ar": "أول خلق نعيده",
+   "en": "the first creation, We will repeat it,\""
+  },
+  {
+   "s": 2043.3,
+   "e": 2045.6,
+   "ar": "متفق عليه",
+   "en": "agreed upon."
+  },
+  {
+   "s": 2045.6,
+   "e": 2049.7,
+   "ar": "وقال النبي صلى الله عليه وسلم",
+   "en": "And the Prophet, peace and blessings be upon him, said:"
+  },
+  {
+   "s": 2049.7,
+   "e": 2052.3,
+   "ar": "إنكم ملاق الله",
+   "en": "\"Indeed you will meet Allah"
+  },
+  {
+   "s": 2052.3,
+   "e": 2053.3,
+   "ar": "حفاتاً",
+   "en": "barefoot,"
+  },
+  {
+   "s": 2054.5,
+   "e": 2055.8,
+   "ar": "عراتاً",
+   "en": "naked,"
+  },
+  {
+   "s": 2055.8,
+   "e": 2056.3,
+   "ar": "مشاتاً",
+   "en": "on foot,"
+  },
+  {
+   "s": 2057.1,
+   "e": 2058.3,
+   "ar": "غرلاً",
+   "en": "uncircumcised,\""
+  },
+  {
+   "s": 2058.3,
+   "e": 2060.5,
+   "ar": "متفق عليه",
+   "en": "agreed upon."
+  },
+  {
+   "s": 2060.5,
+   "e": 2066.2,
+   "ar": "لما سمعت أمنا عائشة رضي الله عنها ذلك",
+   "en": "When our mother 'A'ishah, may Allah be pleased with her, heard that,"
+  },
+  {
+   "s": 2066.2,
+   "e": 2075.8,
+   "ar": "وهي العربية التي تفهم أن النساء يدخلنا في هذا",
+   "en": "and she is the Arab who understands that women enter into this,"
+  },
+  {
+   "s": 2075.8,
+   "e": 2086.2,
+   "ar": "قالت يا رسول الله الرجال والنساء ينظر بعضهم إلى بعض",
+   "en": "she said, \"O Messenger of Allah, the men and women will look at one another?\""
+  },
+  {
+   "s": 2086.2,
+   "e": 2092.6,
+   "ar": "فقال الأمر أشد من أن يهمهم ذلك",
+   "en": "He said, \"The matter is too severe for that to concern them,\""
+  },
+  {
+   "s": 2092.6,
+   "e": 2095.2,
+   "ar": "رواه البخاري",
+   "en": "narrated by al-Bukhari,"
+  },
+  {
+   "s": 2095.2,
+   "e": 2097.2,
+   "ar": "وعند مسلم",
+   "en": "and with Muslim:"
+  },
+  {
+   "s": 2097.2,
+   "e": 2100.1,
+   "ar": "يا عائشة",
+   "en": "\"O 'A'ishah,"
+  },
+  {
+   "s": 2100.1,
+   "e": 2105.2,
+   "ar": "الأمر أشد من أن ينظر بعضهم إلى بعض",
+   "en": "the matter is too severe for them to look at one another;"
+  },
+  {
+   "s": 2105.2,
+   "e": 2108.2,
+   "ar": "إنهم في خوف",
+   "en": "they are in fear"
+  },
+  {
+   "s": 2108.2,
+   "e": 2112.9,
+   "ar": "ولا يدرون ما يصنع بهم",
+   "en": "and do not know what will be done with them,"
+  },
+  {
+   "s": 2112.9,
+   "e": 2118.4,
+   "ar": "أ إلى جنة يصيرون",
+   "en": "whether to Paradise they will go"
+  },
+  {
+   "s": 2118.4,
+   "e": 2120.8,
+   "ar": "أم إلى نار",
+   "en": "or to the Fire.\""
+  },
+  {
+   "s": 2120.8,
+   "e": 2133.6,
+   "ar": "ثم يكسون بعد ذلك",
+   "en": "Then they are clothed after that,"
+  },
+  {
+   "s": 2133.6,
+   "e": 2139.3,
+   "ar": "فلا يكونون في المحشر عراتا",
+   "en": "so they are not naked in the place of gathering."
+  },
+  {
+   "s": 2139.3,
+   "e": 2147.4,
+   "ar": "وأول من يكسى من الخلائق إبراهيم عليه السلام",
+   "en": "And the first of creation to be clothed is Ibrahim, peace be upon him."
+  },
+  {
+   "s": 2147.4,
+   "e": 2152.0,
+   "ar": "قال النبي صلى الله عليه وسلم",
+   "en": "The Prophet, peace and blessings be upon him, said:"
+  },
+  {
+   "s": 2152.0,
+   "e": 2157.6,
+   "ar": "وأول من يكسى يوم القيامة إبراهيم",
+   "en": "\"The first to be clothed on the Day of Resurrection is Ibrahim,\""
+  },
+  {
+   "s": 2157.6,
+   "e": 2159.8,
+   "ar": "متفق عليه",
+   "en": "agreed upon."
+  },
+  {
+   "s": 2159.8,
+   "e": 2163.6,
+   "ar": "وجاء في بعض الأحاديث وفيها ضعف",
+   "en": "And in some hadiths, with weakness in them, it came"
+  },
+  {
+   "s": 2163.6,
+   "e": 2169.6,
+   "ar": "أنه بعد إبراهيم يكسى محمد صلى الله عليه وسلم",
+   "en": "that after Ibrahim, Muhammad, peace and blessings be upon him, is clothed"
+  },
+  {
+   "s": 2169.6,
+   "e": 2173.1,
+   "ar": "بحلة عظيمة",
+   "en": "with a great garment,"
+  },
+  {
+   "s": 2173.1,
+   "e": 2176.7,
+   "ar": "ثم يكسى الخلائق",
+   "en": "then the creation is clothed;"
+  },
+  {
+   "s": 2176.7,
+   "e": 2181.7,
+   "ar": "أشاهد أن الثابت في الصحيحين",
+   "en": "I mean that what is established in the two Sahihs"
+  },
+  {
+   "s": 2181.7,
+   "e": 2189.9,
+   "ar": "أن أول من يكسى من الخلائق هو إبراهيم عليه السلام",
+   "en": "is that the first of creation to be clothed is Ibrahim, peace be upon him,"
+  },
+  {
+   "s": 2189.9,
+   "e": 2194.0,
+   "ar": "وكونه أول من يكسى",
+   "en": "and his being the first to be clothed"
+  },
+  {
+   "s": 2194.0,
+   "e": 2219.5,
+   "ar": "دليل على أن غيره يكسى أيضا لأن الأولية تستدعي أن يكون بعدها شيء فالخلائق عند حشرهم يحشرون عراتا أما في المحشر فإنهم يكسون",
+   "en": "is evidence that others are clothed too, because \"first\" requires that something come after it; so creation, when gathered (resurrected), is gathered naked, but in the place of gathering they are clothed."
+  },
+  {
+   "s": 2219.5,
+   "e": 2232.7,
+   "ar": "ويكون بعض الناس في المحشر على أحوال عجيبة",
+   "en": "And some people in the place of gathering will be in strange states."
+  },
+  {
+   "s": 2232.7,
+   "e": 2236.5,
+   "ar": "قال النبي صلى الله عليه وسلم",
+   "en": "The Prophet, peace and blessings be upon him, said:"
+  },
+  {
+   "s": 2237.1,
+   "e": 2243.1,
+   "ar": "يحشر المتكبرون يوم القيامة",
+   "en": "\"The arrogant will be gathered on the Day of Resurrection"
+  },
+  {
+   "s": 2244.5,
+   "e": 2249.1,
+   "ar": "أمثال الذر في صورة الرجال",
+   "en": "like small ants in the form of men,"
+  },
+  {
+   "s": 2249.6,
+   "e": 2254.8,
+   "ar": "يغشاهم الذل من كل مكان",
+   "en": "humiliation covering them from every place,\""
+  },
+  {
+   "s": 2254.8,
+   "e": 2260.1,
+   "ar": "رواه أحمد والترمذي وحسنه الألباني المتكبرون",
+   "en": "narrated by Ahmad and al-Tirmidhi, and al-Albani declared it fair. The arrogant"
+  },
+  {
+   "s": 2260.1,
+   "e": 2274.2,
+   "ar": "المترفعون على الخلق في الدنيا لمالهم أو قوتهم أو غير ذلك",
+   "en": "are those who raised themselves above creation in the world because of their wealth, strength or other,"
+  },
+  {
+   "s": 2274.2,
+   "e": 2287.1,
+   "ar": "يكونون في المحشر كالنمل في صورة الرجال",
+   "en": "they will be in the place of gathering like ants in the form of men."
+  },
+  {
+   "s": 2287.1,
+   "e": 2288.8,
+   "ar": "سبحان الله",
+   "en": "Glory be to Allah:"
+  },
+  {
+   "s": 2288.8,
+   "e": 2293.1,
+   "ar": "رجل في حجم نملة",
+   "en": "a man the size of an ant."
+  },
+  {
+   "s": 2293.1,
+   "e": 2298.1,
+   "ar": "تكبروا على خلق الله في الدنيا",
+   "en": "They were arrogant toward Allah's creation in the world,"
+  },
+  {
+   "s": 2298.1,
+   "e": 2302.2,
+   "ar": "فصغرهم الله يوم القيامة",
+   "en": "so Allah made them small on the Day of Resurrection"
+  },
+  {
+   "s": 2302.2,
+   "e": 2309.7,
+   "ar": "وكساهم الذل من كل مكان",
+   "en": "and clothed them with humiliation from every place."
+  },
+  {
+   "s": 2309.7,
+   "e": 2312.5,
+   "ar": "فسبحان الله",
+   "en": "Glory be to Allah!"
+  },
+  {
+   "s": 2312.5,
+   "e": 2316.9,
+   "ar": "كيف يتكبر إنسان وقد سمع هذا",
+   "en": "How can a person be arrogant having heard this?"
+  },
+  {
+   "s": 2316.9,
+   "e": 2326.3,
+   "ar": "والله لو كنا نعقل",
+   "en": "By Allah, if we had sense"
+  },
+  {
+   "s": 2326.3,
+   "e": 2330.6,
+   "ar": "لكنا في غاية التواضع",
+   "en": "we would be in the utmost humility."
+  },
+  {
+   "s": 2330.6,
+   "e": 2339.2,
+   "ar": "وقال النبي صلى الله عليه وسلم",
+   "en": "And the Prophet, peace and blessings be upon him, said:"
+  },
+  {
+   "s": 2339.2,
+   "e": 2342.7,
+   "ar": "ما يزال الرجل يسأل الناس",
+   "en": "\"A man will continue asking people"
+  },
+  {
+   "s": 2342.7,
+   "e": 2346.5,
+   "ar": "حتى يأتي يوم القيامة",
+   "en": "until he comes on the Day of Resurrection"
+  },
+  {
+   "s": 2346.5,
+   "e": 2350.1,
+   "ar": "ليس في وجهه مزعة لحم",
+   "en": "with no piece of flesh on his face,\""
+  },
+  {
+   "s": 2350.1,
+   "e": 2352.4,
+   "ar": "متفق عليه",
+   "en": "agreed upon."
+  },
+  {
+   "s": 2352.4,
+   "e": 2355.4,
+   "ar": "الذي يسأل الناس تكثرا",
+   "en": "The one who asks people to accumulate wealth"
+  },
+  {
+   "s": 2355.4,
+   "e": 2364.9,
+   "ar": "يحشر يوم القيامة في المحشر",
+   "en": "is gathered on the Day of Resurrection in the place of gathering"
+  },
+  {
+   "s": 2364.9,
+   "e": 2367.4,
+   "ar": "ووجهه ليس فيه لحم",
+   "en": "and his face has no flesh on it,"
+  },
+  {
+   "s": 2367.4,
+   "e": 2372.4,
+   "ar": "يعني يكون بين الناس في المحشر",
+   "en": "meaning he will be among the people in the place of gathering"
+  },
+  {
+   "s": 2372.4,
+   "e": 2375.3,
+   "ar": "ووجهه ليس فيه لحم",
+   "en": "and his face has no flesh on it,"
+  },
+  {
+   "s": 2375.3,
+   "e": 2376.5,
+   "ar": "وإنما هو العظم",
+   "en": "only bone."
+  },
+  {
+   "s": 2376.5,
+   "e": 2383.9,
+   "ar": "وقال النبي صلى الله عليه وسلم",
+   "en": "And the Prophet, peace and blessings be upon him, said:"
+  },
+  {
+   "s": 2383.9,
+   "e": 2388.5,
+   "ar": "إذا كان عند الرجل امرأتان",
+   "en": "\"If a man has two wives"
+  },
+  {
+   "s": 2388.5,
+   "e": 2391.4,
+   "ar": "فلم يعدل بينهما",
+   "en": "and does not treat them justly,"
+  },
+  {
+   "s": 2391.4,
+   "e": 2396.2,
+   "ar": "جاء يوم القيامة وشقه صاقط",
+   "en": "he will come on the Day of Resurrection with one side of him fallen,\""
+  },
+  {
+   "s": 2396.2,
+   "e": 2399.9,
+   "ar": "رواه الترمذي وابن ماجة",
+   "en": "narrated by al-Tirmidhi and Ibn Majah,"
+  },
+  {
+   "s": 2399.9,
+   "e": 2402.6,
+   "ar": "وصححه الألباني",
+   "en": "and al-Albani declared it authentic;"
+  },
+  {
+   "s": 2402.6,
+   "e": 2404.9,
+   "ar": "وعند النساء",
+   "en": "and with al-Nisa'i:"
+  },
+  {
+   "s": 2404.9,
+   "e": 2413.2,
+   "ar": "إذا كان لهم رأتان من كان لهم رأتان يميل إلى إحداهما",
+   "en": "\"Whoever has two wives and inclines to one of them"
+  },
+  {
+   "s": 2413.2,
+   "e": 2421.2,
+   "ar": "على الأخرى جاء يوم القيامة وأحد شقيه مائل",
+   "en": "over the other will come on the Day of Resurrection with one of his sides leaning,\""
+  },
+  {
+   "s": 2421.2,
+   "e": 2429.5,
+   "ar": "وعند أبي داود من كانت لهم رأتان فمال إلى إحداهما",
+   "en": "and with Abu Dawud: \"Whoever has two wives and inclines to one of them"
+  },
+  {
+   "s": 2429.5,
+   "e": 2432.2,
+   "ar": "جاء يوم القيامة",
+   "en": "will come on the Day of Resurrection"
+  },
+  {
+   "s": 2432.2,
+   "e": 2434.3,
+   "ar": "وشقه مائل",
+   "en": "with his side leaning.\""
+  },
+  {
+   "s": 2434.3,
+   "e": 2436.8,
+   "ar": "والمقصود",
+   "en": "And the point"
+  },
+  {
+   "s": 2436.8,
+   "e": 2439.7,
+   "ar": "أن السلامة",
+   "en": "is that safety"
+  },
+  {
+   "s": 2439.7,
+   "e": 2441.6,
+   "ar": "يوم القيامة",
+   "en": "on the Day of Resurrection"
+  },
+  {
+   "s": 2441.6,
+   "e": 2444.5,
+   "ar": "إنما تكون في الطاعة",
+   "en": "is only in obedience"
+  },
+  {
+   "s": 2444.5,
+   "e": 2448.4,
+   "ar": "واجتناب الذنوب",
+   "en": "and avoiding sins;"
+  },
+  {
+   "s": 2448.4,
+   "e": 2457.0,
+   "ar": "فمن أراد",
+   "en": "so whoever wants"
+  },
+  {
+   "s": 2457.0,
+   "e": 2459.8,
+   "ar": "الإكرام",
+   "en": "honor"
+  },
+  {
+   "s": 2459.8,
+   "e": 2462.0,
+   "ar": "عند البعث",
+   "en": "at the resurrection"
+  },
+  {
+   "s": 2462.0,
+   "e": 2465.6,
+   "ar": "فليكرم نفسه اليوم",
+   "en": "let him honor himself today"
+  },
+  {
+   "s": 2465.6,
+   "e": 2470.5,
+   "ar": "ليلزم طاعة الله",
+   "en": "by holding to obedience to Allah"
+  },
+  {
+   "s": 2470.5,
+   "e": 2476.0,
+   "ar": "وليجاهد نفسه في البعد عن الذنوب",
+   "en": "and striving against himself to keep away from sins,"
+  },
+  {
+   "s": 2476.0,
+   "e": 2478.8,
+   "ar": "وإذا زلت القدم",
+   "en": "and if the foot slips"
+  },
+  {
+   "s": 2478.8,
+   "e": 2483.8,
+   "ar": "فليرجع وليتب إلى الله",
+   "en": "let him return and repent to Allah,"
+  },
+  {
+   "s": 2483.8,
+   "e": 2487.1,
+   "ar": "سبحانه وتعالى",
+   "en": "glorified and exalted is He."
+  },
+  {
+   "s": 2487.1,
+   "e": 2492.9,
+   "ar": "وأما حال السماوات والأرض عند الحشر",
+   "en": "And as for the state of the heavens and the earth at the gathering,"
+  },
+  {
+   "s": 2492.9,
+   "e": 2498.2,
+   "ar": "فإنها تبدل",
+   "en": "they are replaced,"
+  },
+  {
+   "s": 2498.2,
+   "e": 2502.8,
+   "ar": "كما قال الله عز وجل",
+   "en": "as Allah the Mighty and Majestic said:"
+  },
+  {
+   "s": 2502.8,
+   "e": 2507.4,
+   "ar": "يوم تبدل الأرض غير الأرض والسماوات",
+   "en": "\"On the Day the earth will be replaced by another earth, and the heavens.\""
+  },
+  {
+   "s": 2507.4,
+   "e": 2511.2,
+   "ar": "أما السماء فتتشقق",
+   "en": "As for the sky, it splits open,"
+  },
+  {
+   "s": 2511.2,
+   "e": 2515.3,
+   "ar": "ثم تكون كالدهان",
+   "en": "then becomes like oil (dihan),"
+  },
+  {
+   "s": 2515.3,
+   "e": 2517.8,
+   "ar": "أي كالجلد المدبوغ",
+   "en": "meaning like tanned leather,"
+  },
+  {
+   "s": 2518.4,
+   "e": 2520.8,
+   "ar": "تصبح حمراء",
+   "en": "it becomes red"
+  },
+  {
+   "s": 2521.3,
+   "e": 2523.3,
+   "ar": "رقيقة",
+   "en": "and thin,"
+  },
+  {
+   "s": 2523.3,
+   "e": 2528.0,
+   "ar": "ثم تطوى كطي السجل للكتب",
+   "en": "then it is rolled up like the rolling of a scroll for writings,"
+  },
+  {
+   "s": 2528.0,
+   "e": 2531.1,
+   "ar": "ثم تصير كالمهل",
+   "en": "then it becomes like molten brass."
+  },
+  {
+   "s": 2531.1,
+   "e": 2536.5,
+   "ar": "وأما الأرض فتبدل غير الأرض",
+   "en": "And as for the earth, it is replaced by another earth;"
+  },
+  {
+   "s": 2536.5,
+   "e": 2543.1,
+   "ar": "وهل يكون التبديل لذاتها وصفاتها",
+   "en": "is the replacement of its essence and its attributes,"
+  },
+  {
+   "s": 2543.1,
+   "e": 2547.8,
+   "ar": "فتزال هذه الأرض التي في الدنيا",
+   "en": "so this earth of the world is removed"
+  },
+  {
+   "s": 2547.8,
+   "e": 2554.6,
+   "ar": "وتنشأ أرض أخرى بصفات أخرى",
+   "en": "and another earth is created with other attributes,"
+  },
+  {
+   "s": 2554.6,
+   "e": 2560.7,
+   "ar": "أو يكون التبديل لصفاتها دون ذاتها",
+   "en": "or is the replacement of its attributes without its essence,"
+  },
+  {
+   "s": 2560.7,
+   "e": 2574.5,
+   "ar": "فتبقى أرض الدنيا لكنها تمد وتبسط وتتغير صفاتها",
+   "en": "so the earth of the world remains but is stretched out and spread and its attributes change?"
+  },
+  {
+   "s": 2574.5,
+   "e": 2583.7,
+   "ar": "قولان للسلف رضوان الله عليهم والنصوص محتملة",
+   "en": "Two sayings of the predecessors, may Allah be pleased with them, and the texts bear both."
+  },
+  {
+   "s": 2583.7,
+   "e": 2590.6,
+   "ar": "وقال بعض أهل العلم تبدل الأرض مرتين",
+   "en": "And some of the people of knowledge said the earth is replaced twice:"
+  },
+  {
+   "s": 2590.6,
+   "e": 2599.5,
+   "ar": "في الأول تبدل صفات الأرض مع بقاء الذات",
+   "en": "first its attributes are replaced while the essence remains,"
+  },
+  {
+   "s": 2599.5,
+   "e": 2610.8,
+   "ar": "ثم في الأخير تبدل الأرض وينشئ الله أرضا أخرى",
+   "en": "then at the end the earth is replaced and Allah creates another earth"
+  },
+  {
+   "s": 2610.8,
+   "e": 2616.6,
+   "ar": "قبل دخول الناس الجنة",
+   "en": "before the people enter Paradise,"
+  },
+  {
+   "s": 2616.6,
+   "e": 2625.7,
+   "ar": "وذلك لما جاء في صحيح مسلم",
+   "en": "because of what came in Sahih Muslim"
+  },
+  {
+   "s": 2625.7,
+   "e": 2633.6,
+   "ar": "أن يهوديا سأل النبي صلى الله عليه وسلم",
+   "en": "that a Jew asked the Prophet, peace and blessings be upon him,"
+  },
+  {
+   "s": 2633.6,
+   "e": 2639.8,
+   "ar": "أين يكون الناس يوم تبدل الأرض غير الأرض",
+   "en": "\"Where will the people be on the Day the earth is replaced by another earth?\""
+  },
+  {
+   "s": 2639.8,
+   "e": 2644.1,
+   "ar": "فقال النبي صلى الله عليه وسلم",
+   "en": "The Prophet, peace and blessings be upon him, said:"
+  },
+  {
+   "s": 2644.1,
+   "e": 2647.2,
+   "ar": "هم في الظلمة دون الجسر",
+   "en": "\"They will be in the darkness before the bridge.\""
+  },
+  {
+   "s": 2647.2,
+   "e": 2658.2,
+   "ar": "ومعنى هذا السؤال أن اليهودي يقول إن الأرض ستزال بالتغيير",
+   "en": "And the meaning of this question is that the Jew says the earth will be removed by change,"
+  },
+  {
+   "s": 2658.2,
+   "e": 2668.1,
+   "ar": "فأين يكون الناس ما في أرض عند إزالتها لتنشأ أرض أخرى",
+   "en": "so where will the people be, there being no earth, when it is removed so another earth is created?"
+  },
+  {
+   "s": 2668.1,
+   "e": 2672.9,
+   "ar": "فقال النبي صلى الله عليه وسلم هم في الظلمة",
+   "en": "The Prophet, peace and blessings be upon him, said, \"They will be in the darkness"
+  },
+  {
+   "s": 2672.9,
+   "e": 2678.6,
+   "ar": "دون الجسري يعني الصراط",
+   "en": "before the bridge (jisr),\" meaning the Sirat,"
+  },
+  {
+   "s": 2678.6,
+   "e": 2680.8,
+   "ar": "دونه",
+   "en": "\"before it\":"
+  },
+  {
+   "s": 2680.8,
+   "e": 2684.7,
+   "ar": "إما المقصود دون نهايته",
+   "en": "either the meaning is before its end,"
+  },
+  {
+   "s": 2684.7,
+   "e": 2685.9,
+   "ar": "فهم على الصراط",
+   "en": "so they are on the Sirat,"
+  },
+  {
+   "s": 2685.9,
+   "e": 2689.3,
+   "ar": "أو المقصود أنهم دونه",
+   "en": "or the meaning is that they are before it,"
+  },
+  {
+   "s": 2689.3,
+   "e": 2691.0,
+   "ar": "أنهم اقتربوا منه",
+   "en": "that they have drawn near it."
+  },
+  {
+   "s": 2691.0,
+   "e": 2695.6,
+   "ar": "وهذا كما قلنا عند",
+   "en": "And this is, as we said, with"
+  },
+  {
+   "s": 2695.6,
+   "e": 2697.4,
+   "ar": "مسلم",
+   "en": "Muslim."
+  },
+  {
+   "s": 2697.4,
+   "e": 2702.0,
+   "ar": "وجاء عن أمنا عائشة رضي الله عنها",
+   "en": "And it came from our mother 'A'ishah, may Allah be pleased with her,"
+  },
+  {
+   "s": 2702.0,
+   "e": 2703.2,
+   "ar": "أيضا عند مسلم",
+   "en": "also with Muslim,"
+  },
+  {
+   "s": 2703.2,
+   "e": 2704.9,
+   "ar": "أنها قالت",
+   "en": "that she said:"
+  },
+  {
+   "s": 2704.9,
+   "e": 2710.3,
+   "ar": "سألت رسول الله صلى الله عليه وسلم",
+   "en": "I asked the Messenger of Allah, peace and blessings be upon him,"
+  },
+  {
+   "s": 2710.3,
+   "e": 2712.3,
+   "ar": "عن قوله عز وجل",
+   "en": "about the saying of the Mighty and Majestic:"
+  },
+  {
+   "s": 2712.3,
+   "e": 2716.7,
+   "ar": "يوم تبدل الأرض غير الأرض",
+   "en": "\"On the Day the earth will be replaced by another earth,\""
+  },
+  {
+   "s": 2716.7,
+   "e": 2720.2,
+   "ar": "فأين يكون الناس يومئذ",
+   "en": "\"so where will people be on that Day?\""
+  },
+  {
+   "s": 2720.2,
+   "e": 2724.4,
+   "ar": "فقال صلى الله عليه وسلم",
+   "en": "He, peace and blessings be upon him, said:"
+  },
+  {
+   "s": 2724.4,
+   "e": 2726.5,
+   "ar": "على الصراط",
+   "en": "\"On the Sirat.\""
+  },
+  {
+   "s": 2726.5,
+   "e": 2730.2,
+   "ar": "والحديث أيضا عند مسلم",
+   "en": "And the hadith is also with Muslim."
+  },
+  {
+   "s": 2730.2,
+   "e": 2733.5,
+   "ar": "فظاهر هذه الأحاديث",
+   "en": "So the apparent meaning of these hadiths"
+  },
+  {
+   "s": 2733.5,
+   "e": 2737.4,
+   "ar": "أنه قبل دخول الناس الجنة",
+   "en": "is that before people enter Paradise"
+  },
+  {
+   "s": 2737.4,
+   "e": 2740.1,
+   "ar": "تغير الأرض بذاتها",
+   "en": "the earth changes in its essence;"
+  },
+  {
+   "s": 2740.1,
+   "e": 2751.0,
+   "ar": "وأما الأدلة الأخرى فدلت على أن الأرض تمد ونحو ذلك",
+   "en": "and the other evidences indicate that the earth is stretched out and the like,"
+  },
+  {
+   "s": 2751.0,
+   "e": 2756.6,
+   "ar": "فيكون هذا في أول الأمر هذا جمع جمعه بعض أهل العلم",
+   "en": "so this is at the beginning; this is a combination some of the people of knowledge made"
+  },
+  {
+   "s": 2756.6,
+   "e": 2760.6,
+   "ar": "للجمع بين قولي السلف",
+   "en": "to combine the two sayings of the predecessors:"
+  },
+  {
+   "s": 2760.6,
+   "e": 2764.9,
+   "ar": "أن الذي يبدل من الأرض صفاتها",
+   "en": "that what is replaced of the earth is its attributes,"
+  },
+  {
+   "s": 2764.9,
+   "e": 2770.7,
+   "ar": "والقول الثاني إن الذي يبدل من الأرض ذاتها وصفاتها",
+   "en": "and the second saying that what is replaced is its essence and attributes."
+  },
+  {
+   "s": 2770.7,
+   "e": 2775.7,
+   "ar": "والجمع حسن والنصوص محتملة",
+   "en": "The combination is good and the texts bear it,"
+  },
+  {
+   "s": 2775.7,
+   "e": 2779.8,
+   "ar": "والله أعلم",
+   "en": "and Allah knows best."
+  },
+  {
+   "s": 2779.8,
+   "e": 2784.0,
+   "ar": "وقال النبي صلى الله عليه وسلم",
+   "en": "And the Prophet, peace and blessings be upon him, said:"
+  },
+  {
+   "s": 2784.0,
+   "e": 2787.9,
+   "ar": "يحشر الناس يوم القيامة",
+   "en": "\"People will be gathered on the Day of Resurrection"
+  },
+  {
+   "s": 2787.9,
+   "e": 2792.7,
+   "ar": "على أرض بيضاء عفراء",
+   "en": "on a white, reddish-white ('afra') earth"
+  },
+  {
+   "s": 2792.7,
+   "e": 2795.2,
+   "ar": "كقرصة نقي",
+   "en": "like a loaf of pure flour,"
+  },
+  {
+   "s": 2795.2,
+   "e": 2799.1,
+   "ar": "ليس فيها معلم لأحد",
+   "en": "with no landmark for anyone in it,\""
+  },
+  {
+   "s": 2799.1,
+   "e": 2800.3,
+   "ar": "متفق عليه",
+   "en": "agreed upon."
+  },
+  {
+   "s": 2800.3,
+   "e": 2803.5,
+   "ar": "يحشر الناس يوم القيامة",
+   "en": "\"People will be gathered on the Day of Resurrection"
+  },
+  {
+   "s": 2803.5,
+   "e": 2814.3,
+   "ar": "على أرض بيضاء عفراء كقرصة نقي ليس فيها معلم لأحد",
+   "en": "on a white, reddish-white earth like a loaf of pure flour with no landmark for anyone in it.\""
+  },
+  {
+   "s": 2814.3,
+   "e": 2821.5,
+   "ar": "والأرض العفراء هي البيضاء التي تميل إلى الحمراء",
+   "en": "And the 'afra' earth is the white that inclines to red,"
+  },
+  {
+   "s": 2822.0,
+   "e": 2826.0,
+   "ar": "فهي ليست ناصعة البياض",
+   "en": "so it is not pure bright white;"
+  },
+  {
+   "s": 2826.0,
+   "e": 2837.0,
+   "ar": "كقرصة النقي يعني كالقرص المخبوز من الدقيق غير المغشوش",
+   "en": "\"like a loaf of pure flour\" means like a baked loaf of unadulterated flour,"
+  },
+  {
+   "s": 2837.0,
+   "e": 2843.0,
+   "ar": "كالقرص المخبوز من الدقيق غير المغشوش",
+   "en": "like a baked loaf of unadulterated flour;"
+  },
+  {
+   "s": 2843.0,
+   "e": 2853.5,
+   "ar": "ليس فيها علم لأحد يعني ليس فيها علامة سكنة ولا جبل ولا غير ذلك",
+   "en": "\"no landmark for anyone in it\" means no sign, no dwelling, no mountain or other;"
+  },
+  {
+   "s": 2853.5,
+   "e": 2857.9,
+   "ar": "والمقصود أنها مستوية ممدودة",
+   "en": "and what is meant is that it is level and stretched out."
+  },
+  {
+   "s": 2857.9,
+   "e": 2863.2,
+   "ar": "وجاء عن ابن مسعود رضي الله عنه أنه قال",
+   "en": "And it came from Ibn Mas'ud, may Allah be pleased with him, that he said:"
+  },
+  {
+   "s": 2863.2,
+   "e": 2867.5,
+   "ar": "تبدل الأرض أرضاً",
+   "en": "\"The earth will be replaced by an earth"
+  },
+  {
+   "s": 2867.5,
+   "e": 2870.2,
+   "ar": "كأنها فضة",
+   "en": "as if it were silver,"
+  },
+  {
+   "s": 2870.2,
+   "e": 2874.2,
+   "ar": "لم يسفك فيها دم حرام",
+   "en": "on which no forbidden blood has been shed"
+  },
+  {
+   "s": 2874.2,
+   "e": 2878.6,
+   "ar": "ولم تفعل عليها خطيئة",
+   "en": "and no sin has been committed,\""
+  },
+  {
+   "s": 2878.6,
+   "e": 2881.1,
+   "ar": "رواه البيهقي",
+   "en": "narrated by al-Bayhaqi,"
+  },
+  {
+   "s": 2881.1,
+   "e": 2884.1,
+   "ar": "ورجاله رجال الصحيح",
+   "en": "and its men are the men of the Sahih;"
+  },
+  {
+   "s": 2884.1,
+   "e": 2889.3,
+   "ar": "وهو وإن كان موقوفا على ابن مسعود رضي الله عنه",
+   "en": "and although it is stopped at Ibn Mas'ud, may Allah be pleased with him,"
+  },
+  {
+   "s": 2889.3,
+   "e": 2891.8,
+   "ar": "إلا أن له حكم الرفع",
+   "en": "it has the ruling of being raised to the Prophet,"
+  },
+  {
+   "s": 2891.8,
+   "e": 2895.3,
+   "ar": "لأن هذا خبر عن أمر غيبي",
+   "en": "because this is a report of an unseen matter"
+  },
+  {
+   "s": 2895.3,
+   "e": 2899.7,
+   "ar": "لا يدرك بالعقول",
+   "en": "that minds cannot reach."
+  },
+  {
+   "s": 2899.7,
+   "e": 2905.4,
+   "ar": "وقال النبي صلى الله عليه وسلم",
+   "en": "And the Prophet, peace and blessings be upon him, said:"
+  },
+  {
+   "s": 2905.4,
+   "e": 2909.5,
+   "ar": "تكون الأرض يوم القيامة",
+   "en": "\"The earth on the Day of Resurrection"
+  },
+  {
+   "s": 2909.5,
+   "e": 2912.2,
+   "ar": "خبزة واحدة",
+   "en": "will be one loaf,"
+  },
+  {
+   "s": 2912.2,
+   "e": 2916.6,
+   "ar": "يتكفأها الجبار بيده",
+   "en": "which the Almighty will turn over with His hand"
+  },
+  {
+   "s": 2916.6,
+   "e": 2922.7,
+   "ar": "كما يكفأ أحدكم خبزه في السفر",
+   "en": "as one of you turns his bread over on a journey,"
+  },
+  {
+   "s": 2922.7,
+   "e": 2925.8,
+   "ar": "نزلا لأهل الجنة",
+   "en": "a hospitality for the people of Paradise,\""
+  },
+  {
+   "s": 2925.8,
+   "e": 2927.8,
+   "ar": "متفق عليه",
+   "en": "agreed upon."
+  },
+  {
+   "s": 2927.8,
+   "e": 2932.4,
+   "ar": "أي أن الأرض بالنسبة للمؤمنين",
+   "en": "Meaning the earth, with regard to the believers,"
+  },
+  {
+   "s": 2932.4,
+   "e": 2935.3,
+   "ar": "تكون كالخبز",
+   "en": "will be like bread"
+  },
+  {
+   "s": 2935.3,
+   "e": 2939.8,
+   "ar": "يتكفأها الجبار",
+   "en": "that the Almighty turns over,"
+  },
+  {
+   "s": 2939.8,
+   "e": 2942.4,
+   "ar": "يعني يقلبها ربنا",
+   "en": "meaning our Lord turns it over,"
+  },
+  {
+   "s": 2942.4,
+   "e": 2946.0,
+   "ar": "سبحانه وتعالى بيده",
+   "en": "glorified and exalted is He, with His hand,"
+  },
+  {
+   "s": 2946.0,
+   "e": 2951.7,
+   "ar": "كما يقلب أحدكم خبزه في السفر",
+   "en": "as one of you turns his bread over on a journey,"
+  },
+  {
+   "s": 2951.7,
+   "e": 2954.9,
+   "ar": "يضع على النار ويقلبه",
+   "en": "placing it on the fire and turning it,"
+  },
+  {
+   "s": 2954.9,
+   "e": 2959.8,
+   "ar": "نزلا لأهل الجنة والمراد",
+   "en": "a hospitality for the people of Paradise; and what is meant"
+  },
+  {
+   "s": 2959.8,
+   "e": 2968.6,
+   "ar": "أن المؤمنين يأكلون منها يوم القيامة",
+   "en": "is that the believers eat from it on the Day of Resurrection,"
+  },
+  {
+   "s": 2968.6,
+   "e": 2972.1,
+   "ar": "فهي طعامهم في يوم المحشر",
+   "en": "so it is their food on the day of gathering."
+  },
+  {
+   "s": 2972.1,
+   "e": 2976.8,
+   "ar": "وأخرج الطبري عن سعيد بن جبير",
+   "en": "And al-Tabari reported from Sa'id ibn Jubayr"
+  },
+  {
+   "s": 2976.8,
+   "e": 2979.0,
+   "ar": "أنه قال",
+   "en": "that he said:"
+  },
+  {
+   "s": 2979.0,
+   "e": 2983.2,
+   "ar": "تكون الأرض خبزة بيضاء",
+   "en": "\"The earth will be a white loaf,"
+  },
+  {
+   "s": 2983.2,
+   "e": 2988.4,
+   "ar": "ويأكل المؤمن من تحت قدميه",
+   "en": "and the believer will eat from beneath his feet.\""
+  },
+  {
+   "s": 2988.4,
+   "e": 2992.7,
+   "ar": "هذا حال الأرض وحال السماء",
+   "en": "This is the state of the earth and the state of the heaven."
+  },
+  {
+   "s": 2992.7,
+   "e": 2999.0,
+   "ar": "وأما زمن يوم القيامة",
+   "en": "And as for the length of the Day of Resurrection,"
+  },
+  {
+   "s": 2999.0,
+   "e": 3015.6,
+   "ar": "فإنه يوم أو نصف يوم لكنه على الكفار مقداره خمسون ألف سنة",
+   "en": "it is a day or half a day, but for the disbelievers its measure is fifty thousand years."
+  },
+  {
+   "s": 3015.6,
+   "e": 3029.3,
+   "ar": "الكفار والمنافقون زمن ذلك اليوم أو نصف اليوم خمسون ألف سنة",
+   "en": "For the disbelievers and hypocrites the length of that day or half day is fifty thousand years."
+  },
+  {
+   "s": 3029.3,
+   "e": 3035.7,
+   "ar": "قال الله عز وجل في يوم كان مقداره خمسين ألف سنة",
+   "en": "Allah the Mighty and Majestic said: \"In a Day whose measure is fifty thousand years.\""
+  },
+  {
+   "s": 3035.7,
+   "e": 3038.9,
+   "ar": "وفي حديث مانع الزكاة",
+   "en": "And in the hadith of the one who withholds zakah"
+  },
+  {
+   "s": 3038.9,
+   "e": 3042.5,
+   "ar": "قال النبي صلى الله عليه وسلم",
+   "en": "the Prophet, peace and blessings be upon him, said:"
+  },
+  {
+   "s": 3042.5,
+   "e": 3046.7,
+   "ar": "في يوم كان مقداره خمسين ألف سنة",
+   "en": "\"in a day whose measure is fifty thousand years,\""
+  },
+  {
+   "s": 3047.2,
+   "e": 3049.7,
+   "ar": "رواه مسلم في الصحيح",
+   "en": "narrated by Muslim in the Sahih."
+  },
+  {
+   "s": 3050.3,
+   "e": 3053.7,
+   "ar": "فهو يوم عسير على الكافرين",
+   "en": "So it is a difficult day for the disbelievers."
+  },
+  {
+   "s": 3054.4,
+   "e": 3060.6,
+   "ar": "قال تعالى وكان يوما على الكافرين عسيرا",
+   "en": "The Exalted said: \"And it is a Day, for the disbelievers, difficult.\""
+  },
+  {
+   "s": 3060.6,
+   "e": 3062.7,
+   "ar": "وقال سبحانه",
+   "en": "And He, glorified is He, said:"
+  },
+  {
+   "s": 3062.7,
+   "e": 3069.6,
+   "ar": "فذلك يومئذ يوم عسير على الكافرين غير يسير",
+   "en": "\"So that Day will be a difficult Day, for the disbelievers not easy.\""
+  },
+  {
+   "s": 3069.6,
+   "e": 3076.4,
+   "ar": "ومفهوم هذا أيها الفضلاء أنه يسير على المؤمن",
+   "en": "And the understanding of this, O noble ones, is that it is easy for the believer,"
+  },
+  {
+   "s": 3076.4,
+   "e": 3090.0,
+   "ar": "فيخففه الله على المؤمنين ويريح الله فيه المؤمنين",
+   "en": "so Allah lightens it for the believers and gives the believers rest in it,"
+  },
+  {
+   "s": 3090.7,
+   "e": 3094.0,
+   "ar": "وما أن يبلغ وقت القيلولة",
+   "en": "and no sooner does the time of the midday rest arrive"
+  },
+  {
+   "s": 3094.9,
+   "e": 3100.0,
+   "ar": "حتى يكون جميع أهل الجنة قد دخلوا الجنة",
+   "en": "than all the people of Paradise have entered Paradise,"
+  },
+  {
+   "s": 3100.6,
+   "e": 3105.9,
+   "ar": "وسيأتي إن شاء الله عز وجل",
+   "en": "and it will come, if Allah the Mighty and Majestic wills:"
+  },
+  {
+   "s": 3105.9,
+   "e": 3110.8,
+   "ar": "أصحاب الجنة يومئذ",
+   "en": "\"The companions of Paradise, that Day,"
+  },
+  {
+   "s": 3110.8,
+   "e": 3114.5,
+   "ar": "خير مستقرا وأحسن مقيلا",
+   "en": "are better in abode and better in resting place.\""
+  },
+  {
+   "s": 3115.0,
+   "e": 3119.5,
+   "ar": "جاء عن أبي هريرة رضي الله عنه",
+   "en": "It came from Abu Hurayrah, may Allah be pleased with him,"
+  },
+  {
+   "s": 3119.5,
+   "e": 3122.5,
+   "ar": "أن النبي صلى الله عليه وسلم قال",
+   "en": "that the Prophet, peace and blessings be upon him, said:"
+  },
+  {
+   "s": 3122.5,
+   "e": 3133.5,
+   "ar": "قال يقوم الناس لرب العالمين مقدار نصف يوم من خمسين ألف سنة",
+   "en": "\"People will stand before the Lord of the worlds for half a day of fifty thousand years,\""
+  },
+  {
+   "s": 3134.1,
+   "e": 3140.5,
+   "ar": "يعني هو نصف يوم ومقداره خمسون ألف سنة",
+   "en": "meaning it is half a day and its measure is fifty thousand years;"
+  },
+  {
+   "s": 3141.5,
+   "e": 3147.8,
+   "ar": "يهون الله ذلك على المؤمن",
+   "en": "\"Allah makes that easy for the believer,"
+  },
+  {
+   "s": 3147.8,
+   "e": 3154.1,
+   "ar": "كتدل الشمس إلى الغروب إلى أن تغرب",
+   "en": "like the sun's declining toward setting until it sets,\""
+  },
+  {
+   "s": 3154.1,
+   "e": 3157.2,
+   "ar": "يعني يكون هذا الوقت بالنسبة للمؤمن",
+   "en": "meaning this time is, for the believer,"
+  },
+  {
+   "s": 3157.2,
+   "e": 3164.3,
+   "ar": "كسقوط الشمس لتغرب إلى وقت الغروب إلى أن تغرب",
+   "en": "like the sun's falling to set, the time of sunset until it sets,"
+  },
+  {
+   "s": 3164.3,
+   "e": 3169.3,
+   "ar": "رواه ابن حبان في صحيحه",
+   "en": "narrated by Ibn Hibban in his Sahih"
+  },
+  {
+   "s": 3169.3,
+   "e": 3172.6,
+   "ar": "وصححه الألباني",
+   "en": "and al-Albani declared it authentic."
+  },
+  {
+   "s": 3172.6,
+   "e": 3178.8,
+   "ar": "وجاء عن أبي سعيد الخدري رضي الله عنه أنه قال",
+   "en": "And it came from Abu Sa'id al-Khudri, may Allah be pleased with him, that he said:"
+  },
+  {
+   "s": 3178.8,
+   "e": 3183.0,
+   "ar": "قيل لرسول الله صلى الله عليه وسلم",
+   "en": "It was said to the Messenger of Allah, peace and blessings be upon him,"
+  },
+  {
+   "s": 3183.0,
+   "e": 3188.6,
+   "ar": "يوم كان مقداره خمسين ألف سنة",
+   "en": "\"A day whose measure is fifty thousand years,"
+  },
+  {
+   "s": 3188.6,
+   "e": 3190.8,
+   "ar": "ما أطول هذا اليوم",
+   "en": "how long this day is!\""
+  },
+  {
+   "s": 3190.8,
+   "e": 3194.2,
+   "ar": "يعني يقول إنه ليوم طويل",
+   "en": "meaning he says, \"It is a long day.\""
+  },
+  {
+   "s": 3194.2,
+   "e": 3198.4,
+   "ar": "فقال النبي صلى الله عليه وسلم",
+   "en": "The Prophet, peace and blessings be upon him, said:"
+  },
+  {
+   "s": 3198.4,
+   "e": 3200.4,
+   "ar": "والذي نفس بيده",
+   "en": "\"By the One in whose hand is my soul,"
+  },
+  {
+   "s": 3200.4,
+   "e": 3204.2,
+   "ar": "إنه ليخفف على المؤمن",
+   "en": "it is lightened for the believer"
+  },
+  {
+   "s": 3204.2,
+   "e": 3213.2,
+   "ar": "حتى يكون أخف عليه من صلاة مكتوبة يصليها في الدنيا",
+   "en": "until it is lighter for him than an obligatory prayer he prays in the world,"
+  },
+  {
+   "s": 3213.7,
+   "e": 3221.2,
+   "ar": "حتى يكون أخف عليه من صلاة مكتوبة يصليها في الدنيا",
+   "en": "until it is lighter for him than an obligatory prayer he prays in the world,\""
+  },
+  {
+   "s": 3221.8,
+   "e": 3227.2,
+   "ar": "رواه أحمد وابن حبان واختلف في إسناده",
+   "en": "narrated by Ahmad and Ibn Hibban, and there is disagreement about its chain;"
+  },
+  {
+   "s": 3227.2,
+   "e": 3232.2,
+   "ar": "فضعفه الألباني والأرنؤوت رحم الله الجميع",
+   "en": "al-Albani and al-Arna'ut, may Allah have mercy on all, declared it weak,"
+  },
+  {
+   "s": 3232.2,
+   "e": 3237.2,
+   "ar": "وحسنه الحافظ ابن حجر في الفتح",
+   "en": "and al-Hafiz Ibn Hajar declared it fair in al-Fath."
+  },
+  {
+   "s": 3237.2,
+   "e": 3248.5,
+   "ar": "ويظهر والله أعلم أن المؤمنين يتفاوتون في تخفيف يوم القيامة عليهم",
+   "en": "And it appears, and Allah knows best, that believers differ in the lightening of the Day of Resurrection for them:"
+  },
+  {
+   "s": 3248.5,
+   "e": 3258.6,
+   "ar": "فقد يكون على بعضهم نصف يوم",
+   "en": "for some of them it may be half a day,"
+  },
+  {
+   "s": 3258.6,
+   "e": 3260.3,
+   "ar": "كالأيام المعتادة",
+   "en": "like the usual days,"
+  },
+  {
+   "s": 3261.1,
+   "e": 3265.1,
+   "ar": "وعلى بعضهم ربع يوم",
+   "en": "for some a quarter of a day,"
+  },
+  {
+   "s": 3265.1,
+   "e": 3271.2,
+   "ar": "وعلى بعضهم مقدار ما نصلي الصلاة المكتوبة",
+   "en": "and for some the measure of our praying an obligatory prayer,"
+  },
+  {
+   "s": 3271.2,
+   "e": 3274.0,
+   "ar": "عشر دقائق ربع ساعة",
+   "en": "ten minutes, a quarter of an hour"
+  },
+  {
+   "s": 3274.0,
+   "e": 3276.5,
+   "ar": "أو نحو ذلك",
+   "en": "or the like,"
+  },
+  {
+   "s": 3276.5,
+   "e": 3279.5,
+   "ar": "على قدر الطاعة",
+   "en": "according to the measure of obedience,"
+  },
+  {
+   "s": 3279.5,
+   "e": 3284.7,
+   "ar": "حتى قال بعض العلماء",
+   "en": "so much that some of the scholars said:"
+  },
+  {
+   "s": 3284.7,
+   "e": 3290.2,
+   "ar": "من أكثر الطاعة",
+   "en": "whoever increased in obedience,"
+  },
+  {
+   "s": 3290.2,
+   "e": 3294.8,
+   "ar": "كانت عليه القيامة بعض ساعة",
+   "en": "the Resurrection will be for him a part of an hour;"
+  },
+  {
+   "s": 3294.8,
+   "e": 3303.1,
+   "ar": "من أكثر الطاعة كانت عليه القيامة بعض ساعة",
+   "en": "whoever increased in obedience, the Resurrection will be for him a part of an hour."
+  },
+  {
+   "s": 3303.1,
+   "e": 3310.7,
+   "ar": "فبحسب طاعات الناس وتخففهم من الذنوب في الدنيا",
+   "en": "So according to people's obedience and their lightening themselves of sins in the world"
+  },
+  {
+   "s": 3310.7,
+   "e": 3316.4,
+   "ar": "يكون التخفيف عليهم يوم القيامة",
+   "en": "is the lightening for them on the Day of Resurrection."
+  },
+  {
+   "s": 3317.2,
+   "e": 3323.6,
+   "ar": "أسأل الله عز وجل أن يعيننا على ذكره وشكره",
+   "en": "I ask Allah the Mighty and Majestic to help us to remember Him and thank Him"
+  },
+  {
+   "s": 3323.6,
+   "e": 3344.1,
+   "ar": "وأن يعيننا على الطاعات وعلى اجتناب السيئات وعلى التوبة مما قد يفعله بعضنا من المآثم والمحرمات",
+   "en": "and to help us in acts of obedience and in avoiding evil deeds and in repenting from sins and prohibitions some of us may commit."
+  },
+  {
+   "s": 3344.1,
+   "e": 3358.3,
+   "ar": "لعلنا نقف عند هذا الموقف ونكمل إن شاء الله عز وجل فيما يأتي من الدروس",
+   "en": "Perhaps we stop at this point and complete, if Allah the Mighty and Majestic wills, in the coming lessons."
+  },
+  {
+   "s": 3358.3,
+   "e": 3369.1,
+   "ar": "هذه عقيدة أهل السنة والجماعة في المحشر",
+   "en": "This is the creed of Ahl al-Sunnah wa'l-Jama'ah regarding the place of gathering;"
+  },
+  {
+   "s": 3369.1,
+   "e": 3374.9,
+   "ar": "بنوها على الأدلة من الكتاب والسنة",
+   "en": "they built it on the evidences from the Book and the Sunnah,"
+  },
+  {
+   "s": 3375.4,
+   "e": 3379.2,
+   "ar": "وهي تزيد المؤمنين إيمانا",
+   "en": "and it increases the believers in faith,"
+  },
+  {
+   "s": 3379.2,
+   "e": 3388.8,
+   "ar": "والمؤمن إذا أيقن بهذا فإن قلبه يحيى",
+   "en": "and the believer, when he is certain of this, his heart comes alive"
+  },
+  {
+   "s": 3388.8,
+   "e": 3393.2,
+   "ar": "ويعظم خوفه من الله",
+   "en": "and his fear of Allah grows great"
+  },
+  {
+   "s": 3393.2,
+   "e": 3396.9,
+   "ar": "مع عظم الرجاء",
+   "en": "along with great hope,"
+  },
+  {
+   "s": 3396.9,
+   "e": 3402.4,
+   "ar": "فيسير في دنياه إلى مولاه",
+   "en": "so he goes in his worldly life toward his Master,"
+  },
+  {
+   "s": 3402.4,
+   "e": 3408.1,
+   "ar": "مخرجا نفسه من داعية هواه",
+   "en": "taking himself out of the call of his desire"
+  },
+  {
+   "s": 3408.7,
+   "e": 3411.2,
+   "ar": "إلى طاعة مولاه",
+   "en": "to obedience to his Master,"
+  },
+  {
+   "s": 3411.2,
+   "e": 3421.3,
+   "ar": "يعبد الله حبا وخوفا ورجاء",
+   "en": "worshipping Allah with love, fear and hope,"
+  },
+  {
+   "s": 3421.3,
+   "e": 3425.7,
+   "ar": "وإذا حقق ذلك",
+   "en": "and if he realizes that,"
+  },
+  {
+   "s": 3425.7,
+   "e": 3428.3,
+   "ar": "كان في يوم القيامة",
+   "en": "he will be on the Day of Resurrection"
+  },
+  {
+   "s": 3428.3,
+   "e": 3433.3,
+   "ar": "من المبشرين الآمنين",
+   "en": "among those given glad tidings, the secure."
+  },
+  {
+   "s": 3433.3,
+   "e": 3435.2,
+   "ar": "في أسئلة شنور",
+   "en": "In questions (...)"
+  },
+  {
+   "s": 3435.2,
+   "e": 3439.3,
+   "ar": "طيب لعلنا نجيب عن",
+   "en": "Good, perhaps we answer"
+  },
+  {
+   "s": 3439.3,
+   "e": 3441.2,
+   "ar": "الأسئلة",
+   "en": "the questions."
+  },
+  {
+   "s": 3441.2,
+   "e": 3441.8,
+   "ar": "نعم",
+   "en": "Yes."
+  },
+  {
+   "s": 3441.8,
+   "e": 3445.4,
+   "ar": "جزاكم الله خيرا وبرك الله فيكم",
+   "en": "May Allah reward you with good and bless you."
+  }
+ ]
+}

@@ -1,0 +1,6432 @@
+{
+ "id": "8t-KWSfti7w",
+ "title": "Al-Aqidah al-Wasitiyyah – Lesson 13 – Sh. Sulayman al-Ruhayli",
+ "segments": [
+  {
+   "s": 0.2,
+   "e": 4.0,
+   "ar": "السلام عليكم ورحمة الله وبركاته.",
+   "en": "Peace be upon you and the mercy of Allah and His blessings."
+  },
+  {
+   "s": 5.8,
+   "e": 9.8,
+   "ar": "إن الحمد لله نحمده ونستعينه ونستغفره.",
+   "en": "Indeed all praise is for Allah; we praise Him, seek His help and ask His forgiveness."
+  },
+  {
+   "s": 10.8,
+   "e": 16.0,
+   "ar": "ونعوذ بالله من شرور أنفسنا ومن سيئات أعمالنا.",
+   "en": "We seek refuge in Allah from the evils of our souls and from our bad deeds."
+  },
+  {
+   "s": 16.0,
+   "e": 19.0,
+   "ar": "من يهدي الله فلا مضل له.",
+   "en": "Whomever Allah guides, none can misguide,"
+  },
+  {
+   "s": 19.8,
+   "e": 22.7,
+   "ar": "ومن يضلل فلا هادي له.",
+   "en": "and whomever He misguides, none can guide."
+  },
+  {
+   "s": 23.4,
+   "e": 28.1,
+   "ar": "وأشهد أن لا إله إلا الله وحده لا شريك له.",
+   "en": "And I bear witness that there is no god but Allah alone, without partner,"
+  },
+  {
+   "s": 28.1,
+   "e": 32.5,
+   "ar": "وأشهد أن محمدا عبده ورسوله",
+   "en": "and I bear witness that Muhammad is His servant and Messenger."
+  },
+  {
+   "s": 32.5,
+   "e": 41.2,
+   "ar": "يا أيها الذين آمنوا اتقوا الله حق تقاته ولا تموتن إلا وأنتم مسلمون",
+   "en": "\"O you who believe, fear Allah as He should be feared, and do not die except as Muslims.\" (3:102)"
+  },
+  {
+   "s": 41.2,
+   "e": 47.2,
+   "ar": "يا أيها الناس اتقوا ربكم الذي خلقكم من نفس واحدة",
+   "en": "\"O mankind, fear your Lord, who created you from one soul"
+  },
+  {
+   "s": 47.2,
+   "e": 54.4,
+   "ar": "وخلق منها زوجها وبث منهما رجالا كثيرا ونساء",
+   "en": "and created from it its mate and dispersed from both many men and women."
+  },
+  {
+   "s": 54.4,
+   "e": 59.4,
+   "ar": "واتقوا الله الذي تساءلون به والأرحام",
+   "en": "And fear Allah, through whom you ask one another, and the wombs."
+  },
+  {
+   "s": 59.4,
+   "e": 63.2,
+   "ar": "إن الله كان عليكم رقيبا",
+   "en": "Indeed Allah is ever, over you, an Observer.\" (4:1)"
+  },
+  {
+   "s": 63.2,
+   "e": 69.0,
+   "ar": "يا أيها الذين آمنوا اتقوا الله وقولوا قولا سديدا",
+   "en": "\"O you who believe, fear Allah and speak a word of appropriate justice."
+  },
+  {
+   "s": 69.0,
+   "e": 74.0,
+   "ar": "يصلح لكم أعمالكم ويغفر لكم ذنوبكم",
+   "en": "He will amend for you your deeds and forgive you your sins."
+  },
+  {
+   "s": 74.0,
+   "e": 79.5,
+   "ar": "ومن يطع الله ورسوله فقد فاز فوزا عظيما",
+   "en": "And whoever obeys Allah and His Messenger has certainly achieved a great triumph.\" (33:70-71)"
+  },
+  {
+   "s": 79.5,
+   "e": 84.0,
+   "ar": "أما بعد فإن خير الحديث كتاب الله",
+   "en": "To proceed: indeed the best speech is the Book of Allah,"
+  },
+  {
+   "s": 84.0,
+   "e": 88.5,
+   "ar": "وخير الهدي هدي محمد صلى الله عليه وسلم",
+   "en": "and the best guidance is the guidance of Muhammad, peace and blessings be upon him,"
+  },
+  {
+   "s": 88.5,
+   "e": 91.1,
+   "ar": "وشر الأمور محدثاتها",
+   "en": "and the worst of matters are the newly invented ones,"
+  },
+  {
+   "s": 91.1,
+   "e": 93.6,
+   "ar": "وكل محدثة بدعة",
+   "en": "every innovation is a bid'ah,"
+  },
+  {
+   "s": 93.6,
+   "e": 96.5,
+   "ar": "وكل بدعة ضلالة",
+   "en": "and every bid'ah is misguidance,"
+  },
+  {
+   "s": 96.5,
+   "e": 99.3,
+   "ar": "وكل ضلالة في النار",
+   "en": "and every misguidance is in the Fire."
+  },
+  {
+   "s": 99.3,
+   "e": 103.1,
+   "ar": "ثم يا معاشر الفضلاء",
+   "en": "Then, O noble gathering of the virtuous,"
+  },
+  {
+   "s": 103.1,
+   "e": 108.7,
+   "ar": "نواصل شرحنا لهذا الكتاب الصغير في حجمه",
+   "en": "we continue our explanation of this book, small in size,"
+  },
+  {
+   "s": 108.7,
+   "e": 112.6,
+   "ar": "العظيم في مضمونه ونفعه",
+   "en": "great in its content and benefit,"
+  },
+  {
+   "s": 112.6,
+   "e": 115.2,
+   "ar": "العقيدة الواسطية",
+   "en": "al-'Aqidah al-Wasitiyyah"
+  },
+  {
+   "s": 115.2,
+   "e": 119.4,
+   "ar": "لشيخ الإسلام ابن تيمية رحمه الله",
+   "en": "by Shaykh al-Islam Ibn Taymiyyah, may Allah have mercy on him,"
+  },
+  {
+   "s": 119.4,
+   "e": 123.0,
+   "ar": "حيث يثبت شيخ الإسلام",
+   "en": "in which Shaykh al-Islam establishes"
+  },
+  {
+   "s": 123.0,
+   "e": 125.4,
+   "ar": "بالدليل المقنع",
+   "en": "with convincing evidence"
+  },
+  {
+   "s": 125.4,
+   "e": 128.0,
+   "ar": "والبرهان الصاطع",
+   "en": "and brilliant proof"
+  },
+  {
+   "s": 128.0,
+   "e": 131.7,
+   "ar": "أن عقيدة أهل السنة والجماعة",
+   "en": "that the creed of Ahl al-Sunnah wa'l-Jama'ah"
+  },
+  {
+   "s": 131.7,
+   "e": 135.3,
+   "ar": "مطابقة لما في القرآن",
+   "en": "matches what is in the Quran"
+  },
+  {
+   "s": 135.3,
+   "e": 140.5,
+   "ar": "ولصحيح الأحاديث عن سيد ولد عدنان",
+   "en": "and the authentic hadiths from the master of the children of Adnan,"
+  },
+  {
+   "s": 140.5,
+   "e": 143.8,
+   "ar": "صلى الله عليه وسلم",
+   "en": "peace and blessings be upon him,"
+  },
+  {
+   "s": 143.8,
+   "e": 148.7,
+   "ar": "وأنها عقيدة محمد صلى الله عليه وسلم",
+   "en": "and that it is the creed of Muhammad, peace and blessings be upon him,"
+  },
+  {
+   "s": 148.7,
+   "e": 153.5,
+   "ar": "وعقيدة أبي بكر وعمر وعثمان وعلي",
+   "en": "and the creed of Abu Bakr, 'Umar, 'Uthman and 'Ali"
+  },
+  {
+   "s": 153.5,
+   "e": 156.7,
+   "ar": "وبقية الصحابة الأكارم",
+   "en": "and the rest of the noble Companions,"
+  },
+  {
+   "s": 156.7,
+   "e": 161.7,
+   "ar": "وعقيدة سلف الأمة والمؤمن",
+   "en": "and the creed of the Salaf of the Ummah, and the believer,"
+  },
+  {
+   "s": 161.7,
+   "e": 167.4,
+   "ar": "إذا علم هذا كيف لا يعتقد هذه العقيدة",
+   "en": "if he knows this, how could he not hold this creed"
+  },
+  {
+   "s": 167.4,
+   "e": 171.3,
+   "ar": "وكيف يتركها إلى غيرها",
+   "en": "and how could he leave it for another?"
+  },
+  {
+   "s": 171.3,
+   "e": 173.9,
+   "ar": "لا شك أن المؤمن",
+   "en": "There is no doubt that the believer"
+  },
+  {
+   "s": 173.9,
+   "e": 176.9,
+   "ar": "الذي يرجو ما عند الله",
+   "en": "who hopes for what is with Allah"
+  },
+  {
+   "s": 176.9,
+   "e": 180.6,
+   "ar": "ويخاف الله سبحانه وتعالى",
+   "en": "and fears Allah, glorified and exalted is He,"
+  },
+  {
+   "s": 180.6,
+   "e": 183.3,
+   "ar": "سيلزم هذه العقيدة",
+   "en": "will adhere to this creed"
+  },
+  {
+   "s": 183.3,
+   "e": 187.3,
+   "ar": "ويعض عليها بالنواجد",
+   "en": "and bite onto it with his molars."
+  },
+  {
+   "s": 187.3,
+   "e": 193.1,
+   "ar": "وشيخ الإسلام في أول هذه العقيدة",
+   "en": "And Shaykh al-Islam at the beginning of this creed"
+  },
+  {
+   "s": 193.1,
+   "e": 198.7,
+   "ar": "تتلم عن أصول أهل السنة والجماعة",
+   "en": "spoke about the principles of Ahl al-Sunnah wa'l-Jama'ah"
+  },
+  {
+   "s": 198.7,
+   "e": 202.6,
+   "ar": "في الإيمان بالأسماء والصفات",
+   "en": "in believing in the names and attributes,"
+  },
+  {
+   "s": 202.6,
+   "e": 207.5,
+   "ar": "ثم أعقب ذلك بتفصيل هذا",
+   "en": "then followed that with the detail of this"
+  },
+  {
+   "s": 207.5,
+   "e": 210.8,
+   "ar": "بإراد النصوص من القرآن",
+   "en": "by citing the texts from the Quran"
+  },
+  {
+   "s": 210.8,
+   "e": 217.6,
+   "ar": "التي تدل على مطابقة عقيدة أهل السنة والجماعة",
+   "en": "that indicate the agreement of the creed of Ahl al-Sunnah wa'l-Jama'ah"
+  },
+  {
+   "s": 217.6,
+   "e": 219.9,
+   "ar": "في الأسماء والصفات",
+   "en": "in the names and attributes"
+  },
+  {
+   "s": 219.9,
+   "e": 223.4,
+   "ar": "لقول الله سبحانه وتعالى",
+   "en": "with the saying of Allah, glorified and exalted is He,"
+  },
+  {
+   "s": 223.4,
+   "e": 227.3,
+   "ar": "ثم سيعقب ذلك إن شاء الله عز وجل",
+   "en": "then, if Allah, the Mighty and Majestic, wills, he will follow that"
+  },
+  {
+   "s": 227.3,
+   "e": 230.3,
+   "ar": "بالأحاديث الصحيحة",
+   "en": "with the authentic hadiths"
+  },
+  {
+   "s": 230.3,
+   "e": 233.3,
+   "ar": "عن النبي صلى الله عليه وسلم",
+   "en": "from the Prophet, peace and blessings be upon him,"
+  },
+  {
+   "s": 233.3,
+   "e": 235.0,
+   "ar": "التي تدل على ذلك",
+   "en": "that indicate that,"
+  },
+  {
+   "s": 235.0,
+   "e": 237.3,
+   "ar": "ولا شك أن المؤمن",
+   "en": "and there is no doubt that the believer"
+  },
+  {
+   "s": 237.3,
+   "e": 240.4,
+   "ar": "يتلذذ ويتمتع",
+   "en": "enjoys and delights"
+  },
+  {
+   "s": 240.4,
+   "e": 242.9,
+   "ar": "بسماع الآيات",
+   "en": "in hearing the verses"
+  },
+  {
+   "s": 242.9,
+   "e": 246.2,
+   "ar": "التي فيها وصف ربه",
+   "en": "in which his Lord is described,"
+  },
+  {
+   "s": 246.2,
+   "e": 249.1,
+   "ar": "سبحانه وتعالى",
+   "en": "glorified and exalted is He."
+  },
+  {
+   "s": 249.1,
+   "e": 252.1,
+   "ar": "ولا زلنا مع الآيات",
+   "en": "And we are still with the verses"
+  },
+  {
+   "s": 252.1,
+   "e": 254.7,
+   "ar": "التي يردها شيخ الإسلام",
+   "en": "that Shaykh al-Islam,"
+  },
+  {
+   "s": 254.7,
+   "e": 257.0,
+   "ar": "رحمه الله عز وجل",
+   "en": "may Allah, the Mighty and Majestic, have mercy on him, cites"
+  },
+  {
+   "s": 257.0,
+   "e": 260.4,
+   "ar": "في صفات ربنا سبحانه وتعالى",
+   "en": "on the attributes of our Lord, glorified and exalted is He,"
+  },
+  {
+   "s": 260.4,
+   "e": 274.0,
+   "ar": "وكان آخر ما تحدثنا عن صفة الرحمة لربنا سبحانه وتعالى",
+   "en": "and the last thing we spoke about was the attribute of mercy of our Lord, glorified and exalted is He,"
+  },
+  {
+   "s": 274.0,
+   "e": 283.0,
+   "ar": "وقد شرحنا أكثر الآيات التي أوردها المصنف رحمه الله عز وجل",
+   "en": "and we explained most of the verses the author, may Allah have mercy on him, cited"
+  },
+  {
+   "s": 283.0,
+   "e": 285.4,
+   "ar": "في هذه الصفة العظيمة",
+   "en": "on this great attribute,"
+  },
+  {
+   "s": 285.4,
+   "e": 289.0,
+   "ar": "وتبقى أظن آية",
+   "en": "and I think one verse remains"
+  },
+  {
+   "s": 289.0,
+   "e": 292.2,
+   "ar": "لم نعلق عليها",
+   "en": "that we did not comment on,"
+  },
+  {
+   "s": 292.2,
+   "e": 295.3,
+   "ar": "فيتفضل الإبن نور الدين",
+   "en": "so may the son Nur al-Din,"
+  },
+  {
+   "s": 295.3,
+   "e": 298.0,
+   "ar": "حفظه الله والسامعين",
+   "en": "may Allah preserve him and the listeners,"
+  },
+  {
+   "s": 298.0,
+   "e": 301.4,
+   "ar": "يقرأ لنا من حيث وقفنا",
+   "en": "kindly read for us from where we stopped."
+  },
+  {
+   "s": 301.4,
+   "e": 304.0,
+   "ar": "الحمد لله رب العالمين",
+   "en": "All praise is for Allah, Lord of the worlds,"
+  },
+  {
+   "s": 304.0,
+   "e": 307.1,
+   "ar": "والصلاة والسلام على أشرف الأنبياء والمرسلين",
+   "en": "and blessings and peace upon the most noble of the prophets and messengers,"
+  },
+  {
+   "s": 307.1,
+   "e": 310.4,
+   "ar": "نبينا محمد وعلى آله وصحبه أجمعين",
+   "en": "our Prophet Muhammad, and upon all his family and companions."
+  },
+  {
+   "s": 310.4,
+   "e": 314.2,
+   "ar": "أما بعد فالله مغفر لنا ولشيخنا والسامعين",
+   "en": "To proceed: may Allah forgive us, our Shaykh and the listeners."
+  },
+  {
+   "s": 314.2,
+   "e": 319.6,
+   "ar": "قال شيخ الإسلام ابن تيمية رحمه الله تعالى في عقيدته الواسطية",
+   "en": "Shaykh al-Islam Ibn Taymiyyah, may Allah the Exalted have mercy on him, said in his al-'Aqidah al-Wasitiyyah:"
+  },
+  {
+   "s": 319.6,
+   "e": 325.3,
+   "ar": "وقوله فالله خير حافظا وهو أرحم الراحمين",
+   "en": "\"And His saying: 'But Allah is the best guardian, and He is the most merciful of the merciful.'\" (12:64)"
+  },
+  {
+   "s": 325.3,
+   "e": 332.8,
+   "ar": "نعم هذا من قول نبي الله يعقوب عليه السلام",
+   "en": "Yes, this is from the saying of the Prophet of Allah Ya'qub, peace be upon him:"
+  },
+  {
+   "s": 332.8,
+   "e": 338.6,
+   "ar": "فالله خير حافظا وهو أرحم الراحمين",
+   "en": "\"But Allah is the best guardian, and He is the most merciful of the merciful.\""
+  },
+  {
+   "s": 338.6,
+   "e": 342.6,
+   "ar": "وقد علم الأنبياء ذلك",
+   "en": "And the prophets knew that"
+  },
+  {
+   "s": 342.6,
+   "e": 347.3,
+   "ar": "وتوسلوا إلى ربهم بذلك",
+   "en": "and sought nearness to their Lord through it."
+  },
+  {
+   "s": 347.3,
+   "e": 351.9,
+   "ar": "قال موسى عليه السلام",
+   "en": "Musa, peace be upon him, said:"
+  },
+  {
+   "s": 351.9,
+   "e": 355.5,
+   "ar": "رب اغفر لي ولأخي",
+   "en": "\"My Lord, forgive me and my brother"
+  },
+  {
+   "s": 355.5,
+   "e": 358.5,
+   "ar": "وأدخلنا في رحمتك",
+   "en": "and admit us into Your mercy,"
+  },
+  {
+   "s": 358.5,
+   "e": 361.1,
+   "ar": "وأنت أرحم الراحمين",
+   "en": "and You are the most merciful of the merciful.\" (7:151)"
+  },
+  {
+   "s": 361.1,
+   "e": 364.3,
+   "ar": "وقال يوسف عليه السلام",
+   "en": "And Yusuf, peace be upon him, said:"
+  },
+  {
+   "s": 364.3,
+   "e": 369.3,
+   "ar": "يغفر الله لكم وهو أرحم الراحمين",
+   "en": "\"May Allah forgive you, and He is the most merciful of the merciful.\" (12:92)"
+  },
+  {
+   "s": 369.3,
+   "e": 375.3,
+   "ar": "وقال تعالى وأيوب إذ نادى ربه",
+   "en": "And the Exalted said: \"And Ayyub, when he called to his Lord:"
+  },
+  {
+   "s": 375.3,
+   "e": 380.7,
+   "ar": "أني مسني الضر وأنت أرحم الراحمين",
+   "en": "'Indeed adversity has touched me, and you are the most merciful of the merciful.'\" (21:83)"
+  },
+  {
+   "s": 380.7,
+   "e": 385.1,
+   "ar": "فالله عز وجل أرحم الراحمين",
+   "en": "So Allah, the Mighty and Majestic, is the most merciful of the merciful."
+  },
+  {
+   "s": 385.1,
+   "e": 390.7,
+   "ar": "فالراحمون كثر",
+   "en": "The merciful are many,"
+  },
+  {
+   "s": 390.7,
+   "e": 395.6,
+   "ar": "والله عز وجل أرحم الراحمين",
+   "en": "and Allah, the Mighty and Majestic, is the most merciful of the merciful,"
+  },
+  {
+   "s": 395.6,
+   "e": 401.4,
+   "ar": "ولو جمعت رحمات الخلق كلهم",
+   "en": "and if the mercies of all creation were gathered,"
+  },
+  {
+   "s": 401.4,
+   "e": 407.7,
+   "ar": "انسهم وجنهم وحيوانهم وغير ذلك",
+   "en": "their humans, jinn, animals and others,"
+  },
+  {
+   "s": 407.7,
+   "e": 414.5,
+   "ar": "لكانت رحمة الله عز وجل أعظم وأكرم وأوسع",
+   "en": "the mercy of Allah, the Mighty and Majestic, would be greater, nobler and more vast,"
+  },
+  {
+   "s": 414.5,
+   "e": 418.3,
+   "ar": "بل رحمات الخلق كلهم",
+   "en": "indeed the mercies of all creation"
+  },
+  {
+   "s": 418.3,
+   "e": 423.8,
+   "ar": "إنما هي من آثار رحمة ربنا سبحانه وتعالى",
+   "en": "are only from the effects of the mercy of our Lord, glorified and exalted is He."
+  },
+  {
+   "s": 423.8,
+   "e": 427.0,
+   "ar": "فالله عز وجل من رحمته",
+   "en": "So part of Allah's mercy, the Mighty and Majestic,"
+  },
+  {
+   "s": 427.0,
+   "e": 435.0,
+   "ar": "أنه خلق لخلقه رحمات بها يتراحمون",
+   "en": "is that He created for His creation mercies by which they show mercy to one another"
+  },
+  {
+   "s": 435.0,
+   "e": 437.7,
+   "ar": "وبها يرحمون",
+   "en": "and by which they are shown mercy."
+  },
+  {
+   "s": 437.7,
+   "e": 441.4,
+   "ar": "قال النبي صلى الله عليه وسلم",
+   "en": "The Prophet, peace and blessings be upon him, said:"
+  },
+  {
+   "s": 441.4,
+   "e": 448.0,
+   "ar": "إن الله خلق الرحمة يوم خلقها مئة رحمة",
+   "en": "\"Indeed Allah created mercy, on the day He created it, in one hundred parts,"
+  },
+  {
+   "s": 448.0,
+   "e": 452.8,
+   "ar": "فأمسك عنده تسعا وتسعين رحمة",
+   "en": "so He kept with Him ninety-nine parts of mercy"
+  },
+  {
+   "s": 452.8,
+   "e": 458.7,
+   "ar": "وأرسل في خلقه كلهم رحمة واحدة",
+   "en": "and sent down to all His creation one mercy.\""
+  },
+  {
+   "s": 458.7,
+   "e": 460.8,
+   "ar": "رواه البخاري",
+   "en": "Narrated by al-Bukhari."
+  },
+  {
+   "s": 460.8,
+   "e": 464.2,
+   "ar": "وقال النبي صلى الله عليه وسلم",
+   "en": "And the Prophet, peace and blessings be upon him, said:"
+  },
+  {
+   "s": 464.2,
+   "e": 468.2,
+   "ar": "جعل الله الرحمة مئة جزء",
+   "en": "\"Allah made mercy one hundred parts,"
+  },
+  {
+   "s": 468.2,
+   "e": 473.7,
+   "ar": "فأمسك عنده تسعة وتسعين جزءا",
+   "en": "so He kept ninety-nine parts with Him"
+  },
+  {
+   "s": 473.7,
+   "e": 478.3,
+   "ar": "وأنزل في الأرض جزءا واحدا",
+   "en": "and sent down to the earth one part,"
+  },
+  {
+   "s": 478.3,
+   "e": 483.5,
+   "ar": "فمن ذلك الجزء تتراحم الخلائق",
+   "en": "and from that one part creatures show mercy to one another,"
+  },
+  {
+   "s": 483.5,
+   "e": 493.6,
+   "ar": "حتى ترفع الدابة حافرها عن ولدها خشية أن تصيبه",
+   "en": "so that the animal lifts its hoof off its young out of fear of harming it.\""
+  },
+  {
+   "s": 493.6,
+   "e": 496.9,
+   "ar": "وقال صلى الله عليه وسلم",
+   "en": "And he, peace and blessings be upon him, said:"
+  },
+  {
+   "s": 496.9,
+   "e": 506.7,
+   "ar": "إن لله مئة رحمة أنزل منها واحدة بين الجن والإنس والبهائم",
+   "en": "\"Indeed Allah has one hundred mercies; He sent down one of them among jinn, humans and animals"
+  },
+  {
+   "s": 506.7,
+   "e": 512.0,
+   "ar": "والهوام فبها يتعاطفون",
+   "en": "and insects, and by it they have affection"
+  },
+  {
+   "s": 512.0,
+   "e": 515.6,
+   "ar": "وبها يتراحمون",
+   "en": "and by it they show mercy to one another,"
+  },
+  {
+   "s": 515.6,
+   "e": 520.9,
+   "ar": "وبها تعطف الوحش على ولدها",
+   "en": "and by it the wild beast is tender toward its young,"
+  },
+  {
+   "s": 520.9,
+   "e": 525.7,
+   "ar": "وادخر الله تسعا وتسعين رحمة",
+   "en": "and Allah has stored ninety-nine mercies"
+  },
+  {
+   "s": 526.2,
+   "e": 530.7,
+   "ar": "يرحم بها عباده يوم القيامة",
+   "en": "by which He will have mercy on His servants on the Day of Resurrection.\""
+  },
+  {
+   "s": 531.3,
+   "e": 535.2,
+   "ar": "ومن تلك الرحمات",
+   "en": "And among those mercies"
+  },
+  {
+   "s": 535.2,
+   "e": 537.7,
+   "ar": "الجنة",
+   "en": "is Paradise,"
+  },
+  {
+   "s": 537.7,
+   "e": 543.0,
+   "ar": "يرحم الله بها عبادة",
+   "en": "by which Allah has mercy on His servants."
+  },
+  {
+   "s": 543.0,
+   "e": 545.9,
+   "ar": "قال الله عز وجل للجنة",
+   "en": "Allah, the Mighty and Majestic, said to Paradise:"
+  },
+  {
+   "s": 545.9,
+   "e": 548.0,
+   "ar": "أنت رحمتي",
+   "en": "\"You are My mercy;"
+  },
+  {
+   "s": 548.0,
+   "e": 552.1,
+   "ar": "أرحم بك من أشاء من عبادي",
+   "en": "through you I have mercy on whom I will of My servants,\""
+  },
+  {
+   "s": 552.1,
+   "e": 554.5,
+   "ar": "كما في الصحيحين",
+   "en": "as in the Two Sahihs."
+  },
+  {
+   "s": 554.5,
+   "e": 560.0,
+   "ar": "وأبلغ من تلك الرحمات المخلوقة",
+   "en": "And more profound than those created mercies"
+  },
+  {
+   "s": 560.0,
+   "e": 563.2,
+   "ar": "رحمة الله عز وجل",
+   "en": "is the mercy of Allah, the Mighty and Majestic,"
+  },
+  {
+   "s": 563.2,
+   "e": 567.8,
+   "ar": "التي هي صفة الله سبحانه وتعالى",
+   "en": "which is an attribute of Allah, glorified and exalted is He,"
+  },
+  {
+   "s": 567.8,
+   "e": 570.5,
+   "ar": "وهي ليست مخلوقة",
+   "en": "and it is not created,"
+  },
+  {
+   "s": 570.5,
+   "e": 574.4,
+   "ar": "ولا يعلم كنهها إلا الله",
+   "en": "and none knows its true nature except Allah,"
+  },
+  {
+   "s": 574.4,
+   "e": 578.2,
+   "ar": "ولا تحصر أبدا",
+   "en": "and it is never limited."
+  },
+  {
+   "s": 578.2,
+   "e": 583.5,
+   "ar": "إذن انتبهوا أيها الأكارم",
+   "en": "So pay attention, noble ones:"
+  },
+  {
+   "s": 583.5,
+   "e": 586.8,
+   "ar": "رحمة الله عز وجل",
+   "en": "the mercy of Allah, the Mighty and Majestic,"
+  },
+  {
+   "s": 586.8,
+   "e": 589.3,
+   "ar": "تطلق على أمرين",
+   "en": "is applied to two things."
+  },
+  {
+   "s": 589.3,
+   "e": 593.7,
+   "ar": "الأمر الأول رحمة الله",
+   "en": "The first matter: Allah's mercy"
+  },
+  {
+   "s": 593.7,
+   "e": 598.1,
+   "ar": "التي هي وصف الله سبحانه وتعالى",
+   "en": "that is a description of Allah, glorified and exalted is He,"
+  },
+  {
+   "s": 598.1,
+   "e": 602.0,
+   "ar": "فهذه صفة لله",
+   "en": "so this is an attribute of Allah,"
+  },
+  {
+   "s": 602.0,
+   "e": 604.1,
+   "ar": "ليست مخلوقة",
+   "en": "not created"
+  },
+  {
+   "s": 604.1,
+   "e": 606.2,
+   "ar": "ولا تحصر",
+   "en": "and not limited,"
+  },
+  {
+   "s": 606.2,
+   "e": 611.9,
+   "ar": "وقد وسعت كل شيء",
+   "en": "and it has encompassed everything."
+  },
+  {
+   "s": 611.9,
+   "e": 615.3,
+   "ar": "وأن أمر الثاني",
+   "en": "And the second matter"
+  },
+  {
+   "s": 615.3,
+   "e": 617.8,
+   "ar": "رحمة الله المخلوقة",
+   "en": "is Allah's created mercy"
+  },
+  {
+   "s": 617.8,
+   "e": 620.3,
+   "ar": "التي خلقها",
+   "en": "which He created,"
+  },
+  {
+   "s": 620.3,
+   "e": 623.8,
+   "ar": "وهذه قد تحصر",
+   "en": "and this may be limited,"
+  },
+  {
+   "s": 623.8,
+   "e": 638.1,
+   "ar": "والله عز وجل يرحم عباده لأنه رحيم ويرحم عباده يوم القيامة برحمات خلقها",
+   "en": "and Allah, the Mighty and Majestic, has mercy on His servants because He is Merciful, and has mercy on His servants on the Day of Resurrection through mercies He created."
+  },
+  {
+   "s": 638.1,
+   "e": 642.8,
+   "ar": "الله عز وجل خلق الرحمة مئة جزء",
+   "en": "Allah, the Mighty and Majestic, created mercy in one hundred parts"
+  },
+  {
+   "s": 642.8,
+   "e": 650.1,
+   "ar": "وأرسل بين الخلائق وأنزل بين الخلائق رحمة واحدة جزء واحد",
+   "en": "and sent down among creatures one mercy, one part,"
+  },
+  {
+   "s": 650.1,
+   "e": 655.4,
+   "ar": "فكل رحمات الخلائق هي جزء",
+   "en": "so all the mercies of creatures are one part"
+  },
+  {
+   "s": 655.4,
+   "e": 660.8,
+   "ar": "وادخر تسعة وتسعين رحمة",
+   "en": "and He stored ninety-nine mercies"
+  },
+  {
+   "s": 660.8,
+   "e": 663.9,
+   "ar": "من هذه الرحمات التي خلقها",
+   "en": "of these mercies that He created"
+  },
+  {
+   "s": 663.9,
+   "e": 667.8,
+   "ar": "يرحم بها عباده يوم القيامة",
+   "en": "by which He will have mercy on His servants on the Day of Resurrection."
+  },
+  {
+   "s": 667.8,
+   "e": 673.0,
+   "ar": "وفوق هذا وأعظم من هذا وأكرم من هذا",
+   "en": "And above this, and greater than this and nobler than this,"
+  },
+  {
+   "s": 673.0,
+   "e": 678.1,
+   "ar": "أن الله سبحانه وتعالى متصف بصفة الرحمة",
+   "en": "is that Allah, glorified and exalted is He, is characterized by the attribute of mercy,"
+  },
+  {
+   "s": 678.1,
+   "e": 681.9,
+   "ar": "فما أعظم رحمة الله",
+   "en": "so how great is Allah's mercy!"
+  },
+  {
+   "s": 681.9,
+   "e": 691.9,
+   "ar": "فإذا كانت رحمات الخلق",
+   "en": "So if the mercies of creation,"
+  },
+  {
+   "s": 691.9,
+   "e": 695.8,
+   "ar": "التي علمناها والتي لم نعلمها",
+   "en": "those we know and those we do not know,"
+  },
+  {
+   "s": 695.8,
+   "e": 702.3,
+   "ar": "إنما هي جزء من الرحمات التي خلقها الله",
+   "en": "are only a part of the mercies that Allah created"
+  },
+  {
+   "s": 702.3,
+   "e": 705.0,
+   "ar": "يرحم بها عباده",
+   "en": "by which He has mercy on His servants,"
+  },
+  {
+   "s": 705.0,
+   "e": 707.7,
+   "ar": "فكيف برحمته التي هي صفته",
+   "en": "then what of His mercy that is His attribute,"
+  },
+  {
+   "s": 707.7,
+   "e": 711.4,
+   "ar": "سبحانه وتعالى",
+   "en": "glorified and exalted is He?"
+  },
+  {
+   "s": 711.4,
+   "e": 716.4,
+   "ar": "وفي الآية صفة أخرى",
+   "en": "And in the verse is another attribute,"
+  },
+  {
+   "s": 716.4,
+   "e": 719.3,
+   "ar": "وهي صفة الحفظ",
+   "en": "and it is the attribute of guarding (hifz),"
+  },
+  {
+   "s": 719.3,
+   "e": 724.0,
+   "ar": "فالله خير حفظا",
+   "en": "\"Allah is the best in guarding\""
+  },
+  {
+   "s": 724.0,
+   "e": 728.5,
+   "ar": "والله خير حافظا",
+   "en": "and \"Allah is the best guardian,\""
+  },
+  {
+   "s": 728.5,
+   "e": 734.4,
+   "ar": "وقد قرئ بهذا وهذا في القراءات السبعية",
+   "en": "and both were recited in the seven canonical recitations,"
+  },
+  {
+   "s": 734.4,
+   "e": 739.6,
+   "ar": "فالله سبحانه وتعالى خير الحافظين",
+   "en": "so Allah, glorified and exalted is He, is the best of guardians,"
+  },
+  {
+   "s": 739.6,
+   "e": 744.0,
+   "ar": "وهو على كل شيء حفيظ",
+   "en": "and He is, over all things, Guardian (Hafiz)."
+  },
+  {
+   "s": 744.0,
+   "e": 752.2,
+   "ar": "وحفظ ربنا نوعان",
+   "en": "And our Lord's guarding is of two types."
+  },
+  {
+   "s": 752.2,
+   "e": 755.2,
+   "ar": "النوع الأول",
+   "en": "The first type"
+  },
+  {
+   "s": 755.2,
+   "e": 761.4,
+   "ar": "حفظ مقتضة حكمة الله عز وجل حفظه",
+   "en": "is guarding that the wisdom of Allah, the Mighty and Majestic, requires:"
+  },
+  {
+   "s": 761.4,
+   "e": 766.8,
+   "ar": "فالله عز وجل يحفظ السماوات والأرض",
+   "en": "Allah, the Mighty and Majestic, guards the heavens and the earth,"
+  },
+  {
+   "s": 766.8,
+   "e": 771.2,
+   "ar": "ولا يؤده حفظهما سبحانه وتعالى",
+   "en": "and their guarding does not burden Him, glorified and exalted is He,"
+  },
+  {
+   "s": 771.2,
+   "e": 779.9,
+   "ar": "والله يحفظ عباده حفظا عاما",
+   "en": "and Allah guards His servants with a general guarding"
+  },
+  {
+   "s": 779.9,
+   "e": 784.7,
+   "ar": "بما خلقه لهم",
+   "en": "through what He created for them"
+  },
+  {
+   "s": 784.7,
+   "e": 787.4,
+   "ar": "وما جعله لهم",
+   "en": "and what He made for them,"
+  },
+  {
+   "s": 787.4,
+   "e": 791.0,
+   "ar": "والله عز وجل",
+   "en": "and Allah, the Mighty and Majestic,"
+  },
+  {
+   "s": 791.0,
+   "e": 793.7,
+   "ar": "يحفظ دينه",
+   "en": "guards His religion:"
+  },
+  {
+   "s": 793.7,
+   "e": 799.0,
+   "ar": "إنا نحن نزلنا الذكر وإنا له لحافظون",
+   "en": "\"Indeed, it is We who sent down the Remembrance, and indeed, We will be its guardian.\" (15:9)"
+  },
+  {
+   "s": 799.0,
+   "e": 804.2,
+   "ar": "فالله يحفظ القرآن",
+   "en": "So Allah guards the Quran,"
+  },
+  {
+   "s": 804.2,
+   "e": 808.0,
+   "ar": "ولازم ذلك حفظ الدين",
+   "en": "and the necessary consequence of that is the preservation of the religion,"
+  },
+  {
+   "s": 808.0,
+   "e": 815.2,
+   "ar": "والله عز وجل يحفظ عباده المؤمنين",
+   "en": "and Allah, the Mighty and Majestic, guards His believing servants,"
+  },
+  {
+   "s": 815.2,
+   "e": 818.1,
+   "ar": "يحفظ لهم دينهم",
+   "en": "guards their religion for them"
+  },
+  {
+   "s": 818.1,
+   "e": 821.0,
+   "ar": "ويحفظهم بدينهم",
+   "en": "and guards them through their religion,"
+  },
+  {
+   "s": 821.0,
+   "e": 827.4,
+   "ar": "وكلما كان العبد لله أحفظ",
+   "en": "and the more the servant guards Allah,"
+  },
+  {
+   "s": 827.4,
+   "e": 831.5,
+   "ar": "كان بحفظ الله أحضاء",
+   "en": "the more deserving he is of Allah's guarding."
+  },
+  {
+   "s": 831.5,
+   "e": 835.0,
+   "ar": "ولذلك قال النبي صلى الله عليه وسلم",
+   "en": "And therefore the Prophet, peace and blessings be upon him, said"
+  },
+  {
+   "s": 835.0,
+   "e": 836.6,
+   "ar": "لابن عباس رضي الله عنهما",
+   "en": "to Ibn 'Abbas, may Allah be pleased with them both:"
+  },
+  {
+   "s": 837.2,
+   "e": 840.4,
+   "ar": "احفظ الله يحفظك",
+   "en": "\"Guard Allah and He will guard you.\""
+  },
+  {
+   "s": 840.4,
+   "e": 845.3,
+   "ar": "كلما كان العبد لله أحفظ",
+   "en": "The more the servant guards Allah"
+  },
+  {
+   "s": 845.3,
+   "e": 848.0,
+   "ar": "بفعل أوامره",
+   "en": "by doing His commands"
+  },
+  {
+   "s": 848.0,
+   "e": 851.1,
+   "ar": "واجتناب نواهيه",
+   "en": "and avoiding His prohibitions,"
+  },
+  {
+   "s": 851.1,
+   "e": 853.2,
+   "ar": "بفعل الطاعات",
+   "en": "by doing acts of obedience"
+  },
+  {
+   "s": 853.2,
+   "e": 855.8,
+   "ar": "واجتناب المعاصي",
+   "en": "and avoiding acts of disobedience,"
+  },
+  {
+   "s": 855.8,
+   "e": 861.0,
+   "ar": "كان بحفظ الله له أحضى من غيره",
+   "en": "the more deserving he is of Allah's guarding of him than others."
+  },
+  {
+   "s": 861.0,
+   "e": 864.2,
+   "ar": "والنوع الثاني",
+   "en": "And the second type"
+  },
+  {
+   "s": 864.2,
+   "e": 866.6,
+   "ar": "هو حفظ الأعمال",
+   "en": "is the guarding of deeds,"
+  },
+  {
+   "s": 866.6,
+   "e": 873.3,
+   "ar": "فالله يحفظ لعباده أعمالهم",
+   "en": "for Allah preserves for His servants their deeds,"
+  },
+  {
+   "s": 873.3,
+   "e": 876.8,
+   "ar": "لا يضيع منها شيء",
+   "en": "nothing of them is lost:"
+  },
+  {
+   "s": 876.8,
+   "e": 880.6,
+   "ar": "فمن يعمل مثقال ذرة خيرا يره",
+   "en": "\"So whoever does an atom's weight of good will see it,"
+  },
+  {
+   "s": 880.6,
+   "e": 887.7,
+   "ar": "ومن يعمل مثقال ذرة شرا يره",
+   "en": "and whoever does an atom's weight of evil will see it.\" (99:7-8)"
+  },
+  {
+   "s": 887.7,
+   "e": 893.0,
+   "ar": "فالله سبحانه وتعالى خير حافظا",
+   "en": "So Allah, glorified and exalted is He, is the best guardian."
+  },
+  {
+   "s": 893.0,
+   "e": 896.0,
+   "ar": "وإذا علم المؤمن",
+   "en": "And if the believer knows"
+  },
+  {
+   "s": 896.0,
+   "e": 900.1,
+   "ar": "أن الله أرحم الراحمين",
+   "en": "that Allah is the most merciful of the merciful,"
+  },
+  {
+   "s": 900.1,
+   "e": 904.0,
+   "ar": "فإنه لن ييأس من رحمة الله",
+   "en": "he will not despair of Allah's mercy"
+  },
+  {
+   "s": 904.0,
+   "e": 907.8,
+   "ar": "ولن يقنط من رحمة الله",
+   "en": "and will not lose hope in Allah's mercy"
+  },
+  {
+   "s": 907.8,
+   "e": 911.8,
+   "ar": "مهما اشتدت الكروب",
+   "en": "however severe the hardships,"
+  },
+  {
+   "s": 911.8,
+   "e": 917.3,
+   "ar": "فإنه يوقن برحمة الله سبحانه وتعالى",
+   "en": "for he is certain of the mercy of Allah, glorified and exalted is He,"
+  },
+  {
+   "s": 917.3,
+   "e": 921.2,
+   "ar": "ومهما عظمت منه الذنوب",
+   "en": "and however great his sins become,"
+  },
+  {
+   "s": 921.2,
+   "e": 925.5,
+   "ar": "فإنه يوقن برحمة الله عز وجل",
+   "en": "he is certain of the mercy of Allah, the Mighty and Majestic,"
+  },
+  {
+   "s": 925.5,
+   "e": 930.7,
+   "ar": "لكن إيقانه برحمة الله عز وجل",
+   "en": "but his certainty of Allah's mercy, the Mighty and Majestic,"
+  },
+  {
+   "s": 930.7,
+   "e": 933.2,
+   "ar": "يدعوه إلى التوبة",
+   "en": "calls him to repentance"
+  },
+  {
+   "s": 933.2,
+   "e": 937.3,
+   "ar": "وإلى الإقبال على الله عز وجل",
+   "en": "and to turning toward Allah, the Mighty and Majestic,"
+  },
+  {
+   "s": 937.3,
+   "e": 942.0,
+   "ar": "ولا يجعله يغتر بهذه الرحمة",
+   "en": "and does not make him be deluded by this mercy"
+  },
+  {
+   "s": 942.0,
+   "e": 947.0,
+   "ar": "ويزداد عتوا ويزداد ذنوبا",
+   "en": "and increase in arrogance and increase in sins."
+  },
+  {
+   "s": 947.0,
+   "e": 948.4,
+   "ar": "لا وكلا",
+   "en": "No, never,"
+  },
+  {
+   "s": 948.4,
+   "e": 953.8,
+   "ar": "بل إذا أيقن من أن ربه أرحم الراحمين",
+   "en": "rather, if he is certain that his Lord is the most merciful of the merciful,"
+  },
+  {
+   "s": 953.8,
+   "e": 959.1,
+   "ar": "فإنه يوقن أن الله سيتوب عليه انتاب",
+   "en": "he is certain that Allah will accept his repentance if he repents,"
+  },
+  {
+   "s": 959.1,
+   "e": 970.3,
+   "ar": "فيقبل على الله ويتوب توبة صادقة من ذنوبه والمؤمن",
+   "en": "so he turns to Allah and repents sincerely from his sins, and the believer,"
+  },
+  {
+   "s": 970.3,
+   "e": 976.6,
+   "ar": "إذا علم أن الله أرحم الراحمين وأيقن من هذا",
+   "en": "if he knows that Allah is the most merciful of the merciful and is certain of this,"
+  },
+  {
+   "s": 976.6,
+   "e": 984.1,
+   "ar": "فإنه سيسعى لنيل رحمة الله سبحانه وتعالى",
+   "en": "will strive to attain Allah's mercy, glorified and exalted is He,"
+  },
+  {
+   "s": 984.1,
+   "e": 992.7,
+   "ar": "ويبذل ما يستطيع ليكون من أهل رحمة الله سبحانه وتعالى",
+   "en": "and will exert what he can to be among the people of Allah's mercy, glorified and exalted is He."
+  },
+  {
+   "s": 992.7,
+   "e": 1002.2,
+   "ar": "وإذا أيقن المؤمن أن الله حفيظ وأنه حافظ",
+   "en": "And if the believer is certain that Allah is Hafiz (Guardian) and that He is Guardian (Hafidh),"
+  },
+  {
+   "s": 1002.2,
+   "e": 1005.1,
+   "ar": "وحفيظ أبلغ",
+   "en": "and hafidh is more intense"
+  },
+  {
+   "s": 1005.1,
+   "e": 1007.1,
+   "ar": "من حافظ",
+   "en": "than hafiz,"
+  },
+  {
+   "s": 1007.1,
+   "e": 1011.5,
+   "ar": "فإنه لن يتوكل إلا على الله",
+   "en": "he will not rely except on Allah,"
+  },
+  {
+   "s": 1011.5,
+   "e": 1016.0,
+   "ar": "ولن يعلق قلبه إلا بالله",
+   "en": "and will not attach his heart except to Allah,"
+  },
+  {
+   "s": 1016.0,
+   "e": 1020.7,
+   "ar": "لن يعلق قلبه بمخلوق أبدا",
+   "en": "he will never attach his heart to a creature,"
+  },
+  {
+   "s": 1020.7,
+   "e": 1025.2,
+   "ar": "وإنما يعلق قلبه بالله",
+   "en": "but will attach his heart to Allah,"
+  },
+  {
+   "s": 1025.2,
+   "e": 1030.7,
+   "ar": "لأن الله عز وجل خير حافظا",
+   "en": "because Allah, the Mighty and Majestic, is the best guardian"
+  },
+  {
+   "s": 1030.7,
+   "e": 1034.4,
+   "ar": "ولأنه سبحانه وتعالى حفيظ",
+   "en": "and because He, glorified and exalted is He, is Hafidh,"
+  },
+  {
+   "s": 1034.4,
+   "e": 1037.9,
+   "ar": "فلا يلجأ إلا لله",
+   "en": "so he takes refuge only in Allah"
+  },
+  {
+   "s": 1037.9,
+   "e": 1042.7,
+   "ar": "ولا يعلق قلبه إلا بالله",
+   "en": "and attaches his heart only to Allah."
+  },
+  {
+   "s": 1042.7,
+   "e": 1049.4,
+   "ar": "لا يعلق قلبه بتميمة يضعها ليحفظ بها",
+   "en": "He does not attach his heart to an amulet he puts on to be protected by it,"
+  },
+  {
+   "s": 1049.4,
+   "e": 1053.6,
+   "ar": "فيضع كفا فيه خمسة",
+   "en": "so he puts a hand symbol with five fingers"
+  },
+  {
+   "s": 1053.6,
+   "e": 1059.8,
+   "ar": "أو يضع خرزة زرقاء في خاتمه",
+   "en": "or puts a blue bead in his ring"
+  },
+  {
+   "s": 1059.8,
+   "e": 1063.2,
+   "ar": "أو يضعها في عنقه",
+   "en": "or puts it around his neck"
+  },
+  {
+   "s": 1063.2,
+   "e": 1066.1,
+   "ar": "أو يضعها في سيارته",
+   "en": "or puts it in his car,"
+  },
+  {
+   "s": 1066.1,
+   "e": 1071.7,
+   "ar": "ولا يضع مصحفا في سيارته لحفظها",
+   "en": "and he does not put a mushaf in his car to protect it"
+  },
+  {
+   "s": 1071.7,
+   "e": 1079.5,
+   "ar": "ولا يكتب على سيارته قل أعوذ برب الناس",
+   "en": "and does not write on his car \"Say: I seek refuge in the Lord of mankind,\""
+  },
+  {
+   "s": 1079.5,
+   "e": 1085.1,
+   "ar": "فإن كل هذا من التمائم",
+   "en": "for all of this is among amulets (tama'im),"
+  },
+  {
+   "s": 1085.1,
+   "e": 1089.6,
+   "ar": "ومن تعلق تميمة وكل إليها",
+   "en": "and whoever hangs an amulet is left to it,"
+  },
+  {
+   "s": 1089.6,
+   "e": 1093.8,
+   "ar": "وإنما يتوكل على الله",
+   "en": "rather he relies on Allah"
+  },
+  {
+   "s": 1093.8,
+   "e": 1099.0,
+   "ar": "ويرجو الحفظ من الله",
+   "en": "and hopes for protection from Allah"
+  },
+  {
+   "s": 1099.0,
+   "e": 1103.9,
+   "ar": "ويعلم أنه إن ذكر الله حفظه الله",
+   "en": "and knows that if he remembers Allah, Allah will protect him"
+  },
+  {
+   "s": 1103.9,
+   "e": 1108.0,
+   "ar": "وإن حفظ الله حفظه الله",
+   "en": "and if he guards Allah, Allah will guard him,"
+  },
+  {
+   "s": 1108.0,
+   "e": 1111.3,
+   "ar": "سبحانه وتعالى",
+   "en": "glorified and exalted is He."
+  },
+  {
+   "s": 1111.3,
+   "e": 1115.0,
+   "ar": "قال رحمه الله تعالى",
+   "en": "He, may Allah the Exalted have mercy on him, said:"
+  },
+  {
+   "s": 1115.0,
+   "e": 1119.7,
+   "ar": "قوله تعالى رضي الله عنهم ورضوا عنه",
+   "en": "\"His saying, the Exalted: 'Allah is pleased with them and they are pleased with Him.'\" (98:8)"
+  },
+  {
+   "s": 1119.7,
+   "e": 1129.5,
+   "ar": "نعم هذه الآية الكريمة فيها إثبات صفة الرضا لربنا",
+   "en": "Yes, this noble verse affirms the attribute of pleasure (rida) for our Lord,"
+  },
+  {
+   "s": 1129.5,
+   "e": 1134.6,
+   "ar": "وهي صفة فعلية اختيارية",
+   "en": "and it is an attribute of action, by choice,"
+  },
+  {
+   "s": 1134.6,
+   "e": 1142.3,
+   "ar": "فالله سبحانه وتعالى يرضى",
+   "en": "so Allah, glorified and exalted is He, is pleased,"
+  },
+  {
+   "s": 1142.3,
+   "e": 1144.5,
+   "ar": "ولا شك في هذا",
+   "en": "and there is no doubt about this:"
+  },
+  {
+   "s": 1144.5,
+   "e": 1150.2,
+   "ar": "الله يرضى عن الأعمال",
+   "en": "Allah is pleased with deeds"
+  },
+  {
+   "s": 1150.2,
+   "e": 1152.5,
+   "ar": "ويرضى بها",
+   "en": "and is pleased with them,"
+  },
+  {
+   "s": 1152.5,
+   "e": 1155.8,
+   "ar": "كما قال الله عز وجل",
+   "en": "as Allah, the Mighty and Majestic, said:"
+  },
+  {
+   "s": 1155.8,
+   "e": 1160.5,
+   "ar": "وَإِنْ تَشْكُرُوا يَرْضَهُ لَكُمْ",
+   "en": "\"And if you are grateful, He approves it for you,\" (39:7)"
+  },
+  {
+   "s": 1160.5,
+   "e": 1163.3,
+   "ar": "فالله عز وجل",
+   "en": "so Allah, the Mighty and Majestic,"
+  },
+  {
+   "s": 1163.3,
+   "e": 1166.4,
+   "ar": "يرضى عن الشكر",
+   "en": "is pleased with gratitude"
+  },
+  {
+   "s": 1166.4,
+   "e": 1170.3,
+   "ar": "ويرضى بالشكر",
+   "en": "and approves of gratitude,"
+  },
+  {
+   "s": 1170.3,
+   "e": 1176.5,
+   "ar": "فالله رضي لكم الشكر يا عباد الله",
+   "en": "so Allah approved gratitude for you, servants of Allah,"
+  },
+  {
+   "s": 1176.5,
+   "e": 1181.7,
+   "ar": "ويرضى عنكم بالشكر",
+   "en": "and is pleased with you through gratitude."
+  },
+  {
+   "s": 1181.7,
+   "e": 1191.1,
+   "ar": "فمن الأسباب الجالبة لرضى الله شكر الله",
+   "en": "So among the causes that bring Allah's pleasure is gratitude to Allah,"
+  },
+  {
+   "s": 1191.1,
+   "e": 1194.6,
+   "ar": "أن تكون عبدا شكورا",
+   "en": "that you be a thankful servant:"
+  },
+  {
+   "s": 1194.6,
+   "e": 1200.6,
+   "ar": "إذا أردت أن يرضى الله عنك",
+   "en": "if you want Allah to be pleased with you,"
+  },
+  {
+   "s": 1200.6,
+   "e": 1203.8,
+   "ar": "فكن عبدا شكورا",
+   "en": "be a thankful servant,"
+  },
+  {
+   "s": 1203.8,
+   "e": 1207.8,
+   "ar": "تقدر نعم الله قدرها",
+   "en": "appreciate Allah's blessings at their worth"
+  },
+  {
+   "s": 1207.8,
+   "e": 1212.2,
+   "ar": "وتحرص على شكرها",
+   "en": "and be keen to thank for them."
+  },
+  {
+   "s": 1212.2,
+   "e": 1218.2,
+   "ar": "إذن الله يرضى عن الشكر",
+   "en": "So Allah is pleased with gratitude,"
+  },
+  {
+   "s": 1218.2,
+   "e": 1221.4,
+   "ar": "فرضي عن هذا العمل",
+   "en": "He is pleased with this deed"
+  },
+  {
+   "s": 1221.4,
+   "e": 1224.4,
+   "ar": "ويرضى بالشكر",
+   "en": "and approves of gratitude,"
+  },
+  {
+   "s": 1224.4,
+   "e": 1228.6,
+   "ar": "فيرضى عن الشاكر",
+   "en": "so He is pleased with the grateful one."
+  },
+  {
+   "s": 1228.6,
+   "e": 1232.3,
+   "ar": "وقال سبحانه",
+   "en": "And glorified is He said:"
+  },
+  {
+   "s": 1232.3,
+   "e": 1236.9,
+   "ar": "ورضيت لكم الإسلام دينا",
+   "en": "\"And I have approved for you Islam as religion.\" (5:3)"
+  },
+  {
+   "s": 1236.9,
+   "e": 1240.0,
+   "ar": "فرضي الله الإسلام",
+   "en": "So Allah approved Islam."
+  },
+  {
+   "s": 1240.0,
+   "e": 1245.6,
+   "ar": "وقال النبي صلى الله عليه وسلم",
+   "en": "And the Prophet, peace and blessings be upon him, said:"
+  },
+  {
+   "s": 1245.6,
+   "e": 1250.4,
+   "ar": "إن الله يرضى لكم ثلاثا",
+   "en": "\"Indeed Allah is pleased for you with three things:"
+  },
+  {
+   "s": 1250.4,
+   "e": 1254.7,
+   "ar": "أن تعبدوه ولا تشركوا به شيئا",
+   "en": "that you worship Him and do not associate anything with Him,"
+  },
+  {
+   "s": 1254.7,
+   "e": 1260.8,
+   "ar": "وأن تعتصموا بحبل الله جميعا ولا تفرقوا",
+   "en": "and that you hold fast to the rope of Allah all together and do not divide.\""
+  },
+  {
+   "s": 1260.8,
+   "e": 1264.1,
+   "ar": "رواه مسلم في الصحيح",
+   "en": "Narrated by Muslim in the Sahih."
+  },
+  {
+   "s": 1264.1,
+   "e": 1268.5,
+   "ar": "وجاء عند الإمام أحمد",
+   "en": "And it came in the report of Imam Ahmad:"
+  },
+  {
+   "s": 1268.5,
+   "e": 1273.7,
+   "ar": "وأن تناصحوا من ولاه الله أمركم",
+   "en": "\"and that you give sincere advice to whom Allah has put in charge of your affairs.\""
+  },
+  {
+   "s": 1273.7,
+   "e": 1276.2,
+   "ar": "فالله عز وجل",
+   "en": "So Allah, the Mighty and Majestic,"
+  },
+  {
+   "s": 1276.2,
+   "e": 1279.5,
+   "ar": "رضي توحيده",
+   "en": "approved His Tawhid"
+  },
+  {
+   "s": 1279.5,
+   "e": 1283.4,
+   "ar": "ورضي جمع الكلمة",
+   "en": "and approved the unity of the word"
+  },
+  {
+   "s": 1283.4,
+   "e": 1285.8,
+   "ar": "على الحق على كتاب الله",
+   "en": "on the truth, on the Book of Allah"
+  },
+  {
+   "s": 1285.8,
+   "e": 1289.5,
+   "ar": "وعلى سنة رسول الله",
+   "en": "and on the Sunnah of the Messenger of Allah,"
+  },
+  {
+   "s": 1289.5,
+   "e": 1291.8,
+   "ar": "صلى الله عليه وسلم",
+   "en": "peace and blessings be upon him,"
+  },
+  {
+   "s": 1291.8,
+   "e": 1297.0,
+   "ar": "ورضي مناصحة ولاتي الأمر",
+   "en": "and approved advising those in authority."
+  },
+  {
+   "s": 1297.0,
+   "e": 1301.0,
+   "ar": "وهذا أيضا كما قلنا يرضي الله",
+   "en": "And this also, as we said, pleases Allah,"
+  },
+  {
+   "s": 1301.0,
+   "e": 1306.2,
+   "ar": "فأعظم ما يرضي الله التوحيد",
+   "en": "so the greatest thing that pleases Allah is Tawhid,"
+  },
+  {
+   "s": 1306.2,
+   "e": 1309.1,
+   "ar": "أن تعبد الله",
+   "en": "that you worship Allah,"
+  },
+  {
+   "s": 1309.1,
+   "e": 1314.2,
+   "ar": "أن تجعل عبادتك كلها لله",
+   "en": "that you make all your worship for Allah,"
+  },
+  {
+   "s": 1314.2,
+   "e": 1315.7,
+   "ar": "عز وجل",
+   "en": "the Mighty and Majestic,"
+  },
+  {
+   "s": 1315.7,
+   "e": 1319.6,
+   "ar": "وأن لا تشرك به شيئا",
+   "en": "and that you do not associate anything with Him."
+  },
+  {
+   "s": 1319.6,
+   "e": 1324.5,
+   "ar": "ومما يرضى الله به عن العباد",
+   "en": "And among what Allah is pleased with from the servants"
+  },
+  {
+   "s": 1324.5,
+   "e": 1334.3,
+   "ar": "أن يجتمعوا الجماعة الدينية والجماعة البدنية",
+   "en": "is that they unite in the religious community and the physical community."
+  },
+  {
+   "s": 1334.3,
+   "e": 1343.8,
+   "ar": "أما الجماعة الدينية فهي التمسك بما كان عليه السلف الصالح",
+   "en": "As for the religious community, it is holding to what the righteous Salaf,"
+  },
+  {
+   "s": 1343.8,
+   "e": 1349.7,
+   "ar": "رضوان الله عليهم في الديانة",
+   "en": "may Allah be pleased with them, were upon in religion,"
+  },
+  {
+   "s": 1349.7,
+   "e": 1355.5,
+   "ar": "وهذه جماعة لا تحدها حدود",
+   "en": "and this is a community that no borders limit,"
+  },
+  {
+   "s": 1355.5,
+   "e": 1362.6,
+   "ar": "فمن تمسك بما في الكتاب والسنة",
+   "en": "so whoever holds to what is in the Book and the Sunnah"
+  },
+  {
+   "s": 1362.6,
+   "e": 1367.2,
+   "ar": "وسار على طريقة السلف الصالح",
+   "en": "and follows the way of the righteous Salaf"
+  },
+  {
+   "s": 1367.2,
+   "e": 1370.3,
+   "ar": "فهو على هذه الجماعة",
+   "en": "is part of this community"
+  },
+  {
+   "s": 1370.3,
+   "e": 1372.8,
+   "ar": "التي يرضاها الله",
+   "en": "with which Allah is pleased,"
+  },
+  {
+   "s": 1372.8,
+   "e": 1377.0,
+   "ar": "ويرضى عن أهلها في أي بلد كان",
+   "en": "and He is pleased with its people in whatever country they are."
+  },
+  {
+   "s": 1377.0,
+   "e": 1381.7,
+   "ar": "والجماعة البدنية",
+   "en": "And the physical community"
+  },
+  {
+   "s": 1381.7,
+   "e": 1384.5,
+   "ar": "هي جماعة الأبدان",
+   "en": "is the community of bodies"
+  },
+  {
+   "s": 1384.5,
+   "e": 1388.8,
+   "ar": "تحت راية الولي الأمر المسلم",
+   "en": "under the banner of the Muslim ruler,"
+  },
+  {
+   "s": 1388.8,
+   "e": 1397.4,
+   "ar": "والأصل أن تكون جماعة المسلمين البدنية واحدة",
+   "en": "and the principle is that the physical community of the Muslims be one,"
+  },
+  {
+   "s": 1397.4,
+   "e": 1403.5,
+   "ar": "لكن إذا تعذر هذا كما هو الحال في زماننا",
+   "en": "but if this is not possible, as is the case in our time,"
+  },
+  {
+   "s": 1403.5,
+   "e": 1407.9,
+   "ar": "فإن أهل كل بلد جماعة",
+   "en": "then the people of each country are a community"
+  },
+  {
+   "s": 1407.9,
+   "e": 1413.0,
+   "ar": "تحت راية ولي أمرهم المسلم",
+   "en": "under the banner of their Muslim ruler."
+  },
+  {
+   "s": 1413.0,
+   "e": 1417.8,
+   "ar": "الله يرضى الجماعة",
+   "en": "Allah is pleased with the community"
+  },
+  {
+   "s": 1417.8,
+   "e": 1420.7,
+   "ar": "ويرضى عن الجماعة",
+   "en": "and is pleased with the community,"
+  },
+  {
+   "s": 1420.7,
+   "e": 1424.5,
+   "ar": "فإن أردت أن يرضى الله عنك",
+   "en": "so if you want Allah to be pleased with you,"
+  },
+  {
+   "s": 1424.5,
+   "e": 1428.0,
+   "ar": "فالزم الجماعة بنوعيها",
+   "en": "hold to the community in both its types:"
+  },
+  {
+   "s": 1428.0,
+   "e": 1431.1,
+   "ar": "الزم الجماعة الدينية",
+   "en": "hold to the religious community,"
+  },
+  {
+   "s": 1431.1,
+   "e": 1433.6,
+   "ar": "فكن على منهج السلف",
+   "en": "so be on the way of the Salaf,"
+  },
+  {
+   "s": 1433.6,
+   "e": 1435.9,
+   "ar": "على طريقة السلف",
+   "en": "on the path of the Salaf,"
+  },
+  {
+   "s": 1435.9,
+   "e": 1438.1,
+   "ar": "رضوان الله عليهم",
+   "en": "may Allah be pleased with them,"
+  },
+  {
+   "s": 1438.1,
+   "e": 1440.0,
+   "ar": "وإياك أن تخرج عن هذا",
+   "en": "and beware of leaving this,"
+  },
+  {
+   "s": 1440.0,
+   "e": 1444.3,
+   "ar": "والزم جماعة بلدك",
+   "en": "and hold to the community of your country"
+  },
+  {
+   "s": 1444.3,
+   "e": 1449.9,
+   "ar": "تحت راية ولي أمريكا المسلم",
+   "en": "under the banner of your Muslim ruler."
+  },
+  {
+   "s": 1449.9,
+   "e": 1456.9,
+   "ar": "والله يرضى أن نناصح ولاة أمرنا",
+   "en": "And Allah is pleased that we advise our rulers"
+  },
+  {
+   "s": 1456.9,
+   "e": 1461.3,
+   "ar": "ويرضى عمن يناصح ولي الأمر",
+   "en": "and is pleased with whoever advises the ruler"
+  },
+  {
+   "s": 1461.3,
+   "e": 1463.4,
+   "ar": "وينصح لولي الأمر",
+   "en": "and gives sincere counsel to the ruler,"
+  },
+  {
+   "s": 1463.4,
+   "e": 1465.3,
+   "ar": "فينصح له",
+   "en": "so he advises him"
+  },
+  {
+   "s": 1465.3,
+   "e": 1471.8,
+   "ar": "ويأمر الناس بأداء حقه الشرعي",
+   "en": "and commands people to give him his legal right"
+  },
+  {
+   "s": 1471.8,
+   "e": 1475.4,
+   "ar": "من غير إفراط ولا تفريط",
+   "en": "without excess or negligence,"
+  },
+  {
+   "s": 1475.4,
+   "e": 1481.0,
+   "ar": "وينصح لولي الأمر بالطريقة الشرعية",
+   "en": "and advises the ruler by the legal method,"
+  },
+  {
+   "s": 1481.0,
+   "e": 1484.5,
+   "ar": "وينصح ولي الأمر بالطريقة الشرعية",
+   "en": "and advises the ruler by the legal method,"
+  },
+  {
+   "s": 1484.5,
+   "e": 1492.0,
+   "ar": "يناصحه سرا بما لا يهيج قلوب العامة عليه",
+   "en": "advises him privately in a way that does not stir up the hearts of the common people against him."
+  },
+  {
+   "s": 1492.0,
+   "e": 1499.9,
+   "ar": "أيضا قال النبي صلى الله عليه وسلم",
+   "en": "Also the Prophet, peace and blessings be upon him, said:"
+  },
+  {
+   "s": 1499.9,
+   "e": 1503.3,
+   "ar": "إن الله ليرضى عن العبد",
+   "en": "\"Indeed Allah is pleased with the servant"
+  },
+  {
+   "s": 1503.3,
+   "e": 1508.2,
+   "ar": "يأكل الأكلة فيحمده عليها",
+   "en": "who eats a meal and praises Him for it"
+  },
+  {
+   "s": 1508.2,
+   "e": 1514.6,
+   "ar": "أو يشرب الشربة فيحمده عليها",
+   "en": "or drinks a drink and praises Him for it.\""
+  },
+  {
+   "s": 1514.6,
+   "e": 1518.1,
+   "ar": "رواه مسلم",
+   "en": "Narrated by Muslim."
+  },
+  {
+   "s": 1518.1,
+   "e": 1523.7,
+   "ar": "فالله يرضى عن العبد الحامد",
+   "en": "So Allah is pleased with the praising servant,"
+  },
+  {
+   "s": 1523.7,
+   "e": 1525.6,
+   "ar": "وهذا نوع من الشكر",
+   "en": "and this is a type of gratitude,"
+  },
+  {
+   "s": 1525.6,
+   "e": 1529.8,
+   "ar": "فإذا أكل الأكلة حمد الله",
+   "en": "so when he eats a meal and praises Allah,"
+  },
+  {
+   "s": 1529.8,
+   "e": 1533.2,
+   "ar": "علم أولا أنها من الله",
+   "en": "he knows first that it is from Allah,"
+  },
+  {
+   "s": 1533.2,
+   "e": 1537.2,
+   "ar": "فلولى الله ما كانت",
+   "en": "for were it not for Allah it would not have been,"
+  },
+  {
+   "s": 1537.2,
+   "e": 1541.1,
+   "ar": "ولولى الله ما وصلت",
+   "en": "and were it not for Allah it would not have reached him,"
+  },
+  {
+   "s": 1541.1,
+   "e": 1545.4,
+   "ar": "ولولى الله ما لانت",
+   "en": "and were it not for Allah it would not have been soft"
+  },
+  {
+   "s": 1545.4,
+   "e": 1546.9,
+   "ar": "فدخلت",
+   "en": "and gone down,"
+  },
+  {
+   "s": 1546.9,
+   "e": 1549.7,
+   "ar": "ولولى الله ما نفعت",
+   "en": "and were it not for Allah it would not have benefited,"
+  },
+  {
+   "s": 1549.7,
+   "e": 1555.7,
+   "ar": "فإذا علم ذلك حمد الله",
+   "en": "so when he knows that, he praises Allah"
+  },
+  {
+   "s": 1555.7,
+   "e": 1558.1,
+   "ar": "وشكر الله",
+   "en": "and thanks Allah,"
+  },
+  {
+   "s": 1558.1,
+   "e": 1563.0,
+   "ar": "فيرضى الله عز وجل عنه",
+   "en": "so Allah, the Mighty and Majestic, is pleased with him."
+  },
+  {
+   "s": 1563.0,
+   "e": 1568.1,
+   "ar": "وقال النبي صلى الله عليه وسلم",
+   "en": "And the Prophet, peace and blessings be upon him, said:"
+  },
+  {
+   "s": 1568.1,
+   "e": 1572.1,
+   "ar": "رضى الله في رضى الوالد",
+   "en": "\"The pleasure of Allah is in the pleasure of the father,"
+  },
+  {
+   "s": 1572.1,
+   "e": 1576.2,
+   "ar": "رضى الله في رضى الوالد",
+   "en": "the pleasure of Allah is in the pleasure of the father.\""
+  },
+  {
+   "s": 1576.2,
+   "e": 1579.5,
+   "ar": "رواه الترمذي وحسنه الألباني",
+   "en": "Narrated by al-Tirmidhi and graded hasan by al-Albani."
+  },
+  {
+   "s": 1579.5,
+   "e": 1584.1,
+   "ar": "فالله عز وجل",
+   "en": "So Allah, the Mighty and Majestic,"
+  },
+  {
+   "s": 1584.1,
+   "e": 1589.8,
+   "ar": "يرضى رضي البر ويرضى عن البار",
+   "en": "approves dutifulness and is pleased with the dutiful one,"
+  },
+  {
+   "s": 1589.8,
+   "e": 1592.5,
+   "ar": "الله رضي البر",
+   "en": "Allah approved dutifulness"
+  },
+  {
+   "s": 1592.5,
+   "e": 1596.6,
+   "ar": "ويرضى عن البار",
+   "en": "and is pleased with the dutiful one,"
+  },
+  {
+   "s": 1596.6,
+   "e": 1599.7,
+   "ar": "فمن أراد أن يرضى الله عنه",
+   "en": "so whoever wants Allah to be pleased with him"
+  },
+  {
+   "s": 1599.7,
+   "e": 1601.8,
+   "ar": "فليرضي والديه",
+   "en": "should please his parents"
+  },
+  {
+   "s": 1601.8,
+   "e": 1607.5,
+   "ar": "وليحرص على إرضاء والديه",
+   "en": "and be keen to please his parents."
+  },
+  {
+   "s": 1607.5,
+   "e": 1615.8,
+   "ar": "وهذه الأحاديث كما قلنا تتضمن الرضا عن العاملين",
+   "en": "And these hadiths, as we said, include pleasure with those who do deeds,"
+  },
+  {
+   "s": 1615.8,
+   "e": 1619.8,
+   "ar": "فالله عز وجل يرضى",
+   "en": "so Allah, the Mighty and Majestic, is pleased,"
+  },
+  {
+   "s": 1619.8,
+   "e": 1622.3,
+   "ar": "والرضى صفته",
+   "en": "and pleasure is His attribute,"
+  },
+  {
+   "s": 1622.3,
+   "e": 1632.2,
+   "ar": "وليس رضى الله أمرا خارجا منفصلا",
+   "en": "and Allah's pleasure is not a separate external matter,"
+  },
+  {
+   "s": 1632.2,
+   "e": 1636.7,
+   "ar": "وليس رضى الله إرادة الثواب",
+   "en": "and Allah's pleasure is not the intention of reward,"
+  },
+  {
+   "s": 1636.7,
+   "e": 1640.0,
+   "ar": "كما يقول بعض المؤولة",
+   "en": "as some of the interpreters say,"
+  },
+  {
+   "s": 1640.0,
+   "e": 1645.8,
+   "ar": "وليس رضى الله هو الثواب نفسه",
+   "en": "and Allah's pleasure is not the reward itself,"
+  },
+  {
+   "s": 1645.8,
+   "e": 1648.9,
+   "ar": "كما يقول بعض المؤولة",
+   "en": "as some of the interpreters say,"
+  },
+  {
+   "s": 1648.9,
+   "e": 1655.5,
+   "ar": "بل رضى الله عز وجل صفته",
+   "en": "rather the pleasure of Allah, the Mighty and Majestic, is His attribute."
+  },
+  {
+   "s": 1655.5,
+   "e": 1662.2,
+   "ar": "وربنا سبحانه وتعالى يقول",
+   "en": "And our Lord, glorified and exalted is He, says:"
+  },
+  {
+   "s": 1662.2,
+   "e": 1667.2,
+   "ar": "رضي الله عنهم ورضوا عنه",
+   "en": "\"Allah is pleased with them and they are pleased with Him.\""
+  },
+  {
+   "s": 1667.2,
+   "e": 1671.8,
+   "ar": "وهذا جزء من الآية الكريمة",
+   "en": "And this is part of the noble verse"
+  },
+  {
+   "s": 1671.8,
+   "e": 1675.5,
+   "ar": "التي قال الله عز وجل فيها",
+   "en": "in which Allah, the Mighty and Majestic, said:"
+  },
+  {
+   "s": 1675.5,
+   "e": 1680.5,
+   "ar": "هذا يوم ينفع الصادقين صدقهم",
+   "en": "\"This is the Day when the truthful will benefit from their truthfulness."
+  },
+  {
+   "s": 1680.5,
+   "e": 1684.9,
+   "ar": "لهم جنات تجري من تحتها الأنهار",
+   "en": "For them are gardens beneath which rivers flow."
+  },
+  {
+   "s": 1684.9,
+   "e": 1689.4,
+   "ar": "رضي الله عنهم ورضوا عنه",
+   "en": "Allah is pleased with them and they are pleased with Him."
+  },
+  {
+   "s": 1689.4,
+   "e": 1693.4,
+   "ar": "ذلك الفوز العظيم",
+   "en": "That is the great attainment.\" (5:119)"
+  },
+  {
+   "s": 1693.4,
+   "e": 1705.4,
+   "ar": "فأهل الجنة من أعظم نعيمهم",
+   "en": "So among the greatest delights of the people of Paradise"
+  },
+  {
+   "s": 1705.4,
+   "e": 1709.5,
+   "ar": "نيل الرضاء",
+   "en": "is attaining pleasure,"
+  },
+  {
+   "s": 1709.5,
+   "e": 1716.9,
+   "ar": "أنهم يرضون عن ربهم",
+   "en": "that they are pleased with their Lord"
+  },
+  {
+   "s": 1716.9,
+   "e": 1723.7,
+   "ar": "الذي هداهم في الدنيا صراطه المستقيم",
+   "en": "who guided them in this world to His straight path,"
+  },
+  {
+   "s": 1723.7,
+   "e": 1728.4,
+   "ar": "ولولى الله ما اهتدوا",
+   "en": "and were it not for Allah they would not have been guided."
+  },
+  {
+   "s": 1728.4,
+   "e": 1745.7,
+   "ar": "كم من رجل أو امرأة يسمع القرآن ولكنه من المشركين",
+   "en": "How many a man or woman hears the Quran but is among the polytheists,"
+  },
+  {
+   "s": 1745.7,
+   "e": 1753.9,
+   "ar": "ولكن الله اصطفى من شاء من عباده",
+   "en": "but Allah chose whom He willed of His servants"
+  },
+  {
+   "s": 1753.9,
+   "e": 1757.2,
+   "ar": "فهداهم إلى صراطه المستقيم",
+   "en": "and guided them to His straight path."
+  },
+  {
+   "s": 1757.2,
+   "e": 1761.9,
+   "ar": "والله لولى الله ما صلينا",
+   "en": "By Allah, were it not for Allah we would not have prayed,"
+  },
+  {
+   "s": 1761.9,
+   "e": 1767.0,
+   "ar": "والله لولا الله ما صمنا",
+   "en": "by Allah, were it not for Allah we would not have fasted,"
+  },
+  {
+   "s": 1767.0,
+   "e": 1771.8,
+   "ar": "والله لولا الله ما قعدنا هذا المجلس",
+   "en": "by Allah, were it not for Allah we would not be sitting in this gathering"
+  },
+  {
+   "s": 1771.8,
+   "e": 1777.4,
+   "ar": "نتعلم في مسجد رسول الله صلى الله عليه وسلم",
+   "en": "learning in the mosque of the Messenger of Allah, peace and blessings be upon him."
+  },
+  {
+   "s": 1777.4,
+   "e": 1781.7,
+   "ar": "فهم يرضون عن ربهم وهم في جنته",
+   "en": "So they are pleased with their Lord while in His Paradise,"
+  },
+  {
+   "s": 1781.7,
+   "e": 1786.2,
+   "ar": "حيث هداهم في الدنيا صراطه المستقيم",
+   "en": "since He guided them in this world to His straight path"
+  },
+  {
+   "s": 1786.2,
+   "e": 1792.3,
+   "ar": "وأدخلهم بفضله ورحمته الجنة",
+   "en": "and admitted them by His favor and mercy into Paradise,"
+  },
+  {
+   "s": 1792.3,
+   "e": 1797.6,
+   "ar": "فإنه لن يدخل أحد الجنة بعمله",
+   "en": "for no one will enter Paradise by his deeds;"
+  },
+  {
+   "s": 1797.6,
+   "e": 1801.9,
+   "ar": "وإنما الجنة تدخل بفضل الله",
+   "en": "rather Paradise is entered by Allah's favor,"
+  },
+  {
+   "s": 1801.9,
+   "e": 1806.0,
+   "ar": "والعمل سبب لنيل فضل الله",
+   "en": "and deeds are a means to attain Allah's favor."
+  },
+  {
+   "s": 1806.0,
+   "e": 1812.2,
+   "ar": "فهم يرضون عن ربهم",
+   "en": "So they are pleased with their Lord"
+  },
+  {
+   "s": 1812.2,
+   "e": 1818.2,
+   "ar": "ويتنعمون بريض الله",
+   "en": "and enjoy Allah's pleasure"
+  },
+  {
+   "s": 1818.2,
+   "e": 1819.0,
+   "ar": "عنهم",
+   "en": "with them,"
+  },
+  {
+   "s": 1819.0,
+   "e": 1822.2,
+   "ar": "وهذا أفضل",
+   "en": "and this is better"
+  },
+  {
+   "s": 1822.2,
+   "e": 1823.9,
+   "ar": "لهم من جميع النعيم",
+   "en": "for them than all delight,"
+  },
+  {
+   "s": 1823.9,
+   "e": 1827.9,
+   "ar": "هذا أفضل لهم",
+   "en": "this is better for them"
+  },
+  {
+   "s": 1827.9,
+   "e": 1830.2,
+   "ar": "من جميع النعيم",
+   "en": "than all delight."
+  },
+  {
+   "s": 1830.2,
+   "e": 1833.0,
+   "ar": "يقول النبي صلى الله عليه وسلم",
+   "en": "The Prophet, peace and blessings be upon him, says:"
+  },
+  {
+   "s": 1833.0,
+   "e": 1836.7,
+   "ar": "إن الله تبارك وتعالى",
+   "en": "\"Indeed Allah, Blessed and Exalted,"
+  },
+  {
+   "s": 1836.7,
+   "e": 1839.2,
+   "ar": "يقول لأهل الجنة",
+   "en": "says to the people of Paradise:"
+  },
+  {
+   "s": 1839.2,
+   "e": 1842.2,
+   "ar": "يا أهل الجنة",
+   "en": "'O people of Paradise,'"
+  },
+  {
+   "s": 1842.2,
+   "e": 1847.0,
+   "ar": "فيقولون لبيك ربنا وسعديك",
+   "en": "and they say: 'Here we are, our Lord, at Your service.'\""
+  },
+  {
+   "s": 1847.0,
+   "e": 1849.9,
+   "ar": "الله أكبر ما أعظم هذا النعيم",
+   "en": "Allahu Akbar, how great this delight!"
+  },
+  {
+   "s": 1849.9,
+   "e": 1852.8,
+   "ar": "الله يخاطبهم",
+   "en": "Allah addresses them:"
+  },
+  {
+   "s": 1852.8,
+   "e": 1855.1,
+   "ar": "يا أهل الجنة",
+   "en": "\"O people of Paradise,\""
+  },
+  {
+   "s": 1855.1,
+   "e": 1859.5,
+   "ar": "فيقولوا لبيك ربنا وسعديك",
+   "en": "and they say \"Here we are, our Lord, at Your service,\""
+  },
+  {
+   "s": 1859.5,
+   "e": 1862.5,
+   "ar": "فيقولوا هل رضيتم",
+   "en": "and He says \"Are you pleased?\""
+  },
+  {
+   "s": 1862.5,
+   "e": 1867.3,
+   "ar": "فيقولون وما لنا لا نرضى",
+   "en": "and they say \"And why would we not be pleased"
+  },
+  {
+   "s": 1867.3,
+   "e": 1872.6,
+   "ar": "وقد أعطيتنا ما لم تعطي أحدا من خلقك",
+   "en": "when You have given us what You did not give any of Your creation?\""
+  },
+  {
+   "s": 1872.6,
+   "e": 1878.6,
+   "ar": "فيقول أنا أعطيكم أفضل من ذلك",
+   "en": "So He says: \"I will give you better than that.\""
+  },
+  {
+   "s": 1878.6,
+   "e": 1886.4,
+   "ar": "هذا النعيم الذي عشتوه ورأيتموه",
+   "en": "This delight that you lived and saw,"
+  },
+  {
+   "s": 1886.4,
+   "e": 1889.6,
+   "ar": "أعطيكم أفضل منه",
+   "en": "I will give you better than it."
+  },
+  {
+   "s": 1889.6,
+   "e": 1898.4,
+   "ar": "قالوا يا ربي وأي شيء أفضل من ذلك",
+   "en": "They say: \"O my Lord, and what is better than that?\""
+  },
+  {
+   "s": 1898.4,
+   "e": 1904.3,
+   "ar": "فيقول أحل عليكم رضواني",
+   "en": "He says: \"I will bestow upon you My pleasure (ridwan),"
+  },
+  {
+   "s": 1904.3,
+   "e": 1907.9,
+   "ar": "فلا أسخط عليكم أبدا",
+   "en": "and I will never be displeased with you after it.\""
+  },
+  {
+   "s": 1907.9,
+   "e": 1910.0,
+   "ar": "متفق عليه",
+   "en": "Agreed upon."
+  },
+  {
+   "s": 1910.0,
+   "e": 1919.9,
+   "ar": "فيتنعمون برضى الله عز وجل عليهم",
+   "en": "So they enjoy the pleasure of Allah, the Mighty and Majestic, with them,"
+  },
+  {
+   "s": 1919.9,
+   "e": 1924.7,
+   "ar": "ورضوان الله عليهم في الجنة",
+   "en": "and the pleasure of Allah with them in Paradise"
+  },
+  {
+   "s": 1924.7,
+   "e": 1927.7,
+   "ar": "أكبر من كل نعيم",
+   "en": "is greater than every delight,"
+  },
+  {
+   "s": 1927.7,
+   "e": 1930.6,
+   "ar": "كما قال الله عز وجل",
+   "en": "as Allah, the Mighty and Majestic, said:"
+  },
+  {
+   "s": 1930.6,
+   "e": 1934.0,
+   "ar": "ورضوان من الله أكبر",
+   "en": "\"But approval from Allah is greater.\" (9:72)"
+  },
+  {
+   "s": 1934.0,
+   "e": 1937.9,
+   "ar": "وهذا الحديث يا أفاضل",
+   "en": "And this hadith, O noble ones,"
+  },
+  {
+   "s": 1937.9,
+   "e": 1941.1,
+   "ar": "فيه رد على المؤولة",
+   "en": "contains a refutation of the interpreters"
+  },
+  {
+   "s": 1941.1,
+   "e": 1944.1,
+   "ar": "الذين يقولون",
+   "en": "who say"
+  },
+  {
+   "s": 1944.1,
+   "e": 1948.0,
+   "ar": "إن رضى الله هو إرادة الثواب",
+   "en": "that Allah's pleasure is the intention of reward."
+  },
+  {
+   "s": 1948.0,
+   "e": 1950.7,
+   "ar": "يقولون الله لا يرضى حقيقة",
+   "en": "They say Allah is not truly pleased,"
+  },
+  {
+   "s": 1950.7,
+   "e": 1956.5,
+   "ar": "لكن رضوان الله أو رضى الله معناه إرادة الثواب",
+   "en": "but the pleasure of Allah means the intention of reward."
+  },
+  {
+   "s": 1956.5,
+   "e": 1959.1,
+   "ar": "فإن نقول",
+   "en": "So we say"
+  },
+  {
+   "s": 1959.1,
+   "e": 1963.7,
+   "ar": "إن الله أراد ثواب أهل الجنة",
+   "en": "that Allah intended the reward of the people of Paradise"
+  },
+  {
+   "s": 1963.7,
+   "e": 1968.1,
+   "ar": "قبل أن يقول لهم هذا القول",
+   "en": "before He said to them this saying:"
+  },
+  {
+   "s": 1968.1,
+   "e": 1972.3,
+   "ar": "أحل عليكم رضواني",
+   "en": "\"I will bestow upon you My pleasure.\""
+  },
+  {
+   "s": 1972.3,
+   "e": 1976.8,
+   "ar": "والذين يقولون إن رضا الله وثواب الله",
+   "en": "And those who say that Allah's pleasure is Allah's reward,"
+  },
+  {
+   "s": 1976.8,
+   "e": 1981.8,
+   "ar": "قلنا نعيم الجنة هو من ثواب الله",
+   "en": "we said the delight of Paradise is of Allah's reward,"
+  },
+  {
+   "s": 1981.8,
+   "e": 1991.4,
+   "ar": "ومع ذلك جعل الله عز وجل رضوانه أفضل من ذلك",
+   "en": "and nevertheless Allah, the Mighty and Majestic, made His pleasure better than that,"
+  },
+  {
+   "s": 1991.4,
+   "e": 2000.2,
+   "ar": "فهذا يدل على أن ربنا سبحانه وتعالى يرضى حقيقة",
+   "en": "so this indicates that our Lord, glorified and exalted is He, is truly pleased."
+  },
+  {
+   "s": 2000.2,
+   "e": 2005.8,
+   "ar": "وهذه الآية التي ذكرها الشيخ",
+   "en": "And this verse that the Shaykh mentioned,"
+  },
+  {
+   "s": 2005.8,
+   "e": 2011.6,
+   "ar": "كما قلنا هي جزء من الآية التي ذكرناها",
+   "en": "as we said, is part of the verse we mentioned,"
+  },
+  {
+   "s": 2011.6,
+   "e": 2016.5,
+   "ar": "وجاءت أيضا في آيات أخرى",
+   "en": "and it also came in other verses,"
+  },
+  {
+   "s": 2017.3,
+   "e": 2023.6,
+   "ar": "فجاءت في قول الله عز وجل",
+   "en": "so it came in the saying of Allah, the Mighty and Majestic:"
+  },
+  {
+   "s": 2023.6,
+   "e": 2028.7,
+   "ar": "والسابقون الأولون من المهاجرين والأنصار",
+   "en": "\"And the first forerunners among the Muhajirun and the Ansar"
+  },
+  {
+   "s": 2028.7,
+   "e": 2032.6,
+   "ar": "والذين اتبعوهم بإحسان",
+   "en": "and those who followed them in good,"
+  },
+  {
+   "s": 2032.6,
+   "e": 2036.6,
+   "ar": "رضي الله عنهم ورضوا عنه",
+   "en": "Allah is pleased with them and they are pleased with Him,"
+  },
+  {
+   "s": 2036.6,
+   "e": 2041.1,
+   "ar": "وأعد لهم جنات تجري تحتها الأنهار",
+   "en": "and He has prepared for them gardens beneath which rivers flow,"
+  },
+  {
+   "s": 2041.1,
+   "e": 2044.6,
+   "ar": "خالدين فيها أبدا",
+   "en": "wherein they will abide forever.\" (9:100)"
+  },
+  {
+   "s": 2045.2,
+   "e": 2047.9,
+   "ar": "ذلك الفوز العظيم سبحان الله",
+   "en": "\"That is the great attainment.\" Glory be to Allah!"
+  },
+  {
+   "s": 2047.9,
+   "e": 2054.9,
+   "ar": "السابقون الأولون من المهاجرين والأنصار",
+   "en": "The first forerunners among the Muhajirun and the Ansar"
+  },
+  {
+   "s": 2054.9,
+   "e": 2059.9,
+   "ar": "هم قادة أهل الحق بعد محمد صلى الله عليه وسلم",
+   "en": "are the leaders of the people of truth after Muhammad, peace and blessings be upon him,"
+  },
+  {
+   "s": 2059.9,
+   "e": 2064.8,
+   "ar": "وإنما يفضل من بعدهم",
+   "en": "and those after them are only favored"
+  },
+  {
+   "s": 2064.8,
+   "e": 2067.1,
+   "ar": "باتباعهم بإحسان",
+   "en": "by following them in good."
+  },
+  {
+   "s": 2067.1,
+   "e": 2072.6,
+   "ar": "فإذا أردت أن تكون من الفضل",
+   "en": "So if you want to be among the favored"
+  },
+  {
+   "s": 2072.6,
+   "e": 2076.9,
+   "ar": "الذين رضي الله عنهم ورضوا عنه",
+   "en": "with whom Allah is pleased and who are pleased with Him,"
+  },
+  {
+   "s": 2077.9,
+   "e": 2081.0,
+   "ar": "فالزم غرز الأولين",
+   "en": "hold to the footsteps of the first ones"
+  },
+  {
+   "s": 2081.0,
+   "e": 2086.4,
+   "ar": "وإياك وما أحدثه المتأخرون",
+   "en": "and beware of what the later ones invented."
+  },
+  {
+   "s": 2086.4,
+   "e": 2091.7,
+   "ar": "فأولئك القوم",
+   "en": "Those people"
+  },
+  {
+   "s": 2091.7,
+   "e": 2097.0,
+   "ar": "هم الذين رضي الله عنهم جميعا",
+   "en": "are those with whom Allah is pleased, all of them,"
+  },
+  {
+   "s": 2097.0,
+   "e": 2101.5,
+   "ar": "أعني صحابة رسول الله صلى الله عليه وسلم",
+   "en": "I mean the Companions of the Messenger of Allah, peace and blessings be upon him,"
+  },
+  {
+   "s": 2101.5,
+   "e": 2105.5,
+   "ar": "ومن تبعهم بإحسان",
+   "en": "and whoever follows them in good,"
+  },
+  {
+   "s": 2105.5,
+   "e": 2108.3,
+   "ar": "فإن الله يرضى عنه",
+   "en": "Allah is pleased with him,"
+  },
+  {
+   "s": 2108.3,
+   "e": 2113.4,
+   "ar": "وهم قد رضوا عن ربهم",
+   "en": "and they are pleased with their Lord"
+  },
+  {
+   "s": 2113.4,
+   "e": 2115.6,
+   "ar": "الذي هداهم وأكرمهم",
+   "en": "who guided them and honored them"
+  },
+  {
+   "s": 2115.6,
+   "e": 2118.6,
+   "ar": "وأعد لهم الجنات",
+   "en": "and prepared Paradise for them."
+  },
+  {
+   "s": 2118.6,
+   "e": 2130.9,
+   "ar": "قال رحمه الله تعالى وقوله",
+   "en": "He, may Allah the Exalted have mercy on him, said: \"And His saying:"
+  },
+  {
+   "s": 2130.9,
+   "e": 2136.4,
+   "ar": "ومن يقتل مؤمنا متعمدا فجزاؤه جهنم خالدا فيها",
+   "en": "'And whoever kills a believer intentionally, his recompense is Hell, abiding therein,"
+  },
+  {
+   "s": 2136.4,
+   "e": 2138.7,
+   "ar": "وغضب الله عليه ولعنه",
+   "en": "and Allah has become angry with him and has cursed him.'\" (4:93)"
+  },
+  {
+   "s": 2138.7,
+   "e": 2140.0,
+   "ar": "نعم",
+   "en": "Yes."
+  },
+  {
+   "s": 2140.0,
+   "e": 2142.6,
+   "ar": "هذه الآية",
+   "en": "This verse"
+  },
+  {
+   "s": 2142.6,
+   "e": 2146.1,
+   "ar": "أوردها المصنف",
+   "en": "the author cited"
+  },
+  {
+   "s": 2146.1,
+   "e": 2152.2,
+   "ar": "لإثبات صفة الغضب لله عز وجل",
+   "en": "to establish the attribute of anger for Allah, the Mighty and Majestic,"
+  },
+  {
+   "s": 2152.2,
+   "e": 2160.9,
+   "ar": "فإن الله عز وجل يغضب على من يستحق الغضب",
+   "en": "for Allah, the Mighty and Majestic, becomes angry with whoever deserves anger,"
+  },
+  {
+   "s": 2160.9,
+   "e": 2170.4,
+   "ar": "وغضب الله عدل في ذاته وفي أثره",
+   "en": "and Allah's anger is just in itself and in its effect,"
+  },
+  {
+   "s": 2170.4,
+   "e": 2175.4,
+   "ar": "فالله لا يغضب إلا على من يستحق الغضب",
+   "en": "for Allah is angry only with whoever deserves anger,"
+  },
+  {
+   "s": 2175.4,
+   "e": 2184.1,
+   "ar": "وإذا غضب وشاء أن يؤاخذ",
+   "en": "and if He is angry and wills to hold to account,"
+  },
+  {
+   "s": 2184.1,
+   "e": 2188.1,
+   "ar": "فإنه لا يؤاخذ إلا بعدل",
+   "en": "He holds to account only with justice."
+  },
+  {
+   "s": 2188.1,
+   "e": 2197.9,
+   "ar": "إذن غضب الله من عدل الله",
+   "en": "So Allah's anger is from Allah's justice:"
+  },
+  {
+   "s": 2197.9,
+   "e": 2205.6,
+   "ar": "هو غضب وهو عدل في ذاته",
+   "en": "it is anger and it is just in itself"
+  },
+  {
+   "s": 2205.6,
+   "e": 2212.8,
+   "ar": "لأن الله لا يغضب إلا على من يستحق أن يغضب عليه",
+   "en": "because Allah is angry only with whoever deserves that He be angry with him,"
+  },
+  {
+   "s": 2212.8,
+   "e": 2215.5,
+   "ar": "وهو عدل في أثره",
+   "en": "and it is just in its effect"
+  },
+  {
+   "s": 2216.2,
+   "e": 2219.5,
+   "ar": "لأن الله لا يظلم الناس شيئا",
+   "en": "because Allah wrongs people in nothing,"
+  },
+  {
+   "s": 2219.5,
+   "e": 2221.9,
+   "ar": "وإن غضب سبحانه",
+   "en": "and if He, glorified is He, is angry"
+  },
+  {
+   "s": 2221.9,
+   "e": 2226.2,
+   "ar": "فإن شاء أن يؤاخذ من غضب عليه",
+   "en": "and wills to hold to account the one He is angry with,"
+  },
+  {
+   "s": 2226.2,
+   "e": 2229.4,
+   "ar": "فإنه يأخذه بعدل",
+   "en": "He takes him with justice"
+  },
+  {
+   "s": 2229.4,
+   "e": 2235.2,
+   "ar": "ولا يظلمه شيئا",
+   "en": "and does not wrong him in anything."
+  },
+  {
+   "s": 2235.2,
+   "e": 2240.1,
+   "ar": "الله غضب على اليهود",
+   "en": "Allah was angry with the Jews"
+  },
+  {
+   "s": 2240.1,
+   "e": 2244.3,
+   "ar": "لكفرهم وقتلهم الأنبياء",
+   "en": "for their disbelief and killing of the prophets,"
+  },
+  {
+   "s": 2244.3,
+   "e": 2248.3,
+   "ar": "كما قال الله عز وجل",
+   "en": "as Allah, the Mighty and Majestic, said:"
+  },
+  {
+   "s": 2248.3,
+   "e": 2251.3,
+   "ar": "وباءوا بغضب من الله",
+   "en": "\"And they returned with anger from Allah."
+  },
+  {
+   "s": 2251.3,
+   "e": 2256.3,
+   "ar": "ذلك بأنهم كانوا يكفرون بآيات الله",
+   "en": "That was because they used to disbelieve in the verses of Allah"
+  },
+  {
+   "s": 2256.3,
+   "e": 2259.9,
+   "ar": "ويقتلون النبيين بغير الحق",
+   "en": "and kill the prophets without right."
+  },
+  {
+   "s": 2259.9,
+   "e": 2264.2,
+   "ar": "ذلك بما عصوا وكانوا يعتدون",
+   "en": "That was because they disobeyed and were transgressing.\" (2:61)"
+  },
+  {
+   "s": 2264.2,
+   "e": 2269.9,
+   "ar": "والله عز وجل يغضب على الكافرين",
+   "en": "And Allah, the Mighty and Majestic, is angry with the disbelievers"
+  },
+  {
+   "s": 2269.9,
+   "e": 2274.1,
+   "ar": "الذين يكفرون بما أنزل على محمد",
+   "en": "who disbelieve in what was sent down to Muhammad,"
+  },
+  {
+   "s": 2274.1,
+   "e": 2277.3,
+   "ar": "صلى الله عليه وسلم",
+   "en": "peace and blessings be upon him,"
+  },
+  {
+   "s": 2277.3,
+   "e": 2279.3,
+   "ar": "كما قال ربنا سبحانه",
+   "en": "as our Lord, glorified is He, said:"
+  },
+  {
+   "s": 2279.3,
+   "e": 2281.9,
+   "ar": "بئس ما اشتروا به أنفسهم",
+   "en": "\"How wretched is that for which they sold themselves,"
+  },
+  {
+   "s": 2281.9,
+   "e": 2284.9,
+   "ar": "أن يكفروا بما أنزل الله",
+   "en": "that they would disbelieve in what Allah has revealed,"
+  },
+  {
+   "s": 2284.9,
+   "e": 2290.9,
+   "ar": "بغيا أن ينزل الله من فضله على من يشاء من عباده",
+   "en": "out of resentment that Allah would send down His favor upon whom He wills of His servants."
+  },
+  {
+   "s": 2290.9,
+   "e": 2295.1,
+   "ar": "فباءوا بغضب على غضب",
+   "en": "So they returned with anger upon anger.\" (2:90)"
+  },
+  {
+   "s": 2295.1,
+   "e": 2303.1,
+   "ar": "وكذلك يغضب الله على المؤمن",
+   "en": "And likewise Allah is angry with the believer"
+  },
+  {
+   "s": 2303.1,
+   "e": 2314.2,
+   "ar": "إذا فر عند التحام الصفين من غير عذر",
+   "en": "if he flees at the clash of the two lines without excuse,"
+  },
+  {
+   "s": 2314.2,
+   "e": 2319.1,
+   "ar": "فالله عز وجل يغضب",
+   "en": "so Allah, the Mighty and Majestic, is angry."
+  },
+  {
+   "s": 2319.1,
+   "e": 2335.6,
+   "ar": "وهذه الآية أيضا فيها أن الله يلعن فيطرد من استحق الطرد من رحمته",
+   "en": "And this verse also has that Allah curses, and so expels from His mercy whoever deserves expulsion,"
+  },
+  {
+   "s": 2335.6,
+   "e": 2342.7,
+   "ar": "وهذه صفة أخرى لربنا سبحانه وتعالى",
+   "en": "and this is another attribute of our Lord, glorified and exalted is He."
+  },
+  {
+   "s": 2342.7,
+   "e": 2350.5,
+   "ar": "يقول الله عز وجل ومن يقتل من شرطية يقتل مؤمنا",
+   "en": "Allah, the Mighty and Majestic, says \"and whoever kills\" (min is conditional) \"a believer,\""
+  },
+  {
+   "s": 2350.5,
+   "e": 2355.8,
+   "ar": "هذا يخرج غير المؤمن",
+   "en": "this excludes the non-believer,"
+  },
+  {
+   "s": 2355.8,
+   "e": 2368.5,
+   "ar": "فالكفار لا يدخلون في الوعيد الوارد في هذه الآية",
+   "en": "so the disbelievers do not enter into the threat mentioned in this verse,"
+  },
+  {
+   "s": 2368.5,
+   "e": 2374.8,
+   "ar": "لكن لا يعني ذلك أن قتل الكفار مطلقا جائز",
+   "en": "but that does not mean the killing of disbelievers is permissible absolutely,"
+  },
+  {
+   "s": 2374.8,
+   "e": 2382.0,
+   "ar": "فإن الكافر المؤمن لا يجوز قتله",
+   "en": "for the disbeliever under covenant may not be killed,"
+  },
+  {
+   "s": 2382.0,
+   "e": 2387.2,
+   "ar": "المؤمن بعهد أو أمان أو نحو ذلك",
+   "en": "one under a covenant or a guarantee of security or the like,"
+  },
+  {
+   "s": 2387.2,
+   "e": 2388.4,
+   "ar": "لا يجوز قتله",
+   "en": "it is not permissible to kill him,"
+  },
+  {
+   "s": 2388.4,
+   "e": 2391.1,
+   "ar": "لكنه لا يدخل في هذه الآية",
+   "en": "but he does not enter into this verse."
+  },
+  {
+   "s": 2391.1,
+   "e": 2392.7,
+   "ar": "فما يأتي مغفل",
+   "en": "So a fool does not come"
+  },
+  {
+   "s": 2392.7,
+   "e": 2395.1,
+   "ar": "يقول الله عز وجل قال",
+   "en": "saying \"Allah, the Mighty and Majestic, said:"
+  },
+  {
+   "s": 2395.1,
+   "e": 2397.9,
+   "ar": "ومن يقتل مؤمنا متعمدا",
+   "en": "'And whoever kills a believer intentionally,'"
+  },
+  {
+   "s": 2397.9,
+   "e": 2400.4,
+   "ar": "وأنا ما قتلت مؤمنا",
+   "en": "and I did not kill a believer,"
+  },
+  {
+   "s": 2400.4,
+   "e": 2403.4,
+   "ar": "قتلت يهوديا أو نصرانيا",
+   "en": "I killed a Jew or a Christian,\""
+  },
+  {
+   "s": 2403.4,
+   "e": 2410.4,
+   "ar": "لأن قتل من أمنا حرام",
+   "en": "because killing one who has been granted security is forbidden"
+  },
+  {
+   "s": 2410.4,
+   "e": 2413.1,
+   "ar": "ومن كبائر الذنوب",
+   "en": "and among the major sins:"
+  },
+  {
+   "s": 2413.1,
+   "e": 2417.6,
+   "ar": "ومن قتل معاهدا لم يرح رائحة الجنة",
+   "en": "\"Whoever kills one under covenant will not smell the fragrance of Paradise.\""
+  },
+  {
+   "s": 2417.6,
+   "e": 2424.8,
+   "ar": "لكن هذا القيد إنما هو لهذا الوعيد",
+   "en": "But this restriction is only for this threat:"
+  },
+  {
+   "s": 2424.8,
+   "e": 2431.6,
+   "ar": "ومن يقتل مؤمنا متعمدا",
+   "en": "\"And whoever kills a believer intentionally,\""
+  },
+  {
+   "s": 2431.6,
+   "e": 2434.4,
+   "ar": "أي بقفض",
+   "en": "that is, with intent,"
+  },
+  {
+   "s": 2434.4,
+   "e": 2440.4,
+   "ar": "وهذا يخرج من لم يقصد",
+   "en": "and this excludes one who did not intend,"
+  },
+  {
+   "s": 2440.4,
+   "e": 2446.1,
+   "ar": "كمن ضربه بعفاء",
+   "en": "like one who hit him with a stick"
+  },
+  {
+   "s": 2446.1,
+   "e": 2449.5,
+   "ar": "لا تقتل غالبا فمات",
+   "en": "that does not usually kill, and he died:"
+  },
+  {
+   "s": 2449.5,
+   "e": 2452.7,
+   "ar": "هو لم يقصد قتله",
+   "en": "he did not intend to kill him,"
+  },
+  {
+   "s": 2452.7,
+   "e": 2454.1,
+   "ar": "قصد ضربه",
+   "en": "he intended to hit him"
+  },
+  {
+   "s": 2454.1,
+   "e": 2457.2,
+   "ar": "لكن مات",
+   "en": "but he died,"
+  },
+  {
+   "s": 2457.2,
+   "e": 2459.2,
+   "ar": "هذا شبه العمد",
+   "en": "this is quasi-intentional (shibh al-'amd),"
+  },
+  {
+   "s": 2459.2,
+   "e": 2463.4,
+   "ar": "او اطلق رصاصة على شيء",
+   "en": "or he fired a bullet at something"
+  },
+  {
+   "s": 2466.2,
+   "e": 2467.5,
+   "ar": "فاخطأت مثارها",
+   "en": "and missed its target"
+  },
+  {
+   "s": 2468.2,
+   "e": 2469.8,
+   "ar": "فقتلت مسلما",
+   "en": "and killed a Muslim:"
+  },
+  {
+   "s": 2469.8,
+   "e": 2472.7,
+   "ar": "هذا لا يدخل في الوعيد",
+   "en": "this does not enter into the threat."
+  },
+  {
+   "s": 2472.7,
+   "e": 2476.0,
+   "ar": "وكذلك لا يدخل في الوعيد",
+   "en": "Likewise it does not enter into the threat"
+  },
+  {
+   "s": 2476.0,
+   "e": 2477.3,
+   "ar": "من لا قصد له",
+   "en": "for one who has no intent,"
+  },
+  {
+   "s": 2477.3,
+   "e": 2478.6,
+   "ar": "كالمجنون",
+   "en": "like the insane person:"
+  },
+  {
+   "s": 2478.6,
+   "e": 2482.7,
+   "ar": "المجنون",
+   "en": "the insane person,"
+  },
+  {
+   "s": 2482.7,
+   "e": 2484.7,
+   "ar": "لو قتل",
+   "en": "if he kills"
+  },
+  {
+   "s": 2484.7,
+   "e": 2486.3,
+   "ar": "مؤمنا",
+   "en": "a believer,"
+  },
+  {
+   "s": 2486.3,
+   "e": 2488.9,
+   "ar": "فإنه لا يدخل في الوعيد",
+   "en": "he does not enter into the threat"
+  },
+  {
+   "s": 2488.9,
+   "e": 2491.6,
+   "ar": "لأنه لا يقال إنه متعمد",
+   "en": "because he is not said to be intentional"
+  },
+  {
+   "s": 2491.6,
+   "e": 2492.6,
+   "ar": "لأنه لا قصد له",
+   "en": "since he has no intent,"
+  },
+  {
+   "s": 2492.6,
+   "e": 2495.8,
+   "ar": "وكذلك يقول العلماء الصبي الصغير",
+   "en": "and likewise the scholars say of the young child,"
+  },
+  {
+   "s": 2495.8,
+   "e": 2498.2,
+   "ar": "إذا قتل",
+   "en": "if he kills,"
+  },
+  {
+   "s": 2498.2,
+   "e": 2499.8,
+   "ar": "فإنه لا يدخل في الوعيد",
+   "en": "he does not enter into the threat."
+  },
+  {
+   "s": 2499.8,
+   "e": 2501.3,
+   "ar": "طبعا يا أخوة",
+   "en": "Of course, brothers,"
+  },
+  {
+   "s": 2501.3,
+   "e": 2503.0,
+   "ar": "نحن نتكلم عن الوعيد",
+   "en": "we are speaking about the threat,"
+  },
+  {
+   "s": 2503.0,
+   "e": 2506.4,
+   "ar": "لا عن القتل",
+   "en": "not about the killing."
+  },
+  {
+   "s": 2506.4,
+   "e": 2511.3,
+   "ar": "فجزاؤه جهنم",
+   "en": "\"His recompense is Hell,\""
+  },
+  {
+   "s": 2511.3,
+   "e": 2513.0,
+   "ar": "وهذا اسم من أسماء",
+   "en": "and this is a name of the names"
+  },
+  {
+   "s": 2513.0,
+   "e": 2515.4,
+   "ar": "النار والعياذ بالله",
+   "en": "of the Fire, and we seek refuge in Allah,"
+  },
+  {
+   "s": 2515.4,
+   "e": 2518.8,
+   "ar": "خالدا فيها",
+   "en": "\"abiding therein.\""
+  },
+  {
+   "s": 2518.8,
+   "e": 2522.4,
+   "ar": "طيب",
+   "en": "Good."
+  },
+  {
+   "s": 2522.4,
+   "e": 2526.0,
+   "ar": "خالدا فيها",
+   "en": "\"Abiding therein\":"
+  },
+  {
+   "s": 2526.0,
+   "e": 2530.2,
+   "ar": "عقيدة أهل السنة والجماعة",
+   "en": "the creed of Ahl al-Sunnah wa'l-Jama'ah"
+  },
+  {
+   "s": 2530.2,
+   "e": 2533.5,
+   "ar": "أن مرتكب الكبيرة",
+   "en": "is that the committer of a major sin"
+  },
+  {
+   "s": 2533.5,
+   "e": 2537.3,
+   "ar": "مؤمن ناقص الإيمان",
+   "en": "is a believer with deficient faith"
+  },
+  {
+   "s": 2537.3,
+   "e": 2542.2,
+   "ar": "وأنه لا يخلد في النار",
+   "en": "and that he does not abide forever in the Fire,"
+  },
+  {
+   "s": 2542.2,
+   "e": 2548.3,
+   "ar": "فكيف يجاب عن هذه الآية",
+   "en": "so how is this verse answered,"
+  },
+  {
+   "s": 2548.3,
+   "e": 2552.2,
+   "ar": "أو كيف توجه هذه الآية",
+   "en": "or how is this verse directed?"
+  },
+  {
+   "s": 2552.2,
+   "e": 2555.4,
+   "ar": "خالدا فيها",
+   "en": "\"Abiding therein.\""
+  },
+  {
+   "s": 2555.4,
+   "e": 2558.4,
+   "ar": "قال بعض أهل العلم",
+   "en": "Some of the people of knowledge said"
+  },
+  {
+   "s": 2558.4,
+   "e": 2562.7,
+   "ar": "المقصود بهذه الآية",
+   "en": "that what is meant by this verse"
+  },
+  {
+   "s": 2562.7,
+   "e": 2565.7,
+   "ar": "الكافر يقتل مؤمنا",
+   "en": "is a disbeliever who kills a believer."
+  },
+  {
+   "s": 2565.7,
+   "e": 2569.4,
+   "ar": "قالوا في الآية",
+   "en": "They said in the verse"
+  },
+  {
+   "s": 2569.4,
+   "e": 2571.8,
+   "ar": "لم يعين القاتل",
+   "en": "the killer is not specified,"
+  },
+  {
+   "s": 2571.8,
+   "e": 2575.6,
+   "ar": "والمقصود هو الكافر",
+   "en": "and what is meant is the disbeliever,"
+  },
+  {
+   "s": 2575.6,
+   "e": 2576.5,
+   "ar": "يعني",
+   "en": "that is,"
+  },
+  {
+   "s": 2576.5,
+   "e": 2580.7,
+   "ar": "والكافر إذا قتل مؤمنا متعمدا",
+   "en": "a disbeliever when he intentionally kills a believer,"
+  },
+  {
+   "s": 2580.7,
+   "e": 2583.1,
+   "ar": "وهذا ضعيف",
+   "en": "and this is weak"
+  },
+  {
+   "s": 2583.1,
+   "e": 2589.6,
+   "ar": "لأن الكافر يخلد في النار بكفره",
+   "en": "because the disbeliever abides in the Fire by his disbelief"
+  },
+  {
+   "s": 2589.6,
+   "e": 2595.6,
+   "ar": "ولأن الآية عامة",
+   "en": "and because the verse is general."
+  },
+  {
+   "s": 2595.6,
+   "e": 2599.9,
+   "ar": "وقال بعض أهل العلم",
+   "en": "And some of the people of knowledge said"
+  },
+  {
+   "s": 2599.9,
+   "e": 2603.0,
+   "ar": "توجه الآية",
+   "en": "the verse is directed"
+  },
+  {
+   "s": 2603.0,
+   "e": 2607.7,
+   "ar": "بما إذا قتله مستحلا قتله",
+   "en": "to the case where he kills him considering the killing lawful,"
+  },
+  {
+   "s": 2607.7,
+   "e": 2612.0,
+   "ar": "والمستحل يكفر",
+   "en": "and one who considers it lawful becomes a disbeliever,"
+  },
+  {
+   "s": 2612.0,
+   "e": 2615.2,
+   "ar": "وهذا أيضا ضعيف",
+   "en": "and this is also weak"
+  },
+  {
+   "s": 2615.2,
+   "e": 2622.6,
+   "ar": "لأن المستحل يخلد في النار ولو لم يقتل",
+   "en": "because one who considers it lawful abides in the Fire even if he did not kill:"
+  },
+  {
+   "s": 2622.6,
+   "e": 2628.9,
+   "ar": "لو أن شخصا اعتقد أنه يجوز قتل المؤمنين",
+   "en": "if a person believed that killing believers is permissible,"
+  },
+  {
+   "s": 2628.9,
+   "e": 2633.0,
+   "ar": "فإنه يكفر",
+   "en": "he becomes a disbeliever"
+  },
+  {
+   "s": 2633.0,
+   "e": 2635.2,
+   "ar": "حتى لو قعد في بيته",
+   "en": "even if he sat in his house."
+  },
+  {
+   "s": 2635.2,
+   "e": 2643.6,
+   "ar": "وقال بعض أهل العلم",
+   "en": "And some of the people of knowledge said"
+  },
+  {
+   "s": 2643.6,
+   "e": 2651.1,
+   "ar": "هذه مقيدة بقيد إن جازاه",
+   "en": "this is restricted by the condition \"if He recompenses him,\""
+  },
+  {
+   "s": 2651.1,
+   "e": 2657.4,
+   "ar": "يعني يخلد في النار إن جازاه الله بهذا",
+   "en": "that is, he abides in the Fire if Allah recompenses him with this,"
+  },
+  {
+   "s": 2657.4,
+   "e": 2660.3,
+   "ar": "وهذا أيضا بعيد",
+   "en": "and this is also remote,"
+  },
+  {
+   "s": 2660.3,
+   "e": 2666.3,
+   "ar": "فإن المؤمن لا يخلد في النار",
+   "en": "for the believer does not abide in the Fire."
+  },
+  {
+   "s": 2666.3,
+   "e": 2674.0,
+   "ar": "وقال بعض أهل العلم",
+   "en": "And some of the people of knowledge said"
+  },
+  {
+   "s": 2674.0,
+   "e": 2680.4,
+   "ar": "هذا سبب للخلود في النار",
+   "en": "this is a cause for abiding in the Fire"
+  },
+  {
+   "s": 2680.4,
+   "e": 2687.6,
+   "ar": "ويكون الإيمان مانعا من الخلود في النار",
+   "en": "and faith is a preventer from abiding in the Fire,"
+  },
+  {
+   "s": 2687.6,
+   "e": 2693.1,
+   "ar": "فيوجد السبب لعظم الجرم",
+   "en": "so the cause exists because of the greatness of the crime"
+  },
+  {
+   "s": 2693.1,
+   "e": 2697.3,
+   "ar": "ويقابله المانع",
+   "en": "and the preventer opposes it"
+  },
+  {
+   "s": 2697.3,
+   "e": 2699.7,
+   "ar": "فيمنع من الخلود",
+   "en": "so it prevents the abiding."
+  },
+  {
+   "s": 2699.7,
+   "e": 2703.6,
+   "ar": "واضح يا إخوة هذا الوجه",
+   "en": "Is this view clear, brothers?"
+  },
+  {
+   "s": 2703.6,
+   "e": 2704.8,
+   "ar": "هذا وجه جيد",
+   "en": "This is a good view."
+  },
+  {
+   "s": 2704.8,
+   "e": 2708.7,
+   "ar": "يقولون هذا سبب",
+   "en": "They say this is a cause"
+  },
+  {
+   "s": 2708.7,
+   "e": 2710.8,
+   "ar": "للخلود في النار",
+   "en": "for abiding in the Fire"
+  },
+  {
+   "s": 2710.8,
+   "e": 2712.8,
+   "ar": "لعظم الجرم",
+   "en": "because of the greatness of the crime,"
+  },
+  {
+   "s": 2712.8,
+   "e": 2715.1,
+   "ar": "ولكن",
+   "en": "but"
+  },
+  {
+   "s": 2715.1,
+   "e": 2716.8,
+   "ar": "إذا كان القاتل",
+   "en": "if the killer"
+  },
+  {
+   "s": 2716.8,
+   "e": 2717.5,
+   "ar": "مؤمنا",
+   "en": "is a believer,"
+  },
+  {
+   "s": 2717.5,
+   "e": 2721.0,
+   "ar": "فإنه يقابل السبب",
+   "en": "the cause is opposed"
+  },
+  {
+   "s": 2721.0,
+   "e": 2721.8,
+   "ar": "مانع",
+   "en": "by a preventer,"
+  },
+  {
+   "s": 2721.8,
+   "e": 2724.0,
+   "ar": "وهو الإيمان",
+   "en": "which is faith,"
+  },
+  {
+   "s": 2724.0,
+   "e": 2726.8,
+   "ar": "فيمنع من خلوده",
+   "en": "so it prevents his abiding"
+  },
+  {
+   "s": 2727.6,
+   "e": 2728.9,
+   "ar": "في النيران",
+   "en": "in the Fire."
+  },
+  {
+   "s": 2728.9,
+   "e": 2732.6,
+   "ar": "وقال بعض أهل العلم",
+   "en": "And some of the people of knowledge said:"
+  },
+  {
+   "s": 2732.6,
+   "e": 2735.6,
+   "ar": "خالدا فيها",
+   "en": "\"abiding therein\""
+  },
+  {
+   "s": 2735.6,
+   "e": 2741.1,
+   "ar": "أي ماكثا فيها مكثا طويلا",
+   "en": "means staying in it for a long stay."
+  },
+  {
+   "s": 2741.1,
+   "e": 2747.3,
+   "ar": "فقالوا الخلود معناه المكث الطويل",
+   "en": "They said khulud means a long stay,"
+  },
+  {
+   "s": 2747.3,
+   "e": 2756.6,
+   "ar": "ثم هذا المكث قد يكون مؤمدا وقد يكون مؤبدا",
+   "en": "then this stay may be limited and may be eternal:"
+  },
+  {
+   "s": 2756.6,
+   "e": 2759.3,
+   "ar": "قد يكون مؤمدا",
+   "en": "it may be limited,"
+  },
+  {
+   "s": 2759.3,
+   "e": 2763.1,
+   "ar": "أي له حد ينتهي إليه",
+   "en": "that is, it has a limit at which it ends,"
+  },
+  {
+   "s": 2763.1,
+   "e": 2769.0,
+   "ar": "كما في شأن القاتل عمدا",
+   "en": "as in the case of the one who kills intentionally,"
+  },
+  {
+   "s": 2769.0,
+   "e": 2776.4,
+   "ar": "وقد يكون مؤبدا",
+   "en": "and it may be eternal,"
+  },
+  {
+   "s": 2776.4,
+   "e": 2778.4,
+   "ar": "كما في شأن الكفار",
+   "en": "as in the case of the disbelievers,"
+  },
+  {
+   "s": 2778.4,
+   "e": 2783.1,
+   "ar": "والذي يدل على هذا الأدلة",
+   "en": "and what indicates this is the evidences,"
+  },
+  {
+   "s": 2783.1,
+   "e": 2787.9,
+   "ar": "الذي يدل على هذا الأدلة",
+   "en": "what indicates this is the evidences."
+  },
+  {
+   "s": 2787.9,
+   "e": 2789.9,
+   "ar": "ثم",
+   "en": "Then"
+  },
+  {
+   "s": 2789.9,
+   "e": 2794.0,
+   "ar": "قاعدة أهل السنة والجماعة",
+   "en": "the rule of Ahl al-Sunnah wa'l-Jama'ah"
+  },
+  {
+   "s": 2794.0,
+   "e": 2801.9,
+   "ar": "أن كل وعيد ورد على كبيرة دون الشرك",
+   "en": "is that every threat that came concerning a major sin short of polytheism"
+  },
+  {
+   "s": 2801.9,
+   "e": 2806.8,
+   "ar": "مقيد بقول الله عز وجل",
+   "en": "is restricted by the saying of Allah, the Mighty and Majestic:"
+  },
+  {
+   "s": 2806.8,
+   "e": 2811.9,
+   "ar": "ويغفر ما دون ذلك لمن يشاء",
+   "en": "\"and He forgives what is less than that for whom He wills,\" (4:48)"
+  },
+  {
+   "s": 2811.9,
+   "e": 2818.2,
+   "ar": "كل وعيد ورد على كبيرة دون الشرك",
+   "en": "every threat that came concerning a major sin short of polytheism"
+  },
+  {
+   "s": 2818.2,
+   "e": 2821.7,
+   "ar": "مقيد بقول الله عز وجل",
+   "en": "is restricted by the saying of Allah, the Mighty and Majestic:"
+  },
+  {
+   "s": 2821.7,
+   "e": 2825.5,
+   "ar": "ويغفر ما دون ذلك لمن يشاء",
+   "en": "\"and He forgives what is less than that for whom He wills,\""
+  },
+  {
+   "s": 2825.5,
+   "e": 2827.6,
+   "ar": "فإن الله قد يغفر",
+   "en": "for Allah may forgive,"
+  },
+  {
+   "s": 2827.6,
+   "e": 2830.8,
+   "ar": "ولكن انتبهوا",
+   "en": "but pay attention:"
+  },
+  {
+   "s": 2830.8,
+   "e": 2833.3,
+   "ar": "أهل السنة والجماعة",
+   "en": "Ahl al-Sunnah wa'l-Jama'ah,"
+  },
+  {
+   "s": 2833.3,
+   "e": 2836.2,
+   "ar": "إذا أوردوا نصوص الوعيد",
+   "en": "when they cite the texts of threat,"
+  },
+  {
+   "s": 2836.2,
+   "e": 2838.1,
+   "ar": "لا يوردون هذا القيد",
+   "en": "do not cite this restriction"
+  },
+  {
+   "s": 2838.1,
+   "e": 2843.0,
+   "ar": "حتى لا تذهب فائدة الوعيد",
+   "en": "so that the benefit of the threat is not lost,"
+  },
+  {
+   "s": 2843.0,
+   "e": 2845.9,
+   "ar": "وهذا معنى قول بعض أهل العلم",
+   "en": "and this is the meaning of the saying of some of the people of knowledge:"
+  },
+  {
+   "s": 2845.9,
+   "e": 2848.3,
+   "ar": "أمروها كما جاءت",
+   "en": "\"Let them pass as they came,\""
+  },
+  {
+   "s": 2848.3,
+   "e": 2852.2,
+   "ar": "أي أذكروا الوعيد للناس كما جاء",
+   "en": "that is, mention the threat to people as it came"
+  },
+  {
+   "s": 2852.2,
+   "e": 2860.3,
+   "ar": "مع أنك تعتقد أن هذا الوعيد مقيد",
+   "en": "although you believe that this threat is restricted"
+  },
+  {
+   "s": 2860.3,
+   "e": 2862.7,
+   "ar": "بقول الله عز وجل",
+   "en": "by the saying of Allah, the Mighty and Majestic,"
+  },
+  {
+   "s": 2862.7,
+   "e": 2865.2,
+   "ar": "ويغفر ما دون ذلك لمن يشاء",
+   "en": "\"and He forgives what is less than that for whom He wills,\""
+  },
+  {
+   "s": 2865.2,
+   "e": 2869.4,
+   "ar": "لكن إذا جئت تقرأ على الناس الآية",
+   "en": "but when you come to read the verse to the people"
+  },
+  {
+   "s": 2869.4,
+   "e": 2871.7,
+   "ar": "ما تقول لهم وهذا مقيد",
+   "en": "you do not say to them \"and this is restricted\""
+  },
+  {
+   "s": 2871.7,
+   "e": 2875.4,
+   "ar": "حتى لا تذهب فائدة الوعيد",
+   "en": "so that the benefit of the threat is not lost"
+  },
+  {
+   "s": 2875.4,
+   "e": 2877.4,
+   "ar": "من نفوسهم",
+   "en": "from their souls."
+  },
+  {
+   "s": 2877.4,
+   "e": 2881.0,
+   "ar": "وغضب الله عليه",
+   "en": "\"And Allah has become angry with him"
+  },
+  {
+   "s": 2881.0,
+   "e": 2887.1,
+   "ar": "ولعنه أي طرده من رحمته",
+   "en": "and has cursed him,\" that is, expelled him from His mercy,"
+  },
+  {
+   "s": 2887.1,
+   "e": 2891.1,
+   "ar": "وهذا عند أهل العلم",
+   "en": "and this, according to the people of knowledge,"
+  },
+  {
+   "s": 2891.1,
+   "e": 2895.3,
+   "ar": "مقيد بما إذا لم يتوب",
+   "en": "is restricted to the case where he did not repent,"
+  },
+  {
+   "s": 2895.3,
+   "e": 2901.5,
+   "ar": "أما إذا تاب صادقا",
+   "en": "but if he repented sincerely,"
+  },
+  {
+   "s": 2901.5,
+   "e": 2904.9,
+   "ar": "فإن الله يتوب عليه",
+   "en": "Allah accepts his repentance,"
+  },
+  {
+   "s": 2904.9,
+   "e": 2917.6,
+   "ar": "والتوبة تسقط حق الله",
+   "en": "and repentance removes the right of Allah:"
+  },
+  {
+   "s": 2917.6,
+   "e": 2921.7,
+   "ar": "من تاب تاب الله عليه",
+   "en": "whoever repents, Allah accepts his repentance,"
+  },
+  {
+   "s": 2921.7,
+   "e": 2927.6,
+   "ar": "ولكنها لا تسقط حق المخلوقين",
+   "en": "but it does not remove the rights of creatures,"
+  },
+  {
+   "s": 2927.6,
+   "e": 2931.5,
+   "ar": "فيبقى القصاص للأولياء",
+   "en": "so retaliation (qisas) remains for the guardians,"
+  },
+  {
+   "s": 2931.5,
+   "e": 2935.6,
+   "ar": "وإن عفوا فذلك خير",
+   "en": "\"but if they pardon, that is better,\""
+  },
+  {
+   "s": 2935.6,
+   "e": 2941.4,
+   "ar": "ويبقى حق المقتول",
+   "en": "and the right of the one killed remains,"
+  },
+  {
+   "s": 2941.4,
+   "e": 2945.4,
+   "ar": "يعني حق للمخلوق",
+   "en": "that is, a right of a creature,"
+  },
+  {
+   "s": 2945.4,
+   "e": 2956.3,
+   "ar": "وسيسأل ربه ويقول يا رب سل هذا لم قتلني",
+   "en": "and he will ask his Lord and say \"O Lord, ask this one why he killed me,\""
+  },
+  {
+   "s": 2956.3,
+   "e": 2970.8,
+   "ar": "وقد يقتص للمخلوق من قاتله",
+   "en": "and retaliation may be taken for the creature from his killer,"
+  },
+  {
+   "s": 2970.8,
+   "e": 2972.6,
+   "ar": "وقد يعفو الله",
+   "en": "and Allah may pardon,"
+  },
+  {
+   "s": 2972.6,
+   "e": 2975.5,
+   "ar": "لكن ذهب جمع من العلماء",
+   "en": "but a group of the scholars held"
+  },
+  {
+   "s": 2975.5,
+   "e": 2979.1,
+   "ar": "إلى أنه إن تاب في الدنيا",
+   "en": "that if he repents in this world,"
+  },
+  {
+   "s": 2979.1,
+   "e": 2982.1,
+   "ar": "أرضى الله خصمه يوم القيامة",
+   "en": "Allah satisfies his opponent on the Day of Resurrection,"
+  },
+  {
+   "s": 2982.1,
+   "e": 2985.2,
+   "ar": "إن تاب في الدنيا",
+   "en": "if he repents in this world,"
+  },
+  {
+   "s": 2985.2,
+   "e": 2989.6,
+   "ar": "أرضى الله خصمه يوم القيامة",
+   "en": "Allah satisfies his opponent on the Day of Resurrection."
+  },
+  {
+   "s": 2989.6,
+   "e": 2998.9,
+   "ar": "بقي ما جاء عن ابن عباس رضي الله عنهما",
+   "en": "There remains what came from Ibn 'Abbas, may Allah be pleased with them both,"
+  },
+  {
+   "s": 2998.9,
+   "e": 3000.0,
+   "ar": "أنه قال",
+   "en": "that he said"
+  },
+  {
+   "s": 3000.0,
+   "e": 3002.4,
+   "ar": "إن القاتل عمدا",
+   "en": "that the one who kills intentionally"
+  },
+  {
+   "s": 3002.4,
+   "e": 3004.7,
+   "ar": "لا توبة له",
+   "en": "has no repentance,"
+  },
+  {
+   "s": 3004.7,
+   "e": 3008.7,
+   "ar": "لا توبة له",
+   "en": "has no repentance,"
+  },
+  {
+   "s": 3008.7,
+   "e": 3015.9,
+   "ar": "وقد جاء عنه رأيان في المسألة",
+   "en": "and two opinions came from him on the matter,"
+  },
+  {
+   "s": 3015.9,
+   "e": 3018.8,
+   "ar": "لكن على هذا الرأي",
+   "en": "but on this opinion,"
+  },
+  {
+   "s": 3018.8,
+   "e": 3021.5,
+   "ar": "فما توجيهه",
+   "en": "what is its explanation?"
+  },
+  {
+   "s": 3021.5,
+   "e": 3024.2,
+   "ar": "قال بعض أهل العلم",
+   "en": "Some of the people of knowledge said"
+  },
+  {
+   "s": 3024.2,
+   "e": 3028.6,
+   "ar": "مقصوده أنه لا يوفق للتوبة",
+   "en": "what he meant is that he is not granted success in repentance,"
+  },
+  {
+   "s": 3028.6,
+   "e": 3034.3,
+   "ar": "فالقتل العمد ورطة لا مخرج منها",
+   "en": "for intentional killing is a predicament with no way out,"
+  },
+  {
+   "s": 3034.3,
+   "e": 3037.8,
+   "ar": "فلا يوفق للتوبة",
+   "en": "so he is not granted success in repentance,"
+  },
+  {
+   "s": 3037.8,
+   "e": 3040.7,
+   "ar": "ولو تاب لتاب الله عليه",
+   "en": "but if he repented, Allah would accept his repentance,"
+  },
+  {
+   "s": 3040.7,
+   "e": 3044.7,
+   "ar": "وهذا مثل قول النبي صلى الله عليه وسلم",
+   "en": "and this is like the saying of the Prophet, peace and blessings be upon him:"
+  },
+  {
+   "s": 3044.7,
+   "e": 3049.4,
+   "ar": "إن الله حجب التوبة عن كل صاحب بدعة",
+   "en": "\"Indeed Allah has veiled repentance from every person of innovation,\""
+  },
+  {
+   "s": 3049.4,
+   "e": 3054.7,
+   "ar": "أي أنه لا يوفق للتوبة",
+   "en": "that is, he is not granted success in repentance."
+  },
+  {
+   "s": 3054.7,
+   "e": 3057.8,
+   "ar": "بل ذهب بعض أهل العلم",
+   "en": "Indeed some of the people of knowledge held"
+  },
+  {
+   "s": 3057.8,
+   "e": 3061.1,
+   "ar": "إلى أن القتل عمدا",
+   "en": "that intentional killing"
+  },
+  {
+   "s": 3061.1,
+   "e": 3066.0,
+   "ar": "قد يؤول بصاحبه إلى الكفر",
+   "en": "may lead its doer to disbelief,"
+  },
+  {
+   "s": 3066.0,
+   "e": 3071.7,
+   "ar": "فتضيق نفسه حتى يكفر",
+   "en": "so his soul becomes constricted until he disbelieves,"
+  },
+  {
+   "s": 3071.7,
+   "e": 3075.1,
+   "ar": "وهذا أحد الوجوه",
+   "en": "and this is one of the explanations"
+  },
+  {
+   "s": 3075.1,
+   "e": 3079.3,
+   "ar": "التي وجه بها بعض أهل العلم الآية",
+   "en": "by which some of the people of knowledge explained the verse"
+  },
+  {
+   "s": 3079.3,
+   "e": 3081.7,
+   "ar": "خالدا فيها",
+   "en": "\"abiding therein\":"
+  },
+  {
+   "s": 3081.7,
+   "e": 3084.0,
+   "ar": "قالوا إنه يقتل",
+   "en": "they said he kills,"
+  },
+  {
+   "s": 3084.0,
+   "e": 3086.2,
+   "ar": "فتضيق نفسه",
+   "en": "so his soul becomes constricted"
+  },
+  {
+   "s": 3086.2,
+   "e": 3090.2,
+   "ar": "ولا يتوب حتى يقع في الكفر بالله",
+   "en": "and he does not repent until he falls into disbelief in Allah,"
+  },
+  {
+   "s": 3090.2,
+   "e": 3091.4,
+   "ar": "عز وجل",
+   "en": "the Mighty and Majestic,"
+  },
+  {
+   "s": 3091.4,
+   "e": 3093.9,
+   "ar": "فيكون مخلدا في النار",
+   "en": "so he abides in the Fire."
+  },
+  {
+   "s": 3093.9,
+   "e": 3097.6,
+   "ar": "هذا وجه",
+   "en": "This is one explanation,"
+  },
+  {
+   "s": 3097.6,
+   "e": 3100.4,
+   "ar": "والوجه الثاني",
+   "en": "and the second explanation"
+  },
+  {
+   "s": 3100.4,
+   "e": 3105.1,
+   "ar": "أن مراد بن عباس رضي الله عنهما",
+   "en": "is that what Ibn 'Abbas, may Allah be pleased with them both, meant"
+  },
+  {
+   "s": 3105.1,
+   "e": 3109.2,
+   "ar": "أن توبته لا تكون تامة",
+   "en": "is that his repentance is not complete,"
+  },
+  {
+   "s": 3109.2,
+   "e": 3112.1,
+   "ar": "ومعنى لا تكون تامة",
+   "en": "and the meaning of \"not complete\""
+  },
+  {
+   "s": 3112.1,
+   "e": 3115.2,
+   "ar": "أنها لا تسقط جميع الحقوق",
+   "en": "is that it does not remove all the rights,"
+  },
+  {
+   "s": 3115.2,
+   "e": 3119.7,
+   "ar": "إذ يبقى حق الأولياء قائما",
+   "en": "since the right of the guardians remains standing,"
+  },
+  {
+   "s": 3119.7,
+   "e": 3125.3,
+   "ar": "فلهم حق القصاص ولو تاب",
+   "en": "so they have the right of retaliation even if he repents,"
+  },
+  {
+   "s": 3125.3,
+   "e": 3132.6,
+   "ar": "ويبقى حق المقتول يوم القيامة قائما",
+   "en": "and the right of the one killed on the Day of Resurrection remains standing,"
+  },
+  {
+   "s": 3132.6,
+   "e": 3138.6,
+   "ar": "فكانت التوبة ناقصة لنقص أثارها",
+   "en": "so the repentance was deficient due to the deficiency of its effects,"
+  },
+  {
+   "s": 3138.6,
+   "e": 3142.7,
+   "ar": "لأن الأصل يا إخوة أن التوبة تهدم الذنب",
+   "en": "because the principle, brothers, is that repentance demolishes the sin"
+  },
+  {
+   "s": 3142.7,
+   "e": 3146.7,
+   "ar": "وتهدم جميع أثاره",
+   "en": "and demolishes all its effects,"
+  },
+  {
+   "s": 3146.7,
+   "e": 3151.2,
+   "ar": "فمراد بن عباس رضي الله عنهما",
+   "en": "so what Ibn 'Abbas, may Allah be pleased with them both, meant"
+  },
+  {
+   "s": 3151.2,
+   "e": 3154.6,
+   "ar": "أنها ليست تامة",
+   "en": "is that it is not complete,"
+  },
+  {
+   "s": 3154.6,
+   "e": 3157.8,
+   "ar": "وليس المقصود أنها ليست مقبولة",
+   "en": "and the intention is not that it is not accepted"
+  },
+  {
+   "s": 3157.8,
+   "e": 3160.2,
+   "ar": "مطلقا",
+   "en": "at all,"
+  },
+  {
+   "s": 3160.2,
+   "e": 3162.5,
+   "ar": "وهذا لا بد من توجيهه",
+   "en": "and this must be explained"
+  },
+  {
+   "s": 3162.5,
+   "e": 3164.2,
+   "ar": "ليتفق",
+   "en": "so that it agrees"
+  },
+  {
+   "s": 3164.2,
+   "e": 3165.3,
+   "ar": "مع",
+   "en": "with what Ahl al-Sunnah"
+  },
+  {
+   "s": 3165.3,
+   "e": 3168.4,
+   "ar": "ما أجمع عليه أهل السنة",
+   "en": "and the Jama'ah unanimously agreed upon."
+  },
+  {
+   "s": 3168.4,
+   "e": 3171.2,
+   "ar": "والجماعان",
+   "en": "He, may Allah have mercy on him, said:"
+  },
+  {
+   "s": 3171.2,
+   "e": 3173.9,
+   "ar": "قال رحمه الله",
+   "en": "\"And His saying:"
+  },
+  {
+   "s": 3173.9,
+   "e": 3174.9,
+   "ar": "وقوله",
+   "en": "'That is because they followed what angered Allah"
+  },
+  {
+   "s": 3174.9,
+   "e": 3178.3,
+   "ar": "ذلك بأنهم اتبعوا ما أسخط الله",
+   "en": "and disliked His pleasure,"
+  },
+  {
+   "s": 3178.3,
+   "e": 3179.8,
+   "ar": "وكرهوا رضوانه",
+   "en": "so He rendered their deeds worthless.'\" (47:28)"
+  },
+  {
+   "s": 3179.8,
+   "e": 3181.3,
+   "ar": "فأحبط أعمالهم",
+   "en": "Yes,"
+  },
+  {
+   "s": 3181.3,
+   "e": 3182.3,
+   "ar": "نعم",
+   "en": "\"that,\""
+  },
+  {
+   "s": 3182.3,
+   "e": 3184.0,
+   "ar": "ذلك",
+   "en": "that is, that bad state"
+  },
+  {
+   "s": 3184.0,
+   "e": 3187.2,
+   "ar": "أي ذلك الحال السيء",
+   "en": "of the angels at death"
+  },
+  {
+   "s": 3187.2,
+   "e": 3191.9,
+   "ar": "من كون الملائكة عند الموت",
+   "en": "striking their faces and backs:"
+  },
+  {
+   "s": 3191.9,
+   "e": 3196.0,
+   "ar": "يضربون وجوههم وأدبارهم",
+   "en": "the disbeliever at his death"
+  },
+  {
+   "s": 3196.0,
+   "e": 3202.5,
+   "ar": "فالكافر عند موته",
+   "en": "is struck by the angels on his face"
+  },
+  {
+   "s": 3202.5,
+   "e": 3206.2,
+   "ar": "تضربه الملائكة على وجهه",
+   "en": "and struck on his back,"
+  },
+  {
+   "s": 3206.2,
+   "e": 3212.5,
+   "ar": "وتضربه على دبره",
+   "en": "and that"
+  },
+  {
+   "s": 3212.5,
+   "e": 3217.1,
+   "ar": "وذلك",
+   "en": "is because they followed what angered Allah"
+  },
+  {
+   "s": 3217.1,
+   "e": 3223.2,
+   "ar": "بسبب أنهم اتبعوا ما أسخط الله",
+   "en": "and disliked His pleasure."
+  },
+  {
+   "s": 3223.2,
+   "e": 3226.9,
+   "ar": "وكرهوا رضوانه",
+   "en": "And in this verse"
+  },
+  {
+   "s": 3226.9,
+   "e": 3229.2,
+   "ar": "وفي هذه الآية",
+   "en": "is the affirmation of the attribute of displeasure (sakhat) for Allah, the Mighty and Majestic,"
+  },
+  {
+   "s": 3229.2,
+   "e": 3234.7,
+   "ar": "إثبات صفة الصخط لله عز وجل",
+   "en": "and it is like anger,"
+  },
+  {
+   "s": 3234.7,
+   "e": 3238.7,
+   "ar": "وهو كالغضب",
+   "en": "an attribute by choice,"
+  },
+  {
+   "s": 3238.7,
+   "e": 3242.7,
+   "ar": "صفة اختيارية",
+   "en": "and displeasure, according to many scholars,"
+  },
+  {
+   "s": 3242.7,
+   "e": 3250.4,
+   "ar": "والصخط عند كثير من العلماء",
+   "en": "is synonymous with anger,"
+  },
+  {
+   "s": 3250.4,
+   "e": 3253.0,
+   "ar": "مرادف للغضب",
+   "en": "so they are of one meaning:"
+  },
+  {
+   "s": 3253.0,
+   "e": 3257.0,
+   "ar": "فهما بمعنى واحد",
+   "en": "it is said \"He is displeased with you\" and \"He is angry with you\""
+  },
+  {
+   "s": 3257.0,
+   "e": 3262.0,
+   "ar": "يقال صخط عليك ويقال غضب عليك",
+   "en": "with one meaning."
+  },
+  {
+   "s": 3262.7,
+   "e": 3265.0,
+   "ar": "بمعنى واحد",
+   "en": "And some scholars distinguished between them,"
+  },
+  {
+   "s": 3265.6,
+   "e": 3271.3,
+   "ar": "وفرق بينهما بعض العلماء",
+   "en": "and some scholars said"
+  },
+  {
+   "s": 3271.3,
+   "e": 3273.0,
+   "ar": "فقال بعض العلماء",
+   "en": "displeasure is the first level of anger,"
+  },
+  {
+   "s": 3273.7,
+   "e": 3278.6,
+   "ar": "الصخط هو أول مراتب الغضب",
+   "en": "and they said anger has three levels:"
+  },
+  {
+   "s": 3278.6,
+   "e": 3286.9,
+   "ar": "وقالوا إن الغضب ثلاث مراتب",
+   "en": "sakhat, ghadab and maqt,"
+  },
+  {
+   "s": 3286.9,
+   "e": 3293.3,
+   "ar": "صخب وغضب ومقت",
+   "en": "sakhat is the first level of anger,"
+  },
+  {
+   "s": 3293.3,
+   "e": 3299.3,
+   "ar": "الصخب اول مراتب الغضب",
+   "en": "then ghadab,"
+  },
+  {
+   "s": 3299.3,
+   "e": 3301.2,
+   "ar": "ثم الغضب",
+   "en": "then maqt, which is the most intense anger,"
+  },
+  {
+   "s": 3301.2,
+   "e": 3304.7,
+   "ar": "ثم المقت وهو اشد الغضب",
+   "en": "so they said sakhat is the first level of anger"
+  },
+  {
+   "s": 3305.6,
+   "e": 3311.5,
+   "ar": "فقالوا الصخب اول مراتب الغضب",
+   "en": ""
+  },
+  {
+   "s": 3312.3,
+   "e": 3316.4,
+   "ar": "وفرق بينهما بعض العلماء",
+   "en": "and some scholars distinguished between them"
+  },
+  {
+   "s": 3316.4,
+   "e": 3322.4,
+   "ar": "بان الغضب يقع من الكبير عالماء",
+   "en": "in that anger occurs from the greater toward the lesser"
+  },
+  {
+   "s": 3322.5,
+   "e": 3323.2,
+   "ar": "على الصغير",
+   "en": "and from the lesser toward the greater,"
+  },
+  {
+   "s": 3323.2,
+   "e": 3326.2,
+   "ar": "ومن الصغير على الكبير",
+   "en": "so the greater becomes angry"
+  },
+  {
+   "s": 3326.2,
+   "e": 3328.8,
+   "ar": "فالكبير يغضب",
+   "en": "with the lesser"
+  },
+  {
+   "s": 3328.8,
+   "e": 3329.9,
+   "ar": "من الصغير",
+   "en": "and the lesser becomes angry"
+  },
+  {
+   "s": 3329.9,
+   "e": 3332.4,
+   "ar": "والصغير يغضب",
+   "en": "with the greater,"
+  },
+  {
+   "s": 3332.4,
+   "e": 3333.1,
+   "ar": "من الكبير",
+   "en": "but displeasure"
+  },
+  {
+   "s": 3333.1,
+   "e": 3336.0,
+   "ar": "أما الصخط",
+   "en": "occurs only"
+  },
+  {
+   "s": 3336.0,
+   "e": 3338.0,
+   "ar": "فلا يكون إلا",
+   "en": "from the greater toward the lesser,"
+  },
+  {
+   "s": 3338.0,
+   "e": 3339.5,
+   "ar": "من الكبير على الصغير",
+   "en": "so it is said of the lesser, if he is angry"
+  },
+  {
+   "s": 3339.5,
+   "e": 3345.8,
+   "ar": "فيقال للصغير إذا غضب",
+   "en": "with his father, \"he became angry,\""
+  },
+  {
+   "s": 3345.8,
+   "e": 3347.4,
+   "ar": "من أبيه غضب",
+   "en": "and it is not said"
+  },
+  {
+   "s": 3347.4,
+   "e": 3349.6,
+   "ar": "ولا يقال",
+   "en": "\"he was displeased,\""
+  },
+  {
+   "s": 3349.6,
+   "e": 3351.1,
+   "ar": "صخط",
+   "en": "so anger occurs"
+  },
+  {
+   "s": 3351.1,
+   "e": 3355.7,
+   "ar": "فالغضب يكون",
+   "en": "from the greater toward the lesser"
+  },
+  {
+   "s": 3355.7,
+   "e": 3357.7,
+   "ar": "من الكبير على الصغير",
+   "en": "and from the lesser toward the greater,"
+  },
+  {
+   "s": 3357.7,
+   "e": 3360.3,
+   "ar": "ويكون من الصغير على الكبير",
+   "en": "but displeasure"
+  },
+  {
+   "s": 3360.3,
+   "e": 3361.4,
+   "ar": "أما الصخط",
+   "en": "occurs only from the greater toward the lesser."
+  },
+  {
+   "s": 3361.4,
+   "e": 3368.9,
+   "ar": "فإنما يكون من الكبير على الصغير",
+   "en": "So some of the people of knowledge,"
+  },
+  {
+   "s": 3368.9,
+   "e": 3373.2,
+   "ar": "إذن بعض أهل العلم",
+   "en": "indeed most of them, see that displeasure is anger,"
+  },
+  {
+   "s": 3373.2,
+   "e": 3376.8,
+   "ar": "بل أكثرهم يرون أن الصخط هو الغضب",
+   "en": "and some of them see that displeasure is the first level of anger,"
+  },
+  {
+   "s": 3376.8,
+   "e": 3385.0,
+   "ar": "وبعضهم يرون أن الصخط أول مراتب الغضب",
+   "en": "so it is a type of anger,"
+  },
+  {
+   "s": 3385.0,
+   "e": 3387.2,
+   "ar": "فهو نوع من الغضب",
+   "en": "and some of them see that anger is more general than displeasure in terms of who it occurs from,"
+  },
+  {
+   "s": 3387.2,
+   "e": 3398.2,
+   "ar": "وبعضهم يرون أن الغضب أعم من الصخط من جهة من يقع منه",
+   "en": "so anger occurs from the greater toward the lesser and from the lesser toward the greater,"
+  },
+  {
+   "s": 3398.2,
+   "e": 3404.8,
+   "ar": "فالغضب يقع من الكبير على الصغير ومن الصغير على الكبير",
+   "en": "but displeasure occurs only from the greater toward the lesser,"
+  },
+  {
+   "s": 3404.8,
+   "e": 3409.9,
+   "ar": "أما الصخط فلا يقع إلا من الكبير على الصغير",
+   "en": "and there is no objection to any of these in this attribute."
+  },
+  {
+   "s": 3409.9,
+   "e": 3417.6,
+   "ar": "ولا مانع من كل هذه في هذه الصفة",
+   "en": "So displeasure is anger"
+  },
+  {
+   "s": 3417.6,
+   "e": 3421.9,
+   "ar": "فالصخط غضب",
+   "en": "and a type of it,"
+  },
+  {
+   "s": 3421.9,
+   "e": 3424.3,
+   "ar": "وهو نوع منه",
+   "en": "and it occurs from Allah, the Mighty and Majestic,"
+  },
+  {
+   "s": 3424.3,
+   "e": 3428.0,
+   "ar": "وهو واقع من الله عز وجل",
+   "en": "toward whoever deserves that,"
+  },
+  {
+   "s": 3428.0,
+   "e": 3433.8,
+   "ar": "على من يستحق ذلك",
+   "en": "and what is intended"
+  },
+  {
+   "s": 3433.8,
+   "e": 3438.9,
+   "ar": "والمقصود",
+   "en": "is the affirmation of the attribute of displeasure for Allah,"
+  },
+  {
+   "s": 3438.9,
+   "e": 3442.5,
+   "ar": "إثبات صفة الصخط لله",
+   "en": "the Mighty and Majestic."
+  },
+  {
+   "s": 3442.5,
+   "e": 3447.6,
+   "ar": "عز وجل",
+   "en": "Good, perhaps we"
+  },
+  {
+   "s": 3447.6,
+   "e": 3453.3,
+   "ar": "طيب لعلنا",
+   "en": "stop at this point"
+  },
+  {
+   "s": 3453.3,
+   "e": 3455.8,
+   "ar": "نقف عند هذا الموطن",
+   "en": "and complete next week,"
+  },
+  {
+   "s": 3455.8,
+   "e": 3458.2,
+   "ar": "ونكمل الأسبوع القادم",
+   "en": "if Allah, the Mighty and Majestic, wills."
+  },
+  {
+   "s": 3458.2,
+   "e": 3460.2,
+   "ar": "إن شاء الله عز وجل",
+   "en": "We seek refuge in Allah from Allah's anger"
+  },
+  {
+   "s": 3460.2,
+   "e": 3462.8,
+   "ar": "نعوذ بالله من غضب الله",
+   "en": "and we ask Allah, the Mighty and Majestic,"
+  },
+  {
+   "s": 3462.8,
+   "e": 3465.4,
+   "ar": "ونسأل الله عز وجل",
+   "en": "to grant us success in what He loves and is pleased with."
+  },
+  {
+   "s": 3465.4,
+   "e": 3469.9,
+   "ar": "أن يوفقنا إلى ما يحب ويرضى",
+   "en": "And we answer some of our brothers' questions,"
+  },
+  {
+   "s": 3469.9,
+   "e": 3473.2,
+   "ar": "ونجيب عن بعض أسئلة إخواننا",
+   "en": "and before answering"
+  },
+  {
+   "s": 3473.2,
+   "e": 3475.3,
+   "ar": "وقبل الإجابة",
+   "en": "I alert the brothers that I apologize for the afternoon lesson today"
+  },
+  {
+   "s": 3475.3,
+   "e": 3479.5,
+   "ar": "أنبه الإخوة إلى أني أعتدر عن درس العصر اليوم",
+   "en": "because of an essential commitment"
+  },
+  {
+   "s": 3479.5,
+   "e": 3482.3,
+   "ar": "لالتزام ضروري",
+   "en": "that I could not arrange,"
+  },
+  {
+   "s": 3482.3,
+   "e": 3485.6,
+   "ar": "لم أستطع تدبيره",
+   "en": "and I was trying to arrange it"
+  },
+  {
+   "s": 3485.6,
+   "e": 3488.0,
+   "ar": "وكنت أحاول تدبره",
+   "en": "but it was not made easy for me,"
+  },
+  {
+   "s": 3488.0,
+   "e": 3490.6,
+   "ar": "إلا أنه لم يتيسر لي",
+   "en": "so I apologize for the afternoon lesson today,"
+  },
+  {
+   "s": 3490.6,
+   "e": 3492.8,
+   "ar": "فأعتذر عن درس العصر اليوم",
+   "en": "and tomorrow, if Allah wills, we will sit"
+  },
+  {
+   "s": 3492.8,
+   "e": 3494.6,
+   "ar": "وغدا إن شاء الله سنجلس",
+   "en": "in the legal maxims (al-qawa'id al-fiqhiyyah),"
+  },
+  {
+   "s": 3494.6,
+   "e": 3497.4,
+   "ar": "في القواعد الفقهية",
+   "en": "and perhaps we answer something"
+  },
+  {
+   "s": 3497.4,
+   "e": 3499.5,
+   "ar": "ولعلنا نجيب عن شيء",
+   "en": "of the brothers' questions."
+  },
+  {
+   "s": 3499.5,
+   "e": 3501.2,
+   "ar": "من أسئلة الإخوة",
+   "en": "And Allah knows best."
+  },
+  {
+   "s": 3501.2,
+   "e": 3502.5,
+   "ar": "والله أعلم",
+   "en": "May Allah reward you with good and bless you"
+  },
+  {
+   "s": 3502.5,
+   "e": 3508.7,
+   "ar": "جزاكم الله خيرا وبرك فيكم",
+   "en": "and benefit through you."
+  },
+  {
+   "s": 3508.7,
+   "e": 3509.5,
+   "ar": "ونفع بكم",
+   "en": "This questioner says:"
+  },
+  {
+   "s": 3509.5,
+   "e": 3512.1,
+   "ar": "هذا سائر يقول",
+   "en": "What is the ruling on a woman wearing white clothing"
+  },
+  {
+   "s": 3512.1,
+   "e": 3515.1,
+   "ar": "ما حكم لبس المرأة لباسا أبيض",
+   "en": "for hajj and 'umrah?"
+  },
+  {
+   "s": 3515.1,
+   "e": 3516.3,
+   "ar": "لأجل الحج والعمرة",
+   "en": "A woman"
+  },
+  {
+   "s": 3516.3,
+   "e": 3519.0,
+   "ar": "المرأة",
+   "en": "is not required to wear specific clothing"
+  },
+  {
+   "s": 3519.0,
+   "e": 3523.8,
+   "ar": "لا يلزمها أن تلبس لباسا معينا",
+   "en": "in her ihram;"
+  },
+  {
+   "s": 3523.8,
+   "e": 3526.7,
+   "ar": "في إحرامها",
+   "en": "rather she is required to avoid adornment,"
+  },
+  {
+   "s": 3526.7,
+   "e": 3530.9,
+   "ar": "وإنما يلزمها أن تجتنب الزينة",
+   "en": "so she wears her usual clothes in any color"
+  },
+  {
+   "s": 3530.9,
+   "e": 3536.3,
+   "ar": "فتلبس الثياب المعتادة بأي لون",
+   "en": "provided there is no adornment in that."
+  },
+  {
+   "s": 3536.3,
+   "e": 3541.9,
+   "ar": "بشرط أن لا يكون في ذلك زينة",
+   "en": "And may she wear white?"
+  },
+  {
+   "s": 3541.9,
+   "e": 3547.0,
+   "ar": "وهل يجوز لها أن تلبس الأبيض",
+   "en": "Yes, she may wear white"
+  },
+  {
+   "s": 3547.0,
+   "e": 3550.6,
+   "ar": "نعم يجوز لها أن تلبس الأبيض",
+   "en": "with two conditions:"
+  },
+  {
+   "s": 3550.6,
+   "e": 3551.3,
+   "ar": "بشرطين",
+   "en": "the first condition"
+  },
+  {
+   "s": 3551.3,
+   "e": 3555.0,
+   "ar": "الشرط الأول",
+   "en": "is that she not believe"
+  },
+  {
+   "s": 3555.0,
+   "e": 3556.6,
+   "ar": "أن لا تعتقد",
+   "en": "that this is a means of nearness in ihram,"
+  },
+  {
+   "s": 3556.6,
+   "e": 3560.0,
+   "ar": "أن ذلك قربه في الإحرام",
+   "en": "for this is not established"
+  },
+  {
+   "s": 3560.0,
+   "e": 3563.4,
+   "ar": "فإن هذا لم يثبت",
+   "en": "and did not come,"
+  },
+  {
+   "s": 3563.4,
+   "e": 3564.1,
+   "ar": "ولم يرد",
+   "en": "and the second condition"
+  },
+  {
+   "s": 3564.1,
+   "e": 3567.7,
+   "ar": "والشرط الثاني",
+   "en": "is that she not imitate men,"
+  },
+  {
+   "s": 3567.7,
+   "e": 3570.8,
+   "ar": "أن لا تتشبه بالرجال",
+   "en": "so her wearing"
+  },
+  {
+   "s": 3570.8,
+   "e": 3574.1,
+   "ar": "فلا يكون لبسها",
+   "en": "white"
+  },
+  {
+   "s": 3574.1,
+   "e": 3575.3,
+   "ar": "الأبيض",
+   "en": "should not be like the wearing of men,"
+  },
+  {
+   "s": 3575.3,
+   "e": 3576.6,
+   "ar": "كلبس الرجال",
+   "en": "but differ in"
+  },
+  {
+   "s": 3576.6,
+   "e": 3579.9,
+   "ar": "وإنما تختلف في",
+   "en": "that is,"
+  },
+  {
+   "s": 3579.9,
+   "e": 3581.3,
+   "ar": "يعني",
+   "en": "the form of her clothing,"
+  },
+  {
+   "s": 3581.3,
+   "e": 3583.0,
+   "ar": "هيئة لباسها",
+   "en": "and I mean by this the usual wearing,"
+  },
+  {
+   "s": 3583.0,
+   "e": 3584.5,
+   "ar": "وأقصد باللبس المعتاد",
+   "en": "not in ihram,"
+  },
+  {
+   "s": 3584.5,
+   "e": 3585.4,
+   "ar": "وليس في الإحرام",
+   "en": "because the clothing of men in ihram differs"
+  },
+  {
+   "s": 3585.4,
+   "e": 3587.9,
+   "ar": "لأن لباس الرجال في الإحرام يختلف",
+   "en": "certainly from the clothing of women,"
+  },
+  {
+   "s": 3587.9,
+   "e": 3589.8,
+   "ar": "يقينا عن لباس النساء",
+   "en": "but the intent in general"
+  },
+  {
+   "s": 3589.8,
+   "e": 3591.6,
+   "ar": "لكن المقصود في الجملة",
+   "en": "is that she not wear a garment"
+  },
+  {
+   "s": 3591.6,
+   "e": 3593.4,
+   "ar": "ما تلبس ثوبا",
+   "en": "like the garment of men"
+  },
+  {
+   "s": 3593.4,
+   "e": 3595.1,
+   "ar": "مثل ثوب الرجال",
+   "en": "or close to it,"
+  },
+  {
+   "s": 3595.1,
+   "e": 3597.7,
+   "ar": "ولا قريبا منه",
+   "en": "but wear"
+  },
+  {
+   "s": 3597.7,
+   "e": 3599.1,
+   "ar": "وإنما تلبس",
+   "en": "in the form of women's clothing,"
+  },
+  {
+   "s": 3599.1,
+   "e": 3601.7,
+   "ar": "على هيئة لباس النساء",
+   "en": "so if"
+  },
+  {
+   "s": 3601.7,
+   "e": 3603.9,
+   "ar": "فإذا تحقق",
+   "en": "these two conditions are met,"
+  },
+  {
+   "s": 3603.9,
+   "e": 3605.0,
+   "ar": "هذان الشرطان",
+   "en": "then it is permissible for a woman"
+  },
+  {
+   "s": 3605.0,
+   "e": 3607.4,
+   "ar": "فإنه يجوز للمرأة",
+   "en": "to wear white."
+  },
+  {
+   "s": 3607.4,
+   "e": 3609.2,
+   "ar": "أن تلبس الأبيض",
+   "en": "Yes."
+  },
+  {
+   "s": 3609.2,
+   "e": 3609.6,
+   "ar": "نعم",
+   "en": "May Allah be good to you."
+  },
+  {
+   "s": 3609.6,
+   "e": 3612.3,
+   "ar": "أحسن الله إليكم",
+   "en": "This one says: \"It is problematic for me,"
+  },
+  {
+   "s": 3612.3,
+   "e": 3614.6,
+   "ar": "هذا يقول أشكال علي",
+   "en": "your saying that Allah's pleasure is greater than all delight,"
+  },
+  {
+   "s": 3614.6,
+   "e": 3616.7,
+   "ar": "قولكم رضا الله أكبر من كل نعيم",
+   "en": "and seeing Allah,"
+  },
+  {
+   "s": 3616.7,
+   "e": 3617.7,
+   "ar": "ورؤية الله",
+   "en": "seeing Allah, the Mighty and Majestic.\""
+  },
+  {
+   "s": 3617.7,
+   "e": 3621.8,
+   "ar": "رؤية الله عز وجل",
+   "en": "This is the addition"
+  },
+  {
+   "s": 3621.8,
+   "e": 3623.1,
+   "ar": "هذه الزيادة",
+   "en": "over the delight of Paradise,"
+  },
+  {
+   "s": 3623.1,
+   "e": 3627.1,
+   "ar": "على نعيم الجنة",
+   "en": "so they have Paradise"
+  },
+  {
+   "s": 3627.1,
+   "e": 3631.0,
+   "ar": "فهم لهم الجنة",
+   "en": "with its delight"
+  },
+  {
+   "s": 3631.0,
+   "e": 3632.1,
+   "ar": "بنعيمها",
+   "en": "and an addition,"
+  },
+  {
+   "s": 3632.1,
+   "e": 3634.3,
+   "ar": "وزيادة",
+   "en": "and the addition is seeing Allah,"
+  },
+  {
+   "s": 3634.3,
+   "e": 3637.3,
+   "ar": "والزيادة هي رؤية الله",
+   "en": "glorified"
+  },
+  {
+   "s": 3637.3,
+   "e": 3638.1,
+   "ar": "سبحانه",
+   "en": "and exalted is He, and this is"
+  },
+  {
+   "s": 3638.1,
+   "e": 3640.7,
+   "ar": "وتعالى وهذا",
+   "en": "the greatest delight absolutely,"
+  },
+  {
+   "s": 3640.7,
+   "e": 3642.9,
+   "ar": "أعظم النعيم على الإطلاق",
+   "en": "the greatest delight"
+  },
+  {
+   "s": 3642.9,
+   "e": 3644.9,
+   "ar": "أعظم النعيم",
+   "en": "absolutely."
+  },
+  {
+   "s": 3644.9,
+   "e": 3646.9,
+   "ar": "على الإطلاق",
+   "en": "Yes."
+  },
+  {
+   "s": 3646.9,
+   "e": 3647.3,
+   "ar": "نعم",
+   "en": "May Allah be good to you. This one says: How does a student of knowledge know his intention in seeking knowledge?"
+  },
+  {
+   "s": 3647.3,
+   "e": 3655.1,
+   "ar": "أحسن الله لكم هذا يقول كيف يعلم طالب العلم سطنية في طلب العلم",
+   "en": "Intention is of great importance and requires great striving,"
+  },
+  {
+   "s": 3655.1,
+   "e": 3664.3,
+   "ar": "النية شأنها عظيم وهي تحتاج إلى جهاد كبير",
+   "en": "and the self is difficult to lead,"
+  },
+  {
+   "s": 3664.3,
+   "e": 3669.0,
+   "ar": "والنفس صعبة الإنقياد",
+   "en": "especially in outward matters that people love,"
+  },
+  {
+   "s": 3669.0,
+   "e": 3674.9,
+   "ar": "لا سيما في الأمور الظاهرة التي يحبها الناس",
+   "en": "like teaching people or seeking knowledge,"
+  },
+  {
+   "s": 3674.9,
+   "e": 3680.7,
+   "ar": "كتعليم الناس أو طلب العلم",
+   "en": "for sincerity in this area is rare"
+  },
+  {
+   "s": 3680.7,
+   "e": 3684.9,
+   "ar": "فإن الإخلاص في هذا الباب عزيز",
+   "en": "and difficult"
+  },
+  {
+   "s": 3684.9,
+   "e": 3686.8,
+   "ar": "وصعب",
+   "en": "and requires striving,"
+  },
+  {
+   "s": 3686.8,
+   "e": 3689.8,
+   "ar": "ويحتاج إلى جهاد",
+   "en": "and the self slips away,"
+  },
+  {
+   "s": 3689.8,
+   "e": 3693.4,
+   "ar": "والنفس تتفلت",
+   "en": "and showing off (riya') may come upon a person while he is sitting speaking"
+  },
+  {
+   "s": 3693.4,
+   "e": 3699.4,
+   "ar": "وقد يرد الرياء على الإنسان وهو جالس يتكلم",
+   "en": "or sitting listening,"
+  },
+  {
+   "s": 3699.4,
+   "e": 3702.1,
+   "ar": "أو جالس يسمع",
+   "en": "we seek refuge in Allah from a bad state."
+  },
+  {
+   "s": 3702.1,
+   "e": 3705.1,
+   "ar": "عياذا بالله من سوء الحال",
+   "en": "So what is required is striving (mujahadah),"
+  },
+  {
+   "s": 3705.1,
+   "e": 3709.4,
+   "ar": "فالواجب هو المجاهدة",
+   "en": "perseverance"
+  },
+  {
+   "s": 3709.4,
+   "e": 3711.4,
+   "ar": "والمصابرة",
+   "en": "and steadfastness,"
+  },
+  {
+   "s": 3711.4,
+   "e": 3713.4,
+   "ar": "والمرابطة",
+   "en": "and the truthfulness of intention appears when privacy and publicity are equal for the servant,"
+  },
+  {
+   "s": 3713.4,
+   "e": 3726.7,
+   "ar": "وصدق النية يظهر إذا استوى عند العبد الخلوة والجلوة",
+   "en": "and the outward and inward are equal,"
+  },
+  {
+   "s": 3727.4,
+   "e": 3732.7,
+   "ar": "واستوى الظاهر والباطن",
+   "en": "so the servant knows from himself that his inward agrees with his outward"
+  },
+  {
+   "s": 3733.3,
+   "e": 3741.7,
+   "ar": "فعلم العبد من نفسه أن باطنه موافق لظاهره",
+   "en": "or that his outward agrees with his inward,"
+  },
+  {
+   "s": 3742.2,
+   "e": 3744.9,
+   "ar": "أو أن ظاهره موافق لباطنه",
+   "en": "and the matter is equal to him"
+  },
+  {
+   "s": 3744.9,
+   "e": 3749.0,
+   "ar": "واستوى عنده الأمر",
+   "en": "if people praise him or blame him:"
+  },
+  {
+   "s": 3749.0,
+   "e": 3753.6,
+   "ar": "إذا مدحه الناس أو ذمه الناس",
+   "en": "people's praise does not increase his energy"
+  },
+  {
+   "s": 3753.6,
+   "e": 3760.7,
+   "ar": "فلا يزيده نشاطا مدح الناس",
+   "en": "and people's blame does not discourage him."
+  },
+  {
+   "s": 3760.7,
+   "e": 3767.2,
+   "ar": "ولا يثبطه ذم الناس",
+   "en": "And truthfulness of intention appears to the servant"
+  },
+  {
+   "s": 3767.2,
+   "e": 3775.5,
+   "ar": "ويظهر صدق النية للعبد",
+   "en": "if all people are equal to him,"
+  },
+  {
+   "s": 3775.5,
+   "e": 3778.8,
+   "ar": "إذا استوى الناس جميعا عنده",
+   "en": "so he does not look at what they have"
+  },
+  {
+   "s": 3778.8,
+   "e": 3783.3,
+   "ar": "فلم ينظر إلى ما عندهم",
+   "en": "nor at their praise,"
+  },
+  {
+   "s": 3783.3,
+   "e": 3785.8,
+   "ar": "ولا إلى مدحهم",
+   "en": "just as sincerity in deeds,"
+  },
+  {
+   "s": 3785.8,
+   "e": 3795.2,
+   "ar": "كما أن الإخلاص في العمل",
+   "en": "also sincerity in knowledge,"
+  },
+  {
+   "s": 3795.2,
+   "e": 3798.3,
+   "ar": "يضأ الإخلاص في العلم",
+   "en": "appears in the goodness of deeds,"
+  },
+  {
+   "s": 3798.3,
+   "e": 3801.1,
+   "ar": "يظهر في حسن العمل",
+   "en": "for knowledge, if its possessor is sincere,"
+  },
+  {
+   "s": 3801.1,
+   "e": 3805.8,
+   "ar": "فإن العلم إذا أخلص صاحبه",
+   "en": "is a fruitful tree,"
+  },
+  {
+   "s": 3805.8,
+   "e": 3809.0,
+   "ar": "كان شجرة مثمرة",
+   "en": "so if the student of knowledge is sincere,"
+  },
+  {
+   "s": 3809.0,
+   "e": 3813.4,
+   "ar": "فإذا كان طالب العلم مخلصا",
+   "en": "the more he increases in knowledge"
+  },
+  {
+   "s": 3813.4,
+   "e": 3816.4,
+   "ar": "كلما ازداد في العلم",
+   "en": "the more he increases in humility before Allah"
+  },
+  {
+   "s": 3816.4,
+   "e": 3820.1,
+   "ar": "كلما ازداد ذلا لله",
+   "en": "and humbleness toward Allah's servants."
+  },
+  {
+   "s": 3820.1,
+   "e": 3822.7,
+   "ar": "وتواضعا لعباد الله",
+   "en": "and humbleness toward Allah's servants,"
+  },
+  {
+   "s": 3822.7,
+   "e": 3835.9,
+   "ar": "فتجده من العباد المسارعين إلى الخيرات",
+   "en": "so you find him among the servants who hasten to good deeds,"
+  },
+  {
+   "s": 3835.9,
+   "e": 3841.5,
+   "ar": "تجده عثيفا لسان",
+   "en": "you find him restrained of tongue,"
+  },
+  {
+   "s": 3841.5,
+   "e": 3847.2,
+   "ar": "لا يتكلم إلا بمقتضى الدليل",
+   "en": "speaking only in accordance with the evidence,"
+  },
+  {
+   "s": 3847.2,
+   "e": 3851.5,
+   "ar": "وتجده صالحا العمل",
+   "en": "and you find him righteous in deeds,"
+  },
+  {
+   "s": 3851.5,
+   "e": 3857.8,
+   "ar": "فهذا دليل يعرف به طالب العلم",
+   "en": "so this is an indicator by which the student of knowledge knows"
+  },
+  {
+   "s": 3857.8,
+   "e": 3862.5,
+   "ar": "إخلاصه من ضعفه من عدمه",
+   "en": "his sincerity, its weakness or absence."
+  },
+  {
+   "s": 3862.5,
+   "e": 3877.1,
+   "ar": "غضب الله يتفاوت سياتي إن شاء الله",
+   "en": "Allah's anger varies in degree; it will come, if Allah wills,"
+  },
+  {
+   "s": 3877.1,
+   "e": 3879.6,
+   "ar": "في تعليقنا على المقت",
+   "en": "in our commentary on maqt (abhorrence),"
+  },
+  {
+   "s": 3879.6,
+   "e": 3885.4,
+   "ar": "فقد يكون صخطا وهو أول الغضب",
+   "en": "for it may be sakhat, which is the first of anger,"
+  },
+  {
+   "s": 3885.4,
+   "e": 3886.9,
+   "ar": "وقد يكون غضبا",
+   "en": "and it may be ghadab,"
+  },
+  {
+   "s": 3886.9,
+   "e": 3889.0,
+   "ar": "وقد يكون مقتا",
+   "en": "and it may be maqt,"
+  },
+  {
+   "s": 3889.0,
+   "e": 3894.2,
+   "ar": "وهو شدة الغضب",
+   "en": "which is the intensity of anger,"
+  },
+  {
+   "s": 3894.2,
+   "e": 3898.4,
+   "ar": "فغضب الله عز وجل يتفاوت",
+   "en": "so the anger of Allah, the Mighty and Majestic, varies,"
+  },
+  {
+   "s": 3898.4,
+   "e": 3903.8,
+   "ar": "ومنه غضب الله عز وجل يوم القيامة",
+   "en": "and among it is the anger of Allah, the Mighty and Majestic, on the Day of Resurrection."
+  },
+  {
+   "s": 3903.8,
+   "e": 3904.7,
+   "ar": "نعم",
+   "en": "Yes."
+  },
+  {
+   "s": 3904.7,
+   "e": 3907.5,
+   "ar": "أحسن الله إليكم",
+   "en": "May Allah be good to you."
+  },
+  {
+   "s": 3907.5,
+   "e": 3915.1,
+   "ar": "هذا يقول هل يجوز عمل عمرة المتوفى في نفس السفرة بعد إتمام العمرة الخاصة بي",
+   "en": "This one says: Is it permissible to perform an 'umrah for the deceased on the same trip after completing my own 'umrah?"
+  },
+  {
+   "s": 3915.1,
+   "e": 3918.1,
+   "ar": "أجبت عن هذا مرارا وتكرارا",
+   "en": "I have answered this again and again:"
+  },
+  {
+   "s": 3918.1,
+   "e": 3922.8,
+   "ar": "خير الهدي هدي محمد صلى الله عليه وسلم",
+   "en": "the best guidance is the guidance of Muhammad, peace and blessings be upon him,"
+  },
+  {
+   "s": 3922.8,
+   "e": 3926.2,
+   "ar": "وفعل محمد صلى الله عليه وسلم",
+   "en": "and the action of Muhammad, peace and blessings be upon him,"
+  },
+  {
+   "s": 3926.2,
+   "e": 3929.7,
+   "ar": "أحب إلى المؤمن من عواطفه",
+   "en": "is dearer to the believer than his emotions"
+  },
+  {
+   "s": 3929.7,
+   "e": 3932.5,
+   "ar": "بل ومن عواطف الناس أجمعين",
+   "en": "and even than the emotions of all people."
+  },
+  {
+   "s": 3932.5,
+   "e": 3935.3,
+   "ar": "والنبي صلى الله عليه وسلم",
+   "en": "And the Prophet, peace and blessings be upon him,"
+  },
+  {
+   "s": 3935.3,
+   "e": 3939.2,
+   "ar": "وهو أحرص الناس على الخير على الإطلاق",
+   "en": "the most eager of people for good absolutely,"
+  },
+  {
+   "s": 3939.2,
+   "e": 3943.7,
+   "ar": "لم يعتمر في سفرة واحدة عمرتين",
+   "en": "did not perform two 'umrahs in one trip,"
+  },
+  {
+   "s": 3943.7,
+   "e": 3948.0,
+   "ar": "لا عنه ولا عن غيره",
+   "en": "neither for himself nor for anyone else,"
+  },
+  {
+   "s": 3948.0,
+   "e": 3957.4,
+   "ar": "وإنما كانت عمره كلها وهو داخل إلى مكة",
+   "en": "but all his 'umrahs were while entering Makkah,"
+  },
+  {
+   "s": 3957.4,
+   "e": 3964.3,
+   "ar": "ولم يخرج صلى الله عليه وسلم من مكة من أجل أن يعتمر",
+   "en": "and he, peace and blessings be upon him, did not leave Makkah in order to perform 'umrah."
+  },
+  {
+   "s": 3964.3,
+   "e": 3973.5,
+   "ar": "ولذلك الخير كله للعبد أن يكتفي في سفرته بعمرة واحدة",
+   "en": "And therefore the whole good for the servant is to suffice on his trip with one 'umrah,"
+  },
+  {
+   "s": 3973.5,
+   "e": 3980.4,
+   "ar": "ثم يمتع نفسه بقية المدة بالطواف ونحوه",
+   "en": "then enjoy himself for the rest of the period with tawaf and the like"
+  },
+  {
+   "s": 3980.4,
+   "e": 3982.5,
+   "ar": "من العبادات",
+   "en": "of acts of worship"
+  },
+  {
+   "s": 3982.5,
+   "e": 3986.1,
+   "ar": "ولا يأتي بعمرة ثانية",
+   "en": "and not bring a second 'umrah."
+  },
+  {
+   "s": 3986.1,
+   "e": 3990.7,
+   "ar": "فالنبي صلى الله عليه وسلم",
+   "en": "The Prophet, peace and blessings be upon him,"
+  },
+  {
+   "s": 3990.7,
+   "e": 3993.2,
+   "ar": "وهو الذي كان يقول للناس",
+   "en": "who was saying to the people"
+  },
+  {
+   "s": 3993.2,
+   "e": 3994.9,
+   "ar": "في حجه",
+   "en": "in his hajj:"
+  },
+  {
+   "s": 3994.9,
+   "e": 3998.6,
+   "ar": "لعلي لا ألقاكم بعد عامي هذا",
+   "en": "\"Perhaps I will not meet you after this year of mine,\""
+  },
+  {
+   "s": 3998.6,
+   "e": 4002.3,
+   "ar": "لما تيسر له سبب",
+   "en": "when a reason was made easy for him"
+  },
+  {
+   "s": 4002.3,
+   "e": 4005.5,
+   "ar": "ليعتمر بعد الحج",
+   "en": "to perform 'umrah after the hajj,"
+  },
+  {
+   "s": 4005.5,
+   "e": 4010.0,
+   "ar": "وهو خروج زوجته عائشة",
+   "en": "namely the going out of his wife 'A'ishah,"
+  },
+  {
+   "s": 4010.0,
+   "e": 4012.5,
+   "ar": "رضي الله عنها لتعتمر",
+   "en": "may Allah be pleased with her, to perform 'umrah,"
+  },
+  {
+   "s": 4012.5,
+   "e": 4015.2,
+   "ar": "ما خرج معها",
+   "en": "he did not go out with her,"
+  },
+  {
+   "s": 4015.2,
+   "e": 4018.0,
+   "ar": "مع أنه لو أراد",
+   "en": "although had he wanted"
+  },
+  {
+   "s": 4018.0,
+   "e": 4020.8,
+   "ar": "لخرج معها ليكون محرما لها",
+   "en": "he could have gone out with her to be her mahram"
+  },
+  {
+   "s": 4020.8,
+   "e": 4022.4,
+   "ar": "واعتمر",
+   "en": "and performed 'umrah"
+  },
+  {
+   "s": 4022.4,
+   "e": 4026.0,
+   "ar": "وهو يودع الناس",
+   "en": "while bidding farewell to the people,"
+  },
+  {
+   "s": 4026.0,
+   "e": 4028.2,
+   "ar": "لكنه لم يفعل",
+   "en": "but he did not do it."
+  },
+  {
+   "s": 4028.2,
+   "e": 4032.3,
+   "ar": "والنبي صلى الله عليه وسلم",
+   "en": "And the Prophet, peace and blessings be upon him,"
+  },
+  {
+   "s": 4032.3,
+   "e": 4035.1,
+   "ar": "أنصح العباد للعباد",
+   "en": "was the most sincere adviser of servants to servants,"
+  },
+  {
+   "s": 4035.1,
+   "e": 4038.8,
+   "ar": "فلو كان تكرار العمرة",
+   "en": "so if repeating 'umrah"
+  },
+  {
+   "s": 4038.8,
+   "e": 4041.9,
+   "ar": "خيرا للعبد",
+   "en": "were better for the servant,"
+  },
+  {
+   "s": 4041.9,
+   "e": 4045.4,
+   "ar": "لقال لأصحابه الذين كانوا معه",
+   "en": "he would have said to his Companions who were with him,"
+  },
+  {
+   "s": 4045.4,
+   "e": 4050.4,
+   "ar": "وقد بقوا معه ينتظرون عائشة رضي الله عنها",
+   "en": "and they had stayed with him waiting for 'A'ishah, may Allah be pleased with her:"
+  },
+  {
+   "s": 4050.4,
+   "e": 4053.7,
+   "ar": "من أراد منكم أن يعتمر فليعتمر",
+   "en": "\"Whoever among you wants to perform 'umrah, let him perform 'umrah,"
+  },
+  {
+   "s": 4053.7,
+   "e": 4058.4,
+   "ar": "من كان له ميت لم يعتمر فليعتمر عنه",
+   "en": "whoever has a deceased person who did not perform 'umrah, let him perform 'umrah for him.\""
+  },
+  {
+   "s": 4058.4,
+   "e": 4063.5,
+   "ar": "لكنه لم يقل ذلك لذلك الجمع الغفير",
+   "en": "But he did not say that to that great crowd,"
+  },
+  {
+   "s": 4063.5,
+   "e": 4069.2,
+   "ar": "بل إنه لم يقل ذلك لعبد الرحمن",
+   "en": "indeed he did not say that to 'Abd al-Rahman"
+  },
+  {
+   "s": 4069.2,
+   "e": 4072.8,
+   "ar": "ابن أبي بكر رضي الله عنه",
+   "en": "ibn Abi Bakr, may Allah be pleased with him,"
+  },
+  {
+   "s": 4072.8,
+   "e": 4075.8,
+   "ar": "لما خرج رضي الله عنه عن أبيه",
+   "en": "when he went out, may Allah be pleased with him, on behalf of his father,"
+  },
+  {
+   "s": 4075.8,
+   "e": 4078.8,
+   "ar": "لما خرج مع عائشة رضي الله عنها",
+   "en": "when he went out with 'A'ishah, may Allah be pleased with her,"
+  },
+  {
+   "s": 4078.8,
+   "e": 4083.8,
+   "ar": "لم يقل له اعتمر ما دمت ستذهب معها",
+   "en": "he did not say to him \"perform 'umrah since you will go with her,\""
+  },
+  {
+   "s": 4083.8,
+   "e": 4088.4,
+   "ar": "ولو اعتمر لنقل إلينا",
+   "en": "and had he performed 'umrah, it would have been reported to us,"
+  },
+  {
+   "s": 4088.4,
+   "e": 4093.9,
+   "ar": "يعني أن النبي صلى الله عليه وسلم لم يقل له ذلك وهو لم يعتمر",
+   "en": "that is, the Prophet, peace and blessings be upon him, did not say that to him and he did not perform 'umrah,"
+  },
+  {
+   "s": 4093.9,
+   "e": 4097.7,
+   "ar": "مع حرص الصحابة على الخير",
+   "en": "despite the Companions' eagerness for good."
+  },
+  {
+   "s": 4097.7,
+   "e": 4100.8,
+   "ar": "ويستثنى من ذلك",
+   "en": "And an exception to that"
+  },
+  {
+   "s": 4100.8,
+   "e": 4108.4,
+   "ar": "إذا كان الإنسان قد أحرم قبل الحج بالعمرة",
+   "en": "is if a person entered ihram before the hajj with 'umrah"
+  },
+  {
+   "s": 4108.4,
+   "e": 4115.5,
+   "ar": "ثم طرأ له طارئ منعه من إكمال العمرة",
+   "en": "then something unexpected prevented him from completing the 'umrah,"
+  },
+  {
+   "s": 4115.5,
+   "e": 4118.4,
+   "ar": "فأدخل عليها الحج",
+   "en": "so he added the hajj to it"
+  },
+  {
+   "s": 4118.4,
+   "e": 4120.9,
+   "ar": "فصار قارنا",
+   "en": "and became a qarin (performing both together)."
+  },
+  {
+   "s": 4120.9,
+   "e": 4124.3,
+   "ar": "مثال ذلك امرأة",
+   "en": "An example of that is a woman"
+  },
+  {
+   "s": 4124.3,
+   "e": 4126.4,
+   "ar": "أحرمت بالعمرة",
+   "en": "who entered ihram for 'umrah"
+  },
+  {
+   "s": 4126.4,
+   "e": 4131.3,
+   "ar": "وعند وصولها إلى مكة جاءها الحيض",
+   "en": "and on arriving in Makkah her menses came,"
+  },
+  {
+   "s": 4131.3,
+   "e": 4137.2,
+   "ar": "ولم تطهر من الحيض حتى جاء وقت الوقوف بعرفة",
+   "en": "and she did not become pure from menses until the time of standing at 'Arafah came,"
+  },
+  {
+   "s": 4137.2,
+   "e": 4141.6,
+   "ar": "فإنها ستدخل الحج على العمرة",
+   "en": "so she will add the hajj to the 'umrah"
+  },
+  {
+   "s": 4141.6,
+   "e": 4143.5,
+   "ar": "فتصير قارنة",
+   "en": "and become a qarinah."
+  },
+  {
+   "s": 4143.5,
+   "e": 4147.2,
+   "ar": "هل يمكن هذا لغير المرأة؟ نعم",
+   "en": "Is this possible for other than a woman? Yes,"
+  },
+  {
+   "s": 4147.2,
+   "e": 4150.2,
+   "ar": "يمكن أن يقع هذا الحال",
+   "en": "this case may occur:"
+  },
+  {
+   "s": 4150.2,
+   "e": 4153.2,
+   "ar": "رجل أحرم بعمرة",
+   "en": "a man entered ihram for 'umrah"
+  },
+  {
+   "s": 4153.2,
+   "e": 4159.2,
+   "ar": "فحبس في الطريق لسبب من الأسباب",
+   "en": "and was detained on the road for some reason"
+  },
+  {
+   "s": 4159.2,
+   "e": 4161.8,
+   "ar": "ولم يترك",
+   "en": "and was not released"
+  },
+  {
+   "s": 4161.8,
+   "e": 4165.6,
+   "ar": "إلا عندما حضر وقت عرفه",
+   "en": "until the time of 'Arafah came,"
+  },
+  {
+   "s": 4165.6,
+   "e": 4168.7,
+   "ar": "فهو لا يستطيع أن يشتغل بالعمرة",
+   "en": "so he cannot busy himself with the 'umrah,"
+  },
+  {
+   "s": 4168.7,
+   "e": 4172.6,
+   "ar": "فأدخل الحج على العمرة",
+   "en": "so he added the hajj to the 'umrah"
+  },
+  {
+   "s": 4172.6,
+   "e": 4174.7,
+   "ar": "فصار قارنا",
+   "en": "and became a qarin."
+  },
+  {
+   "s": 4174.7,
+   "e": 4177.9,
+   "ar": "رجل أحرم بالعمرة",
+   "en": "A man entered ihram for 'umrah,"
+  },
+  {
+   "s": 4177.9,
+   "e": 4180.8,
+   "ar": "فلما وصل مكة مرض",
+   "en": "and when he reached Makkah he fell ill"
+  },
+  {
+   "s": 4180.8,
+   "e": 4182.7,
+   "ar": "ودخل المستشفى",
+   "en": "and entered the hospital"
+  },
+  {
+   "s": 4182.7,
+   "e": 4185.5,
+   "ar": "ولم يخرج منها",
+   "en": "and did not leave it"
+  },
+  {
+   "s": 4185.5,
+   "e": 4186.9,
+   "ar": "إلا يوم عرفه",
+   "en": "until the day of 'Arafah,"
+  },
+  {
+   "s": 4186.9,
+   "e": 4191.0,
+   "ar": "فإنه يدخل الحج على العمرة",
+   "en": "so he adds the hajj to the 'umrah"
+  },
+  {
+   "s": 4191.0,
+   "e": 4193.2,
+   "ar": "فيصير قارنا",
+   "en": "and becomes a qarin."
+  },
+  {
+   "s": 4193.2,
+   "e": 4196.2,
+   "ar": "هؤلاء يجوز لهم",
+   "en": "These are permitted"
+  },
+  {
+   "s": 4196.2,
+   "e": 4199.7,
+   "ar": "أن يعتمروا بعد الحج",
+   "en": "to perform 'umrah after the hajj"
+  },
+  {
+   "s": 4199.7,
+   "e": 4203.7,
+   "ar": "مع أنهم قد اعتمروا مع الحج",
+   "en": "even though they performed 'umrah with the hajj,"
+  },
+  {
+   "s": 4203.7,
+   "e": 4207.6,
+   "ar": "بدليل قصة عائشة",
+   "en": "by the evidence of the story of 'A'ishah,"
+  },
+  {
+   "s": 4207.6,
+   "e": 4210.5,
+   "ar": "رضي الله عنها وأرضاها",
+   "en": "may Allah be pleased with her and make her pleased."
+  },
+  {
+   "s": 4210.5,
+   "e": 4215.4,
+   "ar": "ويستثنى فيما يظهر لي والله أعلم",
+   "en": "And excepted, as it appears to me, and Allah knows best,"
+  },
+  {
+   "s": 4215.4,
+   "e": 4219.5,
+   "ar": "من كان له ميت",
+   "en": "is one who has a deceased person"
+  },
+  {
+   "s": 4219.5,
+   "e": 4225.0,
+   "ar": "لم يعتمر عمرة الإسلام الواجبة",
+   "en": "who did not perform the obligatory 'umrah of Islam"
+  },
+  {
+   "s": 4225.0,
+   "e": 4228.8,
+   "ar": "ويغلب على ظنه",
+   "en": "and he thinks it most likely"
+  },
+  {
+   "s": 4228.8,
+   "e": 4233.7,
+   "ar": "أنه لا يستطيع العودة إلى مكة",
+   "en": "that he cannot return to Makkah."
+  },
+  {
+   "s": 4233.7,
+   "e": 4238.5,
+   "ar": "مثال ذلك",
+   "en": "An example of that:"
+  },
+  {
+   "s": 4238.5,
+   "e": 4241.3,
+   "ar": "رجل مات أبوه",
+   "en": "a man whose father died"
+  },
+  {
+   "s": 4241.3,
+   "e": 4243.7,
+   "ar": "ولم يعتمر",
+   "en": "and had not performed 'umrah,"
+  },
+  {
+   "s": 4243.7,
+   "e": 4247.8,
+   "ar": "وجاء إلى مكة ليعتمر",
+   "en": "and he came to Makkah to perform 'umrah"
+  },
+  {
+   "s": 4247.8,
+   "e": 4253.2,
+   "ar": "وغلب على ظنه بأسباب ظاهرة",
+   "en": "and he thinks it most likely, for apparent reasons,"
+  },
+  {
+   "s": 4253.2,
+   "e": 4256.7,
+   "ar": "أنه لن يستطيع أن يرجع مرة أخرى إلى مكة",
+   "en": "that he will not be able to return to Makkah again,"
+  },
+  {
+   "s": 4256.7,
+   "e": 4260.6,
+   "ar": "فهذا يجوز له فيما يظهر لي",
+   "en": "so it is permissible for him, as it appears to me,"
+  },
+  {
+   "s": 4260.6,
+   "e": 4263.4,
+   "ar": "أن يخرج إلى التنعيم",
+   "en": "to go out to al-Tan'im"
+  },
+  {
+   "s": 4263.4,
+   "e": 4268.9,
+   "ar": "ويعتمر عن أبيه",
+   "en": "and perform 'umrah on behalf of his father,"
+  },
+  {
+   "s": 4268.9,
+   "e": 4276.9,
+   "ar": "لأنه تمكن من أن يأتي بالعمرة الواجبة عن أبيه",
+   "en": "because he was able to bring the obligatory 'umrah for his father"
+  },
+  {
+   "s": 4276.9,
+   "e": 4282.4,
+   "ar": "ويغلب على ظنه أنه لا يتمكن من ذلك مرة أخرى",
+   "en": "and thinks it most likely that he will not be able to do so another time."
+  },
+  {
+   "s": 4282.4,
+   "e": 4297.2,
+   "ar": "هل يشمل هذا الكلام من اعتمر ثم سافر سفرا مقصودا",
+   "en": "Does this speech include one who performed 'umrah and then traveled a trip with a purpose"
+  },
+  {
+   "s": 4297.2,
+   "e": 4302.6,
+   "ar": "لحاجة له خارج مكة",
+   "en": "for a need of his outside Makkah"
+  },
+  {
+   "s": 4302.6,
+   "e": 4307.5,
+   "ar": "ثم عاد إلى مكة بعمرة ثانية",
+   "en": "then returned to Makkah with a second 'umrah,"
+  },
+  {
+   "s": 4307.5,
+   "e": 4312.1,
+   "ar": "ولو في نفس اليوم أو بعد يوم أو يومين",
+   "en": "even on the same day or after a day or two?"
+  },
+  {
+   "s": 4312.1,
+   "e": 4313.5,
+   "ar": "يعني",
+   "en": "That is,"
+  },
+  {
+   "s": 4313.5,
+   "e": 4316.4,
+   "ar": "رجل اعتمر",
+   "en": "a man performed 'umrah,"
+  },
+  {
+   "s": 4316.4,
+   "e": 4319.4,
+   "ar": "وبعد الفراغ من العمرة",
+   "en": "and after finishing the 'umrah"
+  },
+  {
+   "s": 4319.4,
+   "e": 4322.4,
+   "ar": "جاء إلى المدينة",
+   "en": "came to Madinah"
+  },
+  {
+   "s": 4322.4,
+   "e": 4326.7,
+   "ar": "ليصلي في مسجد النبي صلى الله عليه وسلم",
+   "en": "to pray in the mosque of the Prophet, peace and blessings be upon him,"
+  },
+  {
+   "s": 4326.7,
+   "e": 4329.1,
+   "ar": "فصلى صلاتين",
+   "en": "and prayed two prayers"
+  },
+  {
+   "s": 4329.1,
+   "e": 4331.9,
+   "ar": "ثم عاد إلى مكة",
+   "en": "then returned to Makkah:"
+  },
+  {
+   "s": 4331.9,
+   "e": 4339.1,
+   "ar": "هل له أن يعتمر عنه أو عن غيره",
+   "en": "may he perform 'umrah for himself or for someone else"
+  },
+  {
+   "s": 4339.1,
+   "e": 4342.1,
+   "ar": "ممن يجوز أن يعتمر عنه",
+   "en": "for whom it is permissible to perform 'umrah?"
+  },
+  {
+   "s": 4342.1,
+   "e": 4347.3,
+   "ar": "الجواب نعم على الراجح من أقوال أهل العلم",
+   "en": "The answer is yes, according to the preponderant of the scholars' sayings,"
+  },
+  {
+   "s": 4347.3,
+   "e": 4351.0,
+   "ar": "ولو لم يكن بين عمرتيه إلا يوم",
+   "en": "even if there is only a day between his two 'umrahs,"
+  },
+  {
+   "s": 4351.0,
+   "e": 4357.4,
+   "ar": "لعموم قول النبي صلى الله عليه وسلم",
+   "en": "due to the generality of the Prophet's saying, peace and blessings be upon him:"
+  },
+  {
+   "s": 4357.4,
+   "e": 4360.5,
+   "ar": "تابعوا بين الحج والعمرة",
+   "en": "\"Follow up between hajj and 'umrah,"
+  },
+  {
+   "s": 4360.5,
+   "e": 4364.2,
+   "ar": "فإنهما ينفيان الفقر والذنوب",
+   "en": "for they remove poverty and sins"
+  },
+  {
+   "s": 4364.2,
+   "e": 4370.0,
+   "ar": "كما ينفي الكيرو خبث الحديد والذهب والفضة",
+   "en": "as the bellows removes the impurity of iron, gold and silver.\""
+  },
+  {
+   "s": 4370.0,
+   "e": 4385.7,
+   "ar": "هل يشرع للعبد أن يترك مكة إلى الطائف أو إلى المدينة من أجل أن يعتمر الجواب لا ولا",
+   "en": "Is it prescribed for the servant to leave Makkah for al-Ta'if or Madinah in order to perform 'umrah? The answer is no, no,"
+  },
+  {
+   "s": 4385.7,
+   "e": 4389.0,
+   "ar": "فهو مثل الأول",
+   "en": "it is like the first:"
+  },
+  {
+   "s": 4389.0,
+   "e": 4392.9,
+   "ar": "لا ينبغي للعبد",
+   "en": "it is not proper for the servant"
+  },
+  {
+   "s": 4392.9,
+   "e": 4397.0,
+   "ar": "أن يخرج من مكة من أجل العمرة",
+   "en": "to leave Makkah for the sake of 'umrah."
+  },
+  {
+   "s": 4397.0,
+   "e": 4401.6,
+   "ar": "ويخطئ بعض الناس",
+   "en": "And some people err"
+  },
+  {
+   "s": 4401.6,
+   "e": 4405.5,
+   "ar": "حيث يظن أن نهي السلف",
+   "en": "in thinking that the Salaf's prohibition"
+  },
+  {
+   "s": 4405.5,
+   "e": 4408.3,
+   "ar": "إنما هو عن عمرة التنعيم",
+   "en": "is only about the 'umrah of al-Tan'im."
+  },
+  {
+   "s": 4408.3,
+   "e": 4408.8,
+   "ar": "لا",
+   "en": "No,"
+  },
+  {
+   "s": 4408.8,
+   "e": 4411.9,
+   "ar": "نهي السلف علته",
+   "en": "the reason for the Salaf's prohibition"
+  },
+  {
+   "s": 4411.9,
+   "e": 4414.0,
+   "ar": "الخروج",
+   "en": "is leaving,"
+  },
+  {
+   "s": 4414.0,
+   "e": 4416.7,
+   "ar": "خروج الآفاقي",
+   "en": "the leaving of the visitor from outside"
+  },
+  {
+   "s": 4416.7,
+   "e": 4418.4,
+   "ar": "من مكة",
+   "en": "from Makkah"
+  },
+  {
+   "s": 4418.4,
+   "e": 4421.2,
+   "ar": "ليأتي بعمرة ثانية",
+   "en": "to bring a second 'umrah"
+  },
+  {
+   "s": 4421.2,
+   "e": 4425.8,
+   "ar": "وترك الطواف ونحوه",
+   "en": "and abandoning tawaf and the like,"
+  },
+  {
+   "s": 4425.8,
+   "e": 4428.9,
+   "ar": "فالبعد أشد من القرب",
+   "en": "so going far is worse than going near,"
+  },
+  {
+   "s": 4428.9,
+   "e": 4434.8,
+   "ar": "ولذلك يخطي من يوجه",
+   "en": "and therefore he errs who gives"
+  },
+  {
+   "s": 4434.8,
+   "e": 4436.6,
+   "ar": "خطأا علميا",
+   "en": "a scholarly mistake,"
+  },
+  {
+   "s": 4436.6,
+   "e": 4439.1,
+   "ar": "من يوجه المعتمرين",
+   "en": "who directs those performing 'umrah"
+  },
+  {
+   "s": 4439.1,
+   "e": 4441.6,
+   "ar": "بالسفر من أجل العمرة",
+   "en": "to travel for the sake of 'umrah."
+  },
+  {
+   "s": 4441.6,
+   "e": 4444.3,
+   "ar": "لا",
+   "en": "No,"
+  },
+  {
+   "s": 4444.3,
+   "e": 4447.2,
+   "ar": "هو أشد من الخروج إلى التنعيم",
+   "en": "it is worse than going out to al-Tan'im"
+  },
+  {
+   "s": 4447.2,
+   "e": 4449.9,
+   "ar": "على مقتضى كلام السلف",
+   "en": "according to the implication of the Salaf's words."
+  },
+  {
+   "s": 4449.9,
+   "e": 4453.8,
+   "ar": "ولكن إذا عرضت له حاجة",
+   "en": "But if a need arises for him"
+  },
+  {
+   "s": 4453.8,
+   "e": 4456.4,
+   "ar": "أن يسافر إلى مكان",
+   "en": "to travel to a place"
+  },
+  {
+   "s": 4456.4,
+   "e": 4459.3,
+   "ar": "بعد المواقيت أو دون المواقيت",
+   "en": "beyond the miqats or within the miqats,"
+  },
+  {
+   "s": 4459.3,
+   "e": 4462.0,
+   "ar": "فله أن يرجع بعمره كما قلت",
+   "en": "he may return with his 'umrah, as I said:"
+  },
+  {
+   "s": 4462.0,
+   "e": 4465.6,
+   "ar": "عند مراجعة للقنصلية في جدة",
+   "en": "for a visit to the consulate in Jeddah,"
+  },
+  {
+   "s": 4465.6,
+   "e": 4467.9,
+   "ar": "فذهب وراجع",
+   "en": "so he went and visited,"
+  },
+  {
+   "s": 4467.9,
+   "e": 4471.1,
+   "ar": "عند مراجعة لمكتب الخطوط في جدة",
+   "en": "for a visit to the airline office in Jeddah,"
+  },
+  {
+   "s": 4471.1,
+   "e": 4472.5,
+   "ar": "فذهب وراجع",
+   "en": "so he went and visited,"
+  },
+  {
+   "s": 4472.5,
+   "e": 4474.5,
+   "ar": "ثم أراد أن يرجع إلى مكة",
+   "en": "then wanted to return to Makkah:"
+  },
+  {
+   "s": 4474.5,
+   "e": 4476.5,
+   "ar": "هل له أن يرجع بعمره نعم",
+   "en": "may he return with his 'umrah? Yes."
+  },
+  {
+   "s": 4476.5,
+   "e": 4481.1,
+   "ar": "ذهب إلى الطائف ليزور أحدا",
+   "en": "He went to al-Ta'if to visit someone"
+  },
+  {
+   "s": 4481.1,
+   "e": 4483.9,
+   "ar": "ثم أراد أن يرجع إلى مكة",
+   "en": "then wanted to return to Makkah:"
+  },
+  {
+   "s": 4483.9,
+   "e": 4485.9,
+   "ar": "هل له أن يرجع بعمره؟ نعم",
+   "en": "may he return with his 'umrah? Yes."
+  },
+  {
+   "s": 4485.9,
+   "e": 4490.2,
+   "ar": "جاء إلى المدينة ليزور المسجد النبوي",
+   "en": "He came to Madinah to visit the Prophet's Mosque"
+  },
+  {
+   "s": 4490.2,
+   "e": 4492.8,
+   "ar": "ثم أراد الرجوع إلى مكة",
+   "en": "then wanted to return to Makkah:"
+  },
+  {
+   "s": 4492.8,
+   "e": 4495.1,
+   "ar": "هل له أن يرجع بعمره؟ نعم",
+   "en": "may he return with his 'umrah? Yes."
+  },
+  {
+   "s": 4495.1,
+   "e": 4499.9,
+   "ar": "وأرجو أن أكون قد فصلت وأوضحت",
+   "en": "And I hope I have detailed and clarified,"
+  },
+  {
+   "s": 4499.9,
+   "e": 4502.7,
+   "ar": "ولعل في هذا كفاية والله أعلم",
+   "en": "and perhaps this is sufficient, and Allah knows best,"
+  },
+  {
+   "s": 4502.7,
+   "e": 4504.8,
+   "ar": "وصلى الله على نبينا وسلم",
+   "en": "and may Allah send blessings and peace upon our Prophet."
+  }
+ ]
+}

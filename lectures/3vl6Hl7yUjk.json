@@ -1,0 +1,4314 @@
+{
+ "id": "3vl6Hl7yUjk",
+ "title": "Al-Aqidah al-Wasitiyyah – Lesson 34 – Sh. Sulayman al-Ruhayli",
+ "segments": [
+  {
+   "s": 1.1,
+   "e": 30.1,
+   "ar": "إن الحمد لله نحمده ونستعينه ونستغفره. ونعوذ بالله من شرور أنفسنا ومن سيئات أعمالنا. من يهد الله فلا نضل له، ومن يضلل فلا هادي له. وأشهد أن لا إله إلا الله وحده لا شريك له. وأشهد أن محمدًا عبده ورسوله.",
+   "en": "Indeed all praise is for Allah; we praise Him, seek His help and seek His forgiveness, and we seek refuge in Allah from the evils of ourselves and from our evil deeds. Whomever Allah guides, none can lead astray, and whomever He leads astray, none can guide. And I bear witness that there is no god but Allah alone, with no partner, and I bear witness that Muhammad is His servant and Messenger."
+  },
+  {
+   "s": 30.1,
+   "e": 35.5,
+   "ar": "يا أيها الذين آمنوا اتقوا الله حق تُقاتِل",
+   "en": "\"O you who believe, be mindful of Allah as He deserves to be feared,"
+  },
+  {
+   "s": 35.5,
+   "e": 40.4,
+   "ar": "ولا تموتُن إلا وأنتم مسلمون",
+   "en": "and do not die except as Muslims.\""
+  },
+  {
+   "s": 40.4,
+   "e": 46.9,
+   "ar": "يا أيها الناس اتقوا ربكم الذي خلقكم من نفسٍ واحدة",
+   "en": "\"O mankind, be mindful of your Lord, who created you from one soul"
+  },
+  {
+   "s": 46.9,
+   "e": 49.9,
+   "ar": "وخلق منها زوجها",
+   "en": "and created from it its mate"
+  },
+  {
+   "s": 49.9,
+   "e": 54.7,
+   "ar": "وبث منهما رجالًا كثيرًا ونساءً",
+   "en": "and spread from both many men and women;"
+  },
+  {
+   "s": 54.7,
+   "e": 59.7,
+   "ar": "واتقوا الله الذي تساءلون به والأرحمه",
+   "en": "and be mindful of Allah through whom you ask one another, and the wombs;"
+  },
+  {
+   "s": 59.7,
+   "e": 63.6,
+   "ar": "إن الله كان عليكم رقيبًا",
+   "en": "indeed Allah is ever Watchful over you.\""
+  },
+  {
+   "s": 63.6,
+   "e": 69.4,
+   "ar": "يا أيها الذين آمنوا اتقوا الله وقولوا قولًا سديدًا",
+   "en": "\"O you who believe, be mindful of Allah and speak a word of truth;"
+  },
+  {
+   "s": 69.4,
+   "e": 74.5,
+   "ar": "يُصلِح لكم أعمالكم ويغفِر لكم ذنوبكم",
+   "en": "He will correct your deeds for you and forgive you your sins,"
+  },
+  {
+   "s": 74.5,
+   "e": 80.2,
+   "ar": "ومن يُضِع الله ورسوله فقد فاز فوزًا عظيمًا",
+   "en": "and whoever obeys Allah and His Messenger has won a great victory.\""
+  },
+  {
+   "s": 80.2,
+   "e": 84.7,
+   "ar": "أما بعد فإن أحسن الحديث كتاب الله",
+   "en": "To proceed: the best speech is the Book of Allah"
+  },
+  {
+   "s": 84.7,
+   "e": 89.7,
+   "ar": "وخير الهدى محمد صلى الله عليه وسلم",
+   "en": "and the best guidance is that of Muhammad, peace and blessings be upon him,"
+  },
+  {
+   "s": 89.7,
+   "e": 92.3,
+   "ar": "وشر الأمور محدثاتها",
+   "en": "and the worst of matters are the newly invented ones,"
+  },
+  {
+   "s": 92.3,
+   "e": 97.1,
+   "ar": "وكل محدثة بدعة وكل مدعة ضلالة",
+   "en": "and every newly invented matter is an innovation and every innovation is misguidance"
+  },
+  {
+   "s": 97.1,
+   "e": 99.8,
+   "ar": "وكل ضلالة في النار",
+   "en": "and every misguidance is in the Fire."
+  },
+  {
+   "s": 99.8,
+   "e": 104.7,
+   "ar": "ثم مرحبا مرحبا مرحبا",
+   "en": "Then welcome, welcome, welcome"
+  },
+  {
+   "s": 104.7,
+   "e": 109.0,
+   "ar": "في مجلس علم في مسجد رسول الله",
+   "en": "to a gathering of knowledge in the mosque of the Messenger of Allah,"
+  },
+  {
+   "s": 109.0,
+   "e": 111.6,
+   "ar": "صلى الله عليه وسلم",
+   "en": "peace and blessings be upon him,"
+  },
+  {
+   "s": 111.6,
+   "e": 115.3,
+   "ar": "يُرجى للجالس فيه",
+   "en": "in which the one sitting is hoped"
+  },
+  {
+   "s": 115.3,
+   "e": 119.5,
+   "ar": "أن يفوز بما أعدَّه الله عز وجل",
+   "en": "to win what Allah the Mighty and Majestic prepared"
+  },
+  {
+   "s": 119.5,
+   "e": 121.7,
+   "ar": "لمن يطلب العلم عموما",
+   "en": "for whoever seeks knowledge in general,"
+  },
+  {
+   "s": 121.7,
+   "e": 126.6,
+   "ar": "وأن يفوز بأجر عمرة تامة",
+   "en": "and to win the reward of a complete 'Umrah,"
+  },
+  {
+   "s": 126.6,
+   "e": 129.6,
+   "ar": "وبأجر حج تام",
+   "en": "the reward of a complete Hajj"
+  },
+  {
+   "s": 129.6,
+   "e": 133.4,
+   "ar": "وبأجر الجهاد في سبيل الله",
+   "en": "and the reward of fighting in the path of Allah."
+  },
+  {
+   "s": 133.4,
+   "e": 137.2,
+   "ar": "فاللهم ارزقنا ما نؤمل",
+   "en": "O Allah, grant us what we hope for"
+  },
+  {
+   "s": 137.2,
+   "e": 140.9,
+   "ar": "وتفضل علينا بما لا نعلم",
+   "en": "and bestow upon us what we do not know,"
+  },
+  {
+   "s": 140.9,
+   "e": 143.2,
+   "ar": "يا رب العالمين",
+   "en": "O Lord of the worlds."
+  },
+  {
+   "s": 143.2,
+   "e": 146.4,
+   "ar": "معاشر حلفظنا",
+   "en": "O noble gathering,"
+  },
+  {
+   "s": 146.4,
+   "e": 149.6,
+   "ar": "درسنا كعهدكم به",
+   "en": "our lesson, as you are accustomed to it,"
+  },
+  {
+   "s": 149.6,
+   "e": 153.6,
+   "ar": "في شرح العقيدة الواصطية",
+   "en": "is in explaining al-'Aqidah al-Wasitiyyah"
+  },
+  {
+   "s": 153.6,
+   "e": 155.6,
+   "ar": "لشيخ الإسلام",
+   "en": "of Shaykh al-Islam"
+  },
+  {
+   "s": 155.6,
+   "e": 160.2,
+   "ar": "بمن تيمية رحمه الله عز وجل",
+   "en": "Ibn Taymiyyah, may Allah the Mighty and Majestic have mercy on him."
+  },
+  {
+   "s": 160.2,
+   "e": 165.6,
+   "ar": "هذا الكتاب صغير الحجم",
+   "en": "This book is small in size,"
+  },
+  {
+   "s": 165.6,
+   "e": 168.1,
+   "ar": "غزير العلم",
+   "en": "abundant in knowledge;"
+  },
+  {
+   "s": 168.1,
+   "e": 176.1,
+   "ar": "لا يستغني عما فيه مسلم فيه أصول العلم وأصول العقيدة",
+   "en": "no Muslim can do without what is in it; it contains the foundations of knowledge and the foundations of creed."
+  },
+  {
+   "s": 176.8,
+   "e": 182.1,
+   "ar": "وقد تقدم شرح باسم كبير منه",
+   "en": "And a large part of it has preceded in explanation,"
+  },
+  {
+   "s": 182.7,
+   "e": 188.3,
+   "ar": "ونواصل شرحه فيتفضل من نور الدين",
+   "en": "and we continue explaining it, so let Nur al-Din kindly"
+  },
+  {
+   "s": 188.3,
+   "e": 194.0,
+   "ar": "وفقه الله والسامعين يقرأ لنا من حيث وقفنا",
+   "en": "[read], may Allah grant success to him and to the listeners; read to us from where we stopped."
+  },
+  {
+   "s": 194.0,
+   "e": 200.1,
+   "ar": "الحمد لله رب العالمين والصلاة والسلام على أشرف الأنبياء والمرسلين",
+   "en": "Praise be to Allah, Lord of the worlds, and blessings and peace upon the noblest of the prophets and messengers,"
+  },
+  {
+   "s": 200.1,
+   "e": 204.7,
+   "ar": "نبينا محمد وعلى آله وصحبه أجمعين أما بعد",
+   "en": "our Prophet Muhammad and upon his family and all his Companions. To proceed:"
+  },
+  {
+   "s": 204.7,
+   "e": 208.0,
+   "ar": "فاللهم اغفر لنا ولشيخنا والساميين",
+   "en": "O Allah, forgive us, our shaykh and the listeners."
+  },
+  {
+   "s": 208.0,
+   "e": 214.4,
+   "ar": "شيخ الإسلام بن تيمية رحمه الله تعالى في العقيدة الواسطية",
+   "en": "Shaykh al-Islam Ibn Taymiyyah, may Allah the Exalted have mercy on him, said in al-'Aqidah al-Wasitiyyah:"
+  },
+  {
+   "s": 214.4,
+   "e": 217.3,
+   "ar": "ومن الإيمان باليوم الآخر",
+   "en": "\"And part of faith in the Last Day"
+  },
+  {
+   "s": 217.3,
+   "e": 222.5,
+   "ar": "الإيمان بكل ما أخضر به النبي صلى الله عليه وسلم",
+   "en": "is faith in everything the Prophet, peace and blessings be upon him, informed of"
+  },
+  {
+   "s": 222.5,
+   "e": 224.4,
+   "ar": "مما يكون بعد الموت",
+   "en": "of what will be after death;"
+  },
+  {
+   "s": 224.4,
+   "e": 227.3,
+   "ar": "فيؤمنون بفتنة القبر",
+   "en": "so they believe in the trial of the grave"
+  },
+  {
+   "s": 227.3,
+   "e": 230.2,
+   "ar": "وبعذاب القبر ونعيمه",
+   "en": "and the punishment of the grave and its bliss.\""
+  },
+  {
+   "s": 230.2,
+   "e": 250.8,
+   "ar": "وعشرين آية",
+   "en": "[unclear in the audio: \"and twenty verses\"]"
+  },
+  {
+   "s": 250.8,
+   "e": 256.3,
+   "ar": "من الإيمان بالله",
+   "en": "part of faith in Allah"
+  },
+  {
+   "s": 256.3,
+   "e": 260.9,
+   "ar": "في سنة رسول الله صلى الله عليه وسلم",
+   "en": "in the Sunnah of the Messenger of Allah, peace and blessings be upon him:"
+  },
+  {
+   "s": 260.9,
+   "e": 265.1,
+   "ar": "فقد قرن الإيمان باليوم الآخر",
+   "en": "he joined faith in the Last Day"
+  },
+  {
+   "s": 265.1,
+   "e": 268.2,
+   "ar": "بالإيمان بالله عز وجل",
+   "en": "with faith in Allah the Mighty and Majestic"
+  },
+  {
+   "s": 268.2,
+   "e": 273.5,
+   "ar": "في أحاديث صحيحة كثيرة",
+   "en": "in many authentic hadiths,"
+  },
+  {
+   "s": 273.5,
+   "e": 278.1,
+   "ar": "وذلك والله أعلم لأمور",
+   "en": "and that, and Allah knows best, is for several reasons."
+  },
+  {
+   "s": 278.1,
+   "e": 287.3,
+   "ar": "لماذا يقرن الله عز وجل بين الإيمان به والإيمان باليوم الآخر",
+   "en": "Why does Allah the Mighty and Majestic join faith in Him with faith in the Last Day?"
+  },
+  {
+   "s": 287.3,
+   "e": 293.4,
+   "ar": "لماذا يقرن رسول الله صلى الله عليه وسلم",
+   "en": "Why does the Messenger of Allah, peace and blessings be upon him, join"
+  },
+  {
+   "s": 293.4,
+   "e": 299.5,
+   "ar": "بين الإيمان بالله والإيمان باليوم الآخر",
+   "en": "faith in Allah with faith in the Last Day?"
+  },
+  {
+   "s": 299.5,
+   "e": 303.4,
+   "ar": "ذلك يرجع لأمور",
+   "en": "That goes back to several matters."
+  },
+  {
+   "s": 303.4,
+   "e": 311.5,
+   "ar": "الأمر الأول أن ذلك يجمع أركان الإيمان السدة",
+   "en": "The first matter is that it gathers the six pillars of faith"
+  },
+  {
+   "s": 311.5,
+   "e": 315.6,
+   "ar": "في عبارة مختصرة",
+   "en": "in a brief expression:"
+  },
+  {
+   "s": 315.6,
+   "e": 323.3,
+   "ar": "فإذا قلنا الإيمان بالله والإيمان باليوم الآخر",
+   "en": "when we say faith in Allah and faith in the Last Day,"
+  },
+  {
+   "s": 323.3,
+   "e": 326.0,
+   "ar": "اجتمعت الأركان السدة",
+   "en": "the six pillars are gathered."
+  },
+  {
+   "s": 326.0,
+   "e": 327.5,
+   "ar": "كيف تجتمع؟",
+   "en": "How are they gathered?"
+  },
+  {
+   "s": 327.5,
+   "e": 331.7,
+   "ar": "قلنا الإيمان بالله هذا ركل",
+   "en": "We said faith in Allah is a pillar,"
+  },
+  {
+   "s": 331.7,
+   "e": 339.5,
+   "ar": "والإيمان بالملائكة لأنهم ملائكة الله",
+   "en": "and faith in the angels, because they are the angels of Allah,"
+  },
+  {
+   "s": 339.5,
+   "e": 345.6,
+   "ar": "فمن آمن بالله آمن بملائكته",
+   "en": "so whoever believes in Allah believes in His angels;"
+  },
+  {
+   "s": 345.6,
+   "e": 351.4,
+   "ar": "والإيمان بالرسل لأنهم رسل",
+   "en": "and faith in the messengers, because they are His messengers,"
+  },
+  {
+   "s": 351.4,
+   "e": 366.7,
+   "ar": "فمن آمن بالله آمن بكتبه",
+   "en": "so whoever believes in Allah believes in His Books;"
+  },
+  {
+   "s": 366.7,
+   "e": 372.1,
+   "ar": "والإيمان بالقدر لأنه من الله",
+   "en": "and faith in the decree, because it is from Allah,"
+  },
+  {
+   "s": 372.1,
+   "e": 376.6,
+   "ar": "فمن آمن بالله آمن بقدره",
+   "en": "so whoever believes in Allah believes in His decree;"
+  },
+  {
+   "s": 376.6,
+   "e": 380.0,
+   "ar": "فهذه أركان الخمسة",
+   "en": "so these are the five pillars,"
+  },
+  {
+   "s": 380.0,
+   "e": 383.6,
+   "ar": "والسادس الإيمان باليوم",
+   "en": "and the sixth is faith in the Day"
+  },
+  {
+   "s": 383.6,
+   "e": 385.2,
+   "ar": "للآخر",
+   "en": "of the Hereafter;"
+  },
+  {
+   "s": 385.2,
+   "e": 387.9,
+   "ar": "فجمعت الأركان",
+   "en": "so the six pillars were gathered"
+  },
+  {
+   "s": 387.9,
+   "e": 389.0,
+   "ar": "الستة",
+   "en": ""
+  },
+  {
+   "s": 389.0,
+   "e": 391.7,
+   "ar": "في هذه الجملة",
+   "en": "in this sentence"
+  },
+  {
+   "s": 391.7,
+   "e": 393.8,
+   "ar": "مع اختصارها",
+   "en": "despite its brevity."
+  },
+  {
+   "s": 393.8,
+   "e": 398.1,
+   "ar": "ثاني",
+   "en": "The second:"
+  },
+  {
+   "s": 398.1,
+   "e": 400.0,
+   "ar": "أن ذلك",
+   "en": "that this"
+  },
+  {
+   "s": 400.0,
+   "e": 402.9,
+   "ar": "يتضمن الباعث",
+   "en": "includes the motive"
+  },
+  {
+   "s": 402.9,
+   "e": 403.9,
+   "ar": "على العمل",
+   "en": "for action"
+  },
+  {
+   "s": 403.9,
+   "e": 407.2,
+   "ar": "والجزاء على العمل",
+   "en": "and the recompense for action,"
+  },
+  {
+   "s": 407.2,
+   "e": 408.7,
+   "ar": "والإنسان",
+   "en": "and the person,"
+  },
+  {
+   "s": 409.3,
+   "e": 410.9,
+   "ar": "ليعمل العمل",
+   "en": "to do"
+  },
+  {
+   "s": 410.9,
+   "e": 411.6,
+   "ar": "الصالح",
+   "en": "righteous deeds,"
+  },
+  {
+   "s": 411.6,
+   "e": 414.6,
+   "ar": "يحتاج إلى أن",
+   "en": "needs"
+  },
+  {
+   "s": 414.6,
+   "e": 415.9,
+   "ar": "يكون هناك",
+   "en": "there to be"
+  },
+  {
+   "s": 415.9,
+   "e": 417.9,
+   "ar": "باعث يبعثون",
+   "en": "a motive that moves him."
+  },
+  {
+   "s": 417.9,
+   "e": 423.1,
+   "ar": "ذلك يا إخوة يقول لما",
+   "en": "That, brothers, he says why:"
+  },
+  {
+   "s": 423.1,
+   "e": 426.1,
+   "ar": "كل عمل لا بد له من نية",
+   "en": "every deed must have an intention,"
+  },
+  {
+   "s": 426.1,
+   "e": 429.0,
+   "ar": "ولو كلف الإنسان",
+   "en": "and if a person were charged"
+  },
+  {
+   "s": 429.0,
+   "e": 430.7,
+   "ar": "أن يعمل عملا",
+   "en": "with doing a deed"
+  },
+  {
+   "s": 430.7,
+   "e": 432.2,
+   "ar": "بلا نية لم استطع",
+   "en": "without intention he could not;"
+  },
+  {
+   "s": 432.2,
+   "e": 434.3,
+   "ar": "لكن الشأن",
+   "en": "but the matter"
+  },
+  {
+   "s": 434.3,
+   "e": 436.2,
+   "ar": "ما هي النية",
+   "en": "is what the intention is;"
+  },
+  {
+   "s": 436.2,
+   "e": 439.4,
+   "ar": "لا بد من باعث",
+   "en": "there must be a motive,"
+  },
+  {
+   "s": 439.4,
+   "e": 444.0,
+   "ar": "والباعث والإيمان",
+   "en": "and the motive is faith"
+  },
+  {
+   "s": 444.0,
+   "e": 444.6,
+   "ar": "بالله",
+   "en": "in Allah,"
+  },
+  {
+   "s": 444.6,
+   "e": 447.3,
+   "ar": "سبحانه وتعالى",
+   "en": "glorified and exalted is He,"
+  },
+  {
+   "s": 447.3,
+   "e": 449.3,
+   "ar": "والإيمان",
+   "en": "and faith"
+  },
+  {
+   "s": 449.3,
+   "e": 450.9,
+   "ar": "بوعد الله",
+   "en": "in the promise of Allah."
+  },
+  {
+   "s": 450.9,
+   "e": 454.2,
+   "ar": "ومن عمل العمل الصالح",
+   "en": "Whoever does a righteous deed"
+  },
+  {
+   "s": 454.2,
+   "e": 456.2,
+   "ar": "مؤمناً بالله",
+   "en": "believing in Allah,"
+  },
+  {
+   "s": 456.2,
+   "e": 458.9,
+   "ar": "مؤمناً",
+   "en": "believing"
+  },
+  {
+   "s": 458.9,
+   "e": 461.0,
+   "ar": "بوعد الله",
+   "en": "in the promise of Allah,"
+  },
+  {
+   "s": 461.0,
+   "e": 462.9,
+   "ar": "محتسباً",
+   "en": "seeking reward"
+  },
+  {
+   "s": 464.4,
+   "e": 465.8,
+   "ar": "الأجر من الله",
+   "en": "from Allah,"
+  },
+  {
+   "s": 465.8,
+   "e": 469.4,
+   "ar": "متبعاً لرسول الله",
+   "en": "following the Messenger of Allah,"
+  },
+  {
+   "s": 469.4,
+   "e": 472.3,
+   "ar": "صح عمله",
+   "en": "his deed is sound,"
+  },
+  {
+   "s": 472.3,
+   "e": 473.9,
+   "ar": "وقبل عمله",
+   "en": "his deed is accepted"
+  },
+  {
+   "s": 474.4,
+   "e": 476.2,
+   "ar": "وزكى فضل عمله",
+   "en": "and the merit of his deed grows."
+  },
+  {
+   "s": 476.2,
+   "e": 478.4,
+   "ar": "يقول النبي صلى الله عليه وسلم",
+   "en": "The Prophet, peace and blessings be upon him, says:"
+  },
+  {
+   "s": 478.4,
+   "e": 480.6,
+   "ar": "من صام رمضان",
+   "en": "\"Whoever fasts Ramadan"
+  },
+  {
+   "s": 480.6,
+   "e": 483.9,
+   "ar": "إيمانًا واحتسابًا",
+   "en": "out of faith and seeking reward,"
+  },
+  {
+   "s": 483.9,
+   "e": 487.0,
+   "ar": "غُفِر له ما تقدَّم من ذنبه",
+   "en": "his past sins are forgiven.\""
+  },
+  {
+   "s": 487.0,
+   "e": 490.0,
+   "ar": "ويقول صلى الله عليه وسلم",
+   "en": "And he, peace and blessings be upon him, says:"
+  },
+  {
+   "s": 490.0,
+   "e": 496.1,
+   "ar": "من قام رمضان إيمانًا واحتسابًا",
+   "en": "\"Whoever stands in prayer in Ramadan out of faith and seeking reward,"
+  },
+  {
+   "s": 496.1,
+   "e": 499.8,
+   "ar": "غُفِر له ما تقدَّم من ذنبه",
+   "en": "his past sins are forgiven.\""
+  },
+  {
+   "s": 499.8,
+   "e": 504.0,
+   "ar": "من صام رمضان مؤمِنًا بالله",
+   "en": "Whoever fasted Ramadan believing in Allah,"
+  },
+  {
+   "s": 504.0,
+   "e": 506.7,
+   "ar": "مؤمِنًا بوعد الله",
+   "en": "believing in the promise of Allah,"
+  },
+  {
+   "s": 506.7,
+   "e": 510.6,
+   "ar": "مجتسِبًا الأجر من الله",
+   "en": "seeking reward from Allah,"
+  },
+  {
+   "s": 510.6,
+   "e": 514.5,
+   "ar": "غُفِرَ له ما تقدَّمَ من دمِّه",
+   "en": "his past sins are forgiven;"
+  },
+  {
+   "s": 514.5,
+   "e": 518.5,
+   "ar": "ومن قام رمضان مُؤمِناً بالله",
+   "en": "and whoever stood in prayer in Ramadan believing in Allah,"
+  },
+  {
+   "s": 518.5,
+   "e": 521.0,
+   "ar": "مُؤمِناً بوعد الله",
+   "en": "believing in the promise of Allah,"
+  },
+  {
+   "s": 521.0,
+   "e": 524.3,
+   "ar": "مُحتَسِبًا للأجر من الله",
+   "en": "seeking reward from Allah,"
+  },
+  {
+   "s": 524.3,
+   "e": 527.7,
+   "ar": "سبحانه وتعالى مُخلِصًا لله",
+   "en": "glorified and exalted is He, sincere to Allah,"
+  },
+  {
+   "s": 527.7,
+   "e": 531.6,
+   "ar": "غُفِرَ له ما تقدَّم من دمِّه",
+   "en": "his past sins are forgiven."
+  },
+  {
+   "s": 531.6,
+   "e": 535.6,
+   "ar": "إذن الباعث على إحسان العمل",
+   "en": "So the motive for doing the deed well"
+  },
+  {
+   "s": 535.6,
+   "e": 538.5,
+   "ar": "هو الإيمان بالله",
+   "en": "is faith in Allah,"
+  },
+  {
+   "s": 538.5,
+   "e": 543.2,
+   "ar": "والجزاء على العمل هو في اليوم الآخر",
+   "en": "and the recompense for the deed is in the Last Day,"
+  },
+  {
+   "s": 543.2,
+   "e": 548.2,
+   "ar": "فيجاز الإنسان على عمله",
+   "en": "so the person is recompensed for his deed:"
+  },
+  {
+   "s": 548.2,
+   "e": 552.8,
+   "ar": "فمن يعمل مثقال ذرة خيرا يرى",
+   "en": "\"So whoever does an atom's weight of good will see it,"
+  },
+  {
+   "s": 552.8,
+   "e": 557.9,
+   "ar": "ومن يعمل مثقال ذرة شرا يرى",
+   "en": "and whoever does an atom's weight of evil will see it.\""
+  },
+  {
+   "s": 557.9,
+   "e": 559.8,
+   "ar": "ولذلك يا عبد الله",
+   "en": "And for that, servant of Allah,"
+  },
+  {
+   "s": 559.8,
+   "e": 564.8,
+   "ar": "إياك أن تحتقر شيئا من الخير",
+   "en": "do not belittle any good:"
+  },
+  {
+   "s": 564.8,
+   "e": 569.6,
+   "ar": "إن تيسر لك خير فتفعله",
+   "en": "if a good deed becomes easy for you, do it"
+  },
+  {
+   "s": 569.6,
+   "e": 572.7,
+   "ar": "ولو كان قليلا",
+   "en": "even if it is small;"
+  },
+  {
+   "s": 572.7,
+   "e": 577.6,
+   "ar": "معك نصف ريال في جيبك تصدق به",
+   "en": "you have half a riyal in your pocket, give it in charity;"
+  },
+  {
+   "s": 577.6,
+   "e": 583.2,
+   "ar": "لا تحقرن من المعروف شيئا",
+   "en": "\"Do not belittle any good deed.\""
+  },
+  {
+   "s": 583.9,
+   "e": 591.5,
+   "ar": "وكذلك لا تتساهل في الشر ولو كان قليلا",
+   "en": "And likewise do not be lenient with evil even if it is small;"
+  },
+  {
+   "s": 591.5,
+   "e": 606.5,
+   "ar": "الجزاء في اليوم الآخر فتضمن هذا الحذ العمل لله",
+   "en": "the recompense is in the Last Day, so this includes doing the deed for Allah"
+  },
+  {
+   "s": 606.5,
+   "e": 616.8,
+   "ar": "تكير بالجزاء على العمل من الله سبحانه وتعالى",
+   "en": "and reminder of the recompense for the deed from Allah, glorified and exalted is He."
+  },
+  {
+   "s": 616.8,
+   "e": 623.6,
+   "ar": "أمر الثالث أن هذا من باب الترهيب والترهيب",
+   "en": "The third matter is that this is part of encouragement and warning,"
+  },
+  {
+   "s": 623.6,
+   "e": 628.6,
+   "ar": "وكل مؤمن يدرق هذا من قلبه",
+   "en": "and every believer feels this in his heart:"
+  },
+  {
+   "s": 628.6,
+   "e": 635.0,
+   "ar": "فإذا سمعت من كان يؤمن بالله واليوم الآخر",
+   "en": "so when you hear \"whoever believes in Allah and the Last Day,"
+  },
+  {
+   "s": 635.0,
+   "e": 637.9,
+   "ar": "فليكرم جاره",
+   "en": "let him honor his neighbor,\""
+  },
+  {
+   "s": 637.9,
+   "e": 644.2,
+   "ar": "فإن هذا يرقبك في إكرام الجار",
+   "en": "this encourages you to honor the neighbor;"
+  },
+  {
+   "s": 644.2,
+   "e": 651.6,
+   "ar": "إذا ذكر الإمام بالله واليوم الآخر فيما بالأوامر",
+   "en": "when faith in Allah and the Last Day is mentioned with commands,"
+  },
+  {
+   "s": 652.3,
+   "e": 656.3,
+   "ar": "فهو ترهيب من الترك",
+   "en": "it is a warning against leaving them,"
+  },
+  {
+   "s": 656.3,
+   "e": 659.6,
+   "ar": "وإذا ذكر فيما بالنواهي",
+   "en": "and when it is mentioned with prohibitions,"
+  },
+  {
+   "s": 659.6,
+   "e": 662.6,
+   "ar": "فهو ترهيب من الفعلين",
+   "en": "it is a warning against doing them"
+  },
+  {
+   "s": 663.6,
+   "e": 666.6,
+   "ar": "وترغيب في الترك",
+   "en": "and an encouragement to leave them."
+  },
+  {
+   "s": 666.6,
+   "e": 671.7,
+   "ar": "الرابع",
+   "en": "The fourth:"
+  },
+  {
+   "s": 671.7,
+   "e": 680.0,
+   "ar": "من البشر من يسلمون أنهم يؤمنون من الله",
+   "en": "among people are those who acknowledge that they believe in Allah"
+  },
+  {
+   "s": 680.0,
+   "e": 682.3,
+   "ar": "وبوشود الله",
+   "en": "and in the existence of Allah"
+  },
+  {
+   "s": 682.3,
+   "e": 685.8,
+   "ar": "لكنهم ينكرون البعثة",
+   "en": "but deny the resurrection"
+  },
+  {
+   "s": 687.2,
+   "e": 690.2,
+   "ar": "وينكرون الجزاء",
+   "en": "and deny the recompense;"
+  },
+  {
+   "s": 690.2,
+   "e": 695.3,
+   "ar": "فكان قرن الإيمان باليوم الآخر",
+   "en": "so joining faith in the Last Day"
+  },
+  {
+   "s": 695.3,
+   "e": 696.8,
+   "ar": "بالإيمان بالله",
+   "en": "with faith in Allah"
+  },
+  {
+   "s": 696.8,
+   "e": 703.7,
+   "ar": "دليلا على أن من زعم أنه يؤمن بالله",
+   "en": "is evidence that whoever claims he believes in Allah"
+  },
+  {
+   "s": 703.7,
+   "e": 709.9,
+   "ar": "ولم يؤمن باليوم الآخر لا ينفعه ذلك الإيمان",
+   "en": "and does not believe in the Last Day, that faith does not benefit him,"
+  },
+  {
+   "s": 709.9,
+   "e": 714.8,
+   "ar": "بل هو كافر بالله حقيقة",
+   "en": "rather he is a disbeliever in Allah in reality,"
+  },
+  {
+   "s": 714.8,
+   "e": 721.9,
+   "ar": "إذ لو كان مؤمنا بالله لآمن بلقاء الله",
+   "en": "for if he believed in Allah he would believe in the meeting with Allah,"
+  },
+  {
+   "s": 721.9,
+   "e": 725.2,
+   "ar": "سبحانه وتعالى",
+   "en": "glorified and exalted is He."
+  },
+  {
+   "s": 725.2,
+   "e": 729.8,
+   "ar": "ففي هذا بيانٌ وردٌ",
+   "en": "So in this is an explanation and a refutation:"
+  },
+  {
+   "s": 729.8,
+   "e": 735.5,
+   "ar": "بيانٌ لأنه لا بد للإيمان بالله",
+   "en": "an explanation that faith in Allah must have"
+  },
+  {
+   "s": 735.5,
+   "e": 738.2,
+   "ar": "من الإيمان باليوم الآخر",
+   "en": "faith in the Last Day,"
+  },
+  {
+   "s": 738.2,
+   "e": 741.9,
+   "ar": "وردٌ على أولئك الذين يزلمون",
+   "en": "and a refutation of those who claim"
+  },
+  {
+   "s": 741.9,
+   "e": 744.5,
+   "ar": "أنهم يؤمنون بالله",
+   "en": "that they believe in Allah"
+  },
+  {
+   "s": 744.5,
+   "e": 747.3,
+   "ar": "ويصدقون بوجود الله",
+   "en": "and affirm the existence of Allah"
+  },
+  {
+   "s": 747.3,
+   "e": 752.1,
+   "ar": "لكن عقولهم لا تصدقوا البعث بعد الموت",
+   "en": "but their minds do not accept the resurrection after death"
+  },
+  {
+   "s": 752.1,
+   "e": 755.2,
+   "ar": "والجزاء والجنة والن",
+   "en": "and the recompense, Paradise and the Fire;"
+  },
+  {
+   "s": 755.2,
+   "e": 758.5,
+   "ar": "فبهذا رد عليهم",
+   "en": "so in this is a refutation of them,"
+  },
+  {
+   "s": 758.5,
+   "e": 763.6,
+   "ar": "وأن كلامهم كذب وباطل",
+   "en": "and that their speech is false and void,"
+  },
+  {
+   "s": 763.6,
+   "e": 770.2,
+   "ar": "فلو آمنوا بالله لآمنوا باليوم الآخر",
+   "en": "for if they believed in Allah they would believe in the Last Day."
+  },
+  {
+   "s": 770.2,
+   "e": 776.9,
+   "ar": "هذه أمور الأربعة تظهر في حكمة القرن",
+   "en": "These four matters show the wisdom of the joining"
+  },
+  {
+   "s": 776.9,
+   "e": 782.9,
+   "ar": "بين الإيمان بالله واليوم الآخر",
+   "en": "of faith in Allah with the Last Day."
+  },
+  {
+   "s": 782.9,
+   "e": 785.9,
+   "ar": "والإيمان باليوم الآخر معاشر الفضلاء",
+   "en": "And faith in the Last Day, O noble gathering,"
+  },
+  {
+   "s": 786.5,
+   "e": 792.4,
+   "ar": "يسوق النفس للإنطلاق في الخيرات",
+   "en": "drives the soul to set out in good deeds"
+  },
+  {
+   "s": 792.4,
+   "e": 795.9,
+   "ar": "والمسابقة إليها",
+   "en": "and race to them"
+  },
+  {
+   "s": 796.6,
+   "e": 800.9,
+   "ar": "والمسارعة إلى الجنات",
+   "en": "and hasten to the Gardens;"
+  },
+  {
+   "s": 800.9,
+   "e": 808.1,
+   "ar": "فمن آمن بأن هناك يوما آخر",
+   "en": "so whoever believes there is another Day"
+  },
+  {
+   "s": 808.1,
+   "e": 812.9,
+   "ar": "وأن هناك جزاء وأن هناك حسابا",
+   "en": "and that there is recompense and reckoning,"
+  },
+  {
+   "s": 812.9,
+   "e": 818.6,
+   "ar": "فإنه سيحرص على أن يكثر من الخير",
+   "en": "he will be keen to increase good,"
+  },
+  {
+   "s": 818.6,
+   "e": 823.5,
+   "ar": "على أن يكون من أهل الجنة",
+   "en": "to be among the people of Paradise,"
+  },
+  {
+   "s": 823.5,
+   "e": 828.2,
+   "ar": "بسعي إليها حتى ينال فضل الله",
+   "en": "striving to it until he gains the bounty of Allah;"
+  },
+  {
+   "s": 828.2,
+   "e": 833.9,
+   "ar": "أدي حقوق الخالق",
+   "en": "he fulfills the rights of the Creator,"
+  },
+  {
+   "s": 833.9,
+   "e": 839.1,
+   "ar": "أدّي حقوق الخلق",
+   "en": "fulfills the rights of creation;"
+  },
+  {
+   "s": 839.1,
+   "e": 848.3,
+   "ar": "نفس الوقت سماماً للنفس",
+   "en": "[unclear: at the same time a poison for the soul,]"
+  },
+  {
+   "s": 848.3,
+   "e": 851.6,
+   "ar": "جرأة على المعاصي",
+   "en": "boldness toward disobedience;"
+  },
+  {
+   "s": 851.6,
+   "e": 855.6,
+   "ar": "النفس تواقة للملذات",
+   "en": "the soul longs for pleasures,"
+  },
+  {
+   "s": 855.6,
+   "e": 859.6,
+   "ar": "محبة للشهوات",
+   "en": "loves desires,"
+  },
+  {
+   "s": 859.6,
+   "e": 863.9,
+   "ar": "فإذا لم يكن عند صاحبها زمام",
+   "en": "so if its owner has no rein"
+  },
+  {
+   "s": 863.9,
+   "e": 869.9,
+   "ar": "يمسكها عن الانهدار في هذا الطريق",
+   "en": "to hold it back from rushing down this road"
+  },
+  {
+   "s": 869.9,
+   "e": 873.7,
+   "ar": "يتبر نفسه",
+   "en": "[unclear: he holds himself to account]"
+  },
+  {
+   "s": 873.7,
+   "e": 884.0,
+   "ar": "ومزمان من الله واليوم الآخر",
+   "en": "and the rein is from Allah and the Last Day:"
+  },
+  {
+   "s": 884.0,
+   "e": 893.7,
+   "ar": "كل ما يفعله سيلاقيه في اليوم الآخر",
+   "en": "everything he does he will meet in the Last Day,"
+  },
+  {
+   "s": 893.7,
+   "e": 900.2,
+   "ar": "فيكون رجل الدنيا",
+   "en": "so he becomes a man of this world"
+  },
+  {
+   "s": 900.2,
+   "e": 905.1,
+   "ar": "ولا يتبع نفسه هواها",
+   "en": "and does not let his soul follow its desire;"
+  },
+  {
+   "s": 905.1,
+   "e": 912.9,
+   "ar": "في اليوم الآخر",
+   "en": "in the Last Day"
+  },
+  {
+   "s": 912.9,
+   "e": 918.9,
+   "ar": "سيجعل محمدا صلى الله عليه وسلم أسوته",
+   "en": "he will make Muhammad, peace and blessings be upon him, his model"
+  },
+  {
+   "s": 918.9,
+   "e": 920.9,
+   "ar": "وقدوته",
+   "en": "and example,"
+  },
+  {
+   "s": 920.9,
+   "e": 924.1,
+   "ar": "فمن كان يرجو لقاء الله",
+   "en": "\"so whoever hopes for the meeting with Allah,\""
+  },
+  {
+   "s": 924.1,
+   "e": 927.7,
+   "ar": "من كان يؤمن باليوم الآخر",
+   "en": "whoever believes in the Last Day"
+  },
+  {
+   "s": 927.7,
+   "e": 934.9,
+   "ar": "لا بد أن يجعل رسول الله صلى الله عليه وسلم بسوة",
+   "en": "must make the Messenger of Allah, peace and blessings be upon him, his model;"
+  },
+  {
+   "s": 934.9,
+   "e": 936.8,
+   "ar": "يقول الله عز وجل",
+   "en": "Allah the Mighty and Majestic says:"
+  },
+  {
+   "s": 936.8,
+   "e": 940.9,
+   "ar": "لقد كان لكم في رسول الله بسوة حسنة",
+   "en": "\"There has certainly been for you in the Messenger of Allah an excellent example"
+  },
+  {
+   "s": 940.9,
+   "e": 945.1,
+   "ar": "لمن كان يرجو الله واليوم الآخر",
+   "en": "for whoever has hope in Allah and the Last Day"
+  },
+  {
+   "s": 945.1,
+   "e": 948.5,
+   "ar": "وذكر الله كثيرا",
+   "en": "and remembers Allah often.\""
+  },
+  {
+   "s": 948.5,
+   "e": 952.4,
+   "ar": "ومن آمن باليوم الآخر",
+   "en": "And whoever believes in the Last Day"
+  },
+  {
+   "s": 952.4,
+   "e": 956.4,
+   "ar": "أحسن الاستعداد لما فيه",
+   "en": "prepares well for what is in it."
+  },
+  {
+   "s": 956.4,
+   "e": 960.4,
+   "ar": "قال رجل للنبي صلى الله عليه وسلم",
+   "en": "A man said to the Prophet, peace and blessings be upon him:"
+  },
+  {
+   "s": 961.0,
+   "e": 963.4,
+   "ar": "أي المؤمنين أكيس",
+   "en": "\"Which of the believers is the wisest?\""
+  },
+  {
+   "s": 963.9,
+   "e": 967.4,
+   "ar": "قال أكثرهم للموت ذكرى",
+   "en": "He said: \"The most frequent of them in remembering death"
+  },
+  {
+   "s": 968.4,
+   "e": 972.7,
+   "ar": "وأحسنهم لما بعده استعدادا",
+   "en": "and the best of them in preparing for what comes after it;"
+  },
+  {
+   "s": 972.7,
+   "e": 975.7,
+   "ar": "أولئك الأكياس",
+   "en": "those are the wise,\""
+  },
+  {
+   "s": 975.7,
+   "e": 977.7,
+   "ar": "رواه ابن ماجة",
+   "en": "narrated by Ibn Majah,"
+  },
+  {
+   "s": 977.7,
+   "e": 979.4,
+   "ar": "وحسنهم البالي",
+   "en": "and al-Bali declared it fair;"
+  },
+  {
+   "s": 979.4,
+   "e": 985.1,
+   "ar": "وامتلاء القلب بتذكر الآخرة",
+   "en": "and the heart's being filled with remembrance of the Hereafter"
+  },
+  {
+   "s": 985.1,
+   "e": 989.4,
+   "ar": "والعمل للآخرة",
+   "en": "and working for the Hereafter"
+  },
+  {
+   "s": 989.4,
+   "e": 994.5,
+   "ar": "والحرص على تذكير الناس بالآخرة",
+   "en": "and being keen to remind people of the Hereafter"
+  },
+  {
+   "s": 994.5,
+   "e": 998.4,
+   "ar": "من صفات خواص عباد الله",
+   "en": "are among the traits of the elite of Allah's servants;"
+  },
+  {
+   "s": 998.4,
+   "e": 1004.9,
+   "ar": "لا يمتلئ القلب بتذكر الآخرة",
+   "en": "the heart is not filled with remembering the Hereafter"
+  },
+  {
+   "s": 1004.9,
+   "e": 1007.9,
+   "ar": "إلا إذا كان العبد زكيا",
+   "en": "except when the servant is pure,"
+  },
+  {
+   "s": 1007.9,
+   "e": 1013.0,
+   "ar": "إلا إذا كان من خلص عباد الله",
+   "en": "except when he is of the sincere servants of Allah;"
+  },
+  {
+   "s": 1013.0,
+   "e": 1019.3,
+   "ar": "لا يُذكِّر الناس بالآخرة على الوجه الصحيح",
+   "en": "none reminds people of the Hereafter in the right way"
+  },
+  {
+   "s": 1019.3,
+   "e": 1021.0,
+   "ar": "إلا من زكى",
+   "en": "except one purified"
+  },
+  {
+   "s": 1021.0,
+   "e": 1026.6,
+   "ar": "وكان من خلص من عباد الله عز وجل",
+   "en": "and of the sincere servants of Allah the Mighty and Majestic."
+  },
+  {
+   "s": 1026.6,
+   "e": 1030.5,
+   "ar": "فمن نعم الله الكبرى علينا يا إخوة",
+   "en": "So among the great favors of Allah to us, brothers,"
+  },
+  {
+   "s": 1030.5,
+   "e": 1034.9,
+   "ar": "أن نجلس هذا المجلس لنتذكَّر اليوم الآخر",
+   "en": "is that we sit this gathering to remember the Last Day"
+  },
+  {
+   "s": 1034.9,
+   "e": 1038.5,
+   "ar": "ونتذكَّر ما فيه",
+   "en": "and remember what is in it"
+  },
+  {
+   "s": 1038.5,
+   "e": 1044.5,
+   "ar": "ويُذكِّر بعضنا بعضاً بهذا الأمر العظيم",
+   "en": "and remind one another of this great matter."
+  },
+  {
+   "s": 1044.5,
+   "e": 1046.0,
+   "ar": "قال الله عز وجل",
+   "en": "Allah the Mighty and Majestic said:"
+  },
+  {
+   "s": 1046.0,
+   "e": 1052.9,
+   "ar": "واذكر عبادنا إبراهيم وإسحاق ويعقوب أولي الأيد والأبصار",
+   "en": "\"And remember Our servants Ibrahim, Ishaq and Ya'qub, men of strength and insight."
+  },
+  {
+   "s": 1052.9,
+   "e": 1060.0,
+   "ar": "إنا أخلصناهم بخالصة ما هي ذكرى الدار",
+   "en": "Indeed We chose them for a pure quality: remembrance of the Home.\""
+  },
+  {
+   "s": 1060.0,
+   "e": 1064.9,
+   "ar": "قال العلماء معنى ذكرى الدار",
+   "en": "The scholars said the meaning of \"remembrance of the Home\""
+  },
+  {
+   "s": 1064.9,
+   "e": 1070.9,
+   "ar": "أنهم يتذكرون الآخرة دائماً",
+   "en": "is that they always remember the Hereafter,"
+  },
+  {
+   "s": 1071.7,
+   "e": 1075.7,
+   "ar": "دنيا أبداً",
+   "en": "[unclear: and the world, never,]"
+  },
+  {
+   "s": 1077.1,
+   "e": 1079.7,
+   "ar": "يتذكرون الآخرة دائماً",
+   "en": "they always remember the Hereafter"
+  },
+  {
+   "s": 1081.0,
+   "e": 1084.7,
+   "ar": "ولا يلهون بالدنيا أبداً",
+   "en": "and are never distracted by this world,"
+  },
+  {
+   "s": 1085.4,
+   "e": 1088.7,
+   "ar": "ويذكرون الناس بالآخرة",
+   "en": "and they remind people of the Hereafter."
+  },
+  {
+   "s": 1089.2,
+   "e": 1092.7,
+   "ar": "فهذه يا إخوة صفة القلص",
+   "en": "So this, brothers, is the trait of the sincere ones"
+  },
+  {
+   "s": 1093.4,
+   "e": 1096.3,
+   "ar": "من عباد الله عز وجل",
+   "en": "among the servants of Allah the Mighty and Majestic,"
+  },
+  {
+   "s": 1096.3,
+   "e": 1101.0,
+   "ar": "وهي من أعظم نعم الله عز وجل",
+   "en": "and it is among the greatest favors of Allah the Mighty and Majestic."
+  },
+  {
+   "s": 1101.0,
+   "e": 1105.6,
+   "ar": "ومن لم يؤمن باليوم الآخر",
+   "en": "And whoever does not believe in the Last Day"
+  },
+  {
+   "s": 1105.6,
+   "e": 1107.9,
+   "ar": "فهو كافر هذا",
+   "en": "is a disbeliever, this one,"
+  },
+  {
+   "s": 1107.9,
+   "e": 1113.4,
+   "ar": "من باليوم الآخر",
+   "en": "[unclear: who believes] in the Last Day"
+  },
+  {
+   "s": 1113.4,
+   "e": 1116.1,
+   "ar": "ولم يستعد له",
+   "en": "and does not prepare for it,"
+  },
+  {
+   "s": 1116.1,
+   "e": 1120.4,
+   "ar": "ولم يحسن الاستعداد",
+   "en": "does not prepare well,"
+  },
+  {
+   "s": 1120.4,
+   "e": 1123.8,
+   "ar": "ولم يجتهد في طاعة الله",
+   "en": "does not strive in obedience to Allah"
+  },
+  {
+   "s": 1123.8,
+   "e": 1126.7,
+   "ar": "ولم يترك معاصي الله",
+   "en": "and does not leave the disobedience of Allah,"
+  },
+  {
+   "s": 1126.7,
+   "e": 1128.3,
+   "ar": "فهو أحمق",
+   "en": "is a fool:"
+  },
+  {
+   "s": 1128.3,
+   "e": 1132.4,
+   "ar": "كيف يؤمن باليوم الآخر",
+   "en": "how does he believe in the Last Day"
+  },
+  {
+   "s": 1132.4,
+   "e": 1136.5,
+   "ar": "وأنه راجع إلى ربه",
+   "en": "and that he will return to his Lord,"
+  },
+  {
+   "s": 1136.5,
+   "e": 1139.3,
+   "ar": "وأن إلى ربه المصير",
+   "en": "and that to his Lord is the destination,"
+  },
+  {
+   "s": 1139.3,
+   "e": 1142.2,
+   "ar": "وأن الله سيحاسبه",
+   "en": "and that Allah will reckon him,"
+  },
+  {
+   "s": 1142.2,
+   "e": 1145.0,
+   "ar": "ولا يستعد لذلك اليوم",
+   "en": "and not prepare for that Day?"
+  },
+  {
+   "s": 1145.0,
+   "e": 1175.6,
+   "ar": "المستعان حق المنكرات",
+   "en": "[unclear: Allah is the one whose help is sought against the truly wrongful deeds]"
+  },
+  {
+   "s": 1175.6,
+   "e": 1188.5,
+   "ar": "أحوجنا أيها القزوة",
+   "en": "How much we need, O noble ones,"
+  },
+  {
+   "s": 1188.5,
+   "e": 1192.3,
+   "ar": "إلى أن ننتبه من الغفلة",
+   "en": "to wake up from heedlessness,"
+  },
+  {
+   "s": 1192.3,
+   "e": 1206.8,
+   "ar": "جوبنا إلا لربنا سبحانه",
+   "en": "[unclear: our return is only to our Lord, glorified is He.]"
+  },
+  {
+   "s": 1206.8,
+   "e": 1217.8,
+   "ar": "سمي باليوم الآخر لأنه يوم طويل",
+   "en": "It is called the Last Day because it is a long day;"
+  },
+  {
+   "s": 1217.8,
+   "e": 1226.8,
+   "ar": "قيامة الكبرى تبدأ بيوم طويل",
+   "en": "the greater resurrection begins with a long day,"
+  },
+  {
+   "s": 1226.8,
+   "e": 1232.3,
+   "ar": "ثم المصير إلى جنة أو نار",
+   "en": "then the destination is a Garden or a Fire,"
+  },
+  {
+   "s": 1232.3,
+   "e": 1239.4,
+   "ar": "وسمي الآخر لأنه اليوم الأخير",
+   "en": "and it is called the Last because it is the final day,"
+  },
+  {
+   "s": 1239.4,
+   "e": 1247.7,
+   "ar": "وبعده الحياة الدائمة لا تنقطع",
+   "en": "and after it is permanent life that never ends."
+  },
+  {
+   "s": 1247.7,
+   "e": 1267.6,
+   "ar": "نموذجاً من عقيدة أهل السنة والجماعة في اليوم الآخر",
+   "en": "[He gives] a model of the creed of Ahl al-Sunnah wa'l-Jama'ah on the Last Day"
+  },
+  {
+   "s": 1267.6,
+   "e": 1275.6,
+   "ar": "ليبين أن منهج أهل السنة في العقيدة واحد",
+   "en": "to show that the method of Ahl al-Sunnah in creed is one,"
+  },
+  {
+   "s": 1275.6,
+   "e": 1284.5,
+   "ar": "أن عقيدته يأخذ بعضها برقاب بعض لا اختلاف فيها",
+   "en": "that their creed takes hold of each other by the neck, no disagreement in it,"
+  },
+  {
+   "s": 1284.5,
+   "e": 1294.0,
+   "ar": "ولا تنافر فيها ولا تضاد فيها ولا حيرة فيها",
+   "en": "no discord in it, no contradiction in it and no confusion in it,"
+  },
+  {
+   "s": 1294.0,
+   "e": 1299.5,
+   "ar": "لأنهم يأخذون عقيدتهم من كلام الله",
+   "en": "because they take their creed from the speech of Allah."
+  },
+  {
+   "s": 1299.5,
+   "e": 1315.0,
+   "ar": "ومن كلام اليوم الآخر أن تؤمن بالقيامتين",
+   "en": "And of faith in the Last Day is that you believe in the two resurrections:"
+  },
+  {
+   "s": 1315.0,
+   "e": 1319.8,
+   "ar": "في الصغراء",
+   "en": "in the lesser,"
+  },
+  {
+   "s": 1319.8,
+   "e": 1340.1,
+   "ar": "تبدأ من بعد خروج الروح إلى النفخ في الصور",
+   "en": "which begins from after the leaving of the soul until the blowing of the Trumpet,"
+  },
+  {
+   "s": 1340.1,
+   "e": 1346.3,
+   "ar": "وتسمى أيضاً بالحياة البرزخية",
+   "en": "and it is also called the life of the barzakh,"
+  },
+  {
+   "s": 1346.3,
+   "e": 1352.3,
+   "ar": "وهو الفاصل بين أمرين",
+   "en": "which is the separator between two things,"
+  },
+  {
+   "s": 1352.9,
+   "e": 1365.9,
+   "ar": "هذه الحياة الفاصلة بين الحياة الدنيا والحياة",
+   "en": "this life that separates between the life of this world and the life"
+  },
+  {
+   "s": 1365.9,
+   "e": 1374.8,
+   "ar": "والقيامة الكبرى",
+   "en": "and the greater resurrection,"
+  },
+  {
+   "s": 1375.6,
+   "e": 1379.7,
+   "ar": "تبدأ من النفخ في الصور",
+   "en": "which begins with the blowing of the Trumpet,"
+  },
+  {
+   "s": 1379.7,
+   "e": 1386.6,
+   "ar": "يتبع ذلك في الجنة",
+   "en": "followed by what is in Paradise"
+  },
+  {
+   "s": 1387.1,
+   "e": 1388.9,
+   "ar": "وما يكون في النار",
+   "en": "and what is in the Fire."
+  },
+  {
+   "s": 1388.9,
+   "e": 1396.0,
+   "ar": "جعلنا الله ووالدينا وأهلينا وذرياتنا وأحبابنا من أهل الجنة",
+   "en": "May Allah make us, our parents, our families, our offspring and our loved ones among the people of Paradise"
+  },
+  {
+   "s": 1396.0,
+   "e": 1398.5,
+   "ar": "وأعادنا من النار",
+   "en": "and save us from the Fire."
+  },
+  {
+   "s": 1398.5,
+   "e": 1403.8,
+   "ar": "اللهم إنا نسألك الجنة",
+   "en": "O Allah, we ask You for Paradise."
+  },
+  {
+   "s": 1403.8,
+   "e": 1412.8,
+   "ar": "اللهم إنا نعوذ بك من النار",
+   "en": "O Allah, we seek refuge in You from the Fire."
+  },
+  {
+   "s": 1412.8,
+   "e": 1414.8,
+   "ar": "اللهم إنا نعوذ بك من النار",
+   "en": "O Allah, we seek refuge in You from the Fire."
+  },
+  {
+   "s": 1414.8,
+   "e": 1419.3,
+   "ar": "أتوا يا إخوة",
+   "en": "Come, brothers,"
+  },
+  {
+   "s": 1419.3,
+   "e": 1423.9,
+   "ar": "دنيا",
+   "en": "this world:"
+  },
+  {
+   "s": 1423.9,
+   "e": 1429.1,
+   "ar": "هذه الدنيا الأليمة في زمانها",
+   "en": "this painful world in its time,"
+  },
+  {
+   "s": 1429.1,
+   "e": 1432.7,
+   "ar": "الدنيا في ذاتها",
+   "en": "the world in itself"
+  },
+  {
+   "s": 1432.7,
+   "e": 1436.9,
+   "ar": "لا تساوي عند الله شيئا",
+   "en": "is worth nothing with Allah"
+  },
+  {
+   "s": 1436.9,
+   "e": 1440.8,
+   "ar": "إلا ما قضي في راعته",
+   "en": "except what is spent in obedience to Him,"
+  },
+  {
+   "s": 1440.8,
+   "e": 1443.1,
+   "ar": "سبحانه وتعالى",
+   "en": "glorified and exalted is He."
+  },
+  {
+   "s": 1443.1,
+   "e": 1445.8,
+   "ar": "هذه الحياة التي نعيشها",
+   "en": "This life we live,"
+  },
+  {
+   "s": 1445.8,
+   "e": 1452.9,
+   "ar": "ثانية الحياة البرزخية",
+   "en": "second, the life of the barzakh,"
+  },
+  {
+   "s": 1452.9,
+   "e": 1456.9,
+   "ar": "التي تكون بعد خروج الروح",
+   "en": "which comes after the leaving of the soul,"
+  },
+  {
+   "s": 1456.9,
+   "e": 1459.9,
+   "ar": "وهي حياة في القبور",
+   "en": "and it is life in the graves;"
+  },
+  {
+   "s": 1459.9,
+   "e": 1463.7,
+   "ar": "لم نعلم عنها إلا القليل",
+   "en": "we know only a little about it,"
+  },
+  {
+   "s": 1463.7,
+   "e": 1471.1,
+   "ar": "نؤمن بما علمنا بالنصوص",
+   "en": "we believe what we learned from the texts"
+  },
+  {
+   "s": 1471.1,
+   "e": 1476.8,
+   "ar": "ونسكت عما لم نعلم",
+   "en": "and are silent about what we do not know;"
+  },
+  {
+   "s": 1476.8,
+   "e": 1489.7,
+   "ar": "والحياة الباقية",
+   "en": "and the remaining life"
+  },
+  {
+   "s": 1489.7,
+   "e": 1494.8,
+   "ar": "يوم القيامة",
+   "en": "is the Day of Resurrection."
+  },
+  {
+   "s": 1494.8,
+   "e": 1504.2,
+   "ar": "السنة والجماعة يؤمنون بكل ما جاء في القرآن",
+   "en": "Ahl al-Sunnah wa'l-Jama'ah believe everything that came in the Qur'an"
+  },
+  {
+   "s": 1504.2,
+   "e": 1510.6,
+   "ar": "وبكل ما صحت به الأحاديث عن سيد ولد عدنان",
+   "en": "and everything the hadiths authentically reported from the master of the descendants of 'Adnan,"
+  },
+  {
+   "s": 1510.6,
+   "e": 1515.1,
+   "ar": "رسول الله صلى الله عليه وسلم",
+   "en": "the Messenger of Allah, peace and blessings be upon him,"
+  },
+  {
+   "s": 1515.1,
+   "e": 1527.1,
+   "ar": "ولذلك يؤمنون باليوم الآخر تفصيلاً على ما ورد في الكتاب والسنة",
+   "en": "and for that they believe in the Last Day in detail as came in the Book and the Sunnah."
+  },
+  {
+   "s": 1527.7,
+   "e": 1533.1,
+   "ar": "واليوم الآخر يا إخوة يبدأ بعد خروج الرحل",
+   "en": "And the Last Day, brothers, begins after the soul leaves."
+  },
+  {
+   "s": 1533.9,
+   "e": 1535.4,
+   "ar": "ما الدليل على ذلك",
+   "en": "What is the evidence for that?"
+  },
+  {
+   "s": 1535.4,
+   "e": 1541.7,
+   "ar": "لماذا لا يكون اليوم الآخر يوم القيامة الكبرى فقط",
+   "en": "Why would the Last Day not be only the greater Day of Resurrection?"
+  },
+  {
+   "s": 1541.7,
+   "e": 1551.4,
+   "ar": "أقِم لنا الدليل أن اليوم الآخر يبدأ بعد خروج الروح",
+   "en": "Establish for us the evidence that the Last Day begins after the soul leaves."
+  },
+  {
+   "s": 1551.4,
+   "e": 1556.1,
+   "ar": "نقول قال النبي صلى الله عليه وسلم",
+   "en": "We say the Prophet, peace and blessings be upon him, said:"
+  },
+  {
+   "s": 1556.1,
+   "e": 1563.8,
+   "ar": "إن العبد إذا كان في القطاع من الدنيا",
+   "en": "\"Indeed the servant, when he is at a severing from this world"
+  },
+  {
+   "s": 1563.8,
+   "e": 1567.4,
+   "ar": "وإقبال من الآخرة",
+   "en": "and a turning toward the Hereafter,"
+  },
+  {
+   "s": 1567.4,
+   "e": 1573.2,
+   "ar": "نزل إليه ملائكة من السماء",
+   "en": "angels descend to him from heaven,\""
+  },
+  {
+   "s": 1573.2,
+   "e": 1581.2,
+   "ar": "الحديث رواه أحمد وصحاحه الألبان والأرنعوت",
+   "en": "the hadith was narrated by Ahmad and declared authentic by al-Albani and al-Arna'ut,"
+  },
+  {
+   "s": 1581.2,
+   "e": 1583.5,
+   "ar": "رحم الله الجميع",
+   "en": "may Allah have mercy on them all."
+  },
+  {
+   "s": 1583.5,
+   "e": 1588.6,
+   "ar": "ووجه الدلالة يا إخوة أن النبي صلى الله عليه وسلم مواصرف الموت",
+   "en": "And the aspect of the evidence, brothers, is that the Prophet, peace and blessings be upon him, described death"
+  },
+  {
+   "s": 1588.6,
+   "e": 1596.4,
+   "ar": "بأنه انقطاع عن الدنيا وإقبال على الآخرة",
+   "en": "as a severing from the world and a turning toward the Hereafter,"
+  },
+  {
+   "s": 1596.4,
+   "e": 1600.5,
+   "ar": "فمن مات أقبل على الآخرة",
+   "en": "so whoever died has turned toward the Hereafter."
+  },
+  {
+   "s": 1600.5,
+   "e": 1604.0,
+   "ar": "وقال النبي صلى الله عليه وسلم",
+   "en": "And the Prophet, peace and blessings be upon him, said:"
+  },
+  {
+   "s": 1604.0,
+   "e": 1609.4,
+   "ar": "إن القبر أول منازل الآخرة",
+   "en": "\"The grave is the first of the stations of the Hereafter;"
+  },
+  {
+   "s": 1609.4,
+   "e": 1615.0,
+   "ar": "فإن نجا منه فما بعده أسر منه",
+   "en": "if one is saved from it, what comes after it is easier than it,"
+  },
+  {
+   "s": 1615.0,
+   "e": 1621.9,
+   "ar": "وإن لم ينز منه فما بعده أشد منه",
+   "en": "and if one is not saved from it, what comes after it is harsher than it,\""
+  },
+  {
+   "s": 1621.9,
+   "e": 1625.4,
+   "ar": "رواه أحمد وابن ماجة وحسنه الألباني",
+   "en": "narrated by Ahmad and Ibn Majah, and al-Albani declared it fair."
+  },
+  {
+   "s": 1626.2,
+   "e": 1633.3,
+   "ar": "والله يا إخوة لو عرفنا حقيقة القبور",
+   "en": "By Allah, brothers, if we knew the reality of the graves,"
+  },
+  {
+   "s": 1633.3,
+   "e": 1649.8,
+   "ar": "آمنا بذلك دموعنا وخشعت قلوبنا ولذلك الصحابة",
+   "en": "we would believe in that, our tears would flow and our hearts would be humbled; and for that the Companions,"
+  },
+  {
+   "s": 1649.8,
+   "e": 1658.7,
+   "ar": "لما أيقلوا وعلموا كانوا بكائين صادقين",
+   "en": "when they were certain and knew, were sincere weepers."
+  },
+  {
+   "s": 1658.7,
+   "e": 1665.2,
+   "ar": "كان عثمان رضي الله عنه إذا وقف على قبر يبكي حتى يبُلَّ رحيته",
+   "en": "'Uthman, may Allah be pleased with him, when he stood at a grave would weep until his beard was wet,"
+  },
+  {
+   "s": 1665.2,
+   "e": 1670.3,
+   "ar": "فقيل له تذكر الجنة والنار ولا تبكي",
+   "en": "so it was said to him: \"You remember Paradise and the Fire and do not weep,"
+  },
+  {
+   "s": 1670.3,
+   "e": 1674.0,
+   "ar": "أو تنكر الجنة والنار ولا تبكي",
+   "en": "or you recall Paradise and the Fire and do not weep,"
+  },
+  {
+   "s": 1674.0,
+   "e": 1675.8,
+   "ar": "وتبكي من هذا",
+   "en": "and you weep from this?\""
+  },
+  {
+   "s": 1675.8,
+   "e": 1680.8,
+   "ar": "فقال إن النبي صلى الله عليه وسلم قال",
+   "en": "He said that the Prophet, peace and blessings be upon him, said:"
+  },
+  {
+   "s": 1680.8,
+   "e": 1684.8,
+   "ar": "إن القبر أول منازل الآخرة",
+   "en": "\"The grave is the first of the stations of the Hereafter;"
+  },
+  {
+   "s": 1684.8,
+   "e": 1690.3,
+   "ar": "فإن نجا منه فما بعده أيسر منه",
+   "en": "if one is saved from it, what comes after it is easier than it,"
+  },
+  {
+   "s": 1691.1,
+   "e": 1695.3,
+   "ar": "وإن لم ينز منه فما بعده أشد منه",
+   "en": "and if one is not saved from it, what comes after it is harsher than it.\""
+  },
+  {
+   "s": 1698.2,
+   "e": 1705.9,
+   "ar": "المؤمن إذا حضرته الوفاة",
+   "en": "The believer, when death comes to him,"
+  },
+  {
+   "s": 1705.9,
+   "e": 1717.6,
+   "ar": "كما سيأتينا إن شاء الله تبشره الملابكة",
+   "en": "as will come to us, if Allah wills, the angels give him glad tidings,"
+  },
+  {
+   "s": 1717.6,
+   "e": 1721.2,
+   "ar": "فإذا بشر والروح لا زالت لم تخرج",
+   "en": "so when he is given glad tidings, while the soul has not yet left,"
+  },
+  {
+   "s": 1721.2,
+   "e": 1722.8,
+   "ar": "يحب لقاء الله",
+   "en": "he loves the meeting with Allah,"
+  },
+  {
+   "s": 1722.8,
+   "e": 1727.6,
+   "ar": "يخرج من قلبه حب الدنيا ينتهي",
+   "en": "love of the world leaves his heart and ends,"
+  },
+  {
+   "s": 1727.6,
+   "e": 1731.2,
+   "ar": "يحب لقاء الله",
+   "en": "he loves the meeting with Allah,"
+  },
+  {
+   "s": 1731.2,
+   "e": 1736.4,
+   "ar": "فإذا أحب لقاء الله أحب الله لقاءه",
+   "en": "and when he loves the meeting with Allah, Allah loves meeting him,"
+  },
+  {
+   "s": 1736.4,
+   "e": 1742.9,
+   "ar": "وسيأتي إن شاء الله عز وجل",
+   "en": "and it will come, if Allah the Mighty and Majestic wills."
+  },
+  {
+   "s": 1742.9,
+   "e": 1756.2,
+   "ar": "إذن فأن الإيمان باليوم الآخر يبدأ من القبر",
+   "en": "So faith in the Last Day begins from the grave,"
+  },
+  {
+   "s": 1756.2,
+   "e": 1760.3,
+   "ar": "يبدأ من الإيمان بالقبر وما فيه",
+   "en": "it begins from faith in the grave and what is in it,"
+  },
+  {
+   "s": 1760.3,
+   "e": 1770.3,
+   "ar": "فنذكر إن شاء الله أمورا جامعة نافعة في هذا الباب",
+   "en": "so we mention, if Allah wills, comprehensive, useful matters in this chapter"
+  },
+  {
+   "s": 1770.3,
+   "e": 1773.8,
+   "ar": "وتجيب عن كثير من الأسئلة",
+   "en": "and answer many questions,"
+  },
+  {
+   "s": 1773.8,
+   "e": 1787.7,
+   "ar": "ثم نسرن ما يكون من الموت إلى نهاية الحياة البرزخية",
+   "en": "then we narrate what happens from death to the end of the barzakh life"
+  },
+  {
+   "s": 1787.7,
+   "e": 1793.1,
+   "ar": "من أحاديث رسول الله صلى الله عليه وسلم",
+   "en": "from the hadiths of the Messenger of Allah, peace and blessings be upon him;"
+  },
+  {
+   "s": 1793.1,
+   "e": 1799.4,
+   "ar": "ولن ننكرها حديثا حديثا وإنما سننظمها ببعضها",
+   "en": "and we will not recite them hadith by hadith but arrange them together,"
+  },
+  {
+   "s": 1799.4,
+   "e": 1802.6,
+   "ar": "إن شاء الله عز وجل",
+   "en": "if Allah the Mighty and Majestic wills,"
+  },
+  {
+   "s": 1802.6,
+   "e": 1810.9,
+   "ar": "ثم نقرأ كلام الشيخ ونشرحه وندلل عليه",
+   "en": "then we read the Shaykh's words, explain them and give evidence for them."
+  },
+  {
+   "s": 1810.9,
+   "e": 1813.3,
+   "ar": "فعندنا ثلاثة أمور",
+   "en": "So we have three matters:"
+  },
+  {
+   "s": 1813.3,
+   "e": 1819.7,
+   "ar": "الأمر الأول سنبدأ بذكر أمور جامعة نافعة في هذا البن",
+   "en": "the first matter, we begin by mentioning comprehensive, useful matters in this chapter;"
+  },
+  {
+   "s": 1819.7,
+   "e": 1833.5,
+   "ar": "الأمر الثاني سنسرد ما يكون من الموت حتى نهاية الحياة البرزخية",
+   "en": "the second matter, we narrate what happens from death until the end of the barzakh life;"
+  },
+  {
+   "s": 1833.5,
+   "e": 1839.5,
+   "ar": "والأمر الثالث نشره كلام الشيخ إن شاء الله عز وجل",
+   "en": "and the third matter, we explain the Shaykh's words, if Allah the Mighty and Majestic wills."
+  },
+  {
+   "s": 1839.5,
+   "e": 1846.9,
+   "ar": "وبعد هذا سيكون إن شاء الله يوم السبت بعد الفجر",
+   "en": "And after this, it will be, if Allah wills, on Saturday after Fajr."
+  },
+  {
+   "s": 1846.9,
+   "e": 1853.7,
+   "ar": "فنبدأ بذكر الأمور الجامعة النافعة",
+   "en": "So we begin by mentioning the comprehensive, useful matters."
+  },
+  {
+   "s": 1853.7,
+   "e": 1862.0,
+   "ar": "الأمر الأول منهج أهل السنة والجماعة في القيبيات",
+   "en": "The first matter: the method of Ahl al-Sunnah wa'l-Jama'ah in the unseen matters,"
+  },
+  {
+   "s": 1862.0,
+   "e": 1882.9,
+   "ar": "ومنها اليوم الآخر إثبات ما دل الكتاب أو السنة أو أجمع السلف على إثباته ولو لم نعرف دليل",
+   "en": "including the Last Day, is to affirm what the Book or the Sunnah indicated or the predecessors agreed to affirm, even if we do not know the evidence;"
+  },
+  {
+   "s": 1882.9,
+   "e": 1889.9,
+   "ar": "ما ثبت في الكتاب يثبتونه يعني القرآن",
+   "en": "what is established in the Book they affirm, meaning the Qur'an,"
+  },
+  {
+   "s": 1889.9,
+   "e": 1893.5,
+   "ar": "وما ثبت في السنة يثبتونه",
+   "en": "and what is established in the Sunnah they affirm,"
+  },
+  {
+   "s": 1893.5,
+   "e": 1898.0,
+   "ar": "وما أجمع عليه السلف يثبتونه",
+   "en": "and what the predecessors agreed upon they affirm,"
+  },
+  {
+   "s": 1898.0,
+   "e": 1902.8,
+   "ar": "ولو لم يعرفوا دليله",
+   "en": "even if they do not know its evidence,"
+  },
+  {
+   "s": 1902.8,
+   "e": 1907.1,
+   "ar": "كما يأتينا إن شاء ما في لسان الميزان",
+   "en": "as will come to us, if Allah wills, in the \"tongue of the Balance,\""
+  },
+  {
+   "s": 1907.1,
+   "e": 1919.4,
+   "ar": "في الكتاب أو السنة",
+   "en": "in the Book or the Sunnah;"
+  },
+  {
+   "s": 1919.4,
+   "e": 1930.0,
+   "ar": "الإمساك عما زاد على ذلك",
+   "en": "and withholding from what goes beyond that:"
+  },
+  {
+   "s": 1930.0,
+   "e": 1934.5,
+   "ar": "شيء ما جاء في الكتاب والسنة نمسك عنه",
+   "en": "something that did not come in the Book and the Sunnah we withhold from;"
+  },
+  {
+   "s": 1934.5,
+   "e": 1936.9,
+   "ar": "لا نثبته ولا ننفيه",
+   "en": "we neither affirm it nor deny it."
+  },
+  {
+   "s": 1936.9,
+   "e": 1947.3,
+   "ar": "مثلاً مسألة هل يتزاور المقبورون في قبورهم",
+   "en": "For example, the issue of whether the buried visit one another in their graves:"
+  },
+  {
+   "s": 1947.3,
+   "e": 1950.1,
+   "ar": "هذا ما قام به دليل صحيح",
+   "en": "no authentic evidence stands for this,"
+  },
+  {
+   "s": 1950.1,
+   "e": 1954.0,
+   "ar": "فلا نثبته ولا ننفيه",
+   "en": "so we neither affirm it nor deny it,"
+  },
+  {
+   "s": 1954.0,
+   "e": 1959.8,
+   "ar": "ونعتقد أن خيرنا في عدم الخوض فيه",
+   "en": "and we believe our good is in not delving into it."
+  },
+  {
+   "s": 1959.8,
+   "e": 1963.7,
+   "ar": "لماذا لو كان خيراً لنا",
+   "en": "Why? Because if it were good for us,"
+  },
+  {
+   "s": 1963.7,
+   "e": 1968.6,
+   "ar": "لأعلمنا الله وعلمنا ومين لنا",
+   "en": "Allah would have informed us, taught us and made it clear to us."
+  },
+  {
+   "s": 1968.6,
+   "e": 1977.5,
+   "ar": "هذا المنهج يا إخوة منهج يستقر به الإيمان وترتاح به النفس",
+   "en": "This method, brothers, is a method by which faith settles and the soul finds rest,"
+  },
+  {
+   "s": 1977.5,
+   "e": 1983.0,
+   "ar": "لأن هذه أمور غيبية لا مدخل للعقل فيها",
+   "en": "because these are unseen matters in which reason has no entry,"
+  },
+  {
+   "s": 1983.0,
+   "e": 1997.9,
+   "ar": "فيقف الإنسان مع النسوس ولا يدخل الأسئلة التي لم ترد في النسوس",
+   "en": "so the person stops with the texts and does not enter into questions that did not come in the texts."
+  },
+  {
+   "s": 1997.9,
+   "e": 2001.7,
+   "ar": "هذا الأمر الأول",
+   "en": "This is the first matter."
+  },
+  {
+   "s": 2001.7,
+   "e": 2003.5,
+   "ar": "الأمر الثاني",
+   "en": "The second matter:"
+  },
+  {
+   "s": 2003.5,
+   "e": 2009.0,
+   "ar": "الموت مخلوق لله عز وجل",
+   "en": "death is a creation of Allah the Mighty and Majestic;"
+  },
+  {
+   "s": 2009.0,
+   "e": 2012.1,
+   "ar": "أقر الله عز وجل",
+   "en": "Allah the Mighty and Majestic said:"
+  },
+  {
+   "s": 2012.1,
+   "e": 2015.2,
+   "ar": "الذي خلق الموت والحياة",
+   "en": "\"He who created death and life"
+  },
+  {
+   "s": 2015.2,
+   "e": 2019.3,
+   "ar": "ليبلوكم أيكم أحسن عملا",
+   "en": "to test you as to which of you is best in deed\";"
+  },
+  {
+   "s": 2019.3,
+   "e": 2022.7,
+   "ar": "فهو من مخلوقات له",
+   "en": "so it is among His creations,"
+  },
+  {
+   "s": 2022.7,
+   "e": 2027.1,
+   "ar": "وذلك كل علماء الموت ليس عدما محضر",
+   "en": "and that is why all scholars [say] death is not pure nothingness,"
+  },
+  {
+   "s": 2027.1,
+   "e": 2031.4,
+   "ar": "ليس عدماً محضاً",
+   "en": "not pure nothingness,"
+  },
+  {
+   "s": 2031.4,
+   "e": 2034.6,
+   "ar": "وإنما بعض العلم يقولون الموت عدم",
+   "en": "though some scholars say death is non-existence"
+  },
+  {
+   "s": 2034.6,
+   "e": 2040.7,
+   "ar": "لأن الإنسان بلا روح عدم",
+   "en": "because a person without a soul is non-existence;"
+  },
+  {
+   "s": 2040.7,
+   "e": 2044.6,
+   "ar": "كيف؟ يقول إنسان بلا روح لا فائدة منه",
+   "en": "how? They say a person without a soul has no benefit,"
+  },
+  {
+   "s": 2044.6,
+   "e": 2047.7,
+   "ar": "والذي لا فائدة منه عدم",
+   "en": "and what has no benefit is non-existence,"
+  },
+  {
+   "s": 2047.7,
+   "e": 2052.5,
+   "ar": "ولذلك يقولون الحياة الدنيا بين عدمين",
+   "en": "and for that they say the life of this world is between two non-existences:"
+  },
+  {
+   "s": 2052.5,
+   "e": 2058.5,
+   "ar": "عدم أول ما يكون الإنسان في الرحم",
+   "en": "a non-existence at first when the person is in the womb"
+  },
+  {
+   "s": 2058.5,
+   "e": 2059.9,
+   "ar": "قبل نفق الروح",
+   "en": "before the soul is blown in,"
+  },
+  {
+   "s": 2059.9,
+   "e": 2066.5,
+   "ar": "بعد خروج الروح",
+   "en": "and after the leaving of the soul;"
+  },
+  {
+   "s": 2066.5,
+   "e": 2069.2,
+   "ar": "والمقصود يا إخوة فقط",
+   "en": "and what is meant, brothers, is only"
+  },
+  {
+   "s": 2069.2,
+   "e": 2070.5,
+   "ar": "هو هذا",
+   "en": "this,"
+  },
+  {
+   "s": 2070.5,
+   "e": 2072.7,
+   "ar": "وإلا فالموت مخلوق",
+   "en": "otherwise death is a creation,"
+  },
+  {
+   "s": 2072.7,
+   "e": 2075.7,
+   "ar": "والإنسان موجود",
+   "en": "and the person exists;"
+  },
+  {
+   "s": 2075.7,
+   "e": 2078.8,
+   "ar": "بعد الموت ينفد",
+   "en": "after death he [passes on],"
+  },
+  {
+   "s": 2078.8,
+   "e": 2081.7,
+   "ar": "وله أخوال في قبره",
+   "en": "and he has states in his grave,"
+  },
+  {
+   "s": 2081.7,
+   "e": 2086.7,
+   "ar": "ونذكرها إن شاء الله عز وجل",
+   "en": "and we mention them, if Allah the Mighty and Majestic wills."
+  },
+  {
+   "s": 2086.7,
+   "e": 2096.8,
+   "ar": "الأمر الثالث وهذا مهم جدا",
+   "en": "The third matter, and this is very important:"
+  },
+  {
+   "s": 2096.8,
+   "e": 2100.6,
+   "ar": "الروح من أمر الله",
+   "en": "the soul is of the command of Allah,"
+  },
+  {
+   "s": 2100.6,
+   "e": 2106.8,
+   "ar": "الروح من أمر الله سبحانه وتعالى",
+   "en": "the soul is of the command of Allah, glorified and exalted is He,"
+  },
+  {
+   "s": 2106.8,
+   "e": 2113.1,
+   "ar": "وتعلقها بجسد الإنسان على أقسم",
+   "en": "and its attachment to the body of the human has parts:"
+  },
+  {
+   "s": 2113.1,
+   "e": 2119.0,
+   "ar": "القسم الأول في رحم الأم",
+   "en": "the first part is in the mother's womb,"
+  },
+  {
+   "s": 2119.0,
+   "e": 2124.0,
+   "ar": "حيث تنفخ الروح في الجديد",
+   "en": "where the soul is blown into the fetus"
+  },
+  {
+   "s": 2124.0,
+   "e": 2128.2,
+   "ar": "إذا أتم مئة وعشرين يوما",
+   "en": "when it completes one hundred and twenty days,"
+  },
+  {
+   "s": 2128.2,
+   "e": 2134.6,
+   "ar": "وهنا تبدأ حياة في ظلمة الرحم",
+   "en": "and here a life begins in the darkness of the womb"
+  },
+  {
+   "s": 2134.6,
+   "e": 2139.2,
+   "ar": "لا نعلم عنها إلا قليلا",
+   "en": "about which we know little;"
+  },
+  {
+   "s": 2139.2,
+   "e": 2149.3,
+   "ar": "والقسم الثاني عند ولادة الإنسان",
+   "en": "and the second part is at the birth of the person,"
+  },
+  {
+   "s": 2149.3,
+   "e": 2154.2,
+   "ar": "حيث تتعلق الروح بالجسد",
+   "en": "where the soul attaches to the body"
+  },
+  {
+   "s": 2154.2,
+   "e": 2159.0,
+   "ar": "كل الحياة الدنيا",
+   "en": "in all of the life of this world;"
+  },
+  {
+   "s": 2159.0,
+   "e": 2164.5,
+   "ar": "كل الحياة للبدن",
+   "en": "all the life is for the body"
+  },
+  {
+   "s": 2164.5,
+   "e": 2169.7,
+   "ar": "والروس تابعة له",
+   "en": "and the soul follows it,"
+  },
+  {
+   "s": 2169.7,
+   "e": 2173.5,
+   "ar": "يعني تبعوا أن يقولون في الدنيا",
+   "en": "meaning they say in this world"
+  },
+  {
+   "s": 2173.5,
+   "e": 2175.9,
+   "ar": "الأصل في الحياة البدن",
+   "en": "the basis of life is the body"
+  },
+  {
+   "s": 2175.9,
+   "e": 2180.1,
+   "ar": "والروس تابعة له",
+   "en": "and the soul follows it;"
+  },
+  {
+   "s": 2180.1,
+   "e": 2185.2,
+   "ar": "فالألم يقع على البدن",
+   "en": "so pain falls on the body,"
+  },
+  {
+   "s": 2185.2,
+   "e": 2195.5,
+   "ar": "ألم في الدنيا يقع أصالة على البدن",
+   "en": "pain in this world falls originally on the body,"
+  },
+  {
+   "s": 2195.5,
+   "e": 2204.3,
+   "ar": "قد يقع أحيانا على النفس",
+   "en": "and sometimes falls on the soul"
+  },
+  {
+   "s": 2204.3,
+   "e": 2207.2,
+   "ar": "وعلى الروس فقط",
+   "en": "and the spirit alone,"
+  },
+  {
+   "s": 2207.2,
+   "e": 2211.8,
+   "ar": "والتنعم في الدنيا تنعم ناقص",
+   "en": "and enjoyment in this world is incomplete enjoyment"
+  },
+  {
+   "s": 2211.8,
+   "e": 2216.2,
+   "ar": "لأنه يكون للبدل",
+   "en": "because it is for the body"
+  },
+  {
+   "s": 2216.2,
+   "e": 2219.7,
+   "ar": "والروح تابعة",
+   "en": "and the soul follows,"
+  },
+  {
+   "s": 2219.7,
+   "e": 2224.8,
+   "ar": "ليست أصلية في الباب",
+   "en": "it is not original in the matter."
+  },
+  {
+   "s": 2224.8,
+   "e": 2228.6,
+   "ar": "وهذا التعلق على نوعين",
+   "en": "And this attachment is of two kinds,"
+  },
+  {
+   "s": 2228.6,
+   "e": 2231.8,
+   "ar": "يعني التعلق بعد الولادة",
+   "en": "meaning the attachment after birth:"
+  },
+  {
+   "s": 2231.8,
+   "e": 2235.1,
+   "ar": "تعلق الروح للجسد بعد الولادة على نوعين",
+   "en": "the attachment of the soul to the body after birth is of two kinds:"
+  },
+  {
+   "s": 2235.1,
+   "e": 2239.2,
+   "ar": "النوع الأول حال اليقظة",
+   "en": "the first kind is the state of wakefulness,"
+  },
+  {
+   "s": 2239.2,
+   "e": 2240.4,
+   "ar": "كحالنا الآن",
+   "en": "as our state now,"
+  },
+  {
+   "s": 2240.4,
+   "e": 2243.8,
+   "ar": "حال اليقظة",
+   "en": "the state of wakefulness,"
+  },
+  {
+   "s": 2243.8,
+   "e": 2247.9,
+   "ar": "وهذا التعلق أتم وأكمل",
+   "en": "and this attachment is most complete and perfect;"
+  },
+  {
+   "s": 2247.9,
+   "e": 2254.2,
+   "ar": "والنور الثاني حال النوم",
+   "en": "and the second kind is the state of sleep,"
+  },
+  {
+   "s": 2254.2,
+   "e": 2256.9,
+   "ar": "تعلق حال النوم",
+   "en": "the attachment in the state of sleep,"
+  },
+  {
+   "s": 2256.9,
+   "e": 2261.8,
+   "ar": "وهنا يظلف تعلق الروح بالبدل",
+   "en": "and here the soul's attachment to the body is loosened,"
+  },
+  {
+   "s": 2263.4,
+   "e": 2266.8,
+   "ar": "وذلك يسمى النوم الموتة الصغرى",
+   "en": "and for that sleep is called the lesser death,"
+  },
+  {
+   "s": 2267.5,
+   "e": 2272.2,
+   "ar": "يسمى النوم الموتة الصغرى",
+   "en": "sleep is called the lesser death;"
+  },
+  {
+   "s": 2272.2,
+   "e": 2274.3,
+   "ar": "الصغرى فتعلق",
+   "en": "the lesser, so the attachment"
+  },
+  {
+   "s": 2274.3,
+   "e": 2275.5,
+   "ar": "الروش بالبدل",
+   "en": "of the soul to the body"
+  },
+  {
+   "s": 2275.5,
+   "e": 2276.8,
+   "ar": "يضرف",
+   "en": "is loosened."
+  },
+  {
+   "s": 2276.8,
+   "e": 2284.0,
+   "ar": "أهل العلم أن",
+   "en": "The people of knowledge know that"
+  },
+  {
+   "s": 2284.0,
+   "e": 2290.0,
+   "ar": "أو الأنفس",
+   "en": "\"the selves\" (anfus)"
+  },
+  {
+   "s": 2290.0,
+   "e": 2292.3,
+   "ar": "الروش تسمى النفس",
+   "en": "the soul is called the self (nafs),"
+  },
+  {
+   "s": 2292.3,
+   "e": 2294.9,
+   "ar": "وبعض أهل العلم يفرق",
+   "en": "and some of the people of knowledge distinguish"
+  },
+  {
+   "s": 2294.9,
+   "e": 2295.4,
+   "ar": "بينهم",
+   "en": "between them:"
+  },
+  {
+   "s": 2295.4,
+   "e": 2298.8,
+   "ar": "أن الأنفس حال النوم",
+   "en": "that the selves in the state of sleep"
+  },
+  {
+   "s": 2298.8,
+   "e": 2300.9,
+   "ar": "ثلاثة",
+   "en": "are three"
+  },
+  {
+   "s": 2301.5,
+   "e": 2302.8,
+   "ar": "وليست واحدة",
+   "en": "and not one:"
+  },
+  {
+   "s": 2302.8,
+   "e": 2306.1,
+   "ar": "نفس",
+   "en": "a self"
+  },
+  {
+   "s": 2306.1,
+   "e": 2309.4,
+   "ar": "تتعلق بالبدل",
+   "en": "attached to the body,"
+  },
+  {
+   "s": 2309.4,
+   "e": 2311.3,
+   "ar": "تبقى متعلقة بالبدل",
+   "en": "remaining attached to the body,"
+  },
+  {
+   "s": 2311.3,
+   "e": 2315.2,
+   "ar": "وهذه هي التي تكون بها الحياة",
+   "en": "and this is the one by which there is life,"
+  },
+  {
+   "s": 2315.2,
+   "e": 2317.7,
+   "ar": "يبقى الإنسان وهو نائم حيا",
+   "en": "the person remains alive while asleep;"
+  },
+  {
+   "s": 2317.7,
+   "e": 2325.4,
+   "ar": "نفس يمسكها الله بالنوم",
+   "en": "a self that Allah holds in sleep;"
+  },
+  {
+   "s": 2325.4,
+   "e": 2337.0,
+   "ar": "تسري وتسرح",
+   "en": "it travels and roams;"
+  },
+  {
+   "s": 2337.0,
+   "e": 2347.1,
+   "ar": "الرلماء هذه النفس التي تسري وتسرح",
+   "en": "the scholars [say] this self that travels and roams"
+  },
+  {
+   "s": 2347.1,
+   "e": 2351.4,
+   "ar": "هي التي تتعلق بها الرؤى",
+   "en": "is the one that true dreams are attached to"
+  },
+  {
+   "s": 2351.4,
+   "e": 2354.0,
+   "ar": "وتتعلق بها المحلام",
+   "en": "and confused dreams are attached to;"
+  },
+  {
+   "s": 2354.0,
+   "e": 2359.7,
+   "ar": "فإن لقيت أرواحاً طيبة ترى رؤيا",
+   "en": "if it meets good souls it sees a true vision,"
+  },
+  {
+   "s": 2359.7,
+   "e": 2368.0,
+   "ar": "وإن لقيت أرواحاً خبيبة ترى حلماً",
+   "en": "and if it meets evil souls it sees a confused dream,"
+  },
+  {
+   "s": 2368.0,
+   "e": 2374.1,
+   "ar": "والرؤيا من الله والحلم من الشيطان",
+   "en": "and the true vision is from Allah and the confused dream is from Satan,"
+  },
+  {
+   "s": 2374.1,
+   "e": 2379.3,
+   "ar": "يتلاعب بالإنسان",
+   "en": "who plays with the person."
+  },
+  {
+   "s": 2379.3,
+   "e": 2382.2,
+   "ar": "قال الله عز وجل",
+   "en": "Allah the Mighty and Majestic said:"
+  },
+  {
+   "s": 2382.2,
+   "e": 2386.4,
+   "ar": "الله يتوفى الأنفس حين موتها",
+   "en": "\"Allah takes the souls at the time of their death,"
+  },
+  {
+   "s": 2386.4,
+   "e": 2390.2,
+   "ar": "والتي لم تمت في منامها",
+   "en": "and those that have not died, in their sleep;"
+  },
+  {
+   "s": 2390.2,
+   "e": 2394.6,
+   "ar": "فيمسك التي قضى عليها الموت",
+   "en": "He keeps those for which He decreed death"
+  },
+  {
+   "s": 2394.6,
+   "e": 2399.6,
+   "ar": "ويرسل الأخرى إلى أجل مسمى",
+   "en": "and releases the others for a specified term.\""
+  },
+  {
+   "s": 2399.6,
+   "e": 2405.0,
+   "ar": "فيمسك التي قضى عليها الموت",
+   "en": "\"He keeps those for which He decreed death,\""
+  },
+  {
+   "s": 2405.0,
+   "e": 2406.8,
+   "ar": "يعني قضى عليها النوم",
+   "en": "meaning for which He decreed sleep,"
+  },
+  {
+   "s": 2406.8,
+   "e": 2412.7,
+   "ar": "هذا النفس الذي يتعلق بها النوم",
+   "en": "this self to which sleep is attached,"
+  },
+  {
+   "s": 2412.7,
+   "e": 2415.8,
+   "ar": "ويرسل الأخرى",
+   "en": "\"and releases the others,\""
+  },
+  {
+   "s": 2415.8,
+   "e": 2417.6,
+   "ar": "والثالثة معلومة",
+   "en": "and the third is known,"
+  },
+  {
+   "s": 2417.6,
+   "e": 2421.1,
+   "ar": "وهي المتعلقة بالبدل",
+   "en": "which is the one attached to the body;"
+  },
+  {
+   "s": 2421.1,
+   "e": 2425.1,
+   "ar": "إن لو قطعت من الإنسان لمات",
+   "en": "if it were cut from the person he would die."
+  },
+  {
+   "s": 2425.1,
+   "e": 2428.0,
+   "ar": "والقسم الثالث",
+   "en": "And the third part"
+  },
+  {
+   "s": 2428.0,
+   "e": 2431.9,
+   "ar": "تعلق الروح بالجسد",
+   "en": "is the attachment of the soul to the body"
+  },
+  {
+   "s": 2431.9,
+   "e": 2435.8,
+   "ar": "في الحياة البرزخية",
+   "en": "in the barzakh life"
+  },
+  {
+   "s": 2435.8,
+   "e": 2440.5,
+   "ar": "يعني في القبر",
+   "en": "meaning in the grave;"
+  },
+  {
+   "s": 2440.5,
+   "e": 2443.8,
+   "ar": "وهنا الأمر عكس الدنيا",
+   "en": "and here the matter is the opposite of this world:"
+  },
+  {
+   "s": 2443.8,
+   "e": 2449.2,
+   "ar": "تكون الحياة للروح",
+   "en": "the life is for the soul"
+  },
+  {
+   "s": 2449.2,
+   "e": 2452.4,
+   "ar": "والبدن تابعا",
+   "en": "and the body follows;"
+  },
+  {
+   "s": 2452.4,
+   "e": 2455.2,
+   "ar": "فالألم",
+   "en": "so pain"
+  },
+  {
+   "s": 2455.2,
+   "e": 2457.9,
+   "ar": "يقع على الروح أصالة",
+   "en": "falls on the soul originally"
+  },
+  {
+   "s": 2457.9,
+   "e": 2462.3,
+   "ar": "ويقع على البدن تبعا",
+   "en": "and falls on the body secondarily,"
+  },
+  {
+   "s": 2462.3,
+   "e": 2465.5,
+   "ar": "والله أعلم بخلطه",
+   "en": "and Allah knows best its mixing,"
+  },
+  {
+   "s": 2465.5,
+   "e": 2467.8,
+   "ar": "والتنعم",
+   "en": "and bliss"
+  },
+  {
+   "s": 2467.8,
+   "e": 2472.1,
+   "ar": "يقع للروح أصالة",
+   "en": "falls to the soul originally"
+  },
+  {
+   "s": 2472.1,
+   "e": 2477.3,
+   "ar": "ويقع للجسد والبدن تبعا",
+   "en": "and falls to the body secondarily."
+  },
+  {
+   "s": 2477.3,
+   "e": 2479.4,
+   "ar": "لذلك",
+   "en": "And so"
+  },
+  {
+   "s": 2479.4,
+   "e": 2491.7,
+   "ar": "الرابع تعلق الروح بالبدن عند البعث",
+   "en": "the fourth: the attachment of the soul to the body at the resurrection,"
+  },
+  {
+   "s": 2491.7,
+   "e": 2500.3,
+   "ar": "حيث تعاد الأرواح إلى الأجساد لتستقر وتدور",
+   "en": "where the souls are returned to the bodies to settle and last;"
+  },
+  {
+   "s": 2500.3,
+   "e": 2505.6,
+   "ar": "فعند البعث سيأتيه أو ستكلم عنه",
+   "en": "at the resurrection, it will come to him, or we will speak about it:"
+  },
+  {
+   "s": 2505.6,
+   "e": 2511.8,
+   "ar": "تعاد أرواح الناس إلى أجساده لتستقر وتدور",
+   "en": "people's souls are returned to their bodies to settle and last,"
+  },
+  {
+   "s": 2511.8,
+   "e": 2515.4,
+   "ar": "فلا انقضاع بعد ذلك",
+   "en": "so there is no severing after that,"
+  },
+  {
+   "s": 2515.4,
+   "e": 2519.6,
+   "ar": "وهناك تكون الحياة الكاملة",
+   "en": "and there the life is complete."
+  },
+  {
+   "s": 2519.6,
+   "e": 2521.4,
+   "ar": "ما معنى الحياة الكاملة؟",
+   "en": "What is the meaning of complete life?"
+  },
+  {
+   "s": 2522.4,
+   "e": 2528.2,
+   "ar": "يعني أنها للروح والبدن معاً",
+   "en": "It means it is for the soul and body together,"
+  },
+  {
+   "s": 2528.2,
+   "e": 2533.0,
+   "ar": "فيكون الألم للروح وللبدن",
+   "en": "so pain is for the soul and the body"
+  },
+  {
+   "s": 2533.0,
+   "e": 2536.3,
+   "ar": "معاً على حد سوى",
+   "en": "together equally,"
+  },
+  {
+   "s": 2536.3,
+   "e": 2541.1,
+   "ar": "ويكون التنعم للروح والبدن",
+   "en": "and bliss is for the soul and the body"
+  },
+  {
+   "s": 2542.2,
+   "e": 2545.1,
+   "ar": "معاً على حد سوى",
+   "en": "together equally,"
+  },
+  {
+   "s": 2545.1,
+   "e": 2550.7,
+   "ar": "فالحياة هناك كاملة",
+   "en": "so the life there is complete,"
+  },
+  {
+   "s": 2550.7,
+   "e": 2564.7,
+   "ar": "وهي الحياة الأمر الرابع",
+   "en": "and it is the life. The fourth matter:"
+  },
+  {
+   "s": 2564.7,
+   "e": 2573.3,
+   "ar": "فتنة القبر وعذاب القبر ونعيم القبر",
+   "en": "the trial of the grave, the punishment of the grave and the bliss of the grave"
+  },
+  {
+   "s": 2573.3,
+   "e": 2577.0,
+   "ar": "كائنة بعد الموت",
+   "en": "come to be after death;"
+  },
+  {
+   "s": 2577.0,
+   "e": 2586.0,
+   "ar": "فكل من مات يفتن في قبره",
+   "en": "so everyone who dies is tried in his grave;"
+  },
+  {
+   "s": 2586.0,
+   "e": 2595.6,
+   "ar": "إن لم يقمر فيفتن حيث كان",
+   "en": "if he is not buried he is tried wherever he is;"
+  },
+  {
+   "s": 2595.6,
+   "e": 2599.3,
+   "ar": "كل من مات",
+   "en": "everyone who dies,"
+  },
+  {
+   "s": 2599.3,
+   "e": 2601.8,
+   "ar": "إلا ما ستذني جماعك هذه الجامعة",
+   "en": "except what will be excepted by this group,"
+  },
+  {
+   "s": 2601.8,
+   "e": 2605.6,
+   "ar": "سيفتن بعد الموت",
+   "en": "will be tried after death,"
+  },
+  {
+   "s": 2605.6,
+   "e": 2610.2,
+   "ar": "سواء دفن أو لم يدفن",
+   "en": "whether buried or not buried."
+  },
+  {
+   "s": 2610.2,
+   "e": 2613.8,
+   "ar": "فلو أن إنسانا مثلا",
+   "en": "So if a person, for example,"
+  },
+  {
+   "s": 2613.8,
+   "e": 2619.3,
+   "ar": "قال ما دام أن الفتنة في القبر والعذاب في القبر",
+   "en": "said, \"Since the trial is in the grave and the punishment is in the grave,"
+  },
+  {
+   "s": 2619.3,
+   "e": 2622.5,
+   "ar": "فأنا سأوصي أن أحرق",
+   "en": "I will will that I be burned"
+  },
+  {
+   "s": 2622.5,
+   "e": 2628.1,
+   "ar": "وأن يذرى الرماد في الهوى",
+   "en": "and my ashes scattered in the wind"
+  },
+  {
+   "s": 2628.1,
+   "e": 2634.8,
+   "ar": "حتى أسلم من فتنة القبر ومن عذاب القبر",
+   "en": "so I am safe from the trial of the grave and the punishment of the grave,\""
+  },
+  {
+   "s": 2634.8,
+   "e": 2637.4,
+   "ar": "نقول ما هكذا تفعل",
+   "en": "we say: this is not how it works,"
+  },
+  {
+   "s": 2637.4,
+   "e": 2645.5,
+   "ar": "لأن كل من مات إلا من ستن كما سيأتي",
+   "en": "because everyone who dies, except those who are excepted as will come,"
+  },
+  {
+   "s": 2645.5,
+   "e": 2649.2,
+   "ar": "يفتن ويختبر",
+   "en": "is tried and tested,"
+  },
+  {
+   "s": 2649.2,
+   "e": 2652.6,
+   "ar": "سواء دفن أو لم يدفن",
+   "en": "whether buried or not buried;"
+  },
+  {
+   "s": 2652.6,
+   "e": 2657.4,
+   "ar": "فلو أكله سوتن سيفتن",
+   "en": "if a beast ate him he will be tried,"
+  },
+  {
+   "s": 2657.4,
+   "e": 2663.9,
+   "ar": "لو أكله وافترسه أسد وكان في بطن الأسد سيفتن",
+   "en": "if a lion ate him and tore him and he were in the lion's belly he will be tried;"
+  },
+  {
+   "s": 2663.9,
+   "e": 2668.3,
+   "ar": "أكذا",
+   "en": "is that so?"
+  },
+  {
+   "s": 2668.3,
+   "e": 2676.1,
+   "ar": "وكذلك عذاب القبر فمن استحق عذاب القبر بعمله",
+   "en": "And likewise the punishment of the grave: whoever deserves the punishment of the grave by his deed"
+  },
+  {
+   "s": 2676.1,
+   "e": 2684.9,
+   "ar": "وشاء الله أن يعذمه في قبره سيعذب دفن أو لم يدفن",
+   "en": "and Allah willed to punish him in his grave will be punished, buried or not buried;"
+  },
+  {
+   "s": 2684.9,
+   "e": 2690.3,
+   "ar": "وكذلك نعيم القبر",
+   "en": "and likewise the bliss of the grave:"
+  },
+  {
+   "s": 2690.3,
+   "e": 2695.7,
+   "ar": "فمن تفضل الله عليه بأن يكون منعماً في قبره",
+   "en": "whoever Allah favored to be in bliss in his grave"
+  },
+  {
+   "s": 2695.7,
+   "e": 2699.7,
+   "ar": "سينعم دفن أو لم ينفى",
+   "en": "will be blessed, buried or not."
+  },
+  {
+   "s": 2699.7,
+   "e": 2703.3,
+   "ar": "وإنما أضيفت إلى القبر",
+   "en": "And it was only attributed to the grave"
+  },
+  {
+   "s": 2703.3,
+   "e": 2705.4,
+   "ar": "لأن هذا هو الغالب",
+   "en": "because this is the usual case:"
+  },
+  {
+   "s": 2705.4,
+   "e": 2709.5,
+   "ar": "الغالب أن الإنسان إذا مات ينفى",
+   "en": "usually when a person dies he is buried,"
+  },
+  {
+   "s": 2709.5,
+   "e": 2710.4,
+   "ar": "هذا الغالب",
+   "en": "this is the usual case,"
+  },
+  {
+   "s": 2710.4,
+   "e": 2712.3,
+   "ar": "يدخل في قبره",
+   "en": "he enters his grave,"
+  },
+  {
+   "s": 2712.3,
+   "e": 2715.6,
+   "ar": "فأضيفت إليه",
+   "en": "so it was attributed to it,"
+  },
+  {
+   "s": 2715.6,
+   "e": 2717.6,
+   "ar": "لا أن ذلك قيد",
+   "en": "not that this is a restriction"
+  },
+  {
+   "s": 2717.6,
+   "e": 2724.6,
+   "ar": "وإنما لأن هذا هو الغالب",
+   "en": "but because this is the usual case."
+  },
+  {
+   "s": 2724.6,
+   "e": 2737.6,
+   "ar": "خامس وهذا طويل لكنه مفيد",
+   "en": "Fifth, and this is long but beneficial,"
+  },
+  {
+   "s": 2737.6,
+   "e": 2742.6,
+   "ar": "وكل ما نذكره في هذا يفيد جداً في هذا الغالب",
+   "en": "and everything we mention in this is very beneficial in this usual case:"
+  },
+  {
+   "s": 2742.6,
+   "e": 2748.6,
+   "ar": "الناس في فتنة القبر أقسام",
+   "en": "people in the trial of the grave are of categories."
+  },
+  {
+   "s": 2748.6,
+   "e": 2759.0,
+   "ar": "القسم الأول من ينتسبون إلى أمة الإجابة",
+   "en": "The first category: those who belong to the Ummah of response,"
+  },
+  {
+   "s": 2759.0,
+   "e": 2763.8,
+   "ar": "من أمة محمد صلى الله عليه وسلم",
+   "en": "from the Ummah of Muhammad, peace and blessings be upon him,"
+  },
+  {
+   "s": 2763.8,
+   "e": 2767.6,
+   "ar": "الصادق منهم والمنافق",
+   "en": "the sincere among them and the hypocrite;"
+  },
+  {
+   "s": 2767.6,
+   "e": 2773.0,
+   "ar": "المهم أنهم ينتسبون إلى أمة الإجابة",
+   "en": "the point is that they belong to the Ummah of response,"
+  },
+  {
+   "s": 2773.0,
+   "e": 2777.8,
+   "ar": "إلى من أظهر الإجابة",
+   "en": "to whoever showed response,"
+  },
+  {
+   "s": 2777.8,
+   "e": 2783.5,
+   "ar": "سواء كان صادقاً المؤمن الصادق أو كان منافقاً",
+   "en": "whether sincere, the sincere believer, or a hypocrite;"
+  },
+  {
+   "s": 2783.5,
+   "e": 2788.8,
+   "ar": "أولئك يفتنون في قبولهم",
+   "en": "those are tried in their graves,"
+  },
+  {
+   "s": 2788.8,
+   "e": 2790.6,
+   "ar": "يفتنون",
+   "en": "tried"
+  },
+  {
+   "s": 2790.6,
+   "e": 2807.9,
+   "ar": "لتمييز الصادق الذي يطابقه قوله نافق",
+   "en": "to distinguish the sincere whose word matches [his heart] from the hypocrite"
+  },
+  {
+   "s": 2807.9,
+   "e": 2817.4,
+   "ar": "الذي كان يقول الإيمان ويبطل الكفر والعياذ بالله",
+   "en": "who used to say faith while concealing disbelief, and we seek refuge in Allah;"
+  },
+  {
+   "s": 2817.4,
+   "e": 2823.9,
+   "ar": "ما اتفق أهل السنة والجماعة على أنهم يفتنون في القول",
+   "en": "Ahl al-Sunnah wa'l-Jama'ah agreed that they are tried in the saying."
+  },
+  {
+   "s": 2823.9,
+   "e": 2835.3,
+   "ar": "والقسم الثاني الكفار بعد بعتة النبي صلى الله عليه وسلم",
+   "en": "And the second category: the disbelievers after the sending of the Prophet, peace and blessings be upon him;"
+  },
+  {
+   "s": 2835.3,
+   "e": 2844.9,
+   "ar": "عن الكفار يا أخوة بعد بعتة النبي صلى الله عليه وسلم من أمة الدعوة",
+   "en": "the disbelievers, brothers, after the sending of the Prophet, peace and blessings be upon him, are of the Ummah of invitation,"
+  },
+  {
+   "s": 2844.9,
+   "e": 2849.9,
+   "ar": "لأن النبي صلى الله عليه وسلم أرسل إلى الناس جميعا",
+   "en": "because the Prophet, peace and blessings be upon him, was sent to all people;"
+  },
+  {
+   "s": 2849.9,
+   "e": 2856.7,
+   "ar": "فمن أظهر الإيمان فهو من أمة الإجابة",
+   "en": "so whoever showed faith is of the Ummah of response"
+  },
+  {
+   "s": 2856.7,
+   "e": 2859.9,
+   "ar": "أيضا من أمة الدعوة",
+   "en": "and also of the Ummah of invitation,"
+  },
+  {
+   "s": 2859.9,
+   "e": 2865.9,
+   "ar": "ومن لم يؤمن فإنه من أمة الدعوة",
+   "en": "and whoever did not believe is of the Ummah of invitation,"
+  },
+  {
+   "s": 2865.9,
+   "e": 2866.9,
+   "ar": "من أمة الدعوة",
+   "en": "of the Ummah of invitation."
+  },
+  {
+   "s": 2867.5,
+   "e": 2872.4,
+   "ar": "هؤلاء هل يفتنون في قبورهم؟",
+   "en": "Are these tried in their graves?"
+  },
+  {
+   "s": 2873.1,
+   "e": 2875.7,
+   "ar": "قد اختلف العلماء في ذلك",
+   "en": "The scholars differed on that."
+  },
+  {
+   "s": 2875.7,
+   "e": 2880.4,
+   "ar": "فقال بعض العلماء لا يفتنون",
+   "en": "Some scholars said they are not tried."
+  },
+  {
+   "s": 2880.4,
+   "e": 2883.4,
+   "ar": "لماذا؟",
+   "en": "Why?"
+  },
+  {
+   "s": 2883.4,
+   "e": 2887.6,
+   "ar": "قالوا لأن ظاهر الأحاديث",
+   "en": "They said because the apparent meaning of the hadiths,"
+  },
+  {
+   "s": 2887.6,
+   "e": 2889.4,
+   "ar": "الذي ستأتي إن شاء الله",
+   "en": "which will come, if Allah wills,"
+  },
+  {
+   "s": 2889.4,
+   "e": 2896.4,
+   "ar": "أن الفتنة لمن كان يقول في الدنيا",
+   "en": "is that the trial is for whoever used to say in this world"
+  },
+  {
+   "s": 2896.4,
+   "e": 2898.4,
+   "ar": "إن محمداً رسول الله",
+   "en": "\"Muhammad is the Messenger of Allah\";"
+  },
+  {
+   "s": 2898.4,
+   "e": 2904.6,
+   "ar": "الحديث أن الفتنة في القبر",
+   "en": "the hadith is that the trial in the grave"
+  },
+  {
+   "s": 2904.6,
+   "e": 2908.5,
+   "ar": "تقول لمن كان يقول في الدنيا",
+   "en": "says to whoever used to say in this world"
+  },
+  {
+   "s": 2908.5,
+   "e": 2911.7,
+   "ar": "إن محمداً رسول الله",
+   "en": "\"Muhammad is the Messenger of Allah,\""
+  },
+  {
+   "s": 2911.7,
+   "e": 2914.1,
+   "ar": "وهؤلاء لا يقولون ذلك",
+   "en": "and these do not say that,"
+  },
+  {
+   "s": 2914.1,
+   "e": 2920.1,
+   "ar": "ولأن كفر هؤلاء ظاهرون",
+   "en": "and because the disbelief of these is apparent"
+  },
+  {
+   "s": 2920.1,
+   "e": 2923.9,
+   "ar": "لا يحتاجون إلى اختبار",
+   "en": "they do not need testing."
+  },
+  {
+   "s": 2923.9,
+   "e": 2933.6,
+   "ar": "قال جماعة إنهم يفتنون في قبورهم",
+   "en": "A group said they are tried in their graves."
+  },
+  {
+   "s": 2933.6,
+   "e": 2946.0,
+   "ar": "لما قالوا لأنهم مأمورون بالإيمان بمحمد صلى الله عليه وسلم إجماعا",
+   "en": "Why? They said because they are commanded to believe in Muhammad, peace and blessings be upon him, by consensus,"
+  },
+  {
+   "s": 2946.0,
+   "e": 2953.7,
+   "ar": "لا فيه من البشر",
+   "en": "[unclear: no one among people is exempt,]"
+  },
+  {
+   "s": 2953.7,
+   "e": 2963.0,
+   "ar": "ومعنة النبي صلى الله عليه وسلم ليس مأمورا بأن يؤمن بمحمد صلى الله عليه وسلم",
+   "en": "and the sending of the Prophet, peace and blessings be upon him, [means] none is exempt from the command to believe in Muhammad, peace and blessings be upon him,"
+  },
+  {
+   "s": 2963.0,
+   "e": 2964.4,
+   "ar": "وهذا محل إجماع",
+   "en": "and this is a place of consensus,"
+  },
+  {
+   "s": 2964.4,
+   "e": 2970.4,
+   "ar": "مكلفون بالفروع على الراجح",
+   "en": "they are charged with the branches on the preferred view,"
+  },
+  {
+   "s": 2970.4,
+   "e": 2980.4,
+   "ar": "وما دام ذلك كذلك فإنهم يفتنون",
+   "en": "and since that is so they are tried."
+  },
+  {
+   "s": 2980.4,
+   "e": 2991.1,
+   "ar": "وسأذكر الراجع عني بعد أن أذكر القسم الثالث",
+   "en": "And I will mention what I prefer after I mention the third category."
+  },
+  {
+   "s": 2991.1,
+   "e": 2993.6,
+   "ar": "القسم الثالث",
+   "en": "The third category:"
+  },
+  {
+   "s": 2993.6,
+   "e": 3001.3,
+   "ar": "الكفار قبل بعتة النبي صلى الله عليه وسلم",
+   "en": "the disbelievers before the sending of the Prophet, peace and blessings be upon him;"
+  },
+  {
+   "s": 3001.3,
+   "e": 3007.6,
+   "ar": "وهؤلاء أيضاً اختلف فيهم علماء",
+   "en": "and the scholars also differed about these:"
+  },
+  {
+   "s": 3007.6,
+   "e": 3010.7,
+   "ar": "هل يفتنون في قبورهم أو لا يفتنون",
+   "en": "are they tried in their graves or not?"
+  },
+  {
+   "s": 3010.7,
+   "e": 3016.6,
+   "ar": "فقال جماعة من أهل العلم إنهم لا يفتنون",
+   "en": "A group of the people of knowledge said they are not tried,"
+  },
+  {
+   "s": 3017.2,
+   "e": 3020.6,
+   "ar": "لما قدمناه في القسم الداني",
+   "en": "for what we put forward in the second category,"
+  },
+  {
+   "s": 3020.6,
+   "e": 3032.9,
+   "ar": "قال جماعة من أهل العلم إنهم يفتنون",
+   "en": "and a group of the people of knowledge said they are tried."
+  },
+  {
+   "s": 3032.9,
+   "e": 3040.6,
+   "ar": "واللاجح في الفريقين",
+   "en": "And the preferred view regarding the two groups,"
+  },
+  {
+   "s": 3040.6,
+   "e": 3044.0,
+   "ar": "الكفار بعد بعثة النبي صلى الله عليه وسلم",
+   "en": "the disbelievers after the sending of the Prophet, peace and blessings be upon him,"
+  },
+  {
+   "s": 3044.0,
+   "e": 3048.3,
+   "ar": "والكفار قبل بعثة النبي صلى الله عليه وسلم",
+   "en": "and the disbelievers before the sending of the Prophet, peace and blessings be upon him:"
+  },
+  {
+   "s": 3048.3,
+   "e": 3051.2,
+   "ar": "طيب واحد منكم يقول لماذا تقسمهم",
+   "en": "fine, one of you says, why do you divide them?"
+  },
+  {
+   "s": 3051.2,
+   "e": 3054.7,
+   "ar": "لماذا لا تقول الكفار وخلاص",
+   "en": "Why do you not say \"the disbelievers\" and be done?"
+  },
+  {
+   "s": 3054.7,
+   "e": 3056.8,
+   "ar": "نقول لأن هناك فرقا",
+   "en": "We say because there is a difference,"
+  },
+  {
+   "s": 3056.8,
+   "e": 3063.0,
+   "ar": "ولذلك الخلاف في الثاني أقوى من الخلاف في الأول",
+   "en": "and for that the disagreement on the second is stronger than the disagreement on the first,"
+  },
+  {
+   "s": 3063.0,
+   "e": 3067.3,
+   "ar": "لأن الكفار بعد برتة النبي صلى الله عليه وسلم",
+   "en": "because the disbelievers after the sending of the Prophet, peace and blessings be upon him,"
+  },
+  {
+   "s": 3067.3,
+   "e": 3071.0,
+   "ar": "مأمورون بالإيمان بمحمد صلى الله عليه وسلم",
+   "en": "are commanded to believe in Muhammad, peace and blessings be upon him,"
+  },
+  {
+   "s": 3071.0,
+   "e": 3073.0,
+   "ar": "أما الذين قبل النبي صلى الله عليه وسلم",
+   "en": "while those before the Prophet, peace and blessings be upon him,"
+  },
+  {
+   "s": 3073.0,
+   "e": 3075.3,
+   "ar": "لم يكن لفوا بذلك",
+   "en": "were not charged with that."
+  },
+  {
+   "s": 3075.3,
+   "e": 3078.9,
+   "ar": "لكن الراجل في الفريقين عندي",
+   "en": "But the preferred view with me in both groups,"
+  },
+  {
+   "s": 3078.9,
+   "e": 3082.2,
+   "ar": "والله أعلم أنهم يفتنون",
+   "en": "and Allah knows best, is that they are tried."
+  },
+  {
+   "s": 3082.2,
+   "e": 3094.9,
+   "ar": "قال تعالى يُثبِّتُ الله الذين آمنوا بالقول الثابت في الحياة الدنيا وفي الآخرة",
+   "en": "The Exalted said: \"Allah keeps firm those who believe with the firm word in the life of this world and in the Hereafter,"
+  },
+  {
+   "s": 3094.9,
+   "e": 3101.5,
+   "ar": "ويُظِلُّ الله الظالمين ويفعل الله ما يشاء",
+   "en": "and Allah leads the wrongdoers astray, and Allah does what He wills.\""
+  },
+  {
+   "s": 3101.5,
+   "e": 3107.0,
+   "ar": "قال العلماء هذه الآية في فتنة القبر",
+   "en": "The scholars said this verse is about the trial of the grave,"
+  },
+  {
+   "s": 3107.0,
+   "e": 3109.7,
+   "ar": "والآية عامة",
+   "en": "and the verse is general:"
+  },
+  {
+   "s": 3109.7,
+   "e": 3116.0,
+   "ar": "يثبت الله أهل الإيمان ويضل الظالمين والظالمون هم الكفار",
+   "en": "Allah keeps firm the people of faith and leads the wrongdoers astray, and the wrongdoers are the disbelievers,"
+  },
+  {
+   "s": 3116.0,
+   "e": 3121.7,
+   "ar": "فيدل ذلك على أنهم يفتلون",
+   "en": "so that indicates that they are tried."
+  },
+  {
+   "s": 3121.7,
+   "e": 3128.4,
+   "ar": "وفي حديث البراء رضي الله عنه قال النبي صلى الله عليه وسلم",
+   "en": "And in the hadith of al-Bara', may Allah be pleased with him, the Prophet, peace and blessings be upon him, said:"
+  },
+  {
+   "s": 3128.4,
+   "e": 3131.6,
+   "ar": "وإن العبد الكافر",
+   "en": "\"And the disbelieving servant,\""
+  },
+  {
+   "s": 3131.6,
+   "e": 3135.7,
+   "ar": "إلى قوله صلى الله عليه وسلم",
+   "en": "up to his saying, peace and blessings be upon him:"
+  },
+  {
+   "s": 3135.7,
+   "e": 3140.1,
+   "ar": "فتعاد روشه في جسده",
+   "en": "\"his soul is returned to his body,"
+  },
+  {
+   "s": 3140.1,
+   "e": 3144.8,
+   "ar": "ويأتيه ملكان فيجلسانه",
+   "en": "and two angels come to him and make him sit up"
+  },
+  {
+   "s": 3144.8,
+   "e": 3148.6,
+   "ar": "فيقولان له من ربك",
+   "en": "and say to him, 'Who is your Lord?'"
+  },
+  {
+   "s": 3148.6,
+   "e": 3152.9,
+   "ar": "فيقول هاهم هاهم لا أدري",
+   "en": "He says, 'Hah, hah, I do not know.'"
+  },
+  {
+   "s": 3152.9,
+   "e": 3155.9,
+   "ar": "فيقولان ما دينك",
+   "en": "They say, 'What is your religion?'"
+  },
+  {
+   "s": 3155.9,
+   "e": 3160.5,
+   "ar": "فيقول هاهم هاهم لا أدري",
+   "en": "He says, 'Hah, hah, I do not know.'"
+  },
+  {
+   "s": 3160.5,
+   "e": 3167.1,
+   "ar": "فيقولان ما هذا الرجل الذي قُعد فيكم",
+   "en": "They say, 'What do you say about this man who was sent among you?'"
+  },
+  {
+   "s": 3167.1,
+   "e": 3170.8,
+   "ar": "فيقول هاهم هاهم لا أدري",
+   "en": "He says, 'Hah, hah, I do not know.'\""
+  },
+  {
+   "s": 3170.8,
+   "e": 3174.0,
+   "ar": "والحديث رواه الإمام أحمد",
+   "en": "The hadith was narrated by Imam Ahmad"
+  },
+  {
+   "s": 3174.0,
+   "e": 3177.9,
+   "ar": "وصححه الألباني والأرنعوض",
+   "en": "and al-Albani and al-Arna'ut declared it authentic."
+  },
+  {
+   "s": 3177.9,
+   "e": 3179.5,
+   "ar": "اتبعوا يا أخوة",
+   "en": "Follow, brothers:"
+  },
+  {
+   "s": 3179.5,
+   "e": 3181.8,
+   "ar": "النبي صلى الله عليه وسلم قال في الحديث",
+   "en": "the Prophet, peace and blessings be upon him, said in the hadith,"
+  },
+  {
+   "s": 3181.8,
+   "e": 3183.6,
+   "ar": "وأما الكافر",
+   "en": "\"And as for the disbeliever,\""
+  },
+  {
+   "s": 3183.6,
+   "e": 3190.3,
+   "ar": "ثم ذكر أنه تعاد روحه إلى جسده في قبره",
+   "en": "then mentioned that his soul is returned to his body in his grave,"
+  },
+  {
+   "s": 3190.3,
+   "e": 3192.3,
+   "ar": "فيسأل",
+   "en": "so he is asked."
+  },
+  {
+   "s": 3192.3,
+   "e": 3196.1,
+   "ar": "ثم انظروا السؤال الأخير يا أخوة",
+   "en": "Then look at the last question, brothers:"
+  },
+  {
+   "s": 3196.1,
+   "e": 3204.0,
+   "ar": "فيقولان ما هذا الرجل الذي بعث فيكم",
+   "en": "\"What do you say about this man who was sent among you?\""
+  },
+  {
+   "s": 3204.0,
+   "e": 3212.1,
+   "ar": "هذا يشمل السؤال عن جميع الأنبياء",
+   "en": "This includes asking about all the prophets,"
+  },
+  {
+   "s": 3212.1,
+   "e": 3222.5,
+   "ar": "خاصاً هنا بالسؤال عن محمد صلى الله عليه وسلم",
+   "en": "[but is] specific here to asking about Muhammad, peace and blessings be upon him,"
+  },
+  {
+   "s": 3222.5,
+   "e": 3228.7,
+   "ar": "فدل ذلك على أن الكفار بعد مرثة النبي صلى الله عليه وسلم يسألون",
+   "en": "so that indicates that the disbelievers after the sending of the Prophet, peace and blessings be upon him, are asked,"
+  },
+  {
+   "s": 3228.7,
+   "e": 3233.7,
+   "ar": "وقبل مرثة النبي صلى الله عليه وسلم يسألون",
+   "en": "and before the sending of the Prophet, peace and blessings be upon him, are asked;"
+  },
+  {
+   "s": 3233.7,
+   "e": 3238.7,
+   "ar": "هذا هو الراجح من أقوال أهل العلم",
+   "en": "this is the preferred of the sayings of the people of knowledge."
+  },
+  {
+   "s": 3238.7,
+   "e": 3240.4,
+   "ar": "أذكر القسم الرابع وأقف",
+   "en": "I mention the fourth category and stop,"
+  },
+  {
+   "s": 3240.4,
+   "e": 3242.4,
+   "ar": "لأنه أقلنا أقلك في اليوم السبت",
+   "en": "because we said we will meet on Saturday,"
+  },
+  {
+   "s": 3242.4,
+   "e": 3244.3,
+   "ar": "إن شاء الله عز وجل",
+   "en": "if Allah the Mighty and Majestic wills."
+  },
+  {
+   "s": 3244.3,
+   "e": 3250.2,
+   "ar": "الرابع المؤمنون بنبيهم",
+   "en": "The fourth: believers in their prophet"
+  },
+  {
+   "s": 3250.2,
+   "e": 3254.3,
+   "ar": "قبل بعثة النبي صلى الله عليه وسلم",
+   "en": "before the sending of the Prophet, peace and blessings be upon him;"
+  },
+  {
+   "s": 3254.3,
+   "e": 3255.4,
+   "ar": "نحن ذكرنا القفاء",
+   "en": "we mentioned the unlettered [group],"
+  },
+  {
+   "s": 3255.4,
+   "e": 3258.9,
+   "ar": "طيب الذين آمنوا بالأمية",
+   "en": "fine, those who believed in the nations:"
+  },
+  {
+   "s": 3258.9,
+   "e": 3263.4,
+   "ar": "الذين آمنوا بنوح عليه السلام",
+   "en": "those who believed in Nuh, peace be upon him,"
+  },
+  {
+   "s": 3263.4,
+   "e": 3267.2,
+   "ar": "الذين آمنوا بموسى عليه السلام",
+   "en": "those who believed in Musa, peace be upon him"
+  },
+  {
+   "s": 3267.2,
+   "e": 3271.4,
+   "ar": "وكانوا على دين صحيح قبل تحريف التوراة",
+   "en": "and were upon a sound religion before the distortion of the Torah,"
+  },
+  {
+   "s": 3272.0,
+   "e": 3274.5,
+   "ar": "الذين آمنوا بعيسى عليه السلام",
+   "en": "those who believed in 'Isa, peace be upon him,"
+  },
+  {
+   "s": 3274.5,
+   "e": 3278.6,
+   "ar": "وكانوا على دين صحيح قبل تحريف الإنجيل",
+   "en": "and were upon a sound religion before the distortion of the Gospel;"
+  },
+  {
+   "s": 3278.6,
+   "e": 3285.5,
+   "ar": "هؤلاء أيضاً قد اختلف فيهم العلماء",
+   "en": "the scholars also differed about these:"
+  },
+  {
+   "s": 3285.5,
+   "e": 3291.7,
+   "ar": "هل يفتنون في قبورهم أو لا؟",
+   "en": "are they tried in their graves or not?"
+  },
+  {
+   "s": 3291.7,
+   "e": 3294.8,
+   "ar": "فقال جماعة من أهل العلم لا يفتنون",
+   "en": "A group of the people of knowledge said they are not tried"
+  },
+  {
+   "s": 3294.8,
+   "e": 3303.4,
+   "ar": "لأن ظواهر الأحاديث أن ذلك خاص بمن آمن بمحمد صلى الله عليه وسلم",
+   "en": "because the apparent meaning of the hadiths is that this is specific to whoever believed in Muhammad, peace and blessings be upon him,"
+  },
+  {
+   "s": 3303.4,
+   "e": 3311.1,
+   "ar": "وقال جماعة من أهل العلم إنهم يفتنون",
+   "en": "and a group of the people of knowledge said they are tried,"
+  },
+  {
+   "s": 3311.1,
+   "e": 3317.8,
+   "ar": "وهذا الراجح لعموم الآية التي تلوناها قبل قليل",
+   "en": "and this is the preferred view because of the generality of the verse we recited a little while ago,"
+  },
+  {
+   "s": 3319.1,
+   "e": 3321.8,
+   "ar": "فإنها شاملة لجميع المؤمنين",
+   "en": "for it includes all believers,"
+  },
+  {
+   "s": 3321.8,
+   "e": 3331.3,
+   "ar": "لعموم الأحاديث التي فيها إن العبد المؤمن",
+   "en": "and the generality of the hadiths in which \"the believing servant,\""
+  },
+  {
+   "s": 3331.3,
+   "e": 3335.2,
+   "ar": "وهذا يشمل جميعا",
+   "en": "and this includes all."
+  },
+  {
+   "s": 3335.2,
+   "e": 3344.5,
+   "ar": "نقف هنا بالنسبة للدرس ونقبل إن شاء الله يوم السبب",
+   "en": "We stop here for the lesson and we meet, if Allah wills, on Saturday."
+  },
+  {
+   "s": 3344.5,
+   "e": 3350.8,
+   "ar": "نحن بقي معنا خامس غير المكلفين",
+   "en": "We still have the fifth: those not charged,"
+  },
+  {
+   "s": 3351.7,
+   "e": 3352.8,
+   "ar": "الصبيان والوجانين",
+   "en": "children and the insane:"
+  },
+  {
+   "s": 3353.4,
+   "e": 3354.8,
+   "ar": "هل يفتنون في مبورهم",
+   "en": "are they tried in their graves?"
+  },
+  {
+   "s": 3355.4,
+   "e": 3362.4,
+   "ar": "السادس الأنبياء عليه السلام",
+   "en": "The sixth: the prophets, peace be upon them:"
+  },
+  {
+   "s": 3362.4,
+   "e": 3365.1,
+   "ar": "هل يفتنون في مبورهم",
+   "en": "are they tried in their graves?"
+  },
+  {
+   "s": 3365.1,
+   "e": 3375.8,
+   "ar": "من يستهنى من فتنة القبر من أمة محمد صلى الله عليه وسلم",
+   "en": "Who is exempted from the trial of the grave among the Ummah of Muhammad, peace and blessings be upon him?"
+  },
+  {
+   "s": 3375.8,
+   "e": 3381.8,
+   "ar": "هذه نفسطها في درس فجر السبت إن شاء الله",
+   "en": "These we complete in the Saturday Fajr lesson, if Allah wills,"
+  },
+  {
+   "s": 3381.8,
+   "e": 3387.6,
+   "ar": "وأن نكمل الكلام العظيم في هذه المسألة العظيمة",
+   "en": "and complete the great discussion on this great issue."
+  },
+  {
+   "s": 3387.6,
+   "e": 3390.7,
+   "ar": "أسأل الله عز وجل أن يجعلني وإياكم",
+   "en": "I ask Allah the Mighty and Majestic to make me and you"
+  },
+  {
+   "s": 3390.7,
+   "e": 3394.6,
+   "ar": "ممن يدخل العلم قلبا",
+   "en": "among those whose heart knowledge enters"
+  },
+  {
+   "s": 3394.6,
+   "e": 3396.8,
+   "ar": "ويزكيه",
+   "en": "and purifies it"
+  },
+  {
+   "s": 3396.8,
+   "e": 3399.0,
+   "ar": "وينفع",
+   "en": "and benefits."
+  },
+  {
+   "s": 3399.0,
+   "e": 3401.8,
+   "ar": "نعوذ بالله من علم لا ينفع",
+   "en": "We seek refuge in Allah from knowledge that does not benefit,"
+  },
+  {
+   "s": 3401.8,
+   "e": 3406.9,
+   "ar": "نعوذ بالله من علم لا ينفع",
+   "en": "we seek refuge in Allah from knowledge that does not benefit,"
+  },
+  {
+   "s": 3406.9,
+   "e": 3409.5,
+   "ar": "نعوذ بالله من قلب لا يخشى",
+   "en": "we seek refuge in Allah from a heart that does not fear,"
+  },
+  {
+   "s": 3409.5,
+   "e": 3414.2,
+   "ar": "نعوذ بالله من قلب لا يخشى",
+   "en": "we seek refuge in Allah from a heart that does not fear."
+  },
+  {
+   "s": 3414.2,
+   "e": 3416.8,
+   "ar": "اللهم اجعل العلم نورا لنا",
+   "en": "O Allah, make knowledge a light for us"
+  },
+  {
+   "s": 3416.8,
+   "e": 3418.8,
+   "ar": "وزيادة لنا في كل خير",
+   "en": "and an increase for us in every good."
+  },
+  {
+   "s": 3418.8,
+   "e": 3421.2,
+   "ar": "اللهم اجعله حجة لنا",
+   "en": "O Allah, make it a proof for us"
+  },
+  {
+   "s": 3421.2,
+   "e": 3423.4,
+   "ar": "ولا تجعله حجة علينا",
+   "en": "and do not make it a proof against us,"
+  },
+  {
+   "s": 3423.4,
+   "e": 3425.2,
+   "ar": "يا رب العالمين",
+   "en": "O Lord of the worlds."
+  },
+  {
+   "s": 3425.2,
+   "e": 3428.1,
+   "ar": "اللهم يا ربنا يا حي يا قيوب",
+   "en": "O Allah, our Lord, O Ever-Living, O Sustainer,"
+  },
+  {
+   "s": 3428.1,
+   "e": 3430.0,
+   "ar": "يا بديع السماوات والأرض",
+   "en": "O Originator of the heavens and the earth,"
+  },
+  {
+   "s": 3430.0,
+   "e": 3432.6,
+   "ar": "نسألك بأسمائك الحسنى",
+   "en": "we ask You by Your beautiful names"
+  },
+  {
+   "s": 3432.6,
+   "e": 3434.5,
+   "ar": "وصفاتك العلاق",
+   "en": "and Your lofty attributes"
+  },
+  {
+   "s": 3434.5,
+   "e": 3438.2,
+   "ar": "أن تتقبل من الصائمين والصائمات",
+   "en": "to accept from the fasting men and women,"
+  },
+  {
+   "s": 3438.2,
+   "e": 3442.6,
+   "ar": "وأن تتقبل من القائمين والقائمات",
+   "en": "and to accept from the men and women who stand in prayer,"
+  },
+  {
+   "s": 3442.6,
+   "e": 3446.5,
+   "ar": "من المسلمين والمسلمات عامة",
+   "en": "from the Muslim men and women in general"
+  },
+  {
+   "s": 3446.5,
+   "e": 3449.6,
+   "ar": "ومن هؤلاء الحضور خاصة",
+   "en": "and from these attendees in particular."
+  },
+  {
+   "s": 3449.6,
+   "e": 3451.7,
+   "ar": "اللهم تقبل منهم",
+   "en": "O Allah, accept from them."
+  },
+  {
+   "s": 3451.7,
+   "e": 3453.7,
+   "ar": "اللهم تقبل منه",
+   "en": "O Allah, accept from him."
+  },
+  {
+   "s": 3453.7,
+   "e": 3460.2,
+   "ar": "اللهم ضاعف ثوابك",
+   "en": "O Allah, multiply Your reward."
+  },
+  {
+   "s": 3460.2,
+   "e": 3466.1,
+   "ar": "اللهم اجعلهم كما يفرحون عند فطرهم",
+   "en": "O Allah, make them, as they rejoice at their breaking of fast,"
+  },
+  {
+   "s": 3466.1,
+   "e": 3469.2,
+   "ar": "يفرحون عند لقائك بصومهم",
+   "en": "rejoice at meeting You with their fasting."
+  },
+  {
+   "s": 3469.2,
+   "e": 3473.1,
+   "ar": "اللهم اجعلهم كما يفرحون في الدنيا بفطرهم",
+   "en": "O Allah, make them, as they rejoice in this world at their breaking of fast,"
+  },
+  {
+   "s": 3473.1,
+   "e": 3476.0,
+   "ar": "يفرحون عند لقائك بصومهم",
+   "en": "rejoice at meeting You with their fasting."
+  },
+  {
+   "s": 3476.0,
+   "e": 3480.8,
+   "ar": "اللهم اجعلهم كما يفرحون في الدنيا بفطرهم",
+   "en": "O Allah, make them, as they rejoice in this world at their breaking of fast,"
+  },
+  {
+   "s": 3480.8,
+   "e": 3485.5,
+   "ar": "يفرحون عند لقائك بصومهم",
+   "en": "rejoice at meeting You with their fasting."
+  },
+  {
+   "s": 3485.5,
+   "e": 3488.7,
+   "ar": "اللهم يا ربنا إننا نعوذ بك",
+   "en": "O Allah, our Lord, we seek refuge in You"
+  },
+  {
+   "s": 3488.7,
+   "e": 3492.1,
+   "ar": "ممن أن نكون ممن صاما",
+   "en": "from being among those who fasted"
+  },
+  {
+   "s": 3492.1,
+   "e": 3496.2,
+   "ar": "فكان حبه من صيامه الجوع والعطش",
+   "en": "and their share of their fast was hunger and thirst,"
+  },
+  {
+   "s": 3496.2,
+   "e": 3500.5,
+   "ar": "ونعوذ بك يا ربنا أن نكون ممن قاما",
+   "en": "and we seek refuge in You, our Lord, from being among those who stood in prayer"
+  },
+  {
+   "s": 3500.5,
+   "e": 3505.0,
+   "ar": "فكان حبه من قيامه التعب والسهر",
+   "en": "and their share of their standing was fatigue and sleeplessness."
+  },
+  {
+   "s": 3505.0,
+   "e": 3509.4,
+   "ar": "اللهم زدنا خيرا وبارك لنا والله أعلم",
+   "en": "O Allah, increase us in good and bless us. And Allah knows best."
+  },
+  {
+   "s": 3509.4,
+   "e": 3510.9,
+   "ar": "لا",
+   "en": "[unclear in the audio]"
+  },
+  {
+   "s": 3510.9,
+   "e": 3511.4,
+   "ar": "لا",
+   "en": "[unclear in the audio]"
+  },
+  {
+   "s": 3511.4,
+   "e": 3513.4,
+   "ar": "لا",
+   "en": "[unclear in the audio]"
+  },
+  {
+   "s": 3513.4,
+   "e": 3517.8,
+   "ar": "لا",
+   "en": "[unclear in the audio]"
+  },
+  {
+   "s": 3517.8,
+   "e": 3518.8,
+   "ar": "لا",
+   "en": "[unclear in the audio]"
+  },
+  {
+   "s": 3518.8,
+   "e": 3519.8,
+   "ar": "لا",
+   "en": "[unclear in the audio]"
+  },
+  {
+   "s": 3519.8,
+   "e": 3520.8,
+   "ar": "لا",
+   "en": "[unclear in the audio]"
+  },
+  {
+   "s": 3520.8,
+   "e": 3521.8,
+   "ar": "لا",
+   "en": "[unclear in the audio]"
+  },
+  {
+   "s": 3521.8,
+   "e": 3522.8,
+   "ar": "لا",
+   "en": "[unclear in the audio]"
+  },
+  {
+   "s": 3522.8,
+   "e": 3523.8,
+   "ar": "لا",
+   "en": "[unclear in the audio]"
+  },
+  {
+   "s": 3523.8,
+   "e": 3524.8,
+   "ar": "لا",
+   "en": "[unclear in the audio]"
+  },
+  {
+   "s": 3524.8,
+   "e": 3526.8,
+   "ar": "لا",
+   "en": "[unclear in the audio]"
+  },
+  {
+   "s": 3526.8,
+   "e": 3528.8,
+   "ar": "لا",
+   "en": "[unclear in the audio]"
+  },
+  {
+   "s": 3528.8,
+   "e": 3529.8,
+   "ar": "بارك الله",
+   "en": "May Allah bless"
+  },
+  {
+   "s": 3529.8,
+   "e": 3530.8,
+   "ar": "الجميل",
+   "en": "the beautiful one"
+  },
+  {
+   "s": 3530.8,
+   "e": 3532.8,
+   "ar": "وتكبل الله من الجميل",
+   "en": "and may Allah accept from the beautiful one."
+  },
+  {
+   "s": 3532.8,
+   "e": 3534.8,
+   "ar": "والله تعالى أعلى وأعلى",
+   "en": "And Allah the Exalted is Most High and knows best,"
+  },
+  {
+   "s": 3534.8,
+   "e": 3535.8,
+   "ar": "وصلى الله على نبينا وسلم",
+   "en": "and may Allah send blessings and peace upon our Prophet."
+  },
+  {
+   "s": 3535.8,
+   "e": 3537.8,
+   "ar": "السلام عليكم وحمد الله وبركاته",
+   "en": "Peace be upon you and the mercy of Allah and His blessings."
+  }
+ ]
+}

@@ -1,0 +1,4524 @@
+{
+ "id": "y8UdPBQaOm4",
+ "title": "Al-Aqidah al-Wasitiyyah – Lesson 21 – Sh. Sulayman al-Ruhayli",
+ "segments": [
+  {
+   "s": 2.0,
+   "e": 30.1,
+   "ar": "السلام عليكم ورحمة الله وبركاته. إن الحمد لله نحمده ونستعينه ونستغفره. ونعوذ بالله من شرور أنفسنا ومن سيئات أعمالنا. من يهدي الله فلا مضل له. ومن يضلل فلا هادي له. وأشهد أن لا إله إلا الله وحده لا شريك له.",
+   "en": "Peace be upon you and the mercy of Allah and His blessings. Indeed all praise is for Allah; we praise Him, seek His help and ask His forgiveness. We seek refuge in Allah from the evils of our souls and from our bad deeds. Whomever Allah guides, none can misguide, and whomever He misguides, none can guide. And I bear witness that there is no god but Allah alone, without partner."
+  },
+  {
+   "s": 30.1,
+   "e": 44.1,
+   "ar": "وأشهد أن محمدًا عبده ورسوله يا أيها الذين آمنوا اتقوا الله حق تقاته ولا تموتن إلا وأنتم مسلمون",
+   "en": "And I bear witness that Muhammad is His servant and Messenger. \"O you who believe, fear Allah as He should be feared, and do not die except as Muslims.\" (3:102)"
+  },
+  {
+   "s": 44.1,
+   "e": 66.2,
+   "ar": "يا أيها الناس اتقوا ربكم الذي خلقكم من نفس واحدة وخلق منها زوجها وبث منهما رجالا كثيرا ونساء واتقوا الله الذي تساءلون به والأرحم إن الله كان عليكم رقيبا",
+   "en": "\"O mankind, fear your Lord, who created you from one soul and created from it its mate and dispersed from both many men and women. And fear Allah, through whom you ask one another, and the wombs. Indeed Allah is ever, over you, an Observer.\" (4:1)"
+  },
+  {
+   "s": 66.2,
+   "e": 72.0,
+   "ar": "يا أيها الذين آمنوا اتقوا الله وقولوا قولا سديدا",
+   "en": "\"O you who believe, fear Allah and speak a word of appropriate justice."
+  },
+  {
+   "s": 72.0,
+   "e": 77.0,
+   "ar": "يصلح لكم أعمالكم ويغفر لكم ذنوبكم",
+   "en": "He will amend for you your deeds and forgive you your sins."
+  },
+  {
+   "s": 77.0,
+   "e": 82.5,
+   "ar": "ومن يطع الله ورسوله فقد فاز فوزا عظيما",
+   "en": "And whoever obeys Allah and His Messenger has certainly achieved a great triumph.\" (33:70-71)"
+  },
+  {
+   "s": 82.5,
+   "e": 86.9,
+   "ar": "أما بعد فإن أحسن الحديث كتاب الله",
+   "en": "To proceed: indeed the best speech is the Book of Allah,"
+  },
+  {
+   "s": 86.9,
+   "e": 91.8,
+   "ar": "وخير الهدي هدي محمد صلى الله عليه وسلم",
+   "en": "and the best guidance is the guidance of Muhammad, peace and blessings be upon him,"
+  },
+  {
+   "s": 91.8,
+   "e": 94.4,
+   "ar": "وشر الأمور محدثاتها",
+   "en": "and the worst of matters are the newly invented ones,"
+  },
+  {
+   "s": 94.4,
+   "e": 96.7,
+   "ar": "وكل محدثة بدعة",
+   "en": "every innovation is a bid'ah,"
+  },
+  {
+   "s": 96.7,
+   "e": 99.1,
+   "ar": "وكل بدعة ضلالة",
+   "en": "every bid'ah is misguidance,"
+  },
+  {
+   "s": 99.1,
+   "e": 101.6,
+   "ar": "وكل ضلالة في النار",
+   "en": "and every misguidance is in the Fire."
+  },
+  {
+   "s": 101.6,
+   "e": 104.8,
+   "ar": "ثم يا معاشر الفضلاء",
+   "en": "Then, O noble gathering of the virtuous:"
+  },
+  {
+   "s": 104.8,
+   "e": 110.1,
+   "ar": "إن حلق العلم رياض الجنة",
+   "en": "the circles of knowledge are the gardens of Paradise,"
+  },
+  {
+   "s": 110.1,
+   "e": 114.5,
+   "ar": "هي جنة في الدنيا للمخلصين",
+   "en": "they are a paradise in this world for the sincere,"
+  },
+  {
+   "s": 114.5,
+   "e": 120.2,
+   "ar": "فيها نعيم عظيم للقلوب المخلصة",
+   "en": "in them is great bliss for sincere hearts,"
+  },
+  {
+   "s": 120.2,
+   "e": 125.7,
+   "ar": "يذوق المخلصون فيها حلاوة الإيمان",
+   "en": "in them the sincere taste the sweetness of faith,"
+  },
+  {
+   "s": 125.7,
+   "e": 132.1,
+   "ar": "فيها يعلم الفضل ويدفع الجهل",
+   "en": "in them virtue is learned and ignorance repelled,"
+  },
+  {
+   "s": 132.1,
+   "e": 138.4,
+   "ar": "فيها يجالس خير الأحبة والإخوان",
+   "en": "in them one sits with the best of loved ones and brothers,"
+  },
+  {
+   "s": 138.4,
+   "e": 143.2,
+   "ar": "فيها تجاهد النفوس والشيطان",
+   "en": "in them one strives against souls and Satan,"
+  },
+  {
+   "s": 143.2,
+   "e": 151.3,
+   "ar": "فيها يُتَّخَذُ السِّلَاح لمُجاهَدة أعداء السنة والقرآن",
+   "en": "in them weapons are taken up to strive against the enemies of the Sunnah and the Quran."
+  },
+  {
+   "s": 151.3,
+   "e": 158.4,
+   "ar": "أهلُها المُخلِصون لربِّهم سبحانه وتعالى",
+   "en": "Their people are those sincere to their Lord, glorified and exalted is He,"
+  },
+  {
+   "s": 158.4,
+   "e": 164.8,
+   "ar": "ربُّهم معهم ويذكرُهم في ملأٍ خيرٍ منهم",
+   "en": "their Lord is with them and mentions them in an assembly better than them,"
+  },
+  {
+   "s": 164.8,
+   "e": 172.9,
+   "ar": "تتنزَّل عليهم السكينة وتغشاهم الرحمة وتحفُّهم الملائكة",
+   "en": "tranquility descends upon them, mercy covers them and the angels surround them,"
+  },
+  {
+   "s": 172.9,
+   "e": 176.1,
+   "ar": "يُغفَرُ لهم في مجلسهم",
+   "en": "they are forgiven in their gathering,"
+  },
+  {
+   "s": 176.1,
+   "e": 180.3,
+   "ar": "يَنصِرِفُونَ من مجلسهم",
+   "en": "they depart from their gathering"
+  },
+  {
+   "s": 180.3,
+   "e": 183.0,
+   "ar": "بذنوبٍ قد غُفِرت",
+   "en": "with sins that have been forgiven,"
+  },
+  {
+   "s": 183.0,
+   "e": 185.9,
+   "ar": "وأعمالٍ قد قُبلت",
+   "en": "deeds that have been accepted"
+  },
+  {
+   "s": 185.9,
+   "e": 188.5,
+   "ar": "وأجورٍ قد كُتِبَت",
+   "en": "and rewards that have been written."
+  },
+  {
+   "s": 188.5,
+   "e": 192.2,
+   "ar": "يَكْتُبُ الله لهم أجر المجاهدين فيه",
+   "en": "Allah writes for them the reward of those who strive in His cause,"
+  },
+  {
+   "s": 192.2,
+   "e": 195.5,
+   "ar": "يَكْتُبُ الله لهم أجر الحجاج",
+   "en": "Allah writes for them the reward of the pilgrims"
+  },
+  {
+   "s": 195.5,
+   "e": 197.8,
+   "ar": "الذين تم حجُّهم",
+   "en": "whose hajj is complete,"
+  },
+  {
+   "s": 197.8,
+   "e": 202.1,
+   "ar": "يَكْتُبُ الله لهم أجر طلب العلم",
+   "en": "Allah writes for them the reward of seeking knowledge,"
+  },
+  {
+   "s": 202.1,
+   "e": 208.1,
+   "ar": "يكتب الله لهم أجر ذكره سبحانه وتعالى",
+   "en": "Allah writes for them the reward of His remembrance, glorified and exalted is He;"
+  },
+  {
+   "s": 208.8,
+   "e": 213.4,
+   "ar": "هم القوم لا يشقى بهم جليسهم",
+   "en": "they are the people whose companion is not made wretched by them."
+  },
+  {
+   "s": 213.4,
+   "e": 219.1,
+   "ar": "هذه الحلق العلم نعمة عظيمة",
+   "en": "These circles of knowledge are a great blessing,"
+  },
+  {
+   "s": 219.1,
+   "e": 228.2,
+   "ar": "فكيف بأقوام قد اختصهم الله عز وجل من بين ملايين المسلمين",
+   "en": "so how about people whom Allah, the Mighty and Majestic, singled out from among millions of Muslims"
+  },
+  {
+   "s": 228.2,
+   "e": 232.6,
+   "ar": "للجلوس في حلق العلم في مسجد رسوله",
+   "en": "to sit in the circles of knowledge in the mosque of His Messenger,"
+  },
+  {
+   "s": 232.6,
+   "e": 235.1,
+   "ar": "صلى الله عليه وسلم",
+   "en": "peace and blessings be upon him?"
+  },
+  {
+   "s": 235.1,
+   "e": 237.6,
+   "ar": "لا شك أيها الإخوة",
+   "en": "There is no doubt, brothers,"
+  },
+  {
+   "s": 237.6,
+   "e": 241.7,
+   "ar": "أن النعمة من ربنا عظيمة",
+   "en": "that the blessing from our Lord is great,"
+  },
+  {
+   "s": 241.7,
+   "e": 244.8,
+   "ar": "فعلينا أن نقدرها قدرها",
+   "en": "so we must value it as it deserves,"
+  },
+  {
+   "s": 244.8,
+   "e": 248.7,
+   "ar": "وأن نسعى في شكرها",
+   "en": "strive to give thanks for it,"
+  },
+  {
+   "s": 248.7,
+   "e": 252.2,
+   "ar": "وأن نطهر قلوبنا من الأدران",
+   "en": "purify our hearts from filth"
+  },
+  {
+   "s": 252.2,
+   "e": 256.5,
+   "ar": "وأن نجاهد أنفسنا لنكون من المخلصين",
+   "en": "and strive against our souls to be among those sincere"
+  },
+  {
+   "s": 256.5,
+   "e": 260.7,
+   "ar": "لربنا الرحمن سبحانه وتعالى",
+   "en": "to our Lord al-Rahman, glorified and exalted is He."
+  },
+  {
+   "s": 260.7,
+   "e": 266.6,
+   "ar": "نسأل الله عز وجل أن يجعلنا من المخلصين",
+   "en": "We ask Allah, the Mighty and Majestic, to make us among the sincere,"
+  },
+  {
+   "s": 266.6,
+   "e": 271.2,
+   "ar": "وأن يجعلنا من أهل هذا الفضل العظيم",
+   "en": "to make us among the people of this great bounty"
+  },
+  {
+   "s": 271.2,
+   "e": 275.0,
+   "ar": "وأن يزيدنا من فضله أضعاف أضعاف",
+   "en": "and to increase us from His bounty many times over."
+  },
+  {
+   "s": 275.0,
+   "e": 276.7,
+   "ar": "أيها الإخوة",
+   "en": "Brothers,"
+  },
+  {
+   "s": 276.7,
+   "e": 282.7,
+   "ar": "مجلسنا في شرح كتاب العقيدة الواسطية",
+   "en": "our gathering is in explaining the book al-'Aqidah al-Wasitiyyah,"
+  },
+  {
+   "s": 282.7,
+   "e": 285.8,
+   "ar": "هذا الكتاب",
+   "en": "this book"
+  },
+  {
+   "s": 285.8,
+   "e": 294.8,
+   "ar": "صغير الحجم غزير العلم قليل الورقات كثير المنافع والبركات",
+   "en": "small in size, abundant in knowledge, few in pages, many in benefits and blessings."
+  },
+  {
+   "s": 294.8,
+   "e": 305.0,
+   "ar": "من قرأه ازداد يقينا بأن عقيدة أهل السنة والجماعة هي الحق المبين",
+   "en": "Whoever reads it increases in certainty that the creed of Ahl al-Sunnah wa'l-Jama'ah is the clear truth."
+  },
+  {
+   "s": 305.0,
+   "e": 312.1,
+   "ar": "عقيدة أهل السنة والجماعة مطابقة للقرآن لفظا ومعنى",
+   "en": "The creed of Ahl al-Sunnah wa'l-Jama'ah matches the Quran in wording and meaning."
+  },
+  {
+   "s": 312.1,
+   "e": 315.1,
+   "ar": "عقيدة أهل السنة والجماعة",
+   "en": "The creed of Ahl al-Sunnah wa'l-Jama'ah:"
+  },
+  {
+   "s": 315.1,
+   "e": 320.3,
+   "ar": "تكلم بها رسول الله صلى الله عليه وسلم",
+   "en": "the Messenger of Allah, peace and blessings be upon him, spoke of it"
+  },
+  {
+   "s": 320.3,
+   "e": 325.4,
+   "ar": "واعتقدها رسول الله صلى الله عليه وسلم",
+   "en": "and the Messenger of Allah, peace and blessings be upon him, believed it,"
+  },
+  {
+   "s": 325.4,
+   "e": 327.6,
+   "ar": "ومنه أخذوها",
+   "en": "and from him they took it."
+  },
+  {
+   "s": 327.6,
+   "e": 330.4,
+   "ar": "عقيدة أهل السنة والجماعة",
+   "en": "The creed of Ahl al-Sunnah wa'l-Jama'ah:"
+  },
+  {
+   "s": 330.4,
+   "e": 335.7,
+   "ar": "تكلم بها صحابة رسول الله صلى الله عليه وسلم",
+   "en": "the Companions of the Messenger of Allah, peace and blessings be upon him, spoke of it,"
+  },
+  {
+   "s": 335.7,
+   "e": 338.6,
+   "ar": "واعتقدوها وأجمعوا عليها",
+   "en": "believed it and agreed upon it."
+  },
+  {
+   "s": 338.6,
+   "e": 341.3,
+   "ar": "عقيدة أهل السنة والجماعة",
+   "en": "The creed of Ahl al-Sunnah wa'l-Jama'ah"
+  },
+  {
+   "s": 341.3,
+   "e": 344.6,
+   "ar": "توافق المعقولة بلا مدافع",
+   "en": "agrees with reason without any to contest it,"
+  },
+  {
+   "s": 344.6,
+   "e": 347.6,
+   "ar": "عقيدة أهل السنة والجماعة",
+   "en": "the creed of Ahl al-Sunnah wa'l-Jama'ah"
+  },
+  {
+   "s": 347.6,
+   "e": 350.4,
+   "ar": "تلائم الفطر بلا حيرة",
+   "en": "suits the natural dispositions without confusion,"
+  },
+  {
+   "s": 350.4,
+   "e": 353.7,
+   "ar": "عقيدة أهل السنة والجماعة",
+   "en": "in the creed of Ahl al-Sunnah wa'l-Jama'ah"
+  },
+  {
+   "s": 353.7,
+   "e": 356.0,
+   "ar": "فيها الوسطية الحقة",
+   "en": "is the true moderation,"
+  },
+  {
+   "s": 356.0,
+   "e": 362.3,
+   "ar": "فيها أمر بين وحق واضح لا مدفع له",
+   "en": "in it is a clear matter and plain truth that cannot be repelled."
+  },
+  {
+   "s": 362.3,
+   "e": 366.7,
+   "ar": "إذا علم المؤمن هذا",
+   "en": "If the believer knows this,"
+  },
+  {
+   "s": 366.7,
+   "e": 372.0,
+   "ar": "ولا بد أن يعلم إن كان من أهل الإنصاف",
+   "en": "and he must know it if he is of the people of fairness,"
+  },
+  {
+   "s": 372.0,
+   "e": 376.0,
+   "ar": "إن لم يكن من أهل الاعتداء والتكبر",
+   "en": "if he is not of the people of transgression and arrogance,"
+  },
+  {
+   "s": 376.0,
+   "e": 380.6,
+   "ar": "فإنه لا بد أن يوقنا من كل هذا",
+   "en": "then he must be certain of all this."
+  },
+  {
+   "s": 380.6,
+   "e": 385.3,
+   "ar": "إذا علم هذا فكيف يستجيز مسلم",
+   "en": "If he knows this, how can a Muslim permit himself"
+  },
+  {
+   "s": 385.3,
+   "e": 389.5,
+   "ar": "أن يدفع عقيدة أهل السنة والجماعة",
+   "en": "to reject the creed of Ahl al-Sunnah wa'l-Jama'ah?"
+  },
+  {
+   "s": 389.5,
+   "e": 397.2,
+   "ar": "كيف يستجيز مسلم أن يسخر من أهل السنة والجماعة",
+   "en": "How can a Muslim permit himself to mock Ahl al-Sunnah wa'l-Jama'ah?"
+  },
+  {
+   "s": 397.2,
+   "e": 401.8,
+   "ar": "لا شك أن من عرف وأدرك",
+   "en": "There is no doubt that whoever has known and grasped"
+  },
+  {
+   "s": 401.8,
+   "e": 411.6,
+   "ar": "يدرك أن من أعظم الجرائم أن يسخر من أهل هذا الاعتقاد العظيم القائم",
+   "en": "grasps that among the greatest crimes is to mock the people of this great, established belief"
+  },
+  {
+   "s": 411.6,
+   "e": 414.6,
+   "ar": "الذي فيه ما ذكرناه",
+   "en": "which contains what we mentioned."
+  },
+  {
+   "s": 414.6,
+   "e": 418.8,
+   "ar": "ولا زلنا مع القسم العظيم",
+   "en": "And we are still with the great section"
+  },
+  {
+   "s": 418.8,
+   "e": 423.9,
+   "ar": "الذي جعله شيخ الإسلام ابن تيمية رحمه الله",
+   "en": "that Shaykh al-Islam Ibn Taymiyyah, may Allah have mercy on him, set up"
+  },
+  {
+   "s": 423.9,
+   "e": 427.0,
+   "ar": "للآيات من القرآن",
+   "en": "for the verses of the Quran"
+  },
+  {
+   "s": 427.0,
+   "e": 432.2,
+   "ar": "التي فيها عقيدة أهل السنة والجماعة",
+   "en": "in which is the creed of Ahl al-Sunnah wa'l-Jama'ah,"
+  },
+  {
+   "s": 432.2,
+   "e": 439.1,
+   "ar": "ولازلنا نقرأ في صفات ربنا سبحانه وتعالى",
+   "en": "and we are still reading about the attributes of our Lord, glorified and exalted is He,"
+  },
+  {
+   "s": 439.1,
+   "e": 443.5,
+   "ar": "فيتفضل الإبن نور الدين",
+   "en": "so may the son Nur al-Din"
+  },
+  {
+   "s": 443.5,
+   "e": 446.6,
+   "ar": "وفقه الله والسامعين",
+   "en": "(may Allah grant success to him and the listeners) kindly"
+  },
+  {
+   "s": 446.6,
+   "e": 449.9,
+   "ar": "يقرأ لنا من حيث وقفنا",
+   "en": "read for us from where we stopped."
+  },
+  {
+   "s": 449.9,
+   "e": 453.2,
+   "ar": "الحمد لله رب العالمين",
+   "en": "All praise is for Allah, Lord of the worlds,"
+  },
+  {
+   "s": 453.2,
+   "e": 456.2,
+   "ar": "والصلاة والسلام على أشرف الأنبياء والمرسلين",
+   "en": "and blessings and peace upon the most noble of the prophets and messengers,"
+  },
+  {
+   "s": 456.2,
+   "e": 460.3,
+   "ar": "نبينا محمد وعلى آله وصحبه أجمعين",
+   "en": "our Prophet Muhammad, and upon all his family and companions."
+  },
+  {
+   "s": 460.3,
+   "e": 461.4,
+   "ar": "أما بعد",
+   "en": "To proceed:"
+  },
+  {
+   "s": 461.4,
+   "e": 464.8,
+   "ar": "فاللهم اغفر لنا ولشيخنا والسامعين",
+   "en": "O Allah, forgive us, our Shaykh and the listeners."
+  },
+  {
+   "s": 464.8,
+   "e": 470.8,
+   "ar": "قال شيخ الإسلام بن تيمية رحمه الله تعالى في العقيدة الواسطية",
+   "en": "Shaykh al-Islam Ibn Taymiyyah, may Allah the Exalted have mercy on him, said in al-'Aqidah al-Wasitiyyah:"
+  },
+  {
+   "s": 470.8,
+   "e": 473.2,
+   "ar": "وقوله تعالى",
+   "en": "\"And His saying, the Exalted:"
+  },
+  {
+   "s": 473.2,
+   "e": 480.5,
+   "ar": "هو الذي خلق السماوات والأرض في ستة أيام ثم استوى على العرش",
+   "en": "'It is He who created the heavens and the earth in six days, then rose over the Throne."
+  },
+  {
+   "s": 480.5,
+   "e": 484.1,
+   "ar": "يعلو ما يلج في الأرض وما يخرج منها",
+   "en": "He knows what penetrates into the earth and what comes out of it,"
+  },
+  {
+   "s": 484.1,
+   "e": 487.1,
+   "ar": "وما ينزل من السماء وما يعرج فيها",
+   "en": "what descends from the sky and what ascends therein,"
+  },
+  {
+   "s": 487.1,
+   "e": 489.4,
+   "ar": "وهو معكم أينما كنتم",
+   "en": "and He is with you wherever you are,"
+  },
+  {
+   "s": 489.4,
+   "e": 491.6,
+   "ar": "والله بما تعملون بصير",
+   "en": "and Allah, of what you do, is Seeing.'\" (57:4)"
+  },
+  {
+   "s": 491.6,
+   "e": 498.3,
+   "ar": "وقوله ما يكون من نجوى ثلاثة إلا هو رابعهم",
+   "en": "\"And His saying: 'There is no private conversation of three but that He is their fourth,"
+  },
+  {
+   "s": 498.3,
+   "e": 500.3,
+   "ar": "ولا خمسة إلا هو سادسهم",
+   "en": "nor of five but that He is their sixth,"
+  },
+  {
+   "s": 500.3,
+   "e": 504.9,
+   "ar": "ولا أدنى من ذلك ولا أكثر إلا هو معهم أينما كانوا",
+   "en": "nor less than that nor more but that He is with them wherever they are;"
+  },
+  {
+   "s": 504.9,
+   "e": 508.0,
+   "ar": "ثم ينبئهم بما عملوا يوم القيامة",
+   "en": "then He will inform them of what they did, on the Day of Resurrection."
+  },
+  {
+   "s": 508.0,
+   "e": 510.3,
+   "ar": "إن الله بكل شيء عليم",
+   "en": "Indeed Allah is, of all things, Knowing.'\" (58:7)"
+  },
+  {
+   "s": 510.3,
+   "e": 514.5,
+   "ar": "وقوله تعالى لا تحزن إن الله معنا",
+   "en": "\"And His saying, the Exalted: 'Do not grieve; indeed Allah is with us.'\" (9:40)"
+  },
+  {
+   "s": 514.5,
+   "e": 515.1,
+   "ar": "نعم",
+   "en": "Yes,"
+  },
+  {
+   "s": 515.1,
+   "e": 519.7,
+   "ar": "بعد أن ذكر الشيخ رحمه الله عز وجل",
+   "en": "after the Shaykh, may Allah, the Mighty and Majestic, have mercy on him, mentioned"
+  },
+  {
+   "s": 519.7,
+   "e": 526.8,
+   "ar": "الآيات الدالة على علو ربنا سبحانه وتعالى",
+   "en": "the verses indicating the highness of our Lord, glorified and exalted is He,"
+  },
+  {
+   "s": 526.8,
+   "e": 531.4,
+   "ar": "وعلى استواء الله عز وجل على عرشه",
+   "en": "and the rising of Allah, the Mighty and Majestic, over His Throne,"
+  },
+  {
+   "s": 531.4,
+   "e": 537.5,
+   "ar": "ذكر هنا الآيات الدالة على صفة المعية",
+   "en": "he mentioned here the verses indicating the attribute of companionship (ma'iyyah),"
+  },
+  {
+   "s": 537.5,
+   "e": 541.1,
+   "ar": "وهذا ترتيبٌ بديع",
+   "en": "and this is a marvelous ordering"
+  },
+  {
+   "s": 541.1,
+   "e": 546.2,
+   "ar": "يُبَيِّنُ أنَّ رَبَّنَا سُبْحَانَهُ وَتَعَالَى",
+   "en": "that shows that our Lord, glorified and exalted is He,"
+  },
+  {
+   "s": 546.2,
+   "e": 549.0,
+   "ar": "قَرِيبٌّ في عُلُوِّه",
+   "en": "is near in His highness,"
+  },
+  {
+   "s": 549.0,
+   "e": 552.4,
+   "ar": "وبائنٌ من خلقه",
+   "en": "distinct from His creation,"
+  },
+  {
+   "s": 552.4,
+   "e": 556.1,
+   "ar": "وهو معهم سبحانه وتعالى",
+   "en": "and He is with them, glorified and exalted is He,"
+  },
+  {
+   "s": 556.1,
+   "e": 559.4,
+   "ar": "فلا يُخالِطُ خَلْقَه",
+   "en": "so He does not mix with His creation,"
+  },
+  {
+   "s": 559.4,
+   "e": 564.4,
+   "ar": "بل هو مُستوٍ على عرشه سبحانه وتعالى",
+   "en": "rather He has risen over His Throne, glorified and exalted is He,"
+  },
+  {
+   "s": 564.4,
+   "e": 565.9,
+   "ar": "بائنٌ من خلقه",
+   "en": "distinct from His creation,"
+  },
+  {
+   "s": 565.9,
+   "e": 570.8,
+   "ar": "ومع علوه الأعلى سبحانه وتعالى",
+   "en": "and with His supreme highness, glorified and exalted is He,"
+  },
+  {
+   "s": 570.8,
+   "e": 574.6,
+   "ar": "فإنه ليس بعيدا عن خلقه",
+   "en": "He is not far from His creation"
+  },
+  {
+   "s": 574.6,
+   "e": 576.5,
+   "ar": "بل هو معهم",
+   "en": "but is with them"
+  },
+  {
+   "s": 576.5,
+   "e": 580.4,
+   "ar": "معية عامة وخاصة",
+   "en": "with a general and a special companionship."
+  },
+  {
+   "s": 580.4,
+   "e": 583.3,
+   "ar": "فهو العلي بذاته",
+   "en": "So He is High in His essence,"
+  },
+  {
+   "s": 583.3,
+   "e": 587.0,
+   "ar": "المحيط بخلقه أجمعين",
+   "en": "encompassing all His creation,"
+  },
+  {
+   "s": 587.0,
+   "e": 589.7,
+   "ar": "وهو معهم بسمعه",
+   "en": "and He is with them by His hearing,"
+  },
+  {
+   "s": 589.7,
+   "e": 592.2,
+   "ar": "وبصره وعلمه",
+   "en": "His sight and His knowledge,"
+  },
+  {
+   "s": 592.2,
+   "e": 595.1,
+   "ar": "وهو الولي سبحانه",
+   "en": "and He, glorified is He, is the Protecting Friend"
+  },
+  {
+   "s": 595.1,
+   "e": 599.0,
+   "ar": "الذي هو مع عباده المؤمنين",
+   "en": "who is with His believing servants"
+  },
+  {
+   "s": 599.0,
+   "e": 606.5,
+   "ar": "بنصره وعونه وتأييده وحفظه وتوفيقه",
+   "en": "by His victory, help, support, protection and granting of success,"
+  },
+  {
+   "s": 606.5,
+   "e": 614.4,
+   "ar": "فهتان معيتان لربنا سبحانه وتعالى",
+   "en": "so these are two companionships of our Lord, glorified and exalted is He:"
+  },
+  {
+   "s": 614.4,
+   "e": 619.8,
+   "ar": "معية عامة ومعية خاصة",
+   "en": "a general companionship and a special companionship,"
+  },
+  {
+   "s": 619.8,
+   "e": 624.6,
+   "ar": "والفرق بينهما من وجوه",
+   "en": "and the difference between them is in several respects."
+  },
+  {
+   "s": 624.6,
+   "e": 637.7,
+   "ar": "الأول أن المعية العامة صفة ذاتية لربنا سبحانه وتعالى لازمة",
+   "en": "The first: the general companionship is an attribute of the essence of our Lord, glorified and exalted is He, inseparable,"
+  },
+  {
+   "s": 637.7,
+   "e": 643.8,
+   "ar": "فربنا سبحانه وتعالى محيط بخلقه",
+   "en": "for our Lord, glorified and exalted is He, encompasses His creation,"
+  },
+  {
+   "s": 643.8,
+   "e": 646.8,
+   "ar": "عليم بهم",
+   "en": "is Knowing of them,"
+  },
+  {
+   "s": 646.8,
+   "e": 651.4,
+   "ar": "سميع لكلامهم",
+   "en": "Hearing their speech,"
+  },
+  {
+   "s": 651.4,
+   "e": 660.8,
+   "ar": "بصير بهم يسمعهم ويراهم أزلا وأبدا",
+   "en": "Seeing them; He hears them and sees them from eternity and forever,"
+  },
+  {
+   "s": 660.8,
+   "e": 671.6,
+   "ar": "فربنا كان ولا يزال ولا يكون إلا كذلك",
+   "en": "so our Lord was and still is, and can only be, like that,"
+  },
+  {
+   "s": 671.6,
+   "e": 676.0,
+   "ar": "سبحانه وتعالى",
+   "en": "glorified and exalted is He."
+  },
+  {
+   "s": 676.0,
+   "e": 686.6,
+   "ar": "وأما المعية الخاصة فهي صفة اختيارية تتعلق بالمشيئة",
+   "en": "As for the special companionship, it is an attribute of choice connected to His will,"
+  },
+  {
+   "s": 687.2,
+   "e": 702.4,
+   "ar": "فربنا سبحانه وتعالى يكون بعونه ونصره وتأييده وحفظه مع من شاء من عباده",
+   "en": "for our Lord, glorified and exalted is He, is by His help, victory, support and protection with whomever He wills of His servants,"
+  },
+  {
+   "s": 702.4,
+   "e": 707.0,
+   "ar": "إذا شاء سبحانه وتعالى",
+   "en": "when He wills, glorified and exalted is He,"
+  },
+  {
+   "s": 707.0,
+   "e": 716.7,
+   "ar": "فهذا وجه في الفرق بين المعية العامة والمعية الخاصة",
+   "en": "so this is one respect in the difference between the general and the special companionship."
+  },
+  {
+   "s": 716.7,
+   "e": 724.5,
+   "ar": "والوجه الثاني أن المعية العامة مع كل الخلق",
+   "en": "The second respect: the general companionship is with all creation,"
+  },
+  {
+   "s": 724.5,
+   "e": 731.8,
+   "ar": "فكل الخلق محيط بهم ربهم سبحانه وتعالى",
+   "en": "for all creation is encompassed by their Lord, glorified and exalted is He;"
+  },
+  {
+   "s": 731.8,
+   "e": 744.0,
+   "ar": "يراهم ويسمعهم ويعلم أحوالهم لا تخفى عليهم منهم خافية",
+   "en": "He sees them, hears them and knows their states, nothing of them hidden from Him,"
+  },
+  {
+   "s": 744.0,
+   "e": 748.8,
+   "ar": "سبحانه وتعالى",
+   "en": "glorified and exalted is He,"
+  },
+  {
+   "s": 748.8,
+   "e": 755.6,
+   "ar": "أما المعية الخاصة فهي معية مع بعض خلقه",
+   "en": "while the special companionship is a companionship with some of His creation,"
+  },
+  {
+   "s": 755.6,
+   "e": 761.5,
+   "ar": "معية مع بعض خلقه",
+   "en": "a companionship with some of His creation,"
+  },
+  {
+   "s": 761.5,
+   "e": 769.2,
+   "ar": "كما كان الله عز وجل مع نبينا صلى الله عليه وسلم وأبي بكر",
+   "en": "as Allah, the Mighty and Majestic, was with our Prophet, peace and blessings be upon him, and Abu Bakr,"
+  },
+  {
+   "s": 769.2,
+   "e": 775.4,
+   "ar": "وكما كان الله عز وجل مع موسى وهارون",
+   "en": "and as Allah, the Mighty and Majestic, was with Musa and Harun,"
+  },
+  {
+   "s": 775.4,
+   "e": 784.8,
+   "ar": "وكما يكون ربنا سبحانه وتعالى مع المؤمنين المحسنين المتقين الصابرين",
+   "en": "and as our Lord, glorified and exalted is He, is with the believers, the doers of good, the pious and the patient,"
+  },
+  {
+   "s": 784.8,
+   "e": 793.0,
+   "ar": "فهذه معية خاصة مع بعض الخلق",
+   "en": "so this is a special companionship with some of creation"
+  },
+  {
+   "s": 793.0,
+   "e": 798.5,
+   "ar": "ينعم الله عز وجل بها على أوليائه",
+   "en": "with which Allah, the Mighty and Majestic, favors His allies,"
+  },
+  {
+   "s": 798.5,
+   "e": 802.0,
+   "ar": "على أصيائه",
+   "en": "His chosen ones,"
+  },
+  {
+   "s": 802.0,
+   "e": 804.2,
+   "ar": "الذين وحدوه",
+   "en": "who affirmed His oneness,"
+  },
+  {
+   "s": 804.2,
+   "e": 807.3,
+   "ar": "واتقوه وعبدوه",
+   "en": "feared Him and worshipped Him."
+  },
+  {
+   "s": 807.3,
+   "e": 812.0,
+   "ar": "والوجه الثالث",
+   "en": "And the third respect:"
+  },
+  {
+   "s": 812.0,
+   "e": 816.6,
+   "ar": "أن الإيمان بالمعية العامة",
+   "en": "that faith in the general companionship"
+  },
+  {
+   "s": 816.6,
+   "e": 820.4,
+   "ar": "يقوي في النفس الخوف من الله",
+   "en": "strengthens in the soul the fear of Allah,"
+  },
+  {
+   "s": 820.4,
+   "e": 823.5,
+   "ar": "ومراقبة الله",
+   "en": "mindfulness of Allah's watching,"
+  },
+  {
+   "s": 823.5,
+   "e": 827.8,
+   "ar": "والإحسان في العبادة",
+   "en": "excellence in worship"
+  },
+  {
+   "s": 827.8,
+   "e": 831.5,
+   "ar": "والبعد عن المعاصي",
+   "en": "and distance from sins,"
+  },
+  {
+   "s": 831.5,
+   "e": 837.1,
+   "ar": "فمن آمن أن الله معه حيث كان",
+   "en": "for whoever believes that Allah is with him wherever he is,"
+  },
+  {
+   "s": 837.1,
+   "e": 842.0,
+   "ar": "وأن الله يراه مهما تخفى",
+   "en": "that Allah sees him however he hides,"
+  },
+  {
+   "s": 842.0,
+   "e": 846.5,
+   "ar": "وأن الله يسمعه مهما أخفى",
+   "en": "and that Allah hears him however much he conceals,"
+  },
+  {
+   "s": 846.5,
+   "e": 849.8,
+   "ar": "فإنه يخاف الله",
+   "en": "fears Allah,"
+  },
+  {
+   "s": 849.8,
+   "e": 853.1,
+   "ar": "ويعظم خوفه من الله",
+   "en": "his fear of Allah becomes great,"
+  },
+  {
+   "s": 853.1,
+   "e": 860.1,
+   "ar": "وتشتد مراقبته لربه سبحانه وتعالى",
+   "en": "his mindfulness of his Lord, glorified and exalted is He, becomes intense"
+  },
+  {
+   "s": 860.1,
+   "e": 862.5,
+   "ar": "ويحسن عبادته",
+   "en": "and he improves his worship."
+  },
+  {
+   "s": 862.5,
+   "e": 867.8,
+   "ar": "لأنه يعبد الله كأنه يرى الله",
+   "en": "because he worships Allah as though he sees Allah,"
+  },
+  {
+   "s": 867.8,
+   "e": 873.2,
+   "ar": "فإن سقط عن هذا عبد الله وهو يعلم أن الله يرى",
+   "en": "and if he falls short of this, he worships Allah knowing that Allah sees."
+  },
+  {
+   "s": 873.2,
+   "e": 881.0,
+   "ar": "أما الإيمان بالمعية الخاصة",
+   "en": "As for faith in the special companionship,"
+  },
+  {
+   "s": 881.0,
+   "e": 889.3,
+   "ar": "فيكسب العبد قوة محبة الله",
+   "en": "it gains the servant strength of love for Allah,"
+  },
+  {
+   "s": 889.3,
+   "e": 895.2,
+   "ar": "والتوكل على الله",
+   "en": "reliance upon Allah"
+  },
+  {
+   "s": 895.2,
+   "e": 898.9,
+   "ar": "والقوة بالله",
+   "en": "and strength through Allah,"
+  },
+  {
+   "s": 898.9,
+   "e": 905.7,
+   "ar": "ويكسر ويدفع الخوف المذموم من النفوس",
+   "en": "and it breaks and repels blameworthy fear from souls,"
+  },
+  {
+   "s": 905.7,
+   "e": 915.1,
+   "ar": "فالذي يعلم أن الله معه ينصره",
+   "en": "for one who knows that Allah is with him, grants him victory,"
+  },
+  {
+   "s": 915.1,
+   "e": 918.6,
+   "ar": "ويحفظه ويعينه",
+   "en": "protects him and helps him,"
+  },
+  {
+   "s": 918.6,
+   "e": 921.4,
+   "ar": "كيف لا ترتفع همته",
+   "en": "how could his ambition not rise?"
+  },
+  {
+   "s": 921.4,
+   "e": 926.2,
+   "ar": "كيف يقول أنا لا أستطيع هذا العمل الصالح",
+   "en": "How could he say \"I cannot do this righteous deed\"?"
+  },
+  {
+   "s": 926.2,
+   "e": 934.8,
+   "ar": "كيف لا يعظم توكله على ربه سبحانه وتعالى",
+   "en": "How could his reliance on his Lord, glorified and exalted is He, not become great?"
+  },
+  {
+   "s": 934.8,
+   "e": 940.8,
+   "ar": "كيف لا يندفع من قلبه الخوف المذموم",
+   "en": "How could the blameworthy fear not be expelled from his heart,"
+  },
+  {
+   "s": 940.8,
+   "e": 943.8,
+   "ar": "الذي يحجزه عن الطاعات",
+   "en": "which holds him back from acts of obedience"
+  },
+  {
+   "s": 943.8,
+   "e": 946.7,
+   "ar": "ويدفعه إلى المعاصي",
+   "en": "and pushes him to sins?"
+  },
+  {
+   "s": 946.7,
+   "e": 952.6,
+   "ar": "كيف لا يعلم أنه قوي بربه",
+   "en": "How could he not know that he is strong through his Lord,"
+  },
+  {
+   "s": 952.6,
+   "e": 957.3,
+   "ar": "سبحانه وتعالى",
+   "en": "glorified and exalted is He?"
+  },
+  {
+   "s": 957.3,
+   "e": 960.6,
+   "ar": "فهذه وجوه ثلاثة",
+   "en": "So these are three respects"
+  },
+  {
+   "s": 960.6,
+   "e": 968.8,
+   "ar": "فرق فيها العلماء بين المعية العامة والمعية الخاصة",
+   "en": "in which the scholars distinguished between the general and the special companionship."
+  },
+  {
+   "s": 968.8,
+   "e": 972.0,
+   "ar": "إذا كان ذلك كذلك",
+   "en": "Since that is so,"
+  },
+  {
+   "s": 972.0,
+   "e": 982.1,
+   "ar": "فهل القول بأن معية الله لخلقه",
+   "en": "then is the saying that Allah's companionship with His creation"
+  },
+  {
+   "s": 982.1,
+   "e": 985.7,
+   "ar": "معية علم وإحاطة",
+   "en": "is a companionship of knowledge and encompassing,"
+  },
+  {
+   "s": 985.7,
+   "e": 990.2,
+   "ar": "ومعية نصر وحفظ",
+   "en": "and a companionship of victory and protection,"
+  },
+  {
+   "s": 990.2,
+   "e": 993.7,
+   "ar": "تأويل للنصوص عن ظاهرها",
+   "en": "a reinterpretation of the texts away from their apparent meaning?"
+  },
+  {
+   "s": 993.7,
+   "e": 997.5,
+   "ar": "الجواب لا يقينا",
+   "en": "The answer is: certainly not,"
+  },
+  {
+   "s": 997.5,
+   "e": 1004.5,
+   "ar": "فإن هذا هو ظاهر النصص",
+   "en": "for this is the apparent meaning of the text"
+  },
+  {
+   "s": 1004.5,
+   "e": 1010.0,
+   "ar": "وهو الذي تدل عليه اللغة",
+   "en": "and it is what the language indicates,"
+  },
+  {
+   "s": 1010.0,
+   "e": 1012.2,
+   "ar": "فمن عرف الله",
+   "en": "so whoever knows Allah,"
+  },
+  {
+   "s": 1012.2,
+   "e": 1015.7,
+   "ar": "وفهم آياته",
+   "en": "understands His verses,"
+  },
+  {
+   "s": 1015.7,
+   "e": 1019.6,
+   "ar": "وعرف لسان العرب",
+   "en": "and knows the tongue of the Arabs"
+  },
+  {
+   "s": 1019.6,
+   "e": 1022.1,
+   "ar": "ومدلولاته",
+   "en": "and its indications"
+  },
+  {
+   "s": 1022.1,
+   "e": 1027.5,
+   "ar": "يدرك إدراكا جازما",
+   "en": "grasps decisively"
+  },
+  {
+   "s": 1027.5,
+   "e": 1033.1,
+   "ar": "أن هذا هو معناها وهو ظاهرها",
+   "en": "that this is its meaning and it is its apparent sense,"
+  },
+  {
+   "s": 1033.1,
+   "e": 1041.5,
+   "ar": "ففي لغة العرب معية الأعلى مع الأسفل",
+   "en": "for in the language of the Arabs the companionship of the higher with the lower"
+  },
+  {
+   "s": 1041.5,
+   "e": 1045.4,
+   "ar": "لا تقتضي المخالطة",
+   "en": "does not require intermixing"
+  },
+  {
+   "s": 1045.4,
+   "e": 1049.6,
+   "ar": "وإنما تقتضي المقارنة",
+   "en": "but only requires association."
+  },
+  {
+   "s": 1050.2,
+   "e": 1054.9,
+   "ar": "ألا ترى أنك لو قلت",
+   "en": "Do you not see that if you said"
+  },
+  {
+   "s": 1054.9,
+   "e": 1058.9,
+   "ar": "سهرت الليل مع القمر",
+   "en": "\"I stayed up the night with the moon\""
+  },
+  {
+   "s": 1058.9,
+   "e": 1064.0,
+   "ar": "وبت الليل مع النجوم",
+   "en": "or \"I spent the night with the stars,\""
+  },
+  {
+   "s": 1064.0,
+   "e": 1068.0,
+   "ar": "لا يفهم عاقل",
+   "en": "no rational person would understand"
+  },
+  {
+   "s": 1068.0,
+   "e": 1071.5,
+   "ar": "أن القمر نزل إليك",
+   "en": "that the moon came down to you,"
+  },
+  {
+   "s": 1071.5,
+   "e": 1076.3,
+   "ar": "ولا يفهم عاقل أنك طرت",
+   "en": "nor would a rational person understand that you flew"
+  },
+  {
+   "s": 1076.3,
+   "e": 1079.4,
+   "ar": "وجلست بجوار القمر",
+   "en": "and sat beside the moon,"
+  },
+  {
+   "s": 1079.4,
+   "e": 1085.1,
+   "ar": "ولا يفهم عاقل أنك طرت",
+   "en": "nor would a rational person understand that you flew"
+  },
+  {
+   "s": 1085.1,
+   "e": 1087.8,
+   "ar": "وخالطت النجوم",
+   "en": "and mingled with the stars?"
+  },
+  {
+   "s": 1087.8,
+   "e": 1094.5,
+   "ar": "بل حتى في استعمالنا اليوم",
+   "en": "Indeed even in our usage today:"
+  },
+  {
+   "s": 1094.5,
+   "e": 1098.0,
+   "ar": "يتصل بك والدك",
+   "en": "your father calls you"
+  },
+  {
+   "s": 1098.0,
+   "e": 1100.8,
+   "ar": "من دولة بعيدة",
+   "en": "from a distant country"
+  },
+  {
+   "s": 1100.8,
+   "e": 1103.4,
+   "ar": "وأنت في المدينة",
+   "en": "while you are in Madinah,"
+  },
+  {
+   "s": 1103.4,
+   "e": 1106.6,
+   "ar": "فيسلم عليك ويقول فلان",
+   "en": "and greets you and says \"So-and-so?\""
+  },
+  {
+   "s": 1106.6,
+   "e": 1109.2,
+   "ar": "فتقول نعم معك",
+   "en": "and you say \"Yes, I am with you.\""
+  },
+  {
+   "s": 1109.2,
+   "e": 1112.0,
+   "ar": "هل أنت مخالطه",
+   "en": "Are you mixed with him?"
+  },
+  {
+   "s": 1112.0,
+   "e": 1115.0,
+   "ar": "لا",
+   "en": "No,"
+  },
+  {
+   "s": 1115.0,
+   "e": 1121.7,
+   "ar": "ولكنك معه تقارنه وتسمعه وتكلمه",
+   "en": "but you are with him, associating with him, hearing him and speaking to him,"
+  },
+  {
+   "s": 1121.7,
+   "e": 1128.8,
+   "ar": "وهكذا في سائر الاستعمالات",
+   "en": "and likewise in other usages:"
+  },
+  {
+   "s": 1128.8,
+   "e": 1132.8,
+   "ar": "يقول الواحد منا مثلا الآن",
+   "en": "one of us says for example now"
+  },
+  {
+   "s": 1132.8,
+   "e": 1134.5,
+   "ar": "أنا مع الصحابة",
+   "en": "\"I am with the Companions,\""
+  },
+  {
+   "s": 1134.5,
+   "e": 1137.6,
+   "ar": "أنا مع الصحابة",
+   "en": "\"I am with the Companions\";"
+  },
+  {
+   "s": 1137.6,
+   "e": 1144.0,
+   "ar": "فهل يفهم عاقل أنه يريد أنه يعيش مع الصحابة",
+   "en": "would a rational person understand that he means he lives with the Companions?"
+  },
+  {
+   "s": 1144.0,
+   "e": 1149.5,
+   "ar": "لا شك أنه يفهم من كلامه أنه معهم في عقيدتهم",
+   "en": "No doubt it is understood from his words that he is with them in their creed"
+  },
+  {
+   "s": 1149.5,
+   "e": 1151.7,
+   "ar": "وفي تدينهم",
+   "en": "and their religious practice,"
+  },
+  {
+   "s": 1151.7,
+   "e": 1154.5,
+   "ar": "ولو أن أحدا كذبه",
+   "en": "and if someone contradicted him"
+  },
+  {
+   "s": 1154.5,
+   "e": 1157.5,
+   "ar": "وقال له لا الصحابة قد ماتوا",
+   "en": "and said to him \"No, the Companions have died,"
+  },
+  {
+   "s": 1157.5,
+   "e": 1160.8,
+   "ar": "فكيف تكون معهم لضحك منه الناس",
+   "en": "so how can you be with them?\" people would laugh at him,"
+  },
+  {
+   "s": 1160.8,
+   "e": 1166.1,
+   "ar": "وهذا هو معنى قول أهل اللغة",
+   "en": "and this is the meaning of the saying of the linguists"
+  },
+  {
+   "s": 1166.1,
+   "e": 1171.7,
+   "ar": "إن معا تفيد المقارنة للمخالطة",
+   "en": "that \"ma'a\" (with) indicates association, not intermixing,"
+  },
+  {
+   "s": 1171.7,
+   "e": 1176.7,
+   "ar": "وإفادتها للمخالطة",
+   "en": "and its indication of intermixing"
+  },
+  {
+   "s": 1176.7,
+   "e": 1180.4,
+   "ar": "إنما تكون بالقرائن والسياق",
+   "en": "is only through contextual clues and context,"
+  },
+  {
+   "s": 1180.4,
+   "e": 1186.4,
+   "ar": "وهذا مقدار زائد عن الدلالة",
+   "en": "which is an amount additional to the indication itself."
+  },
+  {
+   "s": 1186.4,
+   "e": 1198.5,
+   "ar": "ثم قد علمنا بأدلة كثيرة",
+   "en": "Then we have learned by many evidences,"
+  },
+  {
+   "s": 1198.5,
+   "e": 1202.5,
+   "ar": "كما ذكرنا في المجلس الماضي",
+   "en": "as we mentioned in the last gathering,"
+  },
+  {
+   "s": 1202.5,
+   "e": 1208.8,
+   "ar": "أن ربنا سبحانه وتعالى مستو على عرشه فوق سماواته",
+   "en": "that our Lord, glorified and exalted is He, has risen over His Throne above His heavens,"
+  },
+  {
+   "s": 1208.8,
+   "e": 1213.4,
+   "ar": "وأنه سبحانه العلي الأعلى المتعال",
+   "en": "and that He, glorified is He, is the Most High, the Highest, the Exalted,"
+  },
+  {
+   "s": 1213.4,
+   "e": 1219.3,
+   "ar": "فإذا علمنا هذا ثم علمنا أنه معنا",
+   "en": "so if we know this and then know that He is with us,"
+  },
+  {
+   "s": 1219.3,
+   "e": 1226.8,
+   "ar": "أدركنا يقينا أنها معية ليس فيها مخالطة",
+   "en": "we grasp with certainty that it is a companionship with no intermixing,"
+  },
+  {
+   "s": 1226.8,
+   "e": 1230.8,
+   "ar": "كما تقدم البيان",
+   "en": "as the explanation preceded."
+  },
+  {
+   "s": 1230.8,
+   "e": 1242.3,
+   "ar": "ثم إن السلف الصالح من صحابة رسول الله صلى الله عليه وسلم ومن اتبعهم بإحسان",
+   "en": "Then the righteous Salaf among the Companions of the Messenger of Allah, peace and blessings be upon him, and those who followed them in goodness,"
+  },
+  {
+   "s": 1242.3,
+   "e": 1250.1,
+   "ar": "وهم العارفون بالنصوص العارفون بلسان العرب",
+   "en": "who are the knowers of the texts, the knowers of the tongue of the Arabs"
+  },
+  {
+   "s": 1250.1,
+   "e": 1257.5,
+   "ar": "واستعمالات العرب لم يفهموا من المعية إلا ما ذكرناه",
+   "en": "and the usages of the Arabs, understood from the companionship only what we mentioned,"
+  },
+  {
+   "s": 1257.5,
+   "e": 1264.0,
+   "ar": "وقد أجمعوا على ذلك كما ذكره ابن عبدالبر وغيره من العلماء",
+   "en": "and they agreed upon that, as Ibn 'Abd al-Barr and other scholars mentioned,"
+  },
+  {
+   "s": 1264.0,
+   "e": 1275.6,
+   "ar": "ولم ينقل عن واحد منهم كلام يدل على أن المعية معية مخالطة وذات",
+   "en": "and not a single word is reported from any of them indicating that the companionship is one of intermixing and essence,"
+  },
+  {
+   "s": 1275.6,
+   "e": 1285.3,
+   "ar": "وهذا أمر يدركه من يعرف كلامهم",
+   "en": "and this is a matter grasped by whoever knows their speech."
+  },
+  {
+   "s": 1285.3,
+   "e": 1292.3,
+   "ar": "ثم إن المؤمن يؤمن إيماناً قطعياً",
+   "en": "Then the believer believes decisively"
+  },
+  {
+   "s": 1292.3,
+   "e": 1296.4,
+   "ar": "أن النصوص ليس فيها اختلاف",
+   "en": "that there is no disagreement in the texts"
+  },
+  {
+   "s": 1296.4,
+   "e": 1301.3,
+   "ar": "ولا يدفع بعضها بعضاً",
+   "en": "and they do not repel one another,"
+  },
+  {
+   "s": 1302.3,
+   "e": 1306.3,
+   "ar": "بل يقوي بعضها بعضاً في المعاني",
+   "en": "rather they strengthen one another in meanings,"
+  },
+  {
+   "s": 1306.9,
+   "e": 1311.5,
+   "ar": "فإذا علمنا من النصوص يقيناً",
+   "en": "so if we know from the texts with certainty"
+  },
+  {
+   "s": 1311.5,
+   "e": 1314.5,
+   "ar": "أن ربنا مستو على عرشه",
+   "en": "that our Lord has risen over His Throne"
+  },
+  {
+   "s": 1315.3,
+   "e": 1317.3,
+   "ar": "وهو العلي الأعلى",
+   "en": "and He is the Most High, the Highest,"
+  },
+  {
+   "s": 1317.3,
+   "e": 1320.7,
+   "ar": "وعلمنا بالنصوص",
+   "en": "and we know from the texts"
+  },
+  {
+   "s": 1320.7,
+   "e": 1324.3,
+   "ar": "أن ربنا مع خلقه",
+   "en": "that our Lord is with His creation,"
+  },
+  {
+   "s": 1324.8,
+   "e": 1332.6,
+   "ar": "علمنا يقينا أن هذا على وجه ليس بينه تدافر",
+   "en": "we know with certainty that this is in a manner in which there is no mutual negation,"
+  },
+  {
+   "s": 1333.2,
+   "e": 1338.4,
+   "ar": "فالله مستو على عرشه بذاته",
+   "en": "so Allah has risen over His Throne by His essence,"
+  },
+  {
+   "s": 1338.4,
+   "e": 1340.0,
+   "ar": "بائن عن خلقه",
+   "en": "distinct from His creation,"
+  },
+  {
+   "s": 1340.7,
+   "e": 1343.1,
+   "ar": "وهو معهم بعلمه",
+   "en": "and He is with them by His knowledge,"
+  },
+  {
+   "s": 1343.1,
+   "e": 1345.0,
+   "ar": "وسمعه وبصره",
+   "en": "His hearing and His sight,"
+  },
+  {
+   "s": 1345.5,
+   "e": 1348.3,
+   "ar": "وهو مع المؤمنين",
+   "en": "and He is with the believers"
+  },
+  {
+   "s": 1348.3,
+   "e": 1350.7,
+   "ar": "بنصره وتوفيقه",
+   "en": "by His victory, His granting of success"
+  },
+  {
+   "s": 1350.7,
+   "e": 1357.0,
+   "ar": "وعونه سبحانه وتعالى",
+   "en": "and His help, glorified and exalted is He,"
+  },
+  {
+   "s": 1357.0,
+   "e": 1361.7,
+   "ar": "وبعض الناس",
+   "en": "and some people,"
+  },
+  {
+   "s": 1361.7,
+   "e": 1364.8,
+   "ar": "لجهلهم بالمنقول",
+   "en": "due to their ignorance of what is transmitted,"
+  },
+  {
+   "s": 1364.8,
+   "e": 1370.2,
+   "ar": "وبما كان عليه الرسول صلى الله عليه وسلم",
+   "en": "of what the Messenger, peace and blessings be upon him, was upon"
+  },
+  {
+   "s": 1370.2,
+   "e": 1375.9,
+   "ar": "وما كان عليه صحابة رسول الله صلى الله عليه وسلم",
+   "en": "and what the Companions of the Messenger of Allah, peace and blessings be upon him, were upon,"
+  },
+  {
+   "s": 1375.9,
+   "e": 1383.0,
+   "ar": "لم يثبت ما دلت عليه أدلة العلو",
+   "en": "did not affirm what the evidences of highness indicated,"
+  },
+  {
+   "s": 1383.0,
+   "e": 1385.8,
+   "ar": "وهي تبلغ الآلاف",
+   "en": "which reach into the thousands,"
+  },
+  {
+   "s": 1385.8,
+   "e": 1388.8,
+   "ar": "بل أول العلو",
+   "en": "rather they reinterpreted highness"
+  },
+  {
+   "s": 1388.8,
+   "e": 1393.8,
+   "ar": "وأثبت المعية",
+   "en": "and affirmed companionship"
+  },
+  {
+   "s": 1393.8,
+   "e": 1398.4,
+   "ar": "على وجه المخالقة والتداخل",
+   "en": "in the manner of intermixing and interpenetration,"
+  },
+  {
+   "s": 1398.4,
+   "e": 1402.2,
+   "ar": "أو على وجه المخالقة أو التداخل",
+   "en": "or in the manner of intermixing or interpenetration,"
+  },
+  {
+   "s": 1402.2,
+   "e": 1407.7,
+   "ar": "فظل ضلالا بعيدا",
+   "en": "so he strayed far astray:"
+  },
+  {
+   "s": 1407.7,
+   "e": 1410.6,
+   "ar": "ظل في صفة العلو",
+   "en": "he strayed in the attribute of highness"
+  },
+  {
+   "s": 1410.6,
+   "e": 1412.8,
+   "ar": "فأولها",
+   "en": "by reinterpreting it,"
+  },
+  {
+   "s": 1412.8,
+   "e": 1417.6,
+   "ar": "وظل في النصوص الدالة على المعية",
+   "en": "and he strayed in the texts indicating companionship"
+  },
+  {
+   "s": 1417.6,
+   "e": 1420.3,
+   "ar": "فحملها على غير معناها",
+   "en": "by carrying them onto other than their meaning,"
+  },
+  {
+   "s": 1420.3,
+   "e": 1424.6,
+   "ar": "ووصف الله عز وجل بما ينزه عنه",
+   "en": "and described Allah, the Mighty and Majestic, with what He is far above,"
+  },
+  {
+   "s": 1425.2,
+   "e": 1427.6,
+   "ar": "سبحانه وتعالى",
+   "en": "glorified and exalted is He,"
+  },
+  {
+   "s": 1428.4,
+   "e": 1430.6,
+   "ar": "وبعض الناس",
+   "en": "and some people"
+  },
+  {
+   "s": 1430.6,
+   "e": 1436.6,
+   "ar": "اعتقد أن الله عز وجل علي بذاته",
+   "en": "believed that Allah, the Mighty and Majestic, is high in His essence"
+  },
+  {
+   "s": 1437.2,
+   "e": 1439.6,
+   "ar": "ومع الناس بذاته",
+   "en": "and with people in His essence,"
+  },
+  {
+   "s": 1440.3,
+   "e": 1443.7,
+   "ar": "وهذا في الحقيقة فيه تناقض",
+   "en": "and this in reality contains a contradiction"
+  },
+  {
+   "s": 1443.7,
+   "e": 1445.6,
+   "ar": "وفيه تدافع",
+   "en": "and mutual negation,"
+  },
+  {
+   "s": 1445.6,
+   "e": 1450.4,
+   "ar": "ولا يتفق مع ما دلت عليه النصوص",
+   "en": "and does not agree with what the texts indicated"
+  },
+  {
+   "s": 1450.4,
+   "e": 1455.9,
+   "ar": "وأجمع عليه سلف الأمة",
+   "en": "and what the predecessors of the Ummah agreed upon,"
+  },
+  {
+   "s": 1455.9,
+   "e": 1458.7,
+   "ar": "فالذي يوافق المنقول",
+   "en": "so what agrees with the transmitted"
+  },
+  {
+   "s": 1458.7,
+   "e": 1461.7,
+   "ar": "والمعقول",
+   "en": "and the rational"
+  },
+  {
+   "s": 1461.7,
+   "e": 1466.1,
+   "ar": "ويتلاءم مع اللغة والفطرة",
+   "en": "and is consistent with the language and the fitrah"
+  },
+  {
+   "s": 1466.1,
+   "e": 1470.0,
+   "ar": "هو ما ذكرناه عن سلفنا الصالح",
+   "en": "is what we mentioned from our righteous Salaf,"
+  },
+  {
+   "s": 1470.0,
+   "e": 1472.5,
+   "ar": "رضوان الله عليهم",
+   "en": "may Allah be pleased with them,"
+  },
+  {
+   "s": 1472.5,
+   "e": 1477.9,
+   "ar": "في هذه العقيدة العظيمة",
+   "en": "on this great creed"
+  },
+  {
+   "s": 1478.9,
+   "e": 1481.0,
+   "ar": "وهذه الصفة الكريمة",
+   "en": "and this noble attribute."
+  },
+  {
+   "s": 1481.0,
+   "e": 1483.8,
+   "ar": "أعد القراءة شيخ نور",
+   "en": "Repeat the reading, Shaykh Nur."
+  },
+  {
+   "s": 1483.8,
+   "e": 1487.2,
+   "ar": "قال وقوله تعالى",
+   "en": "He said: \"And His saying, the Exalted:"
+  },
+  {
+   "s": 1487.2,
+   "e": 1493.4,
+   "ar": "هو الذي خلق السماوات والأرض في ستة أيام ثم استوى على العرش",
+   "en": "'It is He who created the heavens and the earth in six days, then rose over the Throne."
+  },
+  {
+   "s": 1493.4,
+   "e": 1496.7,
+   "ar": "يعلم ما يلج في الأرض وما يخرج منها",
+   "en": "He knows what penetrates into the earth and what comes out of it,"
+  },
+  {
+   "s": 1496.7,
+   "e": 1499.7,
+   "ar": "وما ينزل من السماء وما يعرج فيها",
+   "en": "what descends from the sky and what ascends therein,"
+  },
+  {
+   "s": 1499.7,
+   "e": 1502.0,
+   "ar": "وهو معكم أينما كنتم",
+   "en": "and He is with you wherever you are,"
+  },
+  {
+   "s": 1502.0,
+   "e": 1504.2,
+   "ar": "الله بما تعملون بصير",
+   "en": "Allah, of what you do, is Seeing.'\""
+  },
+  {
+   "s": 1504.2,
+   "e": 1504.8,
+   "ar": "نعم",
+   "en": "Yes."
+  },
+  {
+   "s": 1504.8,
+   "e": 1508.5,
+   "ar": "يقول ابن جرير رحمه الله عز وجل",
+   "en": "Ibn Jarir, may Allah, the Mighty and Majestic, have mercy on him, says:"
+  },
+  {
+   "s": 1508.5,
+   "e": 1512.1,
+   "ar": "يقول تعالى ذكره",
+   "en": "\"The Exalted says:"
+  },
+  {
+   "s": 1512.1,
+   "e": 1516.3,
+   "ar": "هو الذي أنشأ السماوات السبع",
+   "en": "He is the One who originated the seven heavens"
+  },
+  {
+   "s": 1516.3,
+   "e": 1518.8,
+   "ar": "والأراضين",
+   "en": "and the earths"
+  },
+  {
+   "s": 1518.8,
+   "e": 1521.0,
+   "ar": "فدبرهن",
+   "en": "and managed them"
+  },
+  {
+   "s": 1521.0,
+   "e": 1523.4,
+   "ar": "وما فيهن",
+   "en": "and what is in them,"
+  },
+  {
+   "s": 1523.4,
+   "e": 1527.1,
+   "ar": "ثم استوى على عرشه",
+   "en": "then rose over His Throne,"
+  },
+  {
+   "s": 1527.1,
+   "e": 1530.4,
+   "ar": "فارتفع عليه وعلى",
+   "en": "so He rose upon it and became high,"
+  },
+  {
+   "s": 1530.4,
+   "e": 1536.6,
+   "ar": "ويقول تعالى",
+   "en": "and the Exalted says,"
+  },
+  {
+   "s": 1536.6,
+   "e": 1538.8,
+   "ar": "مخبرا عن صفته",
+   "en": "informing of His attribute,"
+  },
+  {
+   "s": 1538.8,
+   "e": 1543.1,
+   "ar": "أنه لا تخفى عليه خافية من خلقه",
+   "en": "that nothing hidden of His creation is concealed from Him:"
+  },
+  {
+   "s": 1543.1,
+   "e": 1547.8,
+   "ar": "يعلم ما يلج في الأرض من خلقه",
+   "en": "'He knows what penetrates into the earth' of His creation,"
+  },
+  {
+   "s": 1547.8,
+   "e": 1551.3,
+   "ar": "يعني ما يدخل في الأرض من خلقه",
+   "en": "meaning what enters into the earth of His creation,"
+  },
+  {
+   "s": 1551.3,
+   "e": 1553.9,
+   "ar": "وما يخرج منها",
+   "en": "'and what comes out of it,"
+  },
+  {
+   "s": 1553.9,
+   "e": 1557.9,
+   "ar": "وما ينزل من السماء إلى الأرض",
+   "en": "and what descends from the sky' to the earth,"
+  },
+  {
+   "s": 1557.9,
+   "e": 1560.7,
+   "ar": "وما يعرج فيها",
+   "en": "'and what ascends therein,'"
+  },
+  {
+   "s": 1560.7,
+   "e": 1564.8,
+   "ar": "فيصعد إليها من الأرض",
+   "en": "so it goes up to it from the earth,"
+  },
+  {
+   "s": 1564.8,
+   "e": 1574.4,
+   "ar": "وهو معكم أينما كنتم يقول وهو شاهد لكم أيها الناس",
+   "en": "'and He is with you wherever you are': he says, He is witnessing you, O people,"
+  },
+  {
+   "s": 1574.4,
+   "e": 1584.0,
+   "ar": "أينما كنتم يعلمكم ويعلم أعمالكم ومتقلبكم ومثواكم",
+   "en": "wherever you are, He knows you and knows your deeds, your movements and your abode,"
+  },
+  {
+   "s": 1584.0,
+   "e": 1589.8,
+   "ar": "وهو على عرشه فوق سماواته السبع",
+   "en": "while He is on His Throne above His seven heavens,"
+  },
+  {
+   "s": 1589.8,
+   "e": 1602.8,
+   "ar": "والله بأعمالكم التي تعملونها من حسن وسيء ذو بصر وهو لها محصن",
+   "en": "'and Allah, of your deeds which you do, good and bad, is Seeing,' and He keeps count of them.\""
+  },
+  {
+   "s": 1603.5,
+   "e": 1610.1,
+   "ar": "هذا تفسير إمام المفسرين ابن جرير الطبري",
+   "en": "This is the interpretation of the imam of the exegetes, Ibn Jarir al-Tabari,"
+  },
+  {
+   "s": 1610.1,
+   "e": 1615.3,
+   "ar": "وتلحظون أنه فسرها بهذا المعنى الواضح",
+   "en": "and you notice that he interpreted it with this clear meaning:"
+  },
+  {
+   "s": 1615.3,
+   "e": 1620.1,
+   "ar": "الله معكم جميعا أيها الخلق بعلمه",
+   "en": "Allah is with you all, O creation, by His knowledge,"
+  },
+  {
+   "s": 1620.1,
+   "e": 1624.9,
+   "ar": "وهو سبحانه مستو على عرشه",
+   "en": "while He, glorified is He, has risen over His Throne;"
+  },
+  {
+   "s": 1624.9,
+   "e": 1628.4,
+   "ar": "هو العلي الأعلى",
+   "en": "He is the Most High, the Highest,"
+  },
+  {
+   "s": 1628.4,
+   "e": 1631.9,
+   "ar": "وقال الشيخ السعد رحمه الله عز وجل",
+   "en": "and Shaykh al-Sa'di, may Allah, the Mighty and Majestic, have mercy on him, said:"
+  },
+  {
+   "s": 1631.9,
+   "e": 1636.0,
+   "ar": "وهو معكم أينما كنتم",
+   "en": "\"'And He is with you wherever you are':"
+  },
+  {
+   "s": 1636.0,
+   "e": 1641.8,
+   "ar": "هذه المعية معية العلم وللطلاع",
+   "en": "this companionship is a companionship of knowledge and awareness,"
+  },
+  {
+   "s": 1641.8,
+   "e": 1647.1,
+   "ar": "هذه المعية معية العلم وللطلاع",
+   "en": "this companionship is a companionship of knowledge and awareness,"
+  },
+  {
+   "s": 1647.1,
+   "e": 1653.7,
+   "ar": "ولهذا توعد ووعد على المجازات بالأعمال",
+   "en": "and therefore He threatened and promised recompense for deeds"
+  },
+  {
+   "s": 1653.7,
+   "e": 1658.0,
+   "ar": "بقوله والله بما تعملون بصير",
+   "en": "with His saying: 'And Allah, of what you do, is Seeing.'\""
+  },
+  {
+   "s": 1658.0,
+   "e": 1666.1,
+   "ar": "قلت انظر رعاك الله إلى سياق الآية",
+   "en": "I said: look, may Allah protect you, at the context of the verse,"
+  },
+  {
+   "s": 1666.1,
+   "e": 1673.1,
+   "ar": "كيف أنه واضح جدا في المعنى",
+   "en": "how very clear it is in meaning:"
+  },
+  {
+   "s": 1673.1,
+   "e": 1681.2,
+   "ar": "ففي أول الآية أعلمنا ربنا أنه قد استوى على عرشه",
+   "en": "in the beginning of the verse our Lord informed us that He has risen over His Throne"
+  },
+  {
+   "s": 1681.2,
+   "e": 1685.4,
+   "ar": "فوق سماواته",
+   "en": "above His heavens,"
+  },
+  {
+   "s": 1685.4,
+   "e": 1692.0,
+   "ar": "ثم بين لنا سبحانه سعة علمه",
+   "en": "then He, glorified is He, showed us the vastness of His knowledge"
+  },
+  {
+   "s": 1692.0,
+   "e": 1696.5,
+   "ar": "وأنه لا تخفى عليه خافية",
+   "en": "and that nothing hidden is concealed from Him,"
+  },
+  {
+   "s": 1696.5,
+   "e": 1705.3,
+   "ar": "ثم أعلمنا سبحانه أنه مع خلقه حيث كانوا",
+   "en": "then He, glorified is He, informed us that He is with His creation wherever they are,"
+  },
+  {
+   "s": 1705.3,
+   "e": 1710.1,
+   "ar": "أي أنه سبحانه مع استوائه على عرشه",
+   "en": "that is, that He, glorified is He, along with His rising over His Throne,"
+  },
+  {
+   "s": 1710.1,
+   "e": 1713.1,
+   "ar": "ليس بعيدا عن خلقه",
+   "en": "is not far from His creation"
+  },
+  {
+   "s": 1713.1,
+   "e": 1719.0,
+   "ar": "بل هو معهم بعلمه مع استوائه على عرشه",
+   "en": "but is with them by His knowledge along with His rising over His Throne,"
+  },
+  {
+   "s": 1719.0,
+   "e": 1721.0,
+   "ar": "وانظر رعاك الله",
+   "en": "and look, may Allah protect you,"
+  },
+  {
+   "s": 1721.0,
+   "e": 1724.3,
+   "ar": "كيف سور الله قوله",
+   "en": "how Allah fenced His saying"
+  },
+  {
+   "s": 1724.3,
+   "e": 1728.3,
+   "ar": "وهو معكم أينما كنتم بالعلم",
+   "en": "\"and He is with you wherever you are\" with knowledge:"
+  },
+  {
+   "s": 1728.3,
+   "e": 1736.7,
+   "ar": "فقبلها بيّن سبحانه سعة علمه",
+   "en": "before it He, glorified is He, showed the vastness of His knowledge,"
+  },
+  {
+   "s": 1736.7,
+   "e": 1742.4,
+   "ar": "وبعدها بيّن سبحانه إحاطة علمه",
+   "en": "and after it He, glorified is He, showed the encompassing of His knowledge,"
+  },
+  {
+   "s": 1742.4,
+   "e": 1747.8,
+   "ar": "مما يجعل البصير بالمعاني وبلسان العرب",
+   "en": "which makes one with insight into the meanings and the tongue of the Arabs"
+  },
+  {
+   "s": 1747.8,
+   "e": 1753.3,
+   "ar": "يدرك يقيناً أن هذه المعية معية بالعلم",
+   "en": "grasp with certainty that this companionship is a companionship by knowledge,"
+  },
+  {
+   "s": 1753.3,
+   "e": 1759.9,
+   "ar": "وهذا أمر واضح بيننا",
+   "en": "and this is a clear matter among us."
+  },
+  {
+   "s": 1759.9,
+   "e": 1764.0,
+   "ar": "قال رحمه الله وقوله تعالى",
+   "en": "He, may Allah have mercy on him, said: \"And His saying, the Exalted:"
+  },
+  {
+   "s": 1764.0,
+   "e": 1769.8,
+   "ar": "ما يكون من نجوى ثلاثة إلا هو رابعهم ولا خمسة إلا هو سادسهم",
+   "en": "'There is no private conversation of three but that He is their fourth, nor of five but that He is their sixth,"
+  },
+  {
+   "s": 1769.8,
+   "e": 1774.7,
+   "ar": "ولا أدنى من ذلك ولا أكثر إلا هو معهم أينما كانوا",
+   "en": "nor less than that nor more but that He is with them wherever they are;"
+  },
+  {
+   "s": 1774.7,
+   "e": 1777.9,
+   "ar": "ثم ينبئهم بما عملوا يوم القيامة",
+   "en": "then He will inform them of what they did, on the Day of Resurrection."
+  },
+  {
+   "s": 1777.9,
+   "e": 1780.3,
+   "ar": "إن الله بكل شيء عليم",
+   "en": "Indeed Allah is, of all things, Knowing.'\" (58:7)"
+  },
+  {
+   "s": 1780.3,
+   "e": 1783.3,
+   "ar": "نعم هذه الآية العظيمة",
+   "en": "Yes, this great verse,"
+  },
+  {
+   "s": 1783.3,
+   "e": 1786.3,
+   "ar": "يقول فيها ابن جرير رحمه الله",
+   "en": "Ibn Jarir, may Allah have mercy on him, says about it:"
+  },
+  {
+   "s": 1786.3,
+   "e": 1790.8,
+   "ar": "ألم تنظر يا محمد بعين قلبك",
+   "en": "\"Do you not see, O Muhammad, with the eye of your heart,"
+  },
+  {
+   "s": 1790.8,
+   "e": 1798.3,
+   "ar": "فترى أن الله يعلم ما في السماوات وما في الأرض من شيء",
+   "en": "so that you see that Allah knows whatever is in the heavens and whatever is on the earth?"
+  },
+  {
+   "s": 1799.3,
+   "e": 1805.2,
+   "ar": "لا يخفى عليه صغير صغير ذلك ولا كبيره",
+   "en": "Neither the small of that nor its large is hidden from Him."
+  },
+  {
+   "s": 1805.2,
+   "e": 1808.5,
+   "ar": "ما يكون من نجوى",
+   "en": "'There is no private conversation'"
+  },
+  {
+   "s": 1808.5,
+   "e": 1813.1,
+   "ar": "ثلاثة من خلقه",
+   "en": "of three of His creation"
+  },
+  {
+   "s": 1813.1,
+   "e": 1815.4,
+   "ar": "إلا هو رابعهم",
+   "en": "'but that He is their fourth':"
+  },
+  {
+   "s": 1815.4,
+   "e": 1818.2,
+   "ar": "يسمع سرهم",
+   "en": "He hears their secret"
+  },
+  {
+   "s": 1818.2,
+   "e": 1820.3,
+   "ar": "ونجواهم",
+   "en": "and their private talk,"
+  },
+  {
+   "s": 1820.3,
+   "e": 1825.9,
+   "ar": "ولا يخفى عليه شيء من أمرهم",
+   "en": "and nothing of their affair is hidden from Him,\""
+  },
+  {
+   "s": 1825.9,
+   "e": 1831.3,
+   "ar": "إلى قوله",
+   "en": "up to his words:"
+  },
+  {
+   "s": 1831.3,
+   "e": 1834.3,
+   "ar": "وعنى سبحانه بقوله",
+   "en": "\"And He, glorified is He, meant by His saying"
+  },
+  {
+   "s": 1834.3,
+   "e": 1836.3,
+   "ar": "هو رابعهم",
+   "en": "'He is their fourth'"
+  },
+  {
+   "s": 1836.3,
+   "e": 1840.0,
+   "ar": "يعني أنه مشاهدهم بعلمه",
+   "en": "that He is witnessing them by His knowledge"
+  },
+  {
+   "s": 1840.0,
+   "e": 1843.1,
+   "ar": "وهو على عرشه",
+   "en": "while He is on His Throne.\""
+  },
+  {
+   "s": 1843.1,
+   "e": 1847.3,
+   "ar": "ثم روى عن الضحاك أنه قال",
+   "en": "Then he narrated from al-Dahhak that he said:"
+  },
+  {
+   "s": 1847.3,
+   "e": 1851.3,
+   "ar": "هو فوق العرش وعلمه معهم",
+   "en": "\"He is above the Throne and His knowledge is with them.\""
+  },
+  {
+   "s": 1851.3,
+   "e": 1859.7,
+   "ar": "وهذا خلاصة تفسير السلف أجمعين للآية",
+   "en": "And this is the summary of the interpretation of all the Salaf of the verse,"
+  },
+  {
+   "s": 1859.7,
+   "e": 1865.1,
+   "ar": "وهو الذي أجمع عليه",
+   "en": "and it is what was agreed upon,"
+  },
+  {
+   "s": 1865.1,
+   "e": 1869.8,
+   "ar": "وانظر رعاك الله إلى سياق الآية",
+   "en": "and look, may Allah protect you, at the context of the verse,"
+  },
+  {
+   "s": 1869.8,
+   "e": 1876.1,
+   "ar": "كيف بدأت الآية ببيان سعة علم ربنا",
+   "en": "how the verse began by showing the vastness of our Lord's knowledge"
+  },
+  {
+   "s": 1876.1,
+   "e": 1881.9,
+   "ar": "وختمت ببيان إحاطة علمه",
+   "en": "and ended by showing the encompassing of His knowledge,"
+  },
+  {
+   "s": 1881.9,
+   "e": 1889.7,
+   "ar": "وبينها ذكرت المعية في سياق يدل على العلم",
+   "en": "and between them mentioned the companionship in a context indicating knowledge,"
+  },
+  {
+   "s": 1889.7,
+   "e": 1896.1,
+   "ar": "فهذه الآيات تفسيرها موجود في سياقها",
+   "en": "so the interpretation of these verses is found in their context,"
+  },
+  {
+   "s": 1896.1,
+   "e": 1902.5,
+   "ar": "وهتان الآيتان كما تلحظون في المعية العامة",
+   "en": "and these two verses, as you notice, are about the general companionship,"
+  },
+  {
+   "s": 1902.5,
+   "e": 1906.0,
+   "ar": "في المعية العامة",
+   "en": "about the general companionship,"
+  },
+  {
+   "s": 1906.0,
+   "e": 1917.0,
+   "ar": "ففيها إثبات معية الله لخلقه بعلمه سبحانه وتعالى",
+   "en": "so in them is the affirmation of Allah's companionship with His creation by His knowledge, glorified and exalted is He,"
+  },
+  {
+   "s": 1917.0,
+   "e": 1923.2,
+   "ar": "وإحاطته لهم بسمعه وبصره سبحانه وتعالى",
+   "en": "and His encompassing them by His hearing and His sight, glorified and exalted is He."
+  },
+  {
+   "s": 1923.2,
+   "e": 1929.3,
+   "ar": "قال رحمه الله وقوله تعالى لا تحزن إن الله معنا",
+   "en": "He, may Allah have mercy on him, said: \"And His saying, the Exalted: 'Do not grieve; indeed Allah is with us.'\""
+  },
+  {
+   "s": 1929.3,
+   "e": 1941.6,
+   "ar": "نعم هذه الآية في أمر النبي صلى الله عليه وسلم مع أبي بكر الصديق رضي الله عنه",
+   "en": "Yes, this verse is about the matter of the Prophet, peace and blessings be upon him, with Abu Bakr al-Siddiq, may Allah be pleased with him,"
+  },
+  {
+   "s": 1941.6,
+   "e": 1948.1,
+   "ar": "وهما في الغار والكفار يطلبونهما جاء الدين",
+   "en": "while they were in the cave and the disbelievers were seeking them; the religion came,"
+  },
+  {
+   "s": 1948.1,
+   "e": 1952.4,
+   "ar": "وقد اقتربوا من الغار",
+   "en": "and they had drawn near the cave"
+  },
+  {
+   "s": 1952.4,
+   "e": 1955.1,
+   "ar": "ووقفوا عند فمه",
+   "en": "and stood at its mouth,"
+  },
+  {
+   "s": 1955.1,
+   "e": 1960.5,
+   "ar": "بحيث لو نظر أحدهم أسفل قدمه",
+   "en": "such that if one of them looked beneath his foot"
+  },
+  {
+   "s": 1960.5,
+   "e": 1965.4,
+   "ar": "لأبصر رسول الله صلى الله عليه وسلم وصاحبه",
+   "en": "he would have seen the Messenger of Allah, peace and blessings be upon him, and his companion,"
+  },
+  {
+   "s": 1965.4,
+   "e": 1970.5,
+   "ar": "فخاف أبو بكر الصديق رضي الله عنه",
+   "en": "so Abu Bakr al-Siddiq, may Allah be pleased with him, feared"
+  },
+  {
+   "s": 1970.5,
+   "e": 1974.0,
+   "ar": "على رسول الله صلى الله عليه وسلم",
+   "en": "for the Messenger of Allah, peace and blessings be upon him,"
+  },
+  {
+   "s": 1974.0,
+   "e": 1977.3,
+   "ar": "واشتد قلقه على رسول الله",
+   "en": "and his anxiety for the Messenger of Allah,"
+  },
+  {
+   "s": 1977.3,
+   "e": 1980.0,
+   "ar": "صلى الله عليه وسلم",
+   "en": "peace and blessings be upon him, became intense,"
+  },
+  {
+   "s": 1980.0,
+   "e": 1984.2,
+   "ar": "فما كان من رسول الله صلى الله عليه وسلم",
+   "en": "and the Messenger of Allah, peace and blessings be upon him, did nothing"
+  },
+  {
+   "s": 1984.2,
+   "e": 1986.1,
+   "ar": "إلا أن طمأنه",
+   "en": "but reassure him"
+  },
+  {
+   "s": 1986.1,
+   "e": 1988.0,
+   "ar": "بقوله",
+   "en": "with his words:"
+  },
+  {
+   "s": 1988.0,
+   "e": 1990.0,
+   "ar": "لا تحزن",
+   "en": "\"Do not grieve,"
+  },
+  {
+   "s": 1990.0,
+   "e": 1991.8,
+   "ar": "إن الله معنا",
+   "en": "indeed Allah is with us.\""
+  },
+  {
+   "s": 1991.8,
+   "e": 1994.9,
+   "ar": "يقول ابن سعدي رحمه الله عز وجل",
+   "en": "Ibn Sa'di, may Allah, the Mighty and Majestic, have mercy on him, says:"
+  },
+  {
+   "s": 1994.9,
+   "e": 1998.8,
+   "ar": "إذ يقول النبي صلى الله عليه وسلم",
+   "en": "\"When the Prophet, peace and blessings be upon him, said"
+  },
+  {
+   "s": 1998.8,
+   "e": 2000.6,
+   "ar": "لصاحبه أبي بكر",
+   "en": "to his companion Abu Bakr,"
+  },
+  {
+   "s": 2000.6,
+   "e": 2004.7,
+   "ar": "لما حزن واشتد قلقه",
+   "en": "when he grieved and his anxiety became intense:"
+  },
+  {
+   "s": 2004.7,
+   "e": 2006.9,
+   "ar": "لا تحزن",
+   "en": "'Do not grieve,"
+  },
+  {
+   "s": 2006.9,
+   "e": 2015.2,
+   "ar": "إن الله معنا بعونه ونصره وتأييده",
+   "en": "indeed Allah is with us' with His help, victory and support,"
+  },
+  {
+   "s": 2015.2,
+   "e": 2021.1,
+   "ar": "إن الله معنا بعونه ونصره وتأييده",
+   "en": "indeed Allah is with us with His help, victory and support.\""
+  },
+  {
+   "s": 2021.1,
+   "e": 2022.1,
+   "ar": "وانظر رعاك الله",
+   "en": "And look, may Allah protect you,"
+  },
+  {
+   "s": 2022.1,
+   "e": 2023.6,
+   "ar": "انظر أيها العاقل",
+   "en": "look, O rational one,"
+  },
+  {
+   "s": 2023.6,
+   "e": 2026.6,
+   "ar": "انظر يا من عرفت ربك",
+   "en": "look, O you who have known your Lord"
+  },
+  {
+   "s": 2026.6,
+   "e": 2033.0,
+   "ar": "وفهمت الآيات المنزلات",
+   "en": "and understood the revealed verses,"
+  },
+  {
+   "s": 2033.0,
+   "e": 2038.4,
+   "ar": "انظر إلى هذه الآية",
+   "en": "look at this verse:"
+  },
+  {
+   "s": 2038.4,
+   "e": 2043.5,
+   "ar": "النبي صلى الله عليه وسلم مع صاحبه في الغار",
+   "en": "the Prophet, peace and blessings be upon him, is with his companion in the cave"
+  },
+  {
+   "s": 2043.5,
+   "e": 2046.7,
+   "ar": "والكفار بجوارهم",
+   "en": "and the disbelievers are beside them;"
+  },
+  {
+   "s": 2046.7,
+   "e": 2052.7,
+   "ar": "لا يفصل هؤلاء عن أولئك الأبرار",
+   "en": "nothing separates these from those righteous ones"
+  },
+  {
+   "s": 2052.7,
+   "e": 2056.0,
+   "ar": "إلا مقدار يسير",
+   "en": "except a small distance."
+  },
+  {
+   "s": 2056.0,
+   "e": 2063.7,
+   "ar": "لو كانت المعية هنا معية بالذات",
+   "en": "If the companionship here were a companionship in essence,"
+  },
+  {
+   "s": 2063.7,
+   "e": 2073.1,
+   "ar": "سيكون الله عز وجل مع النبي صلى الله عليه وسلم مع الكفار",
+   "en": "Allah, the Mighty and Majestic, would be with the Prophet, peace and blessings be upon him, and with the disbelievers,"
+  },
+  {
+   "s": 2073.1,
+   "e": 2086.7,
+   "ar": "لكن الآية تنص على أن الله مع النبي صلى الله عليه وسلم وصاحبه",
+   "en": "but the verse states that Allah is with the Prophet, peace and blessings be upon him, and his companion,"
+  },
+  {
+   "s": 2086.7,
+   "e": 2094.9,
+   "ar": "إذن يندفع يقينا الوهم أن الله معهم بذاته",
+   "en": "so the delusion that Allah is with them by His essence is certainly repelled,"
+  },
+  {
+   "s": 2094.9,
+   "e": 2100.0,
+   "ar": "وتأبى قلوب المؤمنين ذلك",
+   "en": "and the hearts of the believers refuse that,"
+  },
+  {
+   "s": 2100.0,
+   "e": 2108.8,
+   "ar": "فهي معية خاصة بالنبي صلى الله عليه وسلم وأبي بكر",
+   "en": "so it is a companionship specific to the Prophet, peace and blessings be upon him, and Abu Bakr,"
+  },
+  {
+   "s": 2108.8,
+   "e": 2112.1,
+   "ar": "وهي المعية بالنصر",
+   "en": "and it is the companionship of victory,"
+  },
+  {
+   "s": 2112.1,
+   "e": 2115.1,
+   "ar": "والتأييد",
+   "en": "support"
+  },
+  {
+   "s": 2115.1,
+   "e": 2117.6,
+   "ar": "والحفظ",
+   "en": "and protection."
+  },
+  {
+   "s": 2117.6,
+   "e": 2121.6,
+   "ar": "ثم انظر",
+   "en": "Then look"
+  },
+  {
+   "s": 2121.6,
+   "e": 2126.5,
+   "ar": "كيف أن الآية في نصر الله لرسوله",
+   "en": "how the verse is about Allah's victory for His Messenger,"
+  },
+  {
+   "s": 2126.5,
+   "e": 2131.1,
+   "ar": "صلى الله عليه وسلم",
+   "en": "peace and blessings be upon him,"
+  },
+  {
+   "s": 2131.1,
+   "e": 2136.2,
+   "ar": "وهذا يدل على أن المعية هنا معية نصر",
+   "en": "and this indicates that the companionship here is a companionship of victory"
+  },
+  {
+   "s": 2136.2,
+   "e": 2138.3,
+   "ar": "وتأييد",
+   "en": "and support,"
+  },
+  {
+   "s": 2138.3,
+   "e": 2139.5,
+   "ar": "فهذا واضح",
+   "en": "so this is clear,"
+  },
+  {
+   "s": 2139.5,
+   "e": 2142.2,
+   "ar": "بين وهو ظاهر الآية",
+   "en": "evident, and it is the apparent meaning of the verse,"
+  },
+  {
+   "s": 2142.2,
+   "e": 2145.5,
+   "ar": "ولله الحمد",
+   "en": "and to Allah is the praise"
+  },
+  {
+   "s": 2145.5,
+   "e": 2147.3,
+   "ar": "والمنة",
+   "en": "and the favor."
+  },
+  {
+   "s": 2147.3,
+   "e": 2147.7,
+   "ar": "نعم",
+   "en": "Yes."
+  },
+  {
+   "s": 2147.7,
+   "e": 2151.3,
+   "ar": "قال رحمه الله قوله تعالى",
+   "en": "He, may Allah have mercy on him, said: \"His saying, the Exalted:"
+  },
+  {
+   "s": 2151.3,
+   "e": 2153.9,
+   "ar": "إنني معكما أسمع وأرى",
+   "en": "'Indeed I am with you both; I hear and I see.'\" (20:46)"
+  },
+  {
+   "s": 2153.9,
+   "e": 2155.9,
+   "ar": "نعم هذه معية",
+   "en": "Yes, this companionship"
+  },
+  {
+   "s": 2155.9,
+   "e": 2159.7,
+   "ar": "كالآية التي قبلها معية خاصة",
+   "en": "is like the verse before it, a special companionship,"
+  },
+  {
+   "s": 2159.7,
+   "e": 2162.1,
+   "ar": "معية الله",
+   "en": "Allah's companionship"
+  },
+  {
+   "s": 2162.1,
+   "e": 2164.8,
+   "ar": "مع هارون",
+   "en": "with Harun"
+  },
+  {
+   "s": 2164.8,
+   "e": 2167.2,
+   "ar": "وموسى عليهم السلام",
+   "en": "and Musa, peace be upon them,"
+  },
+  {
+   "s": 2167.2,
+   "e": 2175.6,
+   "ar": "عندما أرسلهما إلى فرعون الطاغية المتكبر المتجبر",
+   "en": "when He sent them to Fir'awn, the arrogant, haughty tyrant,"
+  },
+  {
+   "s": 2175.6,
+   "e": 2182.3,
+   "ar": "فطمأنهما وقوى قلبيهما بهذا",
+   "en": "so He reassured them and strengthened their hearts with this:"
+  },
+  {
+   "s": 2182.3,
+   "e": 2187.4,
+   "ar": "إنني معكما أسمع وأرى",
+   "en": "\"Indeed I am with you both; I hear and I see.\""
+  },
+  {
+   "s": 2187.4,
+   "e": 2192.1,
+   "ar": "يقول ابن جرير رحمه الله",
+   "en": "Ibn Jarir, may Allah have mercy on him, says:"
+  },
+  {
+   "s": 2192.1,
+   "e": 2195.7,
+   "ar": "قال الله لموسى وهارون",
+   "en": "\"Allah said to Musa and Harun:"
+  },
+  {
+   "s": 2195.7,
+   "e": 2198.9,
+   "ar": "لا تخاف فرعون",
+   "en": "Do not fear Fir'awn;"
+  },
+  {
+   "s": 2198.9,
+   "e": 2204.1,
+   "ar": "إنني معكما أعينكما عليه",
+   "en": "indeed I am with you both, I help you against him,"
+  },
+  {
+   "s": 2204.1,
+   "e": 2215.9,
+   "ar": "وأبصركما وأسمع ما يجري بينكما وبينه",
+   "en": "I see you and hear what goes on between you and him,"
+  },
+  {
+   "s": 2216.6,
+   "e": 2221.8,
+   "ar": "فأفهمكما ما تحاورانه به",
+   "en": "so I make you understand what to converse with him about,"
+  },
+  {
+   "s": 2221.8,
+   "e": 2226.8,
+   "ar": "وأرى ما تفعلان ويفعل",
+   "en": "and I see what you do and what he does,"
+  },
+  {
+   "s": 2226.8,
+   "e": 2231.8,
+   "ar": "لا يخفى علي من ذلك شيء",
+   "en": "nothing of that is hidden from Me.\""
+  },
+  {
+   "s": 2232.6,
+   "e": 2235.0,
+   "ar": "فهنا يا إخوة",
+   "en": "So here, brothers,"
+  },
+  {
+   "s": 2235.0,
+   "e": 2238.4,
+   "ar": "الحظوا",
+   "en": "notice:"
+  },
+  {
+   "s": 2239.0,
+   "e": 2240.0,
+   "ar": "هل قال الله",
+   "en": "did Allah say"
+  },
+  {
+   "s": 2240.0,
+   "e": 2242.7,
+   "ar": "إنني معكم",
+   "en": "\"Indeed I am with you\" (plural),"
+  },
+  {
+   "s": 2242.7,
+   "e": 2246.4,
+   "ar": "أو قال إنني معكما",
+   "en": "or did He say \"Indeed I am with you both\"?"
+  },
+  {
+   "s": 2247.1,
+   "e": 2250.4,
+   "ar": "قال الله إنني معكما",
+   "en": "Allah said \"Indeed I am with you both,\""
+  },
+  {
+   "s": 2251.4,
+   "e": 2253.4,
+   "ar": "وهما مع فرعون",
+   "en": "and they were with Fir'awn,"
+  },
+  {
+   "s": 2254.0,
+   "e": 2257.5,
+   "ar": "يدعوانه إلى الله",
+   "en": "calling him to Allah,"
+  },
+  {
+   "s": 2257.5,
+   "e": 2263.8,
+   "ar": "فلو كانت المعية ذاتية لكان الله معهم جميعا",
+   "en": "so if the companionship were in essence, Allah would have been with them all,"
+  },
+  {
+   "s": 2263.8,
+   "e": 2273.7,
+   "ar": "لكن الآية نصف أن الله عز وجل مع موسى وهارون فهي معية خاصة",
+   "en": "but the verse states that Allah, the Mighty and Majestic, is with Musa and Harun, so it is a special companionship,"
+  },
+  {
+   "s": 2273.7,
+   "e": 2282.3,
+   "ar": "وهي معية النصر والتأييد والحفظ",
+   "en": "and it is the companionship of victory, support and protection,"
+  },
+  {
+   "s": 2282.3,
+   "e": 2289.9,
+   "ar": "فدل ذلك على إثبات المعية الخاصة وعلى معناها",
+   "en": "so that indicates the affirmation of the special companionship and its meaning"
+  },
+  {
+   "s": 2289.9,
+   "e": 2295.6,
+   "ar": "دلالة واضحة بينة",
+   "en": "with a clear, evident indication,"
+  },
+  {
+   "s": 2295.6,
+   "e": 2297.7,
+   "ar": "ومثل هذه الآية أيضا",
+   "en": "and like this verse also"
+  },
+  {
+   "s": 2297.7,
+   "e": 2299.9,
+   "ar": "قول موسى عليه السلام",
+   "en": "is the saying of Musa, peace be upon him:"
+  },
+  {
+   "s": 2299.9,
+   "e": 2303.8,
+   "ar": "كلا إن معي ربي سيهدين",
+   "en": "\"No! Indeed with me is my Lord; He will guide me.\""
+  },
+  {
+   "s": 2303.8,
+   "e": 2310.4,
+   "ar": "كلا إن معي ربي سيهدين",
+   "en": "\"No! Indeed with me is my Lord; He will guide me.\" (26:62)"
+  },
+  {
+   "s": 2310.4,
+   "e": 2312.6,
+   "ar": "يعني معي ربي بهدايته",
+   "en": "That is, my Lord is with me with His guidance,"
+  },
+  {
+   "s": 2312.6,
+   "e": 2321.4,
+   "ar": "سيهديني ويحفظني ويقيني من شر فرعون وقومه",
+   "en": "He will guide me, protect me and guard me from the evil of Fir'awn and his people,"
+  },
+  {
+   "s": 2321.4,
+   "e": 2329.0,
+   "ar": "وقوله تعالى إن الله مع الذين اتقوا والذين هم محسنون",
+   "en": "and His saying, the Exalted: \"Indeed Allah is with those who fear Him and those who are doers of good.\" (16:128)"
+  },
+  {
+   "s": 2329.0,
+   "e": 2339.1,
+   "ar": "نعم ربنا يخبرنا أنه مع الذين اتقوا والذين هم محسنون",
+   "en": "Yes, our Lord informs us that He is with those who fear Him and those who do good."
+  },
+  {
+   "s": 2339.1,
+   "e": 2344.7,
+   "ar": "يقول السعدي رحمه الله",
+   "en": "Al-Sa'di, may Allah have mercy on him, says:"
+  },
+  {
+   "s": 2344.7,
+   "e": 2349.0,
+   "ar": "والله مع المتقين المحسنين",
+   "en": "\"And Allah is with the pious, the doers of good,"
+  },
+  {
+   "s": 2349.0,
+   "e": 2354.0,
+   "ar": "بعونه وتوفيقه وتسديده",
+   "en": "with His help, granting of success and guidance,"
+  },
+  {
+   "s": 2354.0,
+   "e": 2359.0,
+   "ar": "وهم الذين اتقوا الكفر والمعاصي",
+   "en": "and they are those who guarded against disbelief and sins"
+  },
+  {
+   "s": 2359.0,
+   "e": 2363.2,
+   "ar": "وأحسنوا في عبادة الله",
+   "en": "and did well in worshipping Allah,"
+  },
+  {
+   "s": 2363.2,
+   "e": 2367.7,
+   "ar": "بأن عبدوا الله كأنهم يرونه",
+   "en": "by worshipping Allah as though they see Him,"
+  },
+  {
+   "s": 2367.7,
+   "e": 2372.3,
+   "ar": "فإن لم يكونوا يرونه فإنه يراهم",
+   "en": "and if they do not see Him, then He sees them,"
+  },
+  {
+   "s": 2372.3,
+   "e": 2377.4,
+   "ar": "والإحسان إلى الخلق",
+   "en": "and doing good to creation"
+  },
+  {
+   "s": 2377.4,
+   "e": 2381.2,
+   "ar": "ببذل النفع لهم من كل وجه",
+   "en": "by giving them benefit in every way.\""
+  },
+  {
+   "s": 2381.2,
+   "e": 2385.4,
+   "ar": "الله سبحانه وتعالى مع المتقين",
+   "en": "Allah, glorified and exalted is He, is with the pious,"
+  },
+  {
+   "s": 2385.4,
+   "e": 2389.7,
+   "ar": "فمن اتقى الله كان الله معه",
+   "en": "so whoever fears Allah, Allah is with him,"
+  },
+  {
+   "s": 2389.7,
+   "e": 2391.6,
+   "ar": "والله",
+   "en": "and by Allah,"
+  },
+  {
+   "s": 2391.6,
+   "e": 2395.3,
+   "ar": "من اتقى الله كان الله معه",
+   "en": "whoever fears Allah, Allah is with him,"
+  },
+  {
+   "s": 2395.3,
+   "e": 2399.7,
+   "ar": "فهو الغني بربه وهو القوي بربه",
+   "en": "so he is rich through his Lord, strong through his Lord"
+  },
+  {
+   "s": 2399.7,
+   "e": 2402.7,
+   "ar": "وهو المحفوظ بحفظ ربه",
+   "en": "and guarded by the protection of his Lord,"
+  },
+  {
+   "s": 2402.7,
+   "e": 2407.4,
+   "ar": "يجعل الله له المخارج من المضايق",
+   "en": "Allah makes for him ways out of tight places,"
+  },
+  {
+   "s": 2407.4,
+   "e": 2410.3,
+   "ar": "لا يضيق به أمر",
+   "en": "no matter becomes tight for him"
+  },
+  {
+   "s": 2410.3,
+   "e": 2413.3,
+   "ar": "إلا جاءه الفرج من الرب",
+   "en": "but that relief comes to him from the Lord."
+  },
+  {
+   "s": 2413.3,
+   "e": 2417.4,
+   "ar": "سبحانه وتعالى",
+   "en": "glorified and exalted is He,"
+  },
+  {
+   "s": 2417.4,
+   "e": 2422.3,
+   "ar": "ومن أحسن عبادة ربه",
+   "en": "and whoever worships his Lord well"
+  },
+  {
+   "s": 2422.3,
+   "e": 2425.8,
+   "ar": "وأحسن إلى خلق ربه",
+   "en": "and does good to his Lord's creation,"
+  },
+  {
+   "s": 2425.8,
+   "e": 2429.7,
+   "ar": "أحسن الله إليه بأن كان معه",
+   "en": "Allah does good to him by being with him,"
+  },
+  {
+   "s": 2429.7,
+   "e": 2449.4,
+   "ar": "سبحانه وتعالى ولا شك أن هذه معية خاصة لأهل التقوى والإحسان معية النصر والتأييد والحفظ والتسديد والتوفيق",
+   "en": "glorified and exalted is He, and there is no doubt that this is a companionship specific to the people of piety and excellence, a companionship of victory, support, protection, guidance and success."
+  },
+  {
+   "s": 2452.5,
+   "e": 2456.5,
+   "ar": "وقوله تعالى واصبروا إن الله مع الصابرين",
+   "en": "\"And His saying, the Exalted: 'And be patient; indeed Allah is with the patient.'\" (8:46)"
+  },
+  {
+   "s": 2456.5,
+   "e": 2461.7,
+   "ar": "وقوله كم من فئة قليلة غلبت فئة كثيرة بإذن الله",
+   "en": "\"And His saying: 'How many a small company has overcome a large company by permission of Allah,"
+  },
+  {
+   "s": 2461.7,
+   "e": 2463.3,
+   "ar": "والله مع الصابرين",
+   "en": "and Allah is with the patient.'\" (2:249)"
+  },
+  {
+   "s": 2463.3,
+   "e": 2465.0,
+   "ar": "إن الله مع الصابرين",
+   "en": "\"Indeed Allah is with the patient,\""
+  },
+  {
+   "s": 2465.0,
+   "e": 2467.6,
+   "ar": "والله مع الصابرين",
+   "en": "\"and Allah is with the patient.\""
+  },
+  {
+   "s": 2467.6,
+   "e": 2476.5,
+   "ar": "يخبرنا ربنا سبحانه وتعالى أنه مع الصابرين",
+   "en": "Our Lord, glorified and exalted is He, informs us that He is with the patient,"
+  },
+  {
+   "s": 2476.5,
+   "e": 2485.2,
+   "ar": "يصبرهم ويعينهم ويفرج عنهم",
+   "en": "He grants them patience, helps them and relieves them,"
+  },
+  {
+   "s": 2485.2,
+   "e": 2490.3,
+   "ar": "فمن تصبر صبره الله",
+   "en": "for whoever strives to be patient, Allah makes him patient,"
+  },
+  {
+   "s": 2490.3,
+   "e": 2495.6,
+   "ar": "ومن صبر أتاه الفرج",
+   "en": "and whoever is patient, relief comes to him,"
+  },
+  {
+   "s": 2495.6,
+   "e": 2499.4,
+   "ar": "فالله مع الصابرين",
+   "en": "for Allah is with the patient."
+  },
+  {
+   "s": 2499.4,
+   "e": 2503.2,
+   "ar": "يقول ابن جرير",
+   "en": "Ibn Jarir,"
+  },
+  {
+   "s": 2503.2,
+   "e": 2505.6,
+   "ar": "رحمه الله معناه",
+   "en": "may Allah have mercy on him, says: its meaning is"
+  },
+  {
+   "s": 2505.6,
+   "e": 2508.4,
+   "ar": "فإن الله ناصره",
+   "en": "that Allah is his helper"
+  },
+  {
+   "s": 2508.4,
+   "e": 2510.6,
+   "ar": "وظهيره",
+   "en": "and supporter"
+  },
+  {
+   "s": 2510.6,
+   "e": 2513.4,
+   "ar": "وراض لفعله",
+   "en": "and pleased with his deed,"
+  },
+  {
+   "s": 2513.4,
+   "e": 2516.6,
+   "ar": "هذا معنى إن الله مع الصابر",
+   "en": "this is the meaning of \"Indeed Allah is with the patient\":"
+  },
+  {
+   "s": 2516.6,
+   "e": 2518.8,
+   "ar": "فالصابر",
+   "en": "the patient one,"
+  },
+  {
+   "s": 2518.8,
+   "e": 2521.4,
+   "ar": "الله ناصره",
+   "en": "Allah is his helper,"
+  },
+  {
+   "s": 2521.4,
+   "e": 2524.8,
+   "ar": "والله ظهيره ومعينه",
+   "en": "Allah is his supporter and aid"
+  },
+  {
+   "s": 2524.8,
+   "e": 2527.4,
+   "ar": "وراض بصبره",
+   "en": "and pleased with his patience,"
+  },
+  {
+   "s": 2527.4,
+   "e": 2531.1,
+   "ar": "وقال بن سعدي رحمه الله",
+   "en": "and Ibn Sa'di, may Allah have mercy on him, said:"
+  },
+  {
+   "s": 2531.1,
+   "e": 2538.2,
+   "ar": "إن الله مع الصابرين بالعون والنصر والتأييد",
+   "en": "\"Indeed Allah is with the patient, with help, victory and support,\""
+  },
+  {
+   "s": 2538.2,
+   "e": 2543.8,
+   "ar": "ومثل هذه الآيات أيضا قول الله تعالى",
+   "en": "and like these verses also is the saying of Allah the Exalted:"
+  },
+  {
+   "s": 2543.8,
+   "e": 2547.2,
+   "ar": "وأن الله مع المؤمنين",
+   "en": "\"And that Allah is with the believers,\" (8:19)"
+  },
+  {
+   "s": 2547.2,
+   "e": 2554.1,
+   "ar": "فالمؤمنون العاملون بالأعمال الصالحة",
+   "en": "so the believers who do righteous deeds,"
+  },
+  {
+   "s": 2554.1,
+   "e": 2555.7,
+   "ar": "الله معهم",
+   "en": "Allah is with them,"
+  },
+  {
+   "s": 2555.7,
+   "e": 2568.7,
+   "ar": "يحفظهم ويؤيدهم ويوفقهم ويثيبهم سبحانه وتعالى",
+   "en": "He protects them, supports them, grants them success and rewards them, glorified and exalted is He."
+  },
+  {
+   "s": 2568.7,
+   "e": 2592.7,
+   "ar": "إذن علمنا أيها الإخوة أن الله بنصره وحفظه وتأييده وتوفيقه وتسديده مع المتقين مع المحسنين مع الصابرين مع المؤمنين",
+   "en": "So we have learned, brothers, that Allah with His victory, protection, support, success and guidance is with the pious, with the doers of good, with the patient, with the believers,"
+  },
+  {
+   "s": 2592.7,
+   "e": 2604.7,
+   "ar": "فمن أراد أن يكون الله معه هذه المعية الخاصة فليحرص على أن يكون من هؤلاء الأبرار",
+   "en": "so whoever wants Allah to be with him with this special companionship, let him be keen to be of these righteous ones:"
+  },
+  {
+   "s": 2604.7,
+   "e": 2610.9,
+   "ar": "إذا سمع بواجب لزمه ما استطاع",
+   "en": "if he hears of an obligation, he adheres to it as much as he can,"
+  },
+  {
+   "s": 2610.9,
+   "e": 2618.2,
+   "ar": "وإذا سمع بمندوب سابق الناس إليه",
+   "en": "and if he hears of a recommended act, he races people to it,"
+  },
+  {
+   "s": 2618.2,
+   "e": 2626.5,
+   "ar": "وإذا تزينت له المعصية تذكر أن الذي خلقه",
+   "en": "and if disobedience adorns itself to him, he remembers that the One who created him,"
+  },
+  {
+   "s": 2626.5,
+   "e": 2629.9,
+   "ar": "وأوجد فيه القوة",
+   "en": "placed strength in him"
+  },
+  {
+   "s": 2629.9,
+   "e": 2634.2,
+   "ar": "وأوجد فيه القدرة على العصيان",
+   "en": "and placed in him the ability to disobey"
+  },
+  {
+   "s": 2634.2,
+   "e": 2640.7,
+   "ar": "يراه ويسمعه",
+   "en": "sees him, hears him"
+  },
+  {
+   "s": 2640.7,
+   "e": 2644.8,
+   "ar": "ويعلم ما يفعل",
+   "en": "and knows what he does,"
+  },
+  {
+   "s": 2644.8,
+   "e": 2647.5,
+   "ar": "وإن أغلق الأبواب",
+   "en": "even if he closes the doors,"
+  },
+  {
+   "s": 2647.5,
+   "e": 2650.5,
+   "ar": "وإن أخفض الصوت",
+   "en": "even if he lowers his voice,"
+  },
+  {
+   "s": 2650.5,
+   "e": 2654.5,
+   "ar": "وإن لم يره أحد من الناس",
+   "en": "even if no one of the people sees him,"
+  },
+  {
+   "s": 2654.5,
+   "e": 2661.4,
+   "ar": "فينزجر عن معاص الله",
+   "en": "so he refrains from disobeying Allah,"
+  },
+  {
+   "s": 2661.4,
+   "e": 2673.5,
+   "ar": "لأنه يستحضر هذه المعيّة العظيمة العامة لله عز وجل مع خلقه",
+   "en": "because he keeps in mind this great, general companionship of Allah, the Mighty and Majestic, with His creation,"
+  },
+  {
+   "s": 2673.5,
+   "e": 2678.1,
+   "ar": "وليحسن خلقه",
+   "en": "and let him make his character good,"
+  },
+  {
+   "s": 2678.1,
+   "e": 2684.3,
+   "ar": "وليحسن إلى الناس وليصل إلى الناس نفعه",
+   "en": "do good to people, let his benefit reach people"
+  },
+  {
+   "s": 2684.3,
+   "e": 2687.6,
+   "ar": "وليكف عن الناس شره",
+   "en": "and let him keep his evil from people,"
+  },
+  {
+   "s": 2687.6,
+   "e": 2696.0,
+   "ar": "فإن كان كذلك وصابر على ما يأتيه من الناس",
+   "en": "and if he is like that and patient with what comes to him from people,"
+  },
+  {
+   "s": 2696.0,
+   "e": 2700.1,
+   "ar": "كان الله معه",
+   "en": "Allah is with him,"
+  },
+  {
+   "s": 2700.1,
+   "e": 2705.8,
+   "ar": "ومن كان الله معه فهو أمة ولو كان واحدة",
+   "en": "and whoever Allah is with is a nation even if he is one,"
+  },
+  {
+   "s": 2705.8,
+   "e": 2713.5,
+   "ar": "ومن كان الله معه كيف يخاف الخلق الذين يعصون الله",
+   "en": "and whoever Allah is with, how could he fear creation who disobey Allah?"
+  },
+  {
+   "s": 2713.5,
+   "e": 2726.4,
+   "ar": "يثبت قلبه وتعلو همته ويعظم فعله",
+   "en": "His heart is firm, his ambition high, his deed great,"
+  },
+  {
+   "s": 2726.4,
+   "e": 2734.2,
+   "ar": "ويزداد تقربا إلى ربه سبحانه وتعالى",
+   "en": "and he increases in drawing near to his Lord, glorified and exalted is He,"
+  },
+  {
+   "s": 2734.2,
+   "e": 2737.0,
+   "ar": "فوصيتي لنفسي وإخواني",
+   "en": "so my advice to myself and my brothers"
+  },
+  {
+   "s": 2737.0,
+   "e": 2740.1,
+   "ar": "أن نتقي الله عز وجل",
+   "en": "is that we fear Allah, the Mighty and Majestic,"
+  },
+  {
+   "s": 2740.1,
+   "e": 2746.2,
+   "ar": "وأن يجدنا الله حيث أمرنا",
+   "en": "and that Allah find us where He commanded us,"
+  },
+  {
+   "s": 2746.2,
+   "e": 2749.8,
+   "ar": "فإذا ناد المؤذن بالصلاة",
+   "en": "so when the muezzin calls to prayer"
+  },
+  {
+   "s": 2749.8,
+   "e": 2751.6,
+   "ar": "كنا في المساجد",
+   "en": "we are in the mosques,"
+  },
+  {
+   "s": 2751.6,
+   "e": 2753.8,
+   "ar": "نحن معاشر الرجال",
+   "en": "we, the community of men,"
+  },
+  {
+   "s": 2753.8,
+   "e": 2760.6,
+   "ar": "وأن لا يجدنا الله حيث نهانا",
+   "en": "and that Allah not find us where He forbade us,"
+  },
+  {
+   "s": 2760.6,
+   "e": 2765.2,
+   "ar": "فلا نجلس في أماكن المعاصي",
+   "en": "so we do not sit in places of sin,"
+  },
+  {
+   "s": 2765.2,
+   "e": 2768.6,
+   "ar": "ولا نجالس أهل البدع",
+   "en": "we do not sit with the people of innovation"
+  },
+  {
+   "s": 2768.6,
+   "e": 2773.3,
+   "ar": "ولا نكون من أهل العصيان",
+   "en": "and we are not of the people of disobedience,"
+  },
+  {
+   "s": 2773.3,
+   "e": 2775.3,
+   "ar": "وإن زلت القدم",
+   "en": "and if the foot slips"
+  },
+  {
+   "s": 2775.3,
+   "e": 2778.2,
+   "ar": "والخطأ لا بد منه",
+   "en": "(and error is unavoidable,"
+  },
+  {
+   "s": 2778.2,
+   "e": 2781.0,
+   "ar": "فكل بني آدم خطاء",
+   "en": "for every son of Adam errs)"
+  },
+  {
+   "s": 2781.0,
+   "e": 2784.5,
+   "ar": "كنا أوابين رجعين",
+   "en": "we are ever-returning,"
+  },
+  {
+   "s": 2784.5,
+   "e": 2787.6,
+   "ar": "نرجع إلى ربنا",
+   "en": "we return to our Lord,"
+  },
+  {
+   "s": 2787.6,
+   "e": 2790.6,
+   "ar": "سبحانه وتعالى",
+   "en": "glorified and exalted is He,"
+  },
+  {
+   "s": 2790.6,
+   "e": 2795.1,
+   "ar": "لننال هذه المزية العظيمة",
+   "en": "to attain this great distinction,"
+  },
+  {
+   "s": 2795.1,
+   "e": 2796.0,
+   "ar": "وما أشرفها",
+   "en": "and how noble it is"
+  },
+  {
+   "s": 2796.0,
+   "e": 2798.9,
+   "ar": "أن يكون الله معنا",
+   "en": "that Allah be with us"
+  },
+  {
+   "s": 2798.9,
+   "e": 2803.9,
+   "ar": "معية حفظ ونصر وتأييد",
+   "en": "with a companionship of protection, victory and support,"
+  },
+  {
+   "s": 2803.9,
+   "e": 2808.5,
+   "ar": "وهذه معية فوق معية الحفظ",
+   "en": "and this is a companionship above the companionship of protection,"
+  },
+  {
+   "s": 2808.5,
+   "e": 2812.1,
+   "ar": "فوق معية الإحاطة والعلم",
+   "en": "above the companionship of encompassing and knowledge,"
+  },
+  {
+   "s": 2812.1,
+   "e": 2818.2,
+   "ar": "فنسأل الله أن يجعلنا كذلك",
+   "en": "so we ask Allah to make us so,"
+  },
+  {
+   "s": 2818.2,
+   "e": 2821.1,
+   "ar": "وأن يكرمنا بذلك",
+   "en": "to honor us with that"
+  },
+  {
+   "s": 2821.1,
+   "e": 2825.5,
+   "ar": "وأن يجعلنا من عباده المتقين",
+   "en": "and to make us among His pious servants."
+  },
+  {
+   "s": 2825.5,
+   "e": 2827.9,
+   "ar": "لعلنا نقف عند هذا الموطن",
+   "en": "Perhaps we stop at this point"
+  },
+  {
+   "s": 2827.9,
+   "e": 2830.7,
+   "ar": "ونكمل الأسبوع القادم إن شاء الله عز وجل",
+   "en": "and complete next week, if Allah, the Mighty and Majestic, wills,"
+  },
+  {
+   "s": 2830.7,
+   "e": 2833.7,
+   "ar": "ونجيب عن شيء من الأسئلة",
+   "en": "and answer some of the questions"
+  },
+  {
+   "s": 2833.7,
+   "e": 2835.9,
+   "ar": "إن كانت هناك أسئلة",
+   "en": "if there are questions."
+  },
+  {
+   "s": 2835.9,
+   "e": 2838.0,
+   "ar": "جزاكم الله خيرا",
+   "en": "May Allah reward you with good."
+  },
+  {
+   "s": 2838.0,
+   "e": 2840.1,
+   "ar": "نبارك الله فيكم نفع الله بما سمعنا",
+   "en": "We ask Allah to bless you; may Allah benefit through what we heard."
+  },
+  {
+   "s": 2840.1,
+   "e": 2841.7,
+   "ar": "هذا يسأل",
+   "en": "This one asks,"
+  },
+  {
+   "s": 2841.7,
+   "e": 2843.9,
+   "ar": "يقول أن عنده بعض أقرباء",
+   "en": "he says he has some relatives"
+  },
+  {
+   "s": 2843.9,
+   "e": 2845.0,
+   "ar": "يتعاملون بالسحر",
+   "en": "who deal in magic,"
+  },
+  {
+   "s": 2845.0,
+   "e": 2847.1,
+   "ar": "وقد أوذي منهم كثيرا",
+   "en": "and he has been much harmed by them,"
+  },
+  {
+   "s": 2847.1,
+   "e": 2848.9,
+   "ar": "فكيف يتعامل معهم",
+   "en": "so how should he deal with them,"
+  },
+  {
+   "s": 2848.9,
+   "e": 2851.4,
+   "ar": "مع أنه نصحهم ولا توجد استجابة",
+   "en": "given that he advised them and there is no response?"
+  },
+  {
+   "s": 2851.4,
+   "e": 2855.2,
+   "ar": "السحر شر عظيم",
+   "en": "Magic is a great evil"
+  },
+  {
+   "s": 2855.2,
+   "e": 2858.2,
+   "ar": "وفتنة عظيمة",
+   "en": "and a great trial,"
+  },
+  {
+   "s": 2858.2,
+   "e": 2862.2,
+   "ar": "فيه أذية للأبرياء",
+   "en": "in it is harm to the innocent,"
+  },
+  {
+   "s": 2862.2,
+   "e": 2867.1,
+   "ar": "يضر ولا ينفع",
+   "en": "it harms and does not benefit,"
+  },
+  {
+   "s": 2867.1,
+   "e": 2870.9,
+   "ar": "كفر بالله عز وجل",
+   "en": "it is disbelief in Allah, the Mighty and Majestic,"
+  },
+  {
+   "s": 2870.9,
+   "e": 2874.2,
+   "ar": "لا يحقق خيرا",
+   "en": "it achieves no good,"
+  },
+  {
+   "s": 2874.2,
+   "e": 2878.7,
+   "ar": "وإنما كتب الله على السحرة الذلة",
+   "en": "rather Allah decreed humiliation upon magicians,"
+  },
+  {
+   "s": 2878.7,
+   "e": 2882.5,
+   "ar": "فلا ترى الساحرة إلا ذليلا",
+   "en": "so you see the sorcerer only humiliated,"
+  },
+  {
+   "s": 2882.5,
+   "e": 2889.3,
+   "ar": "وكتب الله على رواد السحرة الخوف والقلق",
+   "en": "and Allah decreed fear and anxiety upon those who frequent magicians,"
+  },
+  {
+   "s": 2889.3,
+   "e": 2894.3,
+   "ar": "فتجد أن الذين يستعملون السحرة",
+   "en": "so you find that those who use magicians"
+  },
+  {
+   "s": 2894.3,
+   "e": 2901.9,
+   "ar": "دائما في قلق وفي خوف ونحو ذلك",
+   "en": "are always in anxiety, fear and the like,"
+  },
+  {
+   "s": 2901.9,
+   "e": 2911.3,
+   "ar": "والله عز وجل بيّن لنا أن السحر فتنة",
+   "en": "and Allah, the Mighty and Majestic, showed us that magic is a trial"
+  },
+  {
+   "s": 2911.3,
+   "e": 2919.7,
+   "ar": "وأن السحر كفر ونهى عن الكفر سبحانه وتعالى",
+   "en": "and that magic is disbelief, and He, glorified and exalted is He, forbade disbelief,"
+  },
+  {
+   "s": 2919.7,
+   "e": 2924.7,
+   "ar": "فقال واتبعوا ما تتل الشياطين على ملك سليمان",
+   "en": "so He said: \"And they followed what the devils recited during the reign of Sulayman."
+  },
+  {
+   "s": 2924.7,
+   "e": 2929.4,
+   "ar": "وما كفر سليمان ولكن الشياطين كفروا",
+   "en": "And Sulayman did not disbelieve, but the devils disbelieved,"
+  },
+  {
+   "s": 2929.4,
+   "e": 2932.5,
+   "ar": "يعلمون الناس السحراء",
+   "en": "teaching people magic"
+  },
+  {
+   "s": 2932.5,
+   "e": 2936.9,
+   "ar": "وما أنزل على الملكين بباب لهاروت وماروت",
+   "en": "and what was sent down to the two angels at Babylon, Harut and Marut."
+  },
+  {
+   "s": 2936.9,
+   "e": 2943.0,
+   "ar": "وما يعلمان من أحد حتى يقولا إنما نحن فتنة فلا تكفر",
+   "en": "And they do not teach anyone unless they say: 'We are only a trial, so do not disbelieve.'"
+  },
+  {
+   "s": 2943.0,
+   "e": 2948.4,
+   "ar": "فيتعلمون منهما ما يفرقون به بين المرء وزوجه",
+   "en": "And they learn from them that by which they separate a man from his wife,"
+  },
+  {
+   "s": 2948.4,
+   "e": 2953.3,
+   "ar": "وما هم بضارين به من أحد إلا بإذن الله",
+   "en": "but they do not harm anyone with it except by permission of Allah,"
+  },
+  {
+   "s": 2953.3,
+   "e": 2957.1,
+   "ar": "ويتعلمون ما يضرهم ولا ينفعهم",
+   "en": "and they learn what harms them and does not benefit them.\" (2:102)"
+  },
+  {
+   "s": 2957.1,
+   "e": 2959.8,
+   "ar": "سبحان الله",
+   "en": "Glory be to Allah!"
+  },
+  {
+   "s": 2959.8,
+   "e": 2966.7,
+   "ar": "كيف أن مسلما يسمع القرآن",
+   "en": "How does a Muslim hear the Quran,"
+  },
+  {
+   "s": 2966.7,
+   "e": 2970.6,
+   "ar": "يسمع فقط سماع والله لا يحتاج إلى مفسر",
+   "en": "merely hearing it, and by Allah he does not need an exegete,"
+  },
+  {
+   "s": 2970.6,
+   "e": 2976.4,
+   "ar": "يسمع هذه الآية وتطيب نفسه أن يذهب إلى السحرة",
+   "en": "hear this verse and then be content to go to magicians,"
+  },
+  {
+   "s": 2976.4,
+   "e": 2983.1,
+   "ar": "ويتعلمون ما يضرهم ولا ينفعهم",
+   "en": "\"and they learn what harms them and does not benefit them\"?"
+  },
+  {
+   "s": 2983.1,
+   "e": 2990.4,
+   "ar": "ثم ولقد علموا لمن اشتراه لمن اراده لمن اختاره لمن اخذه",
+   "en": "Then \"and they certainly knew that whoever bought it,\" whoever wanted it, chose it, took it,"
+  },
+  {
+   "s": 2990.4,
+   "e": 2992.7,
+   "ar": "ما له في الاخرة من خلاء",
+   "en": "\"has no share in the Hereafter,\""
+  },
+  {
+   "s": 2992.7,
+   "e": 2996.4,
+   "ar": "ما له في الاخرة من نصيب",
+   "en": "he has no portion in the Hereafter,"
+  },
+  {
+   "s": 2996.4,
+   "e": 3000.1,
+   "ar": "فالامر جد خطير",
+   "en": "so the matter is very grave,"
+  },
+  {
+   "s": 3000.1,
+   "e": 3004.1,
+   "ar": "وعلى المسلمين ان يتقوا الله",
+   "en": "and Muslims must fear Allah,"
+  },
+  {
+   "s": 3004.1,
+   "e": 3009.6,
+   "ar": "ووالله يا اخوة ان اعظم طريق",
+   "en": "and by Allah, brothers, the greatest way"
+  },
+  {
+   "s": 3009.6,
+   "e": 3013.8,
+   "ar": "لمحاربة السحر ان نعلم التوحيد",
+   "en": "to fight magic is that we teach tawhid"
+  },
+  {
+   "s": 3013.8,
+   "e": 3016.8,
+   "ar": "وأن ننشر التوحيد",
+   "en": "and spread tawhid:"
+  },
+  {
+   "s": 3016.8,
+   "e": 3021.3,
+   "ar": "كلما قام التوحيد الحق",
+   "en": "whenever true tawhid is established"
+  },
+  {
+   "s": 3021.3,
+   "e": 3023.6,
+   "ar": "بين الناس",
+   "en": "among people,"
+  },
+  {
+   "s": 3023.6,
+   "e": 3031.7,
+   "ar": "كلما انكسرت حراب السحرة",
+   "en": "the spears of the magicians are broken,"
+  },
+  {
+   "s": 3031.7,
+   "e": 3042.1,
+   "ar": "فالتوحيد علاج لهذه الآفة",
+   "en": "so tawhid is a cure for this affliction."
+  },
+  {
+   "s": 3042.1,
+   "e": 3045.1,
+   "ar": "والأمر واضح",
+   "en": "And the matter is clear:"
+  },
+  {
+   "s": 3045.1,
+   "e": 3049.2,
+   "ar": "كلما عظم التوحيد كلما قل السحر",
+   "en": "the greater tawhid becomes, the less magic there is,"
+  },
+  {
+   "s": 3049.2,
+   "e": 3054.6,
+   "ar": "وكلما قل العلم بالتوحيد كلما كثر السحر",
+   "en": "and the less knowledge of tawhid there is, the more magic there is,"
+  },
+  {
+   "s": 3054.6,
+   "e": 3065.0,
+   "ar": "وعلى من زلت به القدم أن يتوب إلى الله",
+   "en": "and whoever's foot slipped must repent to Allah,"
+  },
+  {
+   "s": 3065.0,
+   "e": 3072.2,
+   "ar": "ومن توبته إلى الله أن يفك السحر عن المسحور",
+   "en": "and part of his repentance to Allah is that he undo the magic from the one bewitched"
+  },
+  {
+   "s": 3072.2,
+   "e": 3078.4,
+   "ar": "بأن يعلمه بالسحر ومكان السحر",
+   "en": "by informing him of the magic and the location of the magic,"
+  },
+  {
+   "s": 3078.4,
+   "e": 3085.5,
+   "ar": "وإذا وجد السحر",
+   "en": "and if the magic is found,"
+  },
+  {
+   "s": 3085.5,
+   "e": 3088.3,
+   "ar": "عن الطلاسم التي توضع",
+   "en": "of the talismans that are placed,"
+  },
+  {
+   "s": 3088.3,
+   "e": 3092.3,
+   "ar": "فإنه يؤخذ",
+   "en": "then it is taken"
+  },
+  {
+   "s": 3092.3,
+   "e": 3095.6,
+   "ar": "وتقرى عليه المعوذات",
+   "en": "and the two surahs of refuge are recited over it,"
+  },
+  {
+   "s": 3095.6,
+   "e": 3099.2,
+   "ar": "ونحن ننصح من يريد أن يفكه",
+   "en": "and we advise whoever wants to undo it"
+  },
+  {
+   "s": 3099.2,
+   "e": 3102.3,
+   "ar": "أن يلبس القفازات",
+   "en": "to wear gloves,"
+  },
+  {
+   "s": 3102.3,
+   "e": 3107.8,
+   "ar": "وأن يقرأ عليه المعوذات ثلاثا وينفث",
+   "en": "to recite the two surahs of refuge over it three times and blow,"
+  },
+  {
+   "s": 3107.8,
+   "e": 3111.9,
+   "ar": "ثم يفكه ويتلفه",
+   "en": "then to undo it and destroy it"
+  },
+  {
+   "s": 3111.9,
+   "e": 3116.1,
+   "ar": "حتى لا يبقى منه شيء",
+   "en": "until nothing of it remains."
+  },
+  {
+   "s": 3116.1,
+   "e": 3121.7,
+   "ar": "الشاهد أن التائب من سحره للناس",
+   "en": "The point is that one who repents from his magic against people,"
+  },
+  {
+   "s": 3121.7,
+   "e": 3126.0,
+   "ar": "لا تصح توبته",
+   "en": "his repentance is not valid"
+  },
+  {
+   "s": 3126.0,
+   "e": 3131.1,
+   "ar": "حتى يُعلم المسهور بالسحر",
+   "en": "until he informs the bewitched person of the magic,"
+  },
+  {
+   "s": 3131.1,
+   "e": 3139.3,
+   "ar": "إن كان يعلم مكانه أو نحو هذا",
+   "en": "if he knows its location or the like,"
+  },
+  {
+   "s": 3139.3,
+   "e": 3149.0,
+   "ar": "وأما هذا الأخ الذي يشتكي أن أقرباءه يؤذونه بالسحر",
+   "en": "and as for this brother who complains that his relatives harm him with magic,"
+  },
+  {
+   "s": 3149.0,
+   "e": 3154.0,
+   "ar": "فأقول أولا احذر وسوسة الشيطان",
+   "en": "I say first: beware of Satan's whisper,"
+  },
+  {
+   "s": 3154.0,
+   "e": 3158.6,
+   "ar": "فإن الشيطان يوسوس بين المؤمنين",
+   "en": "for Satan whispers among the believers"
+  },
+  {
+   "s": 3158.6,
+   "e": 3161.8,
+   "ar": "ويقول هؤلاء يسحرون لك",
+   "en": "and says \"these people are doing magic on you,"
+  },
+  {
+   "s": 3161.8,
+   "e": 3163.8,
+   "ar": "وهؤلاء سحرة",
+   "en": "these are magicians,"
+  },
+  {
+   "s": 3163.8,
+   "e": 3166.4,
+   "ar": "وهؤلاء يكيدون لك",
+   "en": "these are plotting against you,\""
+  },
+  {
+   "s": 3166.4,
+   "e": 3168.9,
+   "ar": "وقد لا يكون الأمر كذلك",
+   "en": "and the matter may not be so,"
+  },
+  {
+   "s": 3168.9,
+   "e": 3172.6,
+   "ar": "فإذا تيقنت وعلمت",
+   "en": "but if you have become certain and know"
+  },
+  {
+   "s": 3172.6,
+   "e": 3177.5,
+   "ar": "أنك إن اقتربت منهم سحروك",
+   "en": "that if you go near them they will bewitch you,"
+  },
+  {
+   "s": 3177.5,
+   "e": 3181.1,
+   "ar": "وآذوك وأسقوك سحرا",
+   "en": "harm you, give you magic to drink"
+  },
+  {
+   "s": 3181.1,
+   "e": 3184.8,
+   "ar": "أو نحو ذلك",
+   "en": "or the like,"
+  },
+  {
+   "s": 3184.8,
+   "e": 3188.5,
+   "ar": "فإن لك أن تبتعد عنهم",
+   "en": "then you may keep away from them,"
+  },
+  {
+   "s": 3188.5,
+   "e": 3193.2,
+   "ar": "لا بقصد قطيعتهم",
+   "en": "not intending to cut ties with them,"
+  },
+  {
+   "s": 3193.2,
+   "e": 3198.0,
+   "ar": "وإنما بقصد اتقاء شرهم المتعدي",
+   "en": "but only intending to protect yourself from their spreading evil,"
+  },
+  {
+   "s": 3198.0,
+   "e": 3205.0,
+   "ar": "فإذا تيقنت من شرهم",
+   "en": "so if you are certain of their evil"
+  },
+  {
+   "s": 3205.0,
+   "e": 3208.5,
+   "ar": "وأنك لا تستطيع أن تسلم من شرهم",
+   "en": "and that you cannot be safe from their evil"
+  },
+  {
+   "s": 3208.5,
+   "e": 3209.6,
+   "ar": "إلا بالبعد عنهم",
+   "en": "except by staying away from them,"
+  },
+  {
+   "s": 3209.6,
+   "e": 3211.4,
+   "ar": "فيجوز لك أن تبتعد عنهم",
+   "en": "then it is permissible for you to stay away from them,"
+  },
+  {
+   "s": 3211.4,
+   "e": 3215.1,
+   "ar": "مع النصيحة والوصية",
+   "en": "along with advice and counsel,"
+  },
+  {
+   "s": 3215.1,
+   "e": 3217.1,
+   "ar": "ولو بشريط",
+   "en": "even with a tape,"
+  },
+  {
+   "s": 3217.1,
+   "e": 3218.6,
+   "ar": "ولو بمقطع",
+   "en": "even with a clip,"
+  },
+  {
+   "s": 3218.6,
+   "e": 3223.4,
+   "ar": "ولو بإرسال طالب علم إليهم",
+   "en": "even by sending a student of knowledge to them"
+  },
+  {
+   "s": 3223.4,
+   "e": 3226.1,
+   "ar": "ونحو هذا نعم",
+   "en": "and the like. Yes."
+  },
+  {
+   "s": 3226.1,
+   "e": 3230.0,
+   "ar": "أحسن الله ليكم",
+   "en": "May Allah be good to you."
+  },
+  {
+   "s": 3230.0,
+   "e": 3233.6,
+   "ar": "هذا سؤال يقول هل يجوز المرأة أن تكذب وتستور نفسها",
+   "en": "This is a question, it says: is it permissible for a woman to lie and cover herself"
+  },
+  {
+   "s": 3233.6,
+   "e": 3235.6,
+   "ar": "إذا سئلت قبل الزواج",
+   "en": "if she is asked before marriage"
+  },
+  {
+   "s": 3235.6,
+   "e": 3237.3,
+   "ar": "هل هي بكر أم غير ذلك",
+   "en": "whether she is a virgin or otherwise?"
+  },
+  {
+   "s": 3237.3,
+   "e": 3244.9,
+   "ar": "هل يجوز للمرأة أن تكذب",
+   "en": "Is it permissible for the woman to lie"
+  },
+  {
+   "s": 3244.9,
+   "e": 3248.9,
+   "ar": "وتخبر بخلاف الحال",
+   "en": "and report other than the actual state"
+  },
+  {
+   "s": 3248.9,
+   "e": 3253.7,
+   "ar": "إذا سئلت هل هي بكر أو ليست كذلك",
+   "en": "if she is asked whether she is a virgin or not?"
+  },
+  {
+   "s": 3253.7,
+   "e": 3258.7,
+   "ar": "كأن السائل يقول إن هذه المرأة ليست بكرا",
+   "en": "It is as if the questioner is saying this woman is not a virgin"
+  },
+  {
+   "s": 3258.7,
+   "e": 3262.4,
+   "ar": "والظاهر للناس أنها بكر",
+   "en": "but it appears to people that she is a virgin,"
+  },
+  {
+   "s": 3262.4,
+   "e": 3268.7,
+   "ar": "فإذا سئلت هل يجوز لها أن تكذب فتقول هي بكر",
+   "en": "so if she is asked, is it permissible for her to lie and say she is a virgin?"
+  },
+  {
+   "s": 3268.7,
+   "e": 3270.6,
+   "ar": "الجواب لا",
+   "en": "The answer: no,"
+  },
+  {
+   "s": 3270.6,
+   "e": 3274.7,
+   "ar": "لا يجوز لها أن تقول إنها بكر",
+   "en": "it is not permissible for her to say that she is a virgin,"
+  },
+  {
+   "s": 3274.7,
+   "e": 3279.7,
+   "ar": "فإذا كان الرجل تقدم إليها على أنها بكر",
+   "en": "so if the man proposed to her on the basis that she is a virgin"
+  },
+  {
+   "s": 3279.7,
+   "e": 3285.4,
+   "ar": "وهي على غير هذه الحال يجب عليها أن تعلم أنها ليست بكرا",
+   "en": "and she is not in this state, she must inform that she is not a virgin,"
+  },
+  {
+   "s": 3285.4,
+   "e": 3288.4,
+   "ar": "لكن لا يجب عليها أن تعلمها بالسبب",
+   "en": "but she is not obliged to inform him of the reason,"
+  },
+  {
+   "s": 3288.4,
+   "e": 3297.5,
+   "ar": "ولكن يجب عليها أن تخبره بأنها ليست بكرا",
+   "en": "but she must tell him that she is not a virgin,"
+  },
+  {
+   "s": 3297.5,
+   "e": 3302.2,
+   "ar": "ولا يجوز لها أن تفعل ما يفعله بعض النساء الآن",
+   "en": "and it is not permissible for her to do what some women do now,"
+  },
+  {
+   "s": 3302.2,
+   "e": 3306.7,
+   "ar": "من ترقيع البكارة قبل الزواج",
+   "en": "of restoring virginity before marriage,"
+  },
+  {
+   "s": 3306.7,
+   "e": 3318.8,
+   "ar": "فإن المرأة إذا هتكت بكارتها لا ترجع بكرا شرعا ولو رقعت البكارة",
+   "en": "for when a woman's virginity has been broken she does not return to being a virgin in the Shari'ah, even if the hymen is repaired,"
+  },
+  {
+   "s": 3318.8,
+   "e": 3325.4,
+   "ar": "فلا يجوز أن تغش الرجل ويتزوجها على أنها بكر",
+   "en": "so it is not permissible to deceive the man, so that he marries her as a virgin"
+  },
+  {
+   "s": 3325.4,
+   "e": 3332.2,
+   "ar": "ويظهر له أنها بكر بهذا الصنيع وهي ليست بكرا حقيقة",
+   "en": "and it appears to him that she is a virgin by this act while she is not truly a virgin,"
+  },
+  {
+   "s": 3332.2,
+   "e": 3336.0,
+   "ar": "وهذا الفعل للأسف",
+   "en": "and this act, unfortunately,"
+  },
+  {
+   "s": 3336.0,
+   "e": 3340.2,
+   "ar": "من بعض الأطباء في بعض بلدان المسلمين",
+   "en": "by some doctors in some Muslim countries,"
+  },
+  {
+   "s": 3340.2,
+   "e": 3346.9,
+   "ar": "جرأ النساء الضعيفات الإيمان على الزنى",
+   "en": "has emboldened women of weak faith to commit fornication,"
+  },
+  {
+   "s": 3346.9,
+   "e": 3350.1,
+   "ar": "وأنها تفعل ما شاءت",
+   "en": "so that she does what she wishes,"
+  },
+  {
+   "s": 3350.1,
+   "e": 3354.3,
+   "ar": "ثم إذا أرادت أن تتزوج ذهبت إلى العيادة",
+   "en": "then when she wants to marry she goes to the clinic"
+  },
+  {
+   "s": 3354.3,
+   "e": 3355.8,
+   "ar": "ورقعت البكارة",
+   "en": "and has the hymen repaired,"
+  },
+  {
+   "s": 3355.8,
+   "e": 3358.6,
+   "ar": "وهذا شر عظيم",
+   "en": "and this is a great evil,"
+  },
+  {
+   "s": 3358.6,
+   "e": 3362.7,
+   "ar": "فالشاهد وخلاصة قولي",
+   "en": "so the point and summary of my saying"
+  },
+  {
+   "s": 3362.7,
+   "e": 3367.6,
+   "ar": "أنه لا يجوز لها أن تكذب وأن تخبر",
+   "en": "is that it is not permissible for her to lie and report"
+  },
+  {
+   "s": 3367.6,
+   "e": 3370.0,
+   "ar": "بخلاف الواقع",
+   "en": "other than the reality,"
+  },
+  {
+   "s": 3370.0,
+   "e": 3375.1,
+   "ar": "لكن لا يلزمها أن تخبر عن السبب",
+   "en": "but she is not obliged to report the reason,"
+  },
+  {
+   "s": 3375.1,
+   "e": 3378.6,
+   "ar": "ولو كانت وقعت في الحرام وتابت إلى الله",
+   "en": "and even if she had fallen into the forbidden and repented to Allah,"
+  },
+  {
+   "s": 3378.6,
+   "e": 3380.5,
+   "ar": "فإنها تستر نفسها",
+   "en": "she covers herself"
+  },
+  {
+   "s": 3380.5,
+   "e": 3383.1,
+   "ar": "ولا يلزمها أن تخبر",
+   "en": "and is not obliged to report,"
+  },
+  {
+   "s": 3383.1,
+   "e": 3386.4,
+   "ar": "والتائب من الذنب كما لا ذنب له",
+   "en": "and the one who repents from a sin is like one with no sin,"
+  },
+  {
+   "s": 3386.4,
+   "e": 3388.6,
+   "ar": "وقد اتفق العلماء",
+   "en": "and the scholars have agreed"
+  },
+  {
+   "s": 3388.6,
+   "e": 3393.7,
+   "ar": "على أن التائب من الذنب مهما عظم ذنبه",
+   "en": "that the one who repents from a sin, however great his sin,"
+  },
+  {
+   "s": 3393.7,
+   "e": 3397.1,
+   "ar": "لا يجوز أن يعير بذنبه",
+   "en": "may not be reproached for his sin,"
+  },
+  {
+   "s": 3397.1,
+   "e": 3400.7,
+   "ar": "فالتائب من الذنب كمن لا ذنب",
+   "en": "for the one who repents from a sin is like one with no sin,"
+  },
+  {
+   "s": 3400.7,
+   "e": 3406.3,
+   "ar": "لكن لا يجوز لها أن تكذب في شأن حالها",
+   "en": "but it is not permissible for her to lie about her state."
+  },
+  {
+   "s": 3406.3,
+   "e": 3406.8,
+   "ar": "نعم",
+   "en": "Yes."
+  },
+  {
+   "s": 3406.8,
+   "e": 3410.3,
+   "ar": "أحسن الله لكم هذا يسأل يقول",
+   "en": "May Allah be good to you. This one asks, he says:"
+  },
+  {
+   "s": 3410.3,
+   "e": 3415.5,
+   "ar": "هل يعتبر شراء كرت الشحن من الجوال من الشبكة من البيع داخل المسجد",
+   "en": "is buying a mobile top-up card over the network considered selling inside the mosque?"
+  },
+  {
+   "s": 3415.5,
+   "e": 3417.5,
+   "ar": "نعم",
+   "en": "Yes,"
+  },
+  {
+   "s": 3417.5,
+   "e": 3421.0,
+   "ar": "أن تشتري الكرت",
+   "en": "that you buy the card"
+  },
+  {
+   "s": 3421.0,
+   "e": 3424.2,
+   "ar": "الذي تشحن به هاتفك",
+   "en": "with which you charge your phone,"
+  },
+  {
+   "s": 3424.2,
+   "e": 3426.9,
+   "ar": "أو تشتري به",
+   "en": "or buy with it"
+  },
+  {
+   "s": 3426.9,
+   "e": 3429.1,
+   "ar": "من طريق الشبكات",
+   "en": "by way of the networks"
+  },
+  {
+   "s": 3429.1,
+   "e": 3431.7,
+   "ar": "وأنت في داخل المسجد",
+   "en": "while you are inside the mosque,"
+  },
+  {
+   "s": 3431.7,
+   "e": 3432.9,
+   "ar": "هذا من البيع",
+   "en": "this is selling"
+  },
+  {
+   "s": 3432.9,
+   "e": 3434.6,
+   "ar": "في المسجد",
+   "en": "in the mosque,"
+  },
+  {
+   "s": 3434.6,
+   "e": 3436.7,
+   "ar": "وفرق يا إخوة بين البيع",
+   "en": "and there is a difference, brothers, between selling"
+  },
+  {
+   "s": 3436.7,
+   "e": 3438.2,
+   "ar": "وهذا سيأتي إن شاء الله في الدليل",
+   "en": "(and this will come, if Allah wills, in al-Dalil),"
+  },
+  {
+   "s": 3438.2,
+   "e": 3440.7,
+   "ar": "فرق بين البيع في المسجد",
+   "en": "a difference between selling in the mosque"
+  },
+  {
+   "s": 3440.7,
+   "e": 3443.6,
+   "ar": "وبين الاستلام في المسجد",
+   "en": "and receiving in the mosque."
+  },
+  {
+   "s": 3443.6,
+   "e": 3446.4,
+   "ar": "البيع في المسجد",
+   "en": "Selling in the mosque"
+  },
+  {
+   "s": 3446.4,
+   "e": 3449.2,
+   "ar": "أن يقع البيع في داخل المسجد",
+   "en": "is that the sale take place inside the mosque,"
+  },
+  {
+   "s": 3449.2,
+   "e": 3452.4,
+   "ar": "بجوار شخص",
+   "en": "beside a person:"
+  },
+  {
+   "s": 3452.4,
+   "e": 3453.8,
+   "ar": "قال معك كرت شحن",
+   "en": "he said \"Do you have a top-up card?\""
+  },
+  {
+   "s": 3453.8,
+   "e": 3456.0,
+   "ar": "قال نعم معي بعشرة",
+   "en": "He said \"Yes, I have one for ten.\""
+  },
+  {
+   "s": 3456.0,
+   "e": 3458.0,
+   "ar": "تبيعني",
+   "en": "\"Will you sell it to me?\""
+  },
+  {
+   "s": 3458.0,
+   "e": 3458.6,
+   "ar": "قال نعم",
+   "en": "He said \"Yes.\""
+  },
+  {
+   "s": 3458.6,
+   "e": 3462.1,
+   "ar": "هذا بيع حرام",
+   "en": "This is a forbidden sale,"
+  },
+  {
+   "s": 3462.1,
+   "e": 3464.2,
+   "ar": "ما يجوز في المسجد",
+   "en": "not permissible in the mosque,"
+  },
+  {
+   "s": 3464.2,
+   "e": 3466.6,
+   "ar": "أما مثلا",
+   "en": "but for example"
+  },
+  {
+   "s": 3466.6,
+   "e": 3468.1,
+   "ar": "اشترى كرتا",
+   "en": "if he bought a card"
+  },
+  {
+   "s": 3468.1,
+   "e": 3470.4,
+   "ar": "من شخص",
+   "en": "from a person"
+  },
+  {
+   "s": 3470.4,
+   "e": 3472.2,
+   "ar": "وخارج المسجد",
+   "en": "outside the mosque,"
+  },
+  {
+   "s": 3472.2,
+   "e": 3478.0,
+   "ar": "ثم جاءه البائع",
+   "en": "then the seller came to him,"
+  },
+  {
+   "s": 3478.0,
+   "e": 3479.6,
+   "ar": "ومر به",
+   "en": "passed by him"
+  },
+  {
+   "s": 3479.6,
+   "e": 3481.2,
+   "ar": "وفي المسجد قال خذ كرتك",
+   "en": "and in the mosque said \"Take your card,\""
+  },
+  {
+   "s": 3481.2,
+   "e": 3484.6,
+   "ar": "فهذا استلام",
+   "en": "then this is receiving,"
+  },
+  {
+   "s": 3484.6,
+   "e": 3486.7,
+   "ar": "ليس بيعا",
+   "en": "not selling,"
+  },
+  {
+   "s": 3486.7,
+   "e": 3488.4,
+   "ar": "هذا ما هو حرج إن شاء الله",
+   "en": "there is no harm in this if Allah wills,"
+  },
+  {
+   "s": 3488.4,
+   "e": 3490.7,
+   "ar": "أما المساومة",
+   "en": "but as for bargaining"
+  },
+  {
+   "s": 3490.7,
+   "e": 3493.3,
+   "ar": "والعقد داخل المسجد",
+   "en": "and contracting inside the mosque,"
+  },
+  {
+   "s": 3493.3,
+   "e": 3493.9,
+   "ar": "فلا يجوز",
+   "en": "it is not permissible,"
+  },
+  {
+   "s": 3493.9,
+   "e": 3497.4,
+   "ar": "ولم تبنى المساجد لهذا",
+   "en": "and mosques were not built for this,"
+  },
+  {
+   "s": 3497.4,
+   "e": 3499.7,
+   "ar": "ولعل في هذا كفاية والله تعالى أعلم وأعلم",
+   "en": "and perhaps this is sufficient, and Allah the Exalted knows best,"
+  },
+  {
+   "s": 3499.7,
+   "e": 3502.1,
+   "ar": "وصلى الله على نبينا وسلم",
+   "en": "and may Allah send blessings and peace upon our Prophet."
+  }
+ ]
+}

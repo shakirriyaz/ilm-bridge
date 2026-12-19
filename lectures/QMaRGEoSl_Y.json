@@ -1,0 +1,4410 @@
+{
+ "id": "QMaRGEoSl_Y",
+ "title": "Al-Aqidah al-Wasitiyyah – Lesson 18 – Sh. Sulayman al-Ruhayli",
+ "segments": [
+  {
+   "s": 1.8,
+   "e": 31.8,
+   "ar": "السلام عليكم ورحمة الله وبركاته. إن الحمد لله نحمده ونستعينه ونستغفره. ونعوذ بالله من شرور أنفسنا ومن سيئات أعمالنا. من يهدي الله فلا مضل له. ومن يضلل فلا هادي له. وأشهد أن لا إله إلا الله وحده لا شريك له. وأشهد أن محمدًا عبده ورسوله.",
+   "en": "Peace be upon you and the mercy of Allah and His blessings. Indeed all praise is for Allah; we praise Him, seek His help and ask His forgiveness. We seek refuge in Allah from the evils of our souls and from our bad deeds. Whomever Allah guides, none can misguide, and whomever He misguides, none can guide. And I bear witness that there is no god but Allah alone, without partner, and I bear witness that Muhammad is His servant and Messenger."
+  },
+  {
+   "s": 31.8,
+   "e": 40.8,
+   "ar": "يا أيها الذين آمنوا اتقوا الله حق توقاته ولا تموتن إلا وأنتم مسلمون",
+   "en": "\"O you who believe, fear Allah as He should be feared, and do not die except as Muslims.\" (3:102)"
+  },
+  {
+   "s": 40.8,
+   "e": 53.5,
+   "ar": "يا أيها الناس اتقوا ربكم الذي خلقكم من نفس واحدة وخلق منها زوجها وبث منهما رجالا كثيرا ونساء",
+   "en": "\"O mankind, fear your Lord, who created you from one soul and created from it its mate and dispersed from both many men and women."
+  },
+  {
+   "s": 53.5,
+   "e": 62.2,
+   "ar": "واتقوا الله الذي تساءلون به والأرحام إن الله كان عليكم رقيبا",
+   "en": "And fear Allah, through whom you ask one another, and the wombs. Indeed Allah is ever, over you, an Observer.\" (4:1)"
+  },
+  {
+   "s": 62.2,
+   "e": 67.6,
+   "ar": "يا أيها الذين آمنوا اتقوا الله وقولوا قولا سديدا",
+   "en": "\"O you who believe, fear Allah and speak a word of appropriate justice."
+  },
+  {
+   "s": 67.6,
+   "e": 77.8,
+   "ar": "يصلح لكم أعمالكم ويغفر لكم ذنوبكم ومن يطع الله ورسوله فقد فاز فوزا عظيما",
+   "en": "He will amend for you your deeds and forgive you your sins. And whoever obeys Allah and His Messenger has certainly achieved a great triumph.\" (33:70-71)"
+  },
+  {
+   "s": 77.8,
+   "e": 86.2,
+   "ar": "أما بعد فإن خير الحديث كتاب الله وخير الهدى هدى محمد صلى الله عليه وسلم",
+   "en": "To proceed: indeed the best speech is the Book of Allah, and the best guidance is the guidance of Muhammad, peace and blessings be upon him,"
+  },
+  {
+   "s": 86.2,
+   "e": 96.3,
+   "ar": "وشر الأمور محدثاتها وكل محدثة بدعة وكل بدعة ضلالة وكل ضلالة في النار",
+   "en": "and the worst of matters are the newly invented ones, every innovation is a bid'ah, every bid'ah is misguidance, and every misguidance is in the Fire."
+  },
+  {
+   "s": 96.3,
+   "e": 99.3,
+   "ar": "ثم يا معاشر الفضلاء",
+   "en": "Then, O noble gathering of the virtuous,"
+  },
+  {
+   "s": 99.3,
+   "e": 105.2,
+   "ar": "نواصل شرحنا لكتاب العقيدة الواسطية",
+   "en": "we continue our explanation of the book al-'Aqidah al-Wasitiyyah,"
+  },
+  {
+   "s": 105.2,
+   "e": 122.3,
+   "ar": "هذا الكتاب الصغير في حجمه العظيم في نفعه والذي ينبغي على طالب العلم أن يدرسه ويكرر دراسته",
+   "en": "this book small in size, great in benefit, which the student of knowledge should study and study repeatedly,"
+  },
+  {
+   "s": 122.3,
+   "e": 126.0,
+   "ar": "فله مقاصد عظام",
+   "en": "for it has great objectives"
+  },
+  {
+   "s": 126.0,
+   "e": 129.8,
+   "ar": "بيناها فيما مضى",
+   "en": "that we explained in the past,"
+  },
+  {
+   "s": 129.8,
+   "e": 133.1,
+   "ar": "وأول هذه المقاصد",
+   "en": "and the first of these objectives"
+  },
+  {
+   "s": 133.1,
+   "e": 139.5,
+   "ar": "بيان مطابقة عقيدة أهل السنة والجماعة",
+   "en": "is to show that the creed of Ahl al-Sunnah wa'l-Jama'ah matches"
+  },
+  {
+   "s": 139.5,
+   "e": 147.4,
+   "ar": "للقرآن لفظا ومعنا ومنهجا",
+   "en": "the Quran in wording, meaning and method."
+  },
+  {
+   "s": 147.4,
+   "e": 151.7,
+   "ar": "فعقيدة أهل السنة والجماعة",
+   "en": "So the creed of Ahl al-Sunnah wa'l-Jama'ah"
+  },
+  {
+   "s": 151.7,
+   "e": 158.3,
+   "ar": "مطابقة لما في كتاب الله عز وجل",
+   "en": "matches what is in the Book of Allah, the Mighty and Majestic,"
+  },
+  {
+   "s": 158.3,
+   "e": 160.6,
+   "ar": "في ألفاظها",
+   "en": "in its wording,"
+  },
+  {
+   "s": 160.6,
+   "e": 163.3,
+   "ar": "فأهل السنة والجماعة",
+   "en": "for Ahl al-Sunnah wa'l-Jama'ah"
+  },
+  {
+   "s": 163.3,
+   "e": 167.6,
+   "ar": "يذكرون الألفاظ التي في القرآن",
+   "en": "mention the words that are in the Quran,"
+  },
+  {
+   "s": 167.6,
+   "e": 170.3,
+   "ar": "وفي معانيها",
+   "en": "and in its meanings,"
+  },
+  {
+   "s": 170.3,
+   "e": 175.9,
+   "ar": "فالمعاني التي يثبتها أهل السنة والجماعة",
+   "en": "for the meanings that Ahl al-Sunnah wa'l-Jama'ah affirm"
+  },
+  {
+   "s": 175.9,
+   "e": 182.9,
+   "ar": "هي ظواهر معاني القرآن التي يجب القول بها",
+   "en": "are the apparent meanings of the Quran which must be held,"
+  },
+  {
+   "s": 182.9,
+   "e": 189.3,
+   "ar": "والطريقة التي يسير عليها أهل السنة والجماعة في عقيدتهم",
+   "en": "and the method that Ahl al-Sunnah wa'l-Jama'ah follow in their creed"
+  },
+  {
+   "s": 189.3,
+   "e": 194.1,
+   "ar": "هي ما جاء في كتاب الله سبحانه وتعالى",
+   "en": "is what came in the Book of Allah, glorified and exalted is He."
+  },
+  {
+   "s": 194.1,
+   "e": 198.2,
+   "ar": "لازلنا مع هذا المقصد الأول",
+   "en": "We are still with this first objective,"
+  },
+  {
+   "s": 198.2,
+   "e": 205.4,
+   "ar": "حيث ذكر شيخ الإسلام ابن تيمية رحمه الله عز وجل",
+   "en": "where Shaykh al-Islam Ibn Taymiyyah, may Allah, the Mighty and Majestic, have mercy on him, mentioned"
+  },
+  {
+   "s": 205.4,
+   "e": 215.4,
+   "ar": "ما يتعلق بشيء من الإثبات في صفات ربنا سبحانه وتعالى",
+   "en": "what relates to some of the affirmation in the attributes of our Lord, glorified and exalted is He,"
+  },
+  {
+   "s": 216.1,
+   "e": 221.4,
+   "ar": "ونواصل قراءة ما سطره الشيخ رحمه الله عز وجل",
+   "en": "and we continue reading what the Shaykh, may Allah, the Mighty and Majestic, have mercy on him, wrote"
+  },
+  {
+   "s": 222.0,
+   "e": 224.8,
+   "ar": "والتعليق على ذلك",
+   "en": "and commenting on it,"
+  },
+  {
+   "s": 224.8,
+   "e": 229.8,
+   "ar": "فيتفضل الإبن نور الدين وفقه الله والسامعين",
+   "en": "so may the son Nur al-Din (may Allah grant success to him and the listeners) kindly"
+  },
+  {
+   "s": 229.8,
+   "e": 231.6,
+   "ar": "يقرأ لنا",
+   "en": "read for us."
+  },
+  {
+   "s": 231.6,
+   "e": 234.6,
+   "ar": "الحمد لله رب العالمين",
+   "en": "All praise is for Allah, Lord of the worlds,"
+  },
+  {
+   "s": 234.6,
+   "e": 237.7,
+   "ar": "والصلاة والسلام على أشرف الأنبياء والمرسلين",
+   "en": "and blessings and peace upon the most noble of the prophets and messengers,"
+  },
+  {
+   "s": 237.7,
+   "e": 241.3,
+   "ar": "نبينا محمد وعلى آله وصحبه أجمعين",
+   "en": "our Prophet Muhammad, and upon all his family and companions."
+  },
+  {
+   "s": 241.3,
+   "e": 245.2,
+   "ar": "أما بعد فاللهم اغفر لنا ولشيخنا والسامعين",
+   "en": "To proceed: O Allah, forgive us, our Shaykh and the listeners."
+  },
+  {
+   "s": 245.2,
+   "e": 250.8,
+   "ar": "قال شيخ الإسلام ابن تيمية رحمه الله تعالى ورضي عنه",
+   "en": "Shaykh al-Islam Ibn Taymiyyah, may Allah the Exalted have mercy on him and be pleased with him, said:"
+  },
+  {
+   "s": 250.8,
+   "e": 254.6,
+   "ar": "وقوله فاعبده والصبر لعبادته",
+   "en": "\"And His saying: 'So worship Him and be patient in His worship."
+  },
+  {
+   "s": 254.6,
+   "e": 256.9,
+   "ar": "هل تعلم له سميا",
+   "en": "Do you know of anyone similar to Him?'\" (19:65)"
+  },
+  {
+   "s": 256.9,
+   "e": 263.6,
+   "ar": "نعم طريقة القرآن في شأن الرحمن سبحانه وتعالى",
+   "en": "Yes, the method of the Quran regarding al-Rahman, glorified and exalted is He,"
+  },
+  {
+   "s": 263.6,
+   "e": 267.7,
+   "ar": "الإثبات المفصل",
+   "en": "is detailed affirmation,"
+  },
+  {
+   "s": 267.7,
+   "e": 273.5,
+   "ar": "وقد يأتي أحيانا مجملا لفائدة",
+   "en": "though it may sometimes come in general terms for a benefit,"
+  },
+  {
+   "s": 273.5,
+   "e": 275.6,
+   "ar": "والنفي المجمل",
+   "en": "and general negation,"
+  },
+  {
+   "s": 276.4,
+   "e": 283.0,
+   "ar": "وقد يأتي أحيانا مفصلا لفائدة",
+   "en": "though it may sometimes come detailed for a benefit,"
+  },
+  {
+   "s": 283.0,
+   "e": 288.1,
+   "ar": "كما أن النفي في شأن الرحمن",
+   "en": "just as negation regarding al-Rahman"
+  },
+  {
+   "s": 288.1,
+   "e": 291.6,
+   "ar": "لا يأتي نفيا محضا",
+   "en": "does not come as pure negation,"
+  },
+  {
+   "s": 291.6,
+   "e": 293.6,
+   "ar": "فقط للنفي",
+   "en": "merely for the sake of negating,"
+  },
+  {
+   "s": 293.6,
+   "e": 297.2,
+   "ar": "لأن النفي المحض عدم",
+   "en": "because pure negation is nothingness,"
+  },
+  {
+   "s": 297.2,
+   "e": 302.0,
+   "ar": "وإنما يأتي لتنزيه ربنا",
+   "en": "rather it comes to declare our Lord,"
+  },
+  {
+   "s": 302.0,
+   "e": 304.7,
+   "ar": "سبحانه وتعالى",
+   "en": "glorified and exalted is He,"
+  },
+  {
+   "s": 304.7,
+   "e": 309.0,
+   "ar": "عما لا يليق بجلاله",
+   "en": "free of what does not befit His majesty,"
+  },
+  {
+   "s": 309.0,
+   "e": 313.3,
+   "ar": "مع إثبات الضد",
+   "en": "along with affirming the opposite"
+  },
+  {
+   "s": 313.3,
+   "e": 319.6,
+   "ar": "من الكمالات لله سبحانه وتعالى",
+   "en": "of the perfections of Allah, glorified and exalted is He."
+  },
+  {
+   "s": 319.6,
+   "e": 322.8,
+   "ar": "فمثلا",
+   "en": "For example,"
+  },
+  {
+   "s": 322.8,
+   "e": 328.5,
+   "ar": "جاء نفي الشريك عن ربنا سبحانه وتعالى",
+   "en": "the negation of a partner from our Lord, glorified and exalted is He, has come,"
+  },
+  {
+   "s": 328.5,
+   "e": 333.5,
+   "ar": "وذلك لتنزيه ربنا سبحانه وتعالى",
+   "en": "and that is to declare our Lord, glorified and exalted is He, free"
+  },
+  {
+   "s": 333.5,
+   "e": 336.6,
+   "ar": "عن أن يكون له شريك",
+   "en": "of having a partner"
+  },
+  {
+   "s": 336.6,
+   "e": 342.1,
+   "ar": "ولإثبات العظمة والألوهية",
+   "en": "and to affirm greatness and divinity"
+  },
+  {
+   "s": 342.1,
+   "e": 345.9,
+   "ar": "لربنا سبحانه وتعالى",
+   "en": "for our Lord, glorified and exalted is He,"
+  },
+  {
+   "s": 345.9,
+   "e": 348.4,
+   "ar": "وجاء نفي المثل",
+   "en": "and the negation of a likeness"
+  },
+  {
+   "s": 348.4,
+   "e": 352.4,
+   "ar": "لربنا سبحانه وتعالى",
+   "en": "for our Lord, glorified and exalted is He, has come"
+  },
+  {
+   "s": 352.4,
+   "e": 358.3,
+   "ar": "لإثبات العظمة لربنا سبحانه وتعالى",
+   "en": "to affirm greatness for our Lord, glorified and exalted is He,"
+  },
+  {
+   "s": 358.3,
+   "e": 360.6,
+   "ar": "والتفرد بصفات الكمال",
+   "en": "and His uniqueness in the attributes of perfection,"
+  },
+  {
+   "s": 360.6,
+   "e": 366.0,
+   "ar": "مع تنزيه سبحانه عما لا يليق بجلاله",
+   "en": "along with declaring Him free of what does not befit His majesty,"
+  },
+  {
+   "s": 366.0,
+   "e": 369.3,
+   "ar": "وجاء نفي العجز",
+   "en": "and the negation of incapacity has come"
+  },
+  {
+   "s": 369.3,
+   "e": 374.0,
+   "ar": "لتنزيه ربنا سبحانه وتعالى عن النقص",
+   "en": "to declare our Lord, glorified and exalted is He, free of deficiency"
+  },
+  {
+   "s": 374.0,
+   "e": 377.7,
+   "ar": "ولإثبات كمال القدرة",
+   "en": "and to affirm the perfection of power,"
+  },
+  {
+   "s": 377.7,
+   "e": 379.3,
+   "ar": "وهكذا",
+   "en": "and so on."
+  },
+  {
+   "s": 379.3,
+   "e": 392.2,
+   "ar": "وقد تقدم في هذا الكتاب العظيم الجليل شيء مما يتعلق بالإثبات المفصل وهو كثير جدا",
+   "en": "And there preceded in this great, majestic book something of what relates to detailed affirmation, and it is very much,"
+  },
+  {
+   "s": 392.2,
+   "e": 406.2,
+   "ar": "وهنا يورد الشيخ رحمه الله عز وجل بعض الآيات المتعلقة بالنفي في شأن ربنا سبحانه وتعالى",
+   "en": "and here the Shaykh, may Allah, the Mighty and Majestic, have mercy on him, cites some of the verses relating to negation regarding our Lord, glorified and exalted is He,"
+  },
+  {
+   "s": 406.2,
+   "e": 409.5,
+   "ar": "ويبدأها بهذه الآية العظيمة",
+   "en": "and he begins them with this great verse"
+  },
+  {
+   "s": 409.5,
+   "e": 413.2,
+   "ar": "في قول ربنا سبحانه وتعالى",
+   "en": "in the saying of our Lord, glorified and exalted is He:"
+  },
+  {
+   "s": 413.2,
+   "e": 414.1,
+   "ar": "فاعبده",
+   "en": "\"So worship Him"
+  },
+  {
+   "s": 414.1,
+   "e": 416.9,
+   "ar": "واستبر لعبادته",
+   "en": "and be steadfast in His worship."
+  },
+  {
+   "s": 416.9,
+   "e": 419.6,
+   "ar": "هل تعلم له سميا",
+   "en": "Do you know of anyone similar to Him?\""
+  },
+  {
+   "s": 419.6,
+   "e": 422.1,
+   "ar": "الخطاب",
+   "en": "The address"
+  },
+  {
+   "s": 422.1,
+   "e": 426.2,
+   "ar": "إما أنه للنبي صلى الله عليه وسلم",
+   "en": "is either to the Prophet, peace and blessings be upon him,"
+  },
+  {
+   "s": 426.2,
+   "e": 429.2,
+   "ar": "والناس تبع له في ذلك",
+   "en": "and the people follow him in that,"
+  },
+  {
+   "s": 429.2,
+   "e": 435.1,
+   "ar": "وإما أنه خطاب لكل من يصلح لذلك",
+   "en": "or it is an address to everyone who is fit for it."
+  },
+  {
+   "s": 435.1,
+   "e": 446.6,
+   "ar": "فاعبده أي إلزم طاعته وذل لأمره ونهيه محبة وتعظيما",
+   "en": "\"So worship Him,\" that is, adhere to His obedience and be humble to His command and prohibition with love and veneration,"
+  },
+  {
+   "s": 446.6,
+   "e": 451.9,
+   "ar": "وصابر على ذلك صبرا عظيما",
+   "en": "\"and be steadfast\" in that with great patience,"
+  },
+  {
+   "s": 451.9,
+   "e": 457.2,
+   "ar": "واعلم أنك ستجد مشقة في ذلك",
+   "en": "and know that you will find hardship in that,"
+  },
+  {
+   "s": 457.2,
+   "e": 465.0,
+   "ar": "لكن جاهد نفسك وصابر على طاعة الله عز وجل",
+   "en": "but strive against your soul and be persistent in obeying Allah, the Mighty and Majestic,"
+  },
+  {
+   "s": 465.0,
+   "e": 472.8,
+   "ar": "فقول الله عز وجل واصطبر يفيد هذا",
+   "en": "so the saying of Allah, the Mighty and Majestic, \"wa'stabir\" conveys this,"
+  },
+  {
+   "s": 472.8,
+   "e": 476.9,
+   "ar": "يفيد المجاهد على الصبر",
+   "en": "it conveys striving in patience"
+  },
+  {
+   "s": 476.9,
+   "e": 481.9,
+   "ar": "وأنك ستلقى مشقة في هذا",
+   "en": "and that you will meet hardship in this,"
+  },
+  {
+   "s": 481.9,
+   "e": 488.4,
+   "ar": "لأن العلماء يقولون الزيادة في المبنى زيادة في المعنى",
+   "en": "because the scholars say an increase in the structure of a word is an increase in meaning,"
+  },
+  {
+   "s": 488.4,
+   "e": 493.3,
+   "ar": "فعندما نقول واصبر هذا مبنى",
+   "en": "so when we say \"wa'sbir\" (be patient), this is one structure,"
+  },
+  {
+   "s": 493.3,
+   "e": 503.3,
+   "ar": "وعندما نقول واصطبر فهذا مبنى فيه زيادة يفيد تأكيد الصبر",
+   "en": "and when we say \"wa'stabir,\" this is a structure with an addition that conveys emphasis of patience,"
+  },
+  {
+   "s": 503.3,
+   "e": 510.7,
+   "ar": "ثم يقول العلماء ثقل المبنى دليل على ثقل المعنى",
+   "en": "then the scholars say the heaviness of the structure is evidence of the heaviness of the meaning,"
+  },
+  {
+   "s": 511.5,
+   "e": 517.8,
+   "ar": "ثقل المبنى دليل على ثقل المعنى واصطبر",
+   "en": "the heaviness of the structure is evidence of the heaviness of the meaning, \"wa'stabir\":"
+  },
+  {
+   "s": 517.8,
+   "e": 521.2,
+   "ar": "المبنى فقيل في النطق",
+   "en": "the structure is heavy in pronunciation,"
+  },
+  {
+   "s": 521.2,
+   "e": 527.0,
+   "ar": "فأفاد وجود مشقة في هذا الصبر",
+   "en": "so it conveys the presence of hardship in this patience,"
+  },
+  {
+   "s": 527.0,
+   "e": 531.7,
+   "ar": "وأن الصبر على طاعة الله فيه مشقة",
+   "en": "and that patience in obeying Allah involves hardship,"
+  },
+  {
+   "s": 531.7,
+   "e": 534.2,
+   "ar": "لأن العوائق كثيرة",
+   "en": "because the obstacles are many:"
+  },
+  {
+   "s": 534.2,
+   "e": 537.2,
+   "ar": "من دواع النفس",
+   "en": "from the promptings of the self,"
+  },
+  {
+   "s": 537.2,
+   "e": 539.5,
+   "ar": "ودواع الأصدقاء",
+   "en": "the promptings of friends,"
+  },
+  {
+   "s": 539.5,
+   "e": 542.5,
+   "ar": "ودواع شياطين الإنس",
+   "en": "the promptings of devils among humans"
+  },
+  {
+   "s": 542.5,
+   "e": 545.5,
+   "ar": "ودواع شياطين الجن",
+   "en": "and the promptings of devils among the jinn."
+  },
+  {
+   "s": 545.5,
+   "e": 549.0,
+   "ar": "واستبر لعبادته",
+   "en": "\"And be steadfast in His worship."
+  },
+  {
+   "s": 549.0,
+   "e": 551.0,
+   "ar": "هل تعلم له سمية؟",
+   "en": "Do you know of anyone similar to Him?\""
+  },
+  {
+   "s": 551.9,
+   "e": 558.0,
+   "ar": "هل تعلم له شبيها مطلقا؟",
+   "en": "Do you know of anyone at all resembling Him?"
+  },
+  {
+   "s": 561.5,
+   "e": 565.2,
+   "ar": "هل تجد له شبيها في كرمه وجوده؟",
+   "en": "Do you find anyone resembling Him in His generosity and bounty?"
+  },
+  {
+   "s": 565.2,
+   "e": 571.7,
+   "ar": "هل تعلم له شبيها في رحمته وإحسانه؟",
+   "en": "Do you know of anyone resembling Him in His mercy and kindness?"
+  },
+  {
+   "s": 574.2,
+   "e": 579.5,
+   "ar": "هل تعلم له مساميا يساميه ويساويه؟",
+   "en": "Do you know of any rival who vies with Him and equals Him?"
+  },
+  {
+   "s": 582.9,
+   "e": 589.0,
+   "ar": "هل تعلم من يستحق مثل اسمه على وجه الكمال؟",
+   "en": "Do you know of anyone who deserves the like of His name in the sense of perfection?"
+  },
+  {
+   "s": 590.0,
+   "e": 599.5,
+   "ar": "وهذا الاستفهام يا إخوة استفهام إنكاري مضمن للنفي والتحدي",
+   "en": "And this question, brothers, is a question of denial that implies negation and challenge,"
+  },
+  {
+   "s": 599.5,
+   "e": 606.6,
+   "ar": "استفهام إنكاري مضمن للنفي",
+   "en": "a question of denial that implies negation,"
+  },
+  {
+   "s": 606.6,
+   "e": 616.5,
+   "ar": "فكأنه بمعنى لا تعلم له سمية لا تجد له سمية",
+   "en": "as if it means: you do not know of anyone similar to Him, you do not find anyone similar to Him,"
+  },
+  {
+   "s": 616.5,
+   "e": 619.6,
+   "ar": "وللتحدي المعجز",
+   "en": "and for an incapacitating challenge,"
+  },
+  {
+   "s": 619.6,
+   "e": 623.0,
+   "ar": "فإن الإنسان",
+   "en": "for a person,"
+  },
+  {
+   "s": 623.0,
+   "e": 625.4,
+   "ar": "مهما حاول",
+   "en": "however much he tries,"
+  },
+  {
+   "s": 625.4,
+   "e": 628.7,
+   "ar": "لن يجد لربه سميا",
+   "en": "will not find for his Lord anyone similar,"
+  },
+  {
+   "s": 628.7,
+   "e": 631.2,
+   "ar": "مهما حاول",
+   "en": "however much he tries,"
+  },
+  {
+   "s": 631.2,
+   "e": 635.5,
+   "ar": "لن يجد لربه سبحانه وتعالى",
+   "en": "he will not find for his Lord, glorified and exalted is He,"
+  },
+  {
+   "s": 635.5,
+   "e": 637.2,
+   "ar": "سميا",
+   "en": "anyone similar,"
+  },
+  {
+   "s": 637.2,
+   "e": 640.5,
+   "ar": "وهذا النفي",
+   "en": "and this negation"
+  },
+  {
+   "s": 640.5,
+   "e": 642.4,
+   "ar": "لإثبات",
+   "en": "is to affirm"
+  },
+  {
+   "s": 642.4,
+   "e": 646.0,
+   "ar": "كمال الله سبحانه وتعالى",
+   "en": "the perfection of Allah, glorified and exalted is He,"
+  },
+  {
+   "s": 646.0,
+   "e": 653.0,
+   "ar": "فله الكمال المطلق سبحانه وتعالى",
+   "en": "for His is absolute perfection, glorified and exalted is He."
+  },
+  {
+   "s": 653.0,
+   "e": 657.2,
+   "ar": "قال رحمه الله وقوله",
+   "en": "He, may Allah have mercy on him, said: \"And His saying:"
+  },
+  {
+   "s": 657.2,
+   "e": 660.0,
+   "ar": "ولم يكن له كفوا أحد",
+   "en": "'And there is none comparable to Him.'\" (112:4)"
+  },
+  {
+   "s": 660.0,
+   "e": 660.9,
+   "ar": "نعم",
+   "en": "Yes,"
+  },
+  {
+   "s": 660.9,
+   "e": 670.9,
+   "ar": "ما كان ولا يكون ولن يكون لله عز وجل مكافئ",
+   "en": "there has not been, there is not and there will never be for Allah, the Mighty and Majestic, any peer,"
+  },
+  {
+   "s": 670.9,
+   "e": 676.9,
+   "ar": "أي مساوي له سبحانه وتعالى",
+   "en": "that is, one equal to Him, glorified and exalted is He,"
+  },
+  {
+   "s": 678.1,
+   "e": 681.9,
+   "ar": "وأحد نكر في سياق النفي فتعم",
+   "en": "and \"ahad\" (one) is indefinite in a context of negation, so it is general:"
+  },
+  {
+   "s": 682.5,
+   "e": 689.3,
+   "ar": "فليس لله عز وجل من يساويه",
+   "en": "there is none for Allah, the Mighty and Majestic, who equals Him,"
+  },
+  {
+   "s": 689.9,
+   "e": 698.6,
+   "ar": "وهذا فيه إثبات الكمال لله سبحانه وتعالى",
+   "en": "and in this is the affirmation of perfection for Allah, glorified and exalted is He."
+  },
+  {
+   "s": 698.6,
+   "e": 705.6,
+   "ar": "وقوله فلا تجعلوا لله أندالا وأنتم تعلمون",
+   "en": "\"And His saying: 'So do not attribute to Allah equals while you know.'\" (2:22)"
+  },
+  {
+   "s": 705.6,
+   "e": 712.2,
+   "ar": "نعم ربكم سبحانه وتعالى ليس له شبيه ولا مثيل",
+   "en": "Yes, your Lord, glorified and exalted is He, has no likeness and no equivalent,"
+  },
+  {
+   "s": 712.2,
+   "e": 723.3,
+   "ar": "فلا تجعلوا لله أشباها وأمثالا تصرفون لها شيئا مما لله",
+   "en": "so do not make for Allah likenesses and equivalents to whom you direct anything of what belongs to Allah,"
+  },
+  {
+   "s": 723.3,
+   "e": 727.4,
+   "ar": "سبحانه وتعالى",
+   "en": "glorified and exalted is He,"
+  },
+  {
+   "s": 727.4,
+   "e": 743.0,
+   "ar": "فالله سبحانه وتعالى ليس له ند يساويه ولا ضد يناويه",
+   "en": "for Allah, glorified and exalted is He, has no equal who matches Him and no opponent who rivals Him,"
+  },
+  {
+   "s": 743.7,
+   "e": 750.5,
+   "ar": "سبحانه وتعالى فلا يستحق العبادة إلا هو",
+   "en": "glorified and exalted is He, so none deserves worship but Him,"
+  },
+  {
+   "s": 750.5,
+   "e": 760.9,
+   "ar": "سبحانه وتعالى فلا تصرفوا شيئا من أنواع العبادة لله عز وجل",
+   "en": "glorified and exalted is He, so do not direct any of the types of worship to other than Allah, the Mighty and Majestic,"
+  },
+  {
+   "s": 760.9,
+   "e": 772.8,
+   "ar": "وأنتم تعلمون أنه لا ند له سبحانه وتعالى",
+   "en": "while you know that He has no equal, glorified and exalted is He."
+  },
+  {
+   "s": 772.8,
+   "e": 781.0,
+   "ar": "فأنتم كما أنكم لا تجعلون لله ندا في ربوبيته",
+   "en": "So just as you do not set up for Allah an equal in His lordship,"
+  },
+  {
+   "s": 781.0,
+   "e": 789.9,
+   "ar": "كما تقدم في أول الآية",
+   "en": "as preceded at the beginning of the verse,"
+  },
+  {
+   "s": 789.9,
+   "e": 797.1,
+   "ar": "يا أيها الناس اعبدوا ربكم الذي خلقكم والذين من قبلكم لعلكم تتقون",
+   "en": "\"O mankind, worship your Lord who created you and those before you, that you may become righteous,\""
+  },
+  {
+   "s": 797.1,
+   "e": 803.2,
+   "ar": "فأنتم ما تقولون إن هناك خالقا غير الله",
+   "en": "for you do not say that there is a creator other than Allah,"
+  },
+  {
+   "s": 803.2,
+   "e": 810.9,
+   "ar": "الذي جعل لكم الأرض فراشا والسماء بناءا",
+   "en": "\"who made for you the earth a bed and the sky a canopy"
+  },
+  {
+   "s": 810.9,
+   "e": 817.7,
+   "ar": "وأنزل من السماء ماءا فأخرج به من الثمرات رزقا لكم",
+   "en": "and sent down from the sky water and brought forth with it fruits as provision for you,\""
+  },
+  {
+   "s": 817.7,
+   "e": 820.5,
+   "ar": "وكل هذا تؤمنون به",
+   "en": "and all this you believe in"
+  },
+  {
+   "s": 820.5,
+   "e": 823.8,
+   "ar": "ولا تجعلون لله فيه ندّا",
+   "en": "and you do not set up for Allah an equal in it,"
+  },
+  {
+   "s": 823.8,
+   "e": 826.7,
+   "ar": "ما دام ذلك كذلك",
+   "en": "and since that is so,"
+  },
+  {
+   "s": 826.7,
+   "e": 831.4,
+   "ar": "فلا تجعلوا لله أندادا في ألوهيته",
+   "en": "then do not set up for Allah equals in His divinity"
+  },
+  {
+   "s": 831.4,
+   "e": 834.7,
+   "ar": "وأنتم تعلمون",
+   "en": "while you know"
+  },
+  {
+   "s": 834.7,
+   "e": 838.2,
+   "ar": "أنه لا ندّا لربكم",
+   "en": "that there is no equal to your Lord,"
+  },
+  {
+   "s": 838.2,
+   "e": 842.0,
+   "ar": "سبحانه وتعالى",
+   "en": "glorified and exalted is He."
+  },
+  {
+   "s": 842.0,
+   "e": 844.6,
+   "ar": "وقوله",
+   "en": "\"And His saying:"
+  },
+  {
+   "s": 844.6,
+   "e": 849.4,
+   "ar": "ومن الناس من يتخذ من دون الله أندادا يحبونهم كحب الله",
+   "en": "'And among the people are those who take other than Allah as equals; they love them as they love Allah.'\" (2:165)"
+  },
+  {
+   "s": 849.4,
+   "e": 861.6,
+   "ar": "نعم أي أن الله عز وجل ليس له شريك ولا مثل سبحانه وتعالى",
+   "en": "Yes, that is, that Allah, the Mighty and Majestic, has no partner and no likeness, glorified and exalted is He,"
+  },
+  {
+   "s": 864.1,
+   "e": 874.8,
+   "ar": "ولكن بعض الناس من ظلمهم واعتدائهم يجعلون لله أندادا",
+   "en": "but some people, out of their injustice and transgression, set up equals for Allah"
+  },
+  {
+   "s": 874.8,
+   "e": 880.5,
+   "ar": "يحبونهم كحب الله",
+   "en": "whom they love as they love Allah."
+  },
+  {
+   "s": 880.5,
+   "e": 886.3,
+   "ar": "بعض أهل العلم قال معنى الآية",
+   "en": "Some of the people of knowledge said the meaning of the verse is"
+  },
+  {
+   "s": 886.3,
+   "e": 890.7,
+   "ar": "يحبون آلهتهم كحبهم لله",
+   "en": "that they love their gods as they love Allah,"
+  },
+  {
+   "s": 890.7,
+   "e": 893.7,
+   "ar": "فهم يشركون في المحبة",
+   "en": "so they associate in love:"
+  },
+  {
+   "s": 893.7,
+   "e": 899.4,
+   "ar": "فيحبون الله ويحبون الآلهة",
+   "en": "they love Allah and love the gods,"
+  },
+  {
+   "s": 899.4,
+   "e": 903.2,
+   "ar": "ويشركون في هذه المحبة",
+   "en": "and associate in this love,"
+  },
+  {
+   "s": 903.2,
+   "e": 905.5,
+   "ar": "وبعض أهل العلم قال",
+   "en": "and some of the people of knowledge said"
+  },
+  {
+   "s": 905.5,
+   "e": 912.6,
+   "ar": "يحبون آلهتهم كحب المسلمين لله",
+   "en": "they love their gods as the Muslims love Allah,"
+  },
+  {
+   "s": 912.6,
+   "e": 919.3,
+   "ar": "فالله عز وجل يحبه المسلمون",
+   "en": "for Allah, the Mighty and Majestic, is loved by the Muslims:"
+  },
+  {
+   "s": 919.3,
+   "e": 929.2,
+   "ar": "المشركون يحبون آلهتهم كحب المسلمين لله سبحانه وتعالى",
+   "en": "the polytheists love their gods as the Muslims love Allah, glorified and exalted is He,"
+  },
+  {
+   "s": 929.2,
+   "e": 937.9,
+   "ar": "وهذا فيه وقوع هذا الظلم",
+   "en": "and in this is the occurrence of this injustice"
+  },
+  {
+   "s": 937.9,
+   "e": 942.5,
+   "ar": "من هؤلاء الظلمها الجهلة",
+   "en": "from these unjust, ignorant ones."
+  },
+  {
+   "s": 942.5,
+   "e": 946.3,
+   "ar": "وهذه الآية مرتبطة بالتي قبلها",
+   "en": "And this verse is linked to the one before it,"
+  },
+  {
+   "s": 946.3,
+   "e": 955.7,
+   "ar": "فمع أن البرهان بين قاطع على أنه لا ند لله",
+   "en": "for although the clear proof is decisive that there is no equal to Allah,"
+  },
+  {
+   "s": 955.7,
+   "e": 961.3,
+   "ar": "فإن من الناس من وقع في هذا الظلم العظيم",
+   "en": "some people have fallen into this great injustice"
+  },
+  {
+   "s": 961.3,
+   "e": 967.3,
+   "ar": "وجعل الله أندادا يحبهم كحب الله",
+   "en": "and set up for Allah equals whom they love as they love Allah,"
+  },
+  {
+   "s": 967.3,
+   "e": 970.1,
+   "ar": "سبحانه وتعالى",
+   "en": "glorified and exalted is He."
+  },
+  {
+   "s": 970.1,
+   "e": 973.3,
+   "ar": "وقوله",
+   "en": "\"And His saying:"
+  },
+  {
+   "s": 973.3,
+   "e": 974.7,
+   "ar": "وقل الحمد لله",
+   "en": "'And say: All praise is for Allah,"
+  },
+  {
+   "s": 974.7,
+   "e": 976.3,
+   "ar": "الذي لم يتخذ ولدا",
+   "en": "who has not taken a son"
+  },
+  {
+   "s": 976.3,
+   "e": 978.2,
+   "ar": "ولم يكن له شريك في الملك",
+   "en": "and has had no partner in dominion"
+  },
+  {
+   "s": 978.2,
+   "e": 980.9,
+   "ar": "ولم يكن له ولي من الذل",
+   "en": "and has had no protector out of weakness,"
+  },
+  {
+   "s": 980.9,
+   "e": 982.4,
+   "ar": "وكبره تكبيرا",
+   "en": "and magnify Him with great magnification.'\" (17:111)"
+  },
+  {
+   "s": 982.4,
+   "e": 983.5,
+   "ar": "نعم",
+   "en": "Yes."
+  },
+  {
+   "s": 983.5,
+   "e": 985.2,
+   "ar": "وقل",
+   "en": "\"And say\":"
+  },
+  {
+   "s": 985.2,
+   "e": 987.9,
+   "ar": "بعضها العلم قالوا",
+   "en": "some of the people of knowledge said"
+  },
+  {
+   "s": 987.9,
+   "e": 990.4,
+   "ar": "الخطاب لمحمد صلى الله عليه وسلم",
+   "en": "the address is to Muhammad, peace and blessings be upon him,"
+  },
+  {
+   "s": 990.4,
+   "e": 992.1,
+   "ar": "والأمة بعن له",
+   "en": "and the Ummah follows him,"
+  },
+  {
+   "s": 992.1,
+   "e": 995.0,
+   "ar": "وبعضها العلم قال",
+   "en": "and some of the people of knowledge said"
+  },
+  {
+   "s": 995.0,
+   "e": 996.9,
+   "ar": "الخطاب لكل من يصلح له",
+   "en": "the address is to everyone who is fit for it,"
+  },
+  {
+   "s": 996.9,
+   "e": 1002.2,
+   "ar": "فكل من يصرح له يدخل أصالة في الخطاب",
+   "en": "so everyone who is fit for it enters primarily into the address."
+  },
+  {
+   "s": 1002.2,
+   "e": 1008.0,
+   "ar": "الحمد لله الذي لم يتخذ ولدا",
+   "en": "\"All praise is for Allah, who has not taken a son,\""
+  },
+  {
+   "s": 1008.0,
+   "e": 1012.8,
+   "ar": "فله سبحانه وتعالى جميع الكمالات",
+   "en": "for His, glorified and exalted is He, are all perfections,"
+  },
+  {
+   "s": 1012.8,
+   "e": 1017.9,
+   "ar": "ومنزه سبحانه وتعالى عن النقائص",
+   "en": "and He, glorified and exalted is He, is free of shortcomings,"
+  },
+  {
+   "s": 1018.5,
+   "e": 1023.2,
+   "ar": "فله الحمد المطلق على كل حد",
+   "en": "so His is absolute praise in every respect,"
+  },
+  {
+   "s": 1023.2,
+   "e": 1028.7,
+   "ar": "ولا يستحق الحمد المطلق على كل حال إلا الله",
+   "en": "and none deserves absolute praise in every state but Allah,"
+  },
+  {
+   "s": 1028.7,
+   "e": 1032.4,
+   "ar": "سبحانه وتعالى",
+   "en": "glorified and exalted is He,"
+  },
+  {
+   "s": 1032.4,
+   "e": 1035.4,
+   "ar": "ولذلك العلماء يقولون",
+   "en": "and therefore the scholars say"
+  },
+  {
+   "s": 1035.4,
+   "e": 1039.4,
+   "ar": "اللام هنا للاستحقاق والاختصاص",
+   "en": "the lam here is for entitlement and exclusivity:"
+  },
+  {
+   "s": 1039.4,
+   "e": 1047.2,
+   "ar": "للاستحقاق بمعنى لا يستحق الحمد المطلق إلا الله",
+   "en": "for entitlement, meaning none deserves absolute praise but Allah,"
+  },
+  {
+   "s": 1047.2,
+   "e": 1050.3,
+   "ar": "والاختصاص أن هذا خاص بالله",
+   "en": "and exclusivity, that this is specific to Allah,"
+  },
+  {
+   "s": 1050.3,
+   "e": 1054.2,
+   "ar": "سبحانه وتعالى",
+   "en": "glorified and exalted is He,"
+  },
+  {
+   "s": 1054.2,
+   "e": 1056.8,
+   "ar": "وذلك لكماله",
+   "en": "and that is because of His perfection,"
+  },
+  {
+   "s": 1056.8,
+   "e": 1060.1,
+   "ar": "سبحانه وتعالى",
+   "en": "glorified and exalted is He,"
+  },
+  {
+   "s": 1060.1,
+   "e": 1062.8,
+   "ar": "وهو المستحق للعبادة",
+   "en": "and He is the One who deserves worship,"
+  },
+  {
+   "s": 1062.8,
+   "e": 1067.0,
+   "ar": "الذي لم يتخذ ولدا",
+   "en": "\"who has not taken a son,\""
+  },
+  {
+   "s": 1067.0,
+   "e": 1070.2,
+   "ar": "وذلك لكماله",
+   "en": "and that is because of His perfection,"
+  },
+  {
+   "s": 1070.2,
+   "e": 1073.3,
+   "ar": "سبحانه وتعالى",
+   "en": "glorified and exalted is He,"
+  },
+  {
+   "s": 1073.3,
+   "e": 1079.6,
+   "ar": "فهو الغني القوي",
+   "en": "for He is the Rich, the Strong,"
+  },
+  {
+   "s": 1079.6,
+   "e": 1084.7,
+   "ar": "ولو اتخذ ولدا",
+   "en": "and had He taken a son,"
+  },
+  {
+   "s": 1084.7,
+   "e": 1089.0,
+   "ar": "لكان له شيء مما لله",
+   "en": "it would have something of what belongs to Allah,"
+  },
+  {
+   "s": 1089.0,
+   "e": 1095.5,
+   "ar": "تعالى الله عن ذلك سبحانه وتعالى",
+   "en": "exalted is Allah above that, glorified and exalted is He."
+  },
+  {
+   "s": 1095.5,
+   "e": 1099.7,
+   "ar": "ولم يكن له شريك في ملكه",
+   "en": "\"And He has had no partner in His dominion,\""
+  },
+  {
+   "s": 1099.7,
+   "e": 1106.2,
+   "ar": "بل هو المالك المتفرد في ملكه",
+   "en": "rather He is the Owner who is alone in His dominion,"
+  },
+  {
+   "s": 1106.2,
+   "e": 1109.8,
+   "ar": "سبحانه وتعالى",
+   "en": "glorified and exalted is He,"
+  },
+  {
+   "s": 1109.8,
+   "e": 1114.3,
+   "ar": "لكمال غنى وقوته",
+   "en": "due to the perfection of His richness and strength,"
+  },
+  {
+   "s": 1114.3,
+   "e": 1118.0,
+   "ar": "سبحانه وتعالى",
+   "en": "glorified and exalted is He,"
+  },
+  {
+   "s": 1118.0,
+   "e": 1125.8,
+   "ar": "ولم يكن له حليف",
+   "en": "and He has had no ally,"
+  },
+  {
+   "s": 1125.8,
+   "e": 1128.4,
+   "ar": "أو وزير",
+   "en": "or minister,"
+  },
+  {
+   "s": 1128.4,
+   "e": 1130.6,
+   "ar": "أو مشير",
+   "en": "or advisor,"
+  },
+  {
+   "s": 1130.6,
+   "e": 1132.7,
+   "ar": "أو معين",
+   "en": "or helper"
+  },
+  {
+   "s": 1132.7,
+   "e": 1136.6,
+   "ar": "لحاجته إليه",
+   "en": "because of His need for him,"
+  },
+  {
+   "s": 1136.6,
+   "e": 1141.6,
+   "ar": "لأن المحتاج إلى غيره",
+   "en": "because whoever is in need of another"
+  },
+  {
+   "s": 1141.6,
+   "e": 1144.7,
+   "ar": "ذليل بالنسبة إليه",
+   "en": "is lowly in relation to him,"
+  },
+  {
+   "s": 1144.7,
+   "e": 1146.7,
+   "ar": "عند الحاجة",
+   "en": "when in need"
+  },
+  {
+   "s": 1146.7,
+   "e": 1149.1,
+   "ar": "يكون ذليلا",
+   "en": "he is lowly,"
+  },
+  {
+   "s": 1149.1,
+   "e": 1152.0,
+   "ar": "فلم يكن لله عز وجل",
+   "en": "and there has not been for Allah, the Mighty and Majestic,"
+  },
+  {
+   "s": 1152.0,
+   "e": 1154.4,
+   "ar": "ولي من الذل",
+   "en": "any protector out of weakness."
+  },
+  {
+   "s": 1154.4,
+   "e": 1156.1,
+   "ar": "نعم",
+   "en": "Yes,"
+  },
+  {
+   "s": 1156.1,
+   "e": 1158.1,
+   "ar": "الله له أولياء",
+   "en": "Allah has allies (awliya')"
+  },
+  {
+   "s": 1158.1,
+   "e": 1160.5,
+   "ar": "لعزه سبحانه",
+   "en": "out of His might, glorified"
+  },
+  {
+   "s": 1160.5,
+   "e": 1162.4,
+   "ar": "وتعالى",
+   "en": "and exalted is He,"
+  },
+  {
+   "s": 1162.4,
+   "e": 1164.2,
+   "ar": "فالله",
+   "en": "for Allah's"
+  },
+  {
+   "s": 1164.2,
+   "e": 1168.3,
+   "ar": "أولياءه المؤمنون المتقون",
+   "en": "allies are the pious believers,"
+  },
+  {
+   "s": 1168.3,
+   "e": 1175.1,
+   "ar": "لعزه سبحانه وتعالى",
+   "en": "out of His might, glorified and exalted is He,"
+  },
+  {
+   "s": 1175.1,
+   "e": 1177.8,
+   "ar": "يعزهم وينصرهم ويحفظهم",
+   "en": "He honors them, grants them victory and protects them,"
+  },
+  {
+   "s": 1177.8,
+   "e": 1180.2,
+   "ar": "سبحانه وتعالى",
+   "en": "glorified and exalted is He,"
+  },
+  {
+   "s": 1180.2,
+   "e": 1181.9,
+   "ar": "لكنه سبحانه",
+   "en": "but He, glorified is He,"
+  },
+  {
+   "s": 1181.9,
+   "e": 1184.3,
+   "ar": "ليس له ولي من ذل",
+   "en": "has no protector out of weakness,"
+  },
+  {
+   "s": 1184.3,
+   "e": 1187.3,
+   "ar": "ليس له ولي لحاجة",
+   "en": "He has no protector for any need,"
+  },
+  {
+   "s": 1188.0,
+   "e": 1191.3,
+   "ar": "سبحانه وتعالى",
+   "en": "glorified and exalted is He."
+  },
+  {
+   "s": 1192.4,
+   "e": 1195.3,
+   "ar": "وكبره تكبيرا",
+   "en": "\"And magnify Him with great magnification,\""
+  },
+  {
+   "s": 1196.5,
+   "e": 1199.3,
+   "ar": "أي عظمه تعظيما",
+   "en": "that is, venerate Him with a veneration"
+  },
+  {
+   "s": 1199.8,
+   "e": 1202.5,
+   "ar": "مستمرا",
+   "en": "that is continuous,"
+  },
+  {
+   "s": 1202.5,
+   "e": 1205.4,
+   "ar": "بلفظك وحالك",
+   "en": "with your utterance and your state,"
+  },
+  {
+   "s": 1205.4,
+   "e": 1207.3,
+   "ar": "بمقالك وحالك",
+   "en": "with your speech and your state,"
+  },
+  {
+   "s": 1208.2,
+   "e": 1211.8,
+   "ar": "عظمه اعتقادا",
+   "en": "venerate Him in belief,"
+  },
+  {
+   "s": 1211.8,
+   "e": 1215.1,
+   "ar": "وعظمه أفعالا",
+   "en": "venerate Him in deeds,"
+  },
+  {
+   "s": 1215.1,
+   "e": 1218.3,
+   "ar": "وعظمه ألفاظا",
+   "en": "venerate Him in words,"
+  },
+  {
+   "s": 1218.3,
+   "e": 1222.9,
+   "ar": "وكبره تكبيرا",
+   "en": "and magnify Him with great magnification,"
+  },
+  {
+   "s": 1222.9,
+   "e": 1225.2,
+   "ar": "سبحانه وتعالى",
+   "en": "glorified and exalted is He,"
+  },
+  {
+   "s": 1225.2,
+   "e": 1228.1,
+   "ar": "ومن تعظيمه وتكبيره",
+   "en": "and part of venerating and magnifying Him"
+  },
+  {
+   "s": 1228.1,
+   "e": 1230.4,
+   "ar": "أن تنزهه",
+   "en": "is that you declare Him free"
+  },
+  {
+   "s": 1230.4,
+   "e": 1233.3,
+   "ar": "عن كل ما لا يليق",
+   "en": "of everything that does not befit"
+  },
+  {
+   "s": 1233.3,
+   "e": 1235.6,
+   "ar": "بجلاله",
+   "en": "His majesty,"
+  },
+  {
+   "s": 1235.6,
+   "e": 1238.3,
+   "ar": "سبحانه وتعالى",
+   "en": "glorified and exalted is He."
+  },
+  {
+   "s": 1238.3,
+   "e": 1242.5,
+   "ar": "قال رحمه الله وقوله",
+   "en": "He, may Allah have mercy on him, said: \"And His saying:"
+  },
+  {
+   "s": 1242.5,
+   "e": 1246.0,
+   "ar": "يسبح لله ما في السماوات وما في الأرض",
+   "en": "'Whatever is in the heavens and whatever is on the earth glorifies Allah."
+  },
+  {
+   "s": 1246.0,
+   "e": 1249.9,
+   "ar": "له الملك وله الحمد وهو على كل شيء قدير",
+   "en": "His is the dominion and His is the praise, and He is over all things competent.'\" (64:1)"
+  },
+  {
+   "s": 1249.9,
+   "e": 1256.9,
+   "ar": "نعم هذه الآية مرتبطة بالآية التي قبلها",
+   "en": "Yes, this verse is linked to the verse before it,"
+  },
+  {
+   "s": 1256.9,
+   "e": 1263.0,
+   "ar": "فالله الذي له الملك بلا شريك",
+   "en": "for Allah, whose is the dominion without partner,"
+  },
+  {
+   "s": 1263.0,
+   "e": 1270.7,
+   "ar": "يسبح له كل شيء في السماوات والأرض",
+   "en": "everything in the heavens and the earth glorifies Him"
+  },
+  {
+   "s": 1270.7,
+   "e": 1279.9,
+   "ar": "وينزهه عن كل ما لا يليق بجلاله سبحانه وتعالى",
+   "en": "and declares Him free of everything that does not befit His majesty, glorified and exalted is He,"
+  },
+  {
+   "s": 1279.9,
+   "e": 1286.0,
+   "ar": "وهذا التسبيح يا إخوة قد يكون بالحال",
+   "en": "and this glorification (tasbih), brothers, may be by one's state"
+  },
+  {
+   "s": 1286.0,
+   "e": 1289.9,
+   "ar": "وقد يكون بالمقال",
+   "en": "and may be by speech,"
+  },
+  {
+   "s": 1289.9,
+   "e": 1296.2,
+   "ar": "بالحال يا إخوة بما في القلوب والأحوال ظاهرها",
+   "en": "by state, brothers, through what is in the hearts and the outward conditions,"
+  },
+  {
+   "s": 1296.2,
+   "e": 1299.3,
+   "ar": "وهذا عام",
+   "en": "and this is general:"
+  },
+  {
+   "s": 1299.3,
+   "e": 1302.0,
+   "ar": "ما من شيء",
+   "en": "there is nothing"
+  },
+  {
+   "s": 1302.0,
+   "e": 1303.7,
+   "ar": "إلا وهو يسبح الله",
+   "en": "but that it glorifies Allah"
+  },
+  {
+   "s": 1303.7,
+   "e": 1307.5,
+   "ar": "ويسبح لله",
+   "en": "and glorifies for Allah,"
+  },
+  {
+   "s": 1307.5,
+   "e": 1310.0,
+   "ar": "سبحانه وتعالى",
+   "en": "glorified and exalted is He,"
+  },
+  {
+   "s": 1310.0,
+   "e": 1310.8,
+   "ar": "حتى الكافر",
+   "en": "even the disbeliever"
+  },
+  {
+   "s": 1310.8,
+   "e": 1313.7,
+   "ar": "في حاله",
+   "en": "in his state"
+  },
+  {
+   "s": 1313.7,
+   "e": 1316.0,
+   "ar": "يسبح الله",
+   "en": "glorifies Allah,"
+  },
+  {
+   "s": 1316.0,
+   "e": 1317.8,
+   "ar": "وفي قلبه",
+   "en": "and in his heart"
+  },
+  {
+   "s": 1317.8,
+   "e": 1318.7,
+   "ar": "يوجد هذا",
+   "en": "this exists,"
+  },
+  {
+   "s": 1318.7,
+   "e": 1321.8,
+   "ar": "وإن كان ينكر ويكابر",
+   "en": "even though he denies and is arrogant,"
+  },
+  {
+   "s": 1321.8,
+   "e": 1326.1,
+   "ar": "وهو يعلم بهذه النعم",
+   "en": "while he knows by these blessings"
+  },
+  {
+   "s": 1326.1,
+   "e": 1329.2,
+   "ar": "التي يعيشها",
+   "en": "in which he lives"
+  },
+  {
+   "s": 1329.2,
+   "e": 1333.1,
+   "ar": "أن الله عز وجل",
+   "en": "that Allah, the Mighty and Majestic,"
+  },
+  {
+   "s": 1333.1,
+   "e": 1334.0,
+   "ar": "لا يسبح",
+   "en": "is to be glorified,"
+  },
+  {
+   "s": 1334.0,
+   "e": 1337.4,
+   "ar": "أما بالمقال",
+   "en": "and as for speech,"
+  },
+  {
+   "s": 1337.4,
+   "e": 1339.5,
+   "ar": "فالكل",
+   "en": "everyone"
+  },
+  {
+   "s": 1339.5,
+   "e": 1342.4,
+   "ar": "يسبح الله",
+   "en": "glorifies Allah,"
+  },
+  {
+   "s": 1342.4,
+   "e": 1346.0,
+   "ar": "ولكن لا نفقه تسبيح",
+   "en": "but we do not understand the glorification"
+  },
+  {
+   "s": 1346.0,
+   "e": 1348.0,
+   "ar": "أكثر خلق الله",
+   "en": "of most of Allah's creatures,"
+  },
+  {
+   "s": 1348.0,
+   "e": 1351.7,
+   "ar": "إلا المكابر",
+   "en": "except the arrogant one,"
+  },
+  {
+   "s": 1352.3,
+   "e": 1353.7,
+   "ar": "وهو الكافر",
+   "en": "who is the disbeliever,"
+  },
+  {
+   "s": 1353.7,
+   "e": 1357.0,
+   "ar": "فإنه لا يسبح الله",
+   "en": "for he does not glorify Allah"
+  },
+  {
+   "s": 1357.0,
+   "e": 1357.6,
+   "ar": "بمقاله",
+   "en": "with his speech."
+  },
+  {
+   "s": 1357.6,
+   "e": 1366.1,
+   "ar": "يسبح لله ما في السماوات",
+   "en": "\"Whatever is in the heavens glorifies Allah"
+  },
+  {
+   "s": 1366.1,
+   "e": 1367.3,
+   "ar": "وما في الأرض",
+   "en": "and whatever is on the earth;"
+  },
+  {
+   "s": 1367.3,
+   "e": 1369.8,
+   "ar": "له الملك",
+   "en": "His is the dominion,\""
+  },
+  {
+   "s": 1369.8,
+   "e": 1372.9,
+   "ar": "بلا شريك",
+   "en": "without partner,"
+  },
+  {
+   "s": 1372.9,
+   "e": 1378.0,
+   "ar": "وله الحمد من كل الخلق",
+   "en": "\"and His is the praise\" from all creation"
+  },
+  {
+   "s": 1378.0,
+   "e": 1382.1,
+   "ar": "على كل حال",
+   "en": "in every state,"
+  },
+  {
+   "s": 1382.1,
+   "e": 1386.9,
+   "ar": "لأنه لا يصل إلى الخلق خير",
+   "en": "because no good reaches creation"
+  },
+  {
+   "s": 1386.9,
+   "e": 1388.2,
+   "ar": "إلا منه",
+   "en": "except from Him,"
+  },
+  {
+   "s": 1388.2,
+   "e": 1391.5,
+   "ar": "ولا يدفع عنهم شر",
+   "en": "and no evil is repelled from them"
+  },
+  {
+   "s": 1391.5,
+   "e": 1397.3,
+   "ar": "إلا به سبحانه وتعالى",
+   "en": "except by Him, glorified and exalted is He,"
+  },
+  {
+   "s": 1397.3,
+   "e": 1401.2,
+   "ar": "وتفضل عليهم",
+   "en": "and He has been bountiful to them,"
+  },
+  {
+   "s": 1401.2,
+   "e": 1404.7,
+   "ar": "فلا يفعل إلا لحكمة",
+   "en": "so He does not act except for a wisdom"
+  },
+  {
+   "s": 1404.7,
+   "e": 1409.6,
+   "ar": "ولا يشرع إلا لحكمة",
+   "en": "and does not legislate except for a wisdom,"
+  },
+  {
+   "s": 1409.6,
+   "e": 1417.6,
+   "ar": "وإذلك هو سبحانه محمود على كل حال",
+   "en": "and therefore He, glorified is He, is praised in every state,"
+  },
+  {
+   "s": 1417.6,
+   "e": 1424.0,
+   "ar": "محمود على النعماء مشكور عليها",
+   "en": "praised for blessings and thanked for them,"
+  },
+  {
+   "s": 1424.0,
+   "e": 1429.6,
+   "ar": "ومحمود على البلوى لأنها عن حكمة",
+   "en": "and praised for affliction because it is out of a wisdom,"
+  },
+  {
+   "s": 1429.6,
+   "e": 1436.1,
+   "ar": "سبحانه وتعالى",
+   "en": "glorified and exalted is He."
+  },
+  {
+   "s": 1436.1,
+   "e": 1439.2,
+   "ar": "وهو على كل شيء قدير",
+   "en": "\"And He is over all things competent\":"
+  },
+  {
+   "s": 1439.2,
+   "e": 1444.3,
+   "ar": "له القدرة التامة",
+   "en": "His is complete power,"
+  },
+  {
+   "s": 1444.3,
+   "e": 1448.2,
+   "ar": "التي ليس معها عجز عن شيء",
+   "en": "with which there is no incapacity over anything,"
+  },
+  {
+   "s": 1449.5,
+   "e": 1452.2,
+   "ar": "سبحانه وتعالى",
+   "en": "glorified and exalted is He,"
+  },
+  {
+   "s": 1453.2,
+   "e": 1457.4,
+   "ar": "وهذه الآية فيها تنزيه الله",
+   "en": "and in this verse is declaring Allah free"
+  },
+  {
+   "s": 1457.4,
+   "e": 1459.4,
+   "ar": "عما لا يليق بجلاله",
+   "en": "of what does not befit His majesty"
+  },
+  {
+   "s": 1459.4,
+   "e": 1461.4,
+   "ar": "في قوله سبحانه",
+   "en": "in His saying, glorified is He,"
+  },
+  {
+   "s": 1461.4,
+   "e": 1462.6,
+   "ar": "يسبح",
+   "en": "\"glorifies,\""
+  },
+  {
+   "s": 1462.6,
+   "e": 1466.2,
+   "ar": "لأن التسبيح هو التنزيه",
+   "en": "because glorification is declaring free"
+  },
+  {
+   "s": 1466.2,
+   "e": 1473.7,
+   "ar": "عما لا يليق بجلاله سبحانه وتعالى",
+   "en": "of what does not befit His majesty, glorified and exalted is He."
+  },
+  {
+   "s": 1473.7,
+   "e": 1479.9,
+   "ar": "قال رحمه الله وقوله",
+   "en": "He, may Allah have mercy on him, said: \"And His saying:"
+  },
+  {
+   "s": 1479.9,
+   "e": 1485.6,
+   "ar": "تبارك الذي نزل الفرقان على عبده ليكون للعالمين نذيرا",
+   "en": "'Blessed is He who sent down the Criterion upon His servant that he may be a warner to the worlds,"
+  },
+  {
+   "s": 1485.6,
+   "e": 1492.0,
+   "ar": "الذي له ملك السماوات والأرض ولم يتخذ ولدا ولم يكن له شريك في الملك",
+   "en": "He to whom belongs the dominion of the heavens and the earth, who has not taken a son, has had no partner in dominion,"
+  },
+  {
+   "s": 1492.0,
+   "e": 1494.7,
+   "ar": "وخلق كل شيء فقدره تقديرا",
+   "en": "and created everything and determined it with precise determination.'\" (25:1-2)"
+  },
+  {
+   "s": 1494.7,
+   "e": 1501.7,
+   "ar": "نعم يعني تنزه عن كل سوء",
+   "en": "Yes, that is, He is far above every evil,"
+  },
+  {
+   "s": 1503.0,
+   "e": 1505.8,
+   "ar": "ودام خيره وكثر",
+   "en": "and His good is lasting and abundant,"
+  },
+  {
+   "s": 1505.8,
+   "e": 1509.8,
+   "ar": "الذي نزل القرآن",
+   "en": "who sent down the Quran,"
+  },
+  {
+   "s": 1509.8,
+   "e": 1514.7,
+   "ar": "الذي فيه الفصل بين الحق والباطل",
+   "en": "in which is the separation between truth and falsehood"
+  },
+  {
+   "s": 1515.4,
+   "e": 1520.5,
+   "ar": "والتمييز بين الخير والشر",
+   "en": "and the distinction between good and evil,"
+  },
+  {
+   "s": 1520.5,
+   "e": 1523.7,
+   "ar": "أنزله سورة سورة",
+   "en": "He sent it down surah by surah"
+  },
+  {
+   "s": 1523.7,
+   "e": 1526.9,
+   "ar": "وآيات آيات",
+   "en": "and verses by verses"
+  },
+  {
+   "s": 1526.9,
+   "e": 1530.4,
+   "ar": "بحسب المناسبات",
+   "en": "according to the occasions"
+  },
+  {
+   "s": 1530.4,
+   "e": 1537.4,
+   "ar": "على عبده محمد صلى الله عليه وسلم",
+   "en": "upon His servant Muhammad, peace and blessings be upon him,"
+  },
+  {
+   "s": 1537.4,
+   "e": 1546.0,
+   "ar": "الذي هو عبد يعبد ربه ولا يعبد من دون الله",
+   "en": "who is a servant worshipping his Lord and is not worshipped besides Allah,"
+  },
+  {
+   "s": 1546.0,
+   "e": 1548.2,
+   "ar": "سبحانه وتعالى",
+   "en": "glorified and exalted is He."
+  },
+  {
+   "s": 1548.2,
+   "e": 1552.9,
+   "ar": "شرفه الله بكونه عبدا",
+   "en": "Allah honored him by his being a servant,"
+  },
+  {
+   "s": 1552.9,
+   "e": 1556.5,
+   "ar": "وشهد له بالعبودية",
+   "en": "testified to his servitude"
+  },
+  {
+   "s": 1556.5,
+   "e": 1561.0,
+   "ar": "ونزل عليه القرآن",
+   "en": "and sent down upon him the Quran,"
+  },
+  {
+   "s": 1561.0,
+   "e": 1565.3,
+   "ar": "فجمع الله له بين الشرفين",
+   "en": "so Allah combined for him the two honors:"
+  },
+  {
+   "s": 1565.3,
+   "e": 1570.7,
+   "ar": "بين كونه عبدا لربه",
+   "en": "between his being a servant of his Lord,"
+  },
+  {
+   "s": 1570.7,
+   "e": 1575.5,
+   "ar": "آمرا بعبادة ربه",
+   "en": "commanding the worship of his Lord,"
+  },
+  {
+   "s": 1575.5,
+   "e": 1579.7,
+   "ar": "لا يعبد من دون ربه",
+   "en": "not worshipped besides his Lord,"
+  },
+  {
+   "s": 1579.7,
+   "e": 1585.8,
+   "ar": "وبين كونه نزل عليه القرآن",
+   "en": "and between the Quran being sent down upon him,"
+  },
+  {
+   "s": 1585.8,
+   "e": 1590.8,
+   "ar": "فشرفه بالرسالة صلى الله عليه وسلم",
+   "en": "so He honored him with the message, peace and blessings be upon him,"
+  },
+  {
+   "s": 1590.8,
+   "e": 1594.4,
+   "ar": "ليكون لجميع الإنس والجن",
+   "en": "that he may be to all mankind and jinn"
+  },
+  {
+   "s": 1594.4,
+   "e": 1596.5,
+   "ar": "نذيرا",
+   "en": "a warner,"
+  },
+  {
+   "s": 1596.5,
+   "e": 1599.7,
+   "ar": "ينذرهم عقاب الله",
+   "en": "warning them of Allah's punishment"
+  },
+  {
+   "s": 1599.7,
+   "e": 1602.5,
+   "ar": "ويخوفهم",
+   "en": "and making them fear"
+  },
+  {
+   "s": 1602.5,
+   "e": 1604.8,
+   "ar": "عذابه",
+   "en": "His torment,"
+  },
+  {
+   "s": 1604.8,
+   "e": 1608.0,
+   "ar": "وهو سبحانه",
+   "en": "and He, glorified is He,"
+  },
+  {
+   "s": 1608.0,
+   "e": 1612.8,
+   "ar": "الذي له الملك التام لكل شيء",
+   "en": "is the One to whom belongs complete dominion over everything,"
+  },
+  {
+   "s": 1612.8,
+   "e": 1616.8,
+   "ar": "فلا يخرج عن ملكه شيء",
+   "en": "so nothing leaves His dominion"
+  },
+  {
+   "s": 1617.3,
+   "e": 1620.8,
+   "ar": "ولا يشاركه في ملكه شيء",
+   "en": "and nothing shares with Him in His dominion,"
+  },
+  {
+   "s": 1621.6,
+   "e": 1622.8,
+   "ar": "سبحانه وتعالى",
+   "en": "glorified and exalted is He,"
+  },
+  {
+   "s": 1624.1,
+   "e": 1625.8,
+   "ar": "فملكه تام",
+   "en": "so His dominion is complete,"
+  },
+  {
+   "s": 1625.8,
+   "e": 1629.2,
+   "ar": "وسلطانه غالب",
+   "en": "His authority prevails"
+  },
+  {
+   "s": 1629.2,
+   "e": 1632.7,
+   "ar": "وقضاؤه ماض",
+   "en": "and His decree comes to pass,"
+  },
+  {
+   "s": 1632.7,
+   "e": 1636.2,
+   "ar": "ولم يتخذ ولدا",
+   "en": "and He has not taken a son"
+  },
+  {
+   "s": 1636.2,
+   "e": 1639.8,
+   "ar": "لكماله سبحانه وتعالى",
+   "en": "due to His perfection, glorified and exalted is He,"
+  },
+  {
+   "s": 1639.8,
+   "e": 1646.8,
+   "ar": "فهو الإله المستحق للعبادة",
+   "en": "for He is the God who deserves worship,"
+  },
+  {
+   "s": 1646.8,
+   "e": 1657.3,
+   "ar": "وما سواه سبحانه مخلوق يسبحه ويعبده",
+   "en": "and everything besides Him is created, glorifying and worshipping Him,"
+  },
+  {
+   "s": 1657.8,
+   "e": 1664.5,
+   "ar": "سبحانه وتعالى ولا يستحق أن يعبد",
+   "en": "glorified and exalted is He, and does not deserve to be worshipped,"
+  },
+  {
+   "s": 1664.5,
+   "e": 1672.9,
+   "ar": "ولا شك يا إخوة أن على المخلوق أن يذل لخالقه",
+   "en": "and there is no doubt, brothers, that the creature must be humble to its Creator,"
+  },
+  {
+   "s": 1672.9,
+   "e": 1684.5,
+   "ar": "على المخلوق أن يذل لخالقه وأن يعبد خالقه سبحانه وتعالى",
+   "en": "the creature must be humble to its Creator and worship its Creator, glorified and exalted is He,"
+  },
+  {
+   "s": 1684.5,
+   "e": 1691.6,
+   "ar": "وهو سبحانه قد خلق الخلق في أحسن تقويم",
+   "en": "and He, glorified is He, created creation in the best form,"
+  },
+  {
+   "s": 1691.6,
+   "e": 1697.1,
+   "ar": "وآتى كل خلق ما يصلحه",
+   "en": "and gave every creation what suits it,"
+  },
+  {
+   "s": 1697.1,
+   "e": 1702.7,
+   "ar": "وأتم خلقة خلقة بني آدم",
+   "en": "and the most complete creation is the creation of the children of Adam:"
+  },
+  {
+   "s": 1702.7,
+   "e": 1710.5,
+   "ar": "كل مخلوق خلقه الله على ما يصلحه",
+   "en": "every creature Allah created upon what suits it,"
+  },
+  {
+   "s": 1710.5,
+   "e": 1718.3,
+   "ar": "وأتم خلق خلقة بني آدم",
+   "en": "and the most complete creation is that of the children of Adam,"
+  },
+  {
+   "s": 1718.3,
+   "e": 1724.3,
+   "ar": "ولا شك أن في هذا تنزيه الله",
+   "en": "and there is no doubt that in this is declaring Allah free"
+  },
+  {
+   "s": 1724.3,
+   "e": 1727.0,
+   "ar": "عما لا يليق بجلاله",
+   "en": "of what does not befit His majesty"
+  },
+  {
+   "s": 1727.0,
+   "e": 1738.0,
+   "ar": "وإثبات أنه سبحانه وتعالى المستحق للعبادة",
+   "en": "and affirming that He, glorified and exalted is He, is the One who deserves worship."
+  },
+  {
+   "s": 1738.0,
+   "e": 1741.7,
+   "ar": "قال رحمه الله وقوله",
+   "en": "He, may Allah have mercy on him, said: \"And His saying:"
+  },
+  {
+   "s": 1741.7,
+   "e": 1745.8,
+   "ar": "ما اتخذ الله من ولد وما كان معه من إله",
+   "en": "'Allah has not taken any son, nor has there ever been with Him any god;"
+  },
+  {
+   "s": 1745.8,
+   "e": 1750.9,
+   "ar": "إذا لذهب كل إله بما خلق ولا على بعضهم على بعض",
+   "en": "otherwise each god would have taken what it created, and some of them would have overcome others."
+  },
+  {
+   "s": 1750.9,
+   "e": 1753.3,
+   "ar": "سبحان الله عما يصفون",
+   "en": "Glory be to Allah above what they describe,"
+  },
+  {
+   "s": 1753.3,
+   "e": 1757.5,
+   "ar": "عالم الغيب والشهادة فتعالى عما يشركون",
+   "en": "Knower of the unseen and the witnessed, so exalted is He above what they associate.'\" (23:91-92)"
+  },
+  {
+   "s": 1757.5,
+   "e": 1775.9,
+   "ar": "نعم أي ما اتخذ الله من ولد وهذا يقتضي النفي التام العام هذا تأكيد وذلك لكماله سبحانه وتعالى",
+   "en": "Yes, that is, Allah has not taken any son, and this implies complete, general negation, this is emphasis, and that is because of His perfection, glorified and exalted is He,"
+  },
+  {
+   "s": 1775.9,
+   "e": 1787.2,
+   "ar": "وما كان معه سبحانه وتعالى من إله يستحق أن يعبد",
+   "en": "and there has not been with Him, glorified and exalted is He, any god who deserves to be worshipped,"
+  },
+  {
+   "s": 1787.2,
+   "e": 1795.0,
+   "ar": "فإن كل ما سوى الله مخلوق",
+   "en": "for everything besides Allah is created,"
+  },
+  {
+   "s": 1795.0,
+   "e": 1802.7,
+   "ar": "والمخلوق لا يستحق أن يعبد",
+   "en": "and the created does not deserve to be worshipped,"
+  },
+  {
+   "s": 1802.7,
+   "e": 1814.0,
+   "ar": "ولو كان في السماوات أو في الأرض آلهة تستحق العبادة",
+   "en": "and if there had been in the heavens or on the earth gods deserving worship,"
+  },
+  {
+   "s": 1814.5,
+   "e": 1819.6,
+   "ar": "لذهب كل إله بما خلق",
+   "en": "each god would have taken what it created,"
+  },
+  {
+   "s": 1819.6,
+   "e": 1824.3,
+   "ar": "لأنه لا يستحق العبادة إلا الخالق",
+   "en": "because none deserves worship except the Creator,"
+  },
+  {
+   "s": 1824.3,
+   "e": 1831.1,
+   "ar": "فلو كان هناك آلهة خلقت",
+   "en": "so if there had been gods who created,"
+  },
+  {
+   "s": 1831.1,
+   "e": 1834.8,
+   "ar": "يعني آلهة في السماوات أو في الأرض غير الله",
+   "en": "that is, gods in the heavens or on the earth other than Allah"
+  },
+  {
+   "s": 1834.8,
+   "e": 1840.3,
+   "ar": "خلقت لذهب كل إله بما خلق",
+   "en": "who created, each god would have taken what it created"
+  },
+  {
+   "s": 1840.3,
+   "e": 1842.3,
+   "ar": "واختص به",
+   "en": "and kept it to itself,"
+  },
+  {
+   "s": 1842.3,
+   "e": 1846.8,
+   "ar": "ولتنازعت تلك الآلهة",
+   "en": "and those gods would have quarreled,"
+  },
+  {
+   "s": 1846.8,
+   "e": 1851.0,
+   "ar": "ووقع بينها النزاع في التدبير",
+   "en": "and dispute in management would have occurred between them"
+  },
+  {
+   "s": 1851.0,
+   "e": 1855.0,
+   "ar": "واختل نظام الكون",
+   "en": "and the order of the universe would have been disrupted,"
+  },
+  {
+   "s": 1855.0,
+   "e": 1860.5,
+   "ar": "ولكن هذا لم يكن",
+   "en": "but this did not happen,"
+  },
+  {
+   "s": 1860.5,
+   "e": 1867.2,
+   "ar": "أو لغلب بعض الآلهة بعضا",
+   "en": "or some gods would have overcome others,"
+  },
+  {
+   "s": 1867.2,
+   "e": 1875.7,
+   "ar": "فقهر واحد منها البقية",
+   "en": "so one of them would have subdued the rest,"
+  },
+  {
+   "s": 1875.7,
+   "e": 1880.6,
+   "ar": "والمقهور لا يستحق أن يكون إلها",
+   "en": "and the subdued does not deserve to be a god,"
+  },
+  {
+   "s": 1880.6,
+   "e": 1887.6,
+   "ar": "فتعين أن الإله واحد هو الله",
+   "en": "so it is certain that God is one: He is Allah,"
+  },
+  {
+   "s": 1887.6,
+   "e": 1890.3,
+   "ar": "سبحانه وتعالى",
+   "en": "glorified and exalted is He."
+  },
+  {
+   "s": 1890.3,
+   "e": 1893.2,
+   "ar": "وهذا برهان عقلي محسوس",
+   "en": "And this is a perceptible rational proof:"
+  },
+  {
+   "s": 1893.2,
+   "e": 1904.8,
+   "ar": "لو كان هناك آلهة بحق مع الله في الأرض أو في السماوات",
+   "en": "if there were true gods with Allah on the earth or in the heavens,"
+  },
+  {
+   "s": 1904.8,
+   "e": 1910.1,
+   "ar": "لا بد أن تكون قد خلقت",
+   "en": "they would necessarily have created,"
+  },
+  {
+   "s": 1910.1,
+   "e": 1912.9,
+   "ar": "وإذا خلقت",
+   "en": "and if they created,"
+  },
+  {
+   "s": 1912.9,
+   "e": 1917.1,
+   "ar": "لا بد أن يذهب كل إله بما خلق",
+   "en": "each god would necessarily take what it created"
+  },
+  {
+   "s": 1917.1,
+   "e": 1920.7,
+   "ar": "ويدبر مخلوقاته كما يشاء",
+   "en": "and manage its creatures as it wills,"
+  },
+  {
+   "s": 1920.7,
+   "e": 1922.3,
+   "ar": "فيضطرب الكون",
+   "en": "so the universe would be disrupted"
+  },
+  {
+   "s": 1922.3,
+   "e": 1927.5,
+   "ar": "ولا ترى هذا النظام العجيب البديع في الكون",
+   "en": "and you would not see this wondrous, marvelous order in the universe,"
+  },
+  {
+   "s": 1927.5,
+   "e": 1930.1,
+   "ar": "ولكنك لم ترى هذا",
+   "en": "but you did not see this,"
+  },
+  {
+   "s": 1930.1,
+   "e": 1931.7,
+   "ar": "بل ترى",
+   "en": "rather you see,"
+  },
+  {
+   "s": 1931.7,
+   "e": 1933.4,
+   "ar": "لم ترى هذا الاضطراب",
+   "en": "you did not see this disorder,"
+  },
+  {
+   "s": 1933.4,
+   "e": 1936.1,
+   "ar": "بل ترى هذا النظام البديع",
+   "en": "rather you see this marvelous order"
+  },
+  {
+   "s": 1936.1,
+   "e": 1939.8,
+   "ar": "الذي يدل دلالة قطعية",
+   "en": "which decisively indicates"
+  },
+  {
+   "s": 1939.8,
+   "e": 1942.2,
+   "ar": "على أن الإله وحد",
+   "en": "that God is one,"
+  },
+  {
+   "s": 1942.2,
+   "e": 1946.7,
+   "ar": "أو الاحتمال الثاني",
+   "en": "or the second possibility:"
+  },
+  {
+   "s": 1946.7,
+   "e": 1951.9,
+   "ar": "أن يتنازع هؤلاء الآلهة",
+   "en": "that these gods quarrel"
+  },
+  {
+   "s": 1951.9,
+   "e": 1954.6,
+   "ar": "ويريد واحد منهم أن يقهرهم",
+   "en": "and one of them wants to subdue them"
+  },
+  {
+   "s": 1954.6,
+   "e": 1958.0,
+   "ar": "حتى يقهر الجميع",
+   "en": "until he subdues all,"
+  },
+  {
+   "s": 1958.0,
+   "e": 1963.1,
+   "ar": "والمقهور لا يصلح أن يكون",
+   "en": "and the subdued is not fit to be"
+  },
+  {
+   "s": 1963.1,
+   "e": 1964.6,
+   "ar": "إلها",
+   "en": "a god,"
+  },
+  {
+   "s": 1964.6,
+   "e": 1967.5,
+   "ar": "فبطل كونه إلها أصلا",
+   "en": "so his being a god is void in the first place,"
+  },
+  {
+   "s": 1967.5,
+   "e": 1970.3,
+   "ar": "فتعين أن يكون الإله",
+   "en": "so it is certain that God"
+  },
+  {
+   "s": 1970.3,
+   "e": 1971.7,
+   "ar": "واحدا",
+   "en": "is one:"
+  },
+  {
+   "s": 1971.7,
+   "e": 1973.9,
+   "ar": "هو الله سبحانه",
+   "en": "He is Allah, glorified"
+  },
+  {
+   "s": 1973.9,
+   "e": 1976.1,
+   "ar": "وتعالى",
+   "en": "and exalted is He."
+  },
+  {
+   "s": 1976.1,
+   "e": 1979.0,
+   "ar": "سبحان الله عما يصف",
+   "en": "\"Glory be to Allah above what they describe\""
+  },
+  {
+   "s": 1979.0,
+   "e": 1981.7,
+   "ar": "تنزيه لله",
+   "en": "is declaring Allah,"
+  },
+  {
+   "s": 1981.7,
+   "e": 1983.9,
+   "ar": "سبحانه وتعالى",
+   "en": "glorified and exalted is He, free"
+  },
+  {
+   "s": 1983.9,
+   "e": 1987.5,
+   "ar": "عما يصفه به الظالمون",
+   "en": "of the attributes of deficiency"
+  },
+  {
+   "s": 1987.5,
+   "e": 1988.9,
+   "ar": "من صفات النقص",
+   "en": "with which the wrongdoers describe Him,"
+  },
+  {
+   "s": 1988.9,
+   "e": 1993.1,
+   "ar": "كزعم بعضهم أن له ولدا",
+   "en": "like the claim of some that He has a son,"
+  },
+  {
+   "s": 1993.1,
+   "e": 1995.7,
+   "ar": "أو أن له",
+   "en": "or that He has,"
+  },
+  {
+   "s": 1995.7,
+   "e": 2000.5,
+   "ar": "أو أن معه آلهة أخرى",
+   "en": "or that there are other gods with Him,"
+  },
+  {
+   "s": 2000.5,
+   "e": 2003.9,
+   "ar": "ونحو ذلك",
+   "en": "and the like."
+  },
+  {
+   "s": 2003.9,
+   "e": 2004.5,
+   "ar": "نعم",
+   "en": "Yes."
+  },
+  {
+   "s": 2004.5,
+   "e": 2010.5,
+   "ar": "قال رحمه الله وقوله فلا تضربوا لله الأمثال",
+   "en": "He, may Allah have mercy on him, said: \"And His saying: 'So do not put forth similitudes for Allah.'\""
+  },
+  {
+   "s": 2010.5,
+   "e": 2013.5,
+   "ar": "نعم قال عالم الغيب والشهادة",
+   "en": "Yes, He said \"Knower of the unseen and the witnessed,\""
+  },
+  {
+   "s": 2013.5,
+   "e": 2020.7,
+   "ar": "هو سبحانه وتعالى العليم الذي أحاط علمه بكل شيء",
+   "en": "He, glorified and exalted is He, is the All-Knowing whose knowledge encompasses everything,"
+  },
+  {
+   "s": 2021.3,
+   "e": 2030.7,
+   "ar": "فهو يعلم ما يغيب عن المخلوقات ويجهلونه",
+   "en": "so He knows what is hidden from the creatures and what they are ignorant of,"
+  },
+  {
+   "s": 2030.7,
+   "e": 2036.3,
+   "ar": "وما تشاهده المخلوقات ويعلمونه",
+   "en": "and what the creatures witness and know,"
+  },
+  {
+   "s": 2037.6,
+   "e": 2043.6,
+   "ar": "فهو سبحانه وتعالى الذي لا يغيب عن علمه شيء",
+   "en": "so He, glorified and exalted is He, is the One from whose knowledge nothing is hidden,"
+  },
+  {
+   "s": 2044.4,
+   "e": 2051.7,
+   "ar": "فتعالى وتبارك وتنزه وتقدس عما يشركون",
+   "en": "so exalted, blessed, far above and holy is He above what they associate."
+  },
+  {
+   "s": 2051.7,
+   "e": 2057.6,
+   "ar": "قال رحمه الله وقوله فلا تضربوا لله الأمثال",
+   "en": "He, may Allah have mercy on him, said: \"And His saying: 'So do not put forth similitudes for Allah;"
+  },
+  {
+   "s": 2057.6,
+   "e": 2060.9,
+   "ar": "إن الله يعلم وأنتم لا تعلمون",
+   "en": "indeed Allah knows and you do not know.'\" (16:74)"
+  },
+  {
+   "s": 2060.9,
+   "e": 2072.9,
+   "ar": "نعم الله عز وجل ليس كمثله شيء لا مثل له في ذاته ولا في صفاته",
+   "en": "Yes, there is nothing like Allah, the Mighty and Majestic; there is no likeness to Him in His essence or in His attributes,"
+  },
+  {
+   "s": 2072.9,
+   "e": 2084.2,
+   "ar": "فلا تضربوا لله الأمثال لا في أذهانكم ولا في أقوالكم",
+   "en": "so do not put forth similitudes for Allah, neither in your minds nor in your sayings,"
+  },
+  {
+   "s": 2084.2,
+   "e": 2109.3,
+   "ar": "ومن ذلك إذا سمعتم صفات ربكم فأثبتوها كما أثبتها ربكم سبحانه وتعالى على معانيها الظاهرة على ما يليق بجلال الله عز وجل",
+   "en": "and part of that is that when you hear the attributes of your Lord, affirm them as your Lord, glorified and exalted is He, affirmed them, upon their apparent meanings, as befits the majesty of Allah, the Mighty and Majestic,"
+  },
+  {
+   "s": 2109.3,
+   "e": 2134.7,
+   "ar": "من غير أن يخطر ببالكم تشبيه ربكم بخلقه أبدا فإنه ليس كمثله شيء وهو سبحانه وتعالى يعلم وأنتم لا تعلمون إلا أن يعلمكم الله",
+   "en": "without it ever crossing your minds to liken your Lord to His creation, for there is nothing like Him, and He, glorified and exalted is He, knows and you do not know except what Allah teaches you."
+  },
+  {
+   "s": 2134.7,
+   "e": 2173.2,
+   "ar": "الناس إما أنهم لا يعلمون أصلا وهذا الأصل فيهم أنهم ولدوا من بطون أمهاتهم لا يعلمون شيئا وإما أنهم يعلمون شيئا علمهم الله إياه ولكنهم لا يعلمون إلا قليلا",
+   "en": "People either do not know at all, and this is their original state, that they were born from their mothers' wombs knowing nothing, or they know something Allah taught them, but they know only a little."
+  },
+  {
+   "s": 2173.2,
+   "e": 2179.8,
+   "ar": "إذن الناس الأصل فيهم عدم العلم",
+   "en": "So the original state of people is lack of knowledge,"
+  },
+  {
+   "s": 2179.8,
+   "e": 2187.8,
+   "ar": "وما يتعلمونه إنما هو مكتسب بتعليم الله لهم",
+   "en": "and what they learn is only acquired by Allah's teaching them,"
+  },
+  {
+   "s": 2187.8,
+   "e": 2194.6,
+   "ar": "وما يجهلونه أكثر مما يعلمون",
+   "en": "and what they are ignorant of is more than what they know,"
+  },
+  {
+   "s": 2194.6,
+   "e": 2199.3,
+   "ar": "ولذلك صح نفي العلم عنه",
+   "en": "and therefore it is correct to negate knowledge from them,"
+  },
+  {
+   "s": 2199.3,
+   "e": 2213.5,
+   "ar": "والمعلوم يا إخوة أن من لا يعلم يسلم لمن يعلم",
+   "en": "and it is known, brothers, that whoever does not know submits to whoever knows,"
+  },
+  {
+   "s": 2213.5,
+   "e": 2223.4,
+   "ar": "فتحصل الهداية ويحصل الخير وتحصل الاستقامة",
+   "en": "so guidance results, good results and uprightness results,"
+  },
+  {
+   "s": 2223.4,
+   "e": 2237.2,
+   "ar": "أما لو حصل العكس فلم يسلم من لا يعلم لمن يعلم حصل الضلال",
+   "en": "but if the opposite occurs and the one who does not know does not submit to the one who knows, misguidance results"
+  },
+  {
+   "s": 2237.2,
+   "e": 2242.3,
+   "ar": "وفتحت أبواب الشر على النس",
+   "en": "and the doors of evil are opened upon people,"
+  },
+  {
+   "s": 2242.3,
+   "e": 2249.4,
+   "ar": "إذن الواجب عليكم أن تسلموا لله",
+   "en": "so what is obligatory on you is to submit to Allah"
+  },
+  {
+   "s": 2249.4,
+   "e": 2254.0,
+   "ar": "فتثبتوا ما أثبته الله",
+   "en": "and affirm what Allah affirmed,"
+  },
+  {
+   "s": 2254.0,
+   "e": 2257.2,
+   "ar": "سبحانه وتعالى",
+   "en": "glorified and exalted is He,"
+  },
+  {
+   "s": 2257.2,
+   "e": 2259.1,
+   "ar": "ولذلك قال بعضها للعلم",
+   "en": "and therefore some of the people of knowledge said"
+  },
+  {
+   "s": 2259.1,
+   "e": 2265.6,
+   "ar": "هذه الجملة كالتعليل لما قبلها",
+   "en": "this sentence is like the reason for what precedes it:"
+  },
+  {
+   "s": 2265.6,
+   "e": 2269.4,
+   "ar": "فلا تضربوا لله الأمثال",
+   "en": "\"So do not put forth similitudes for Allah,\""
+  },
+  {
+   "s": 2269.4,
+   "e": 2275.1,
+   "ar": "لأن الله يعلم وأنتم لا تعلمون",
+   "en": "because Allah knows and you do not know;"
+  },
+  {
+   "s": 2275.1,
+   "e": 2281.2,
+   "ar": "من أجل أن الله يعلم وأنتم لا تعلمون",
+   "en": "on account of the fact that Allah knows and you do not know,"
+  },
+  {
+   "s": 2281.2,
+   "e": 2284.4,
+   "ar": "لا تضربوا لله الأمثال",
+   "en": "do not put forth similitudes for Allah,"
+  },
+  {
+   "s": 2284.4,
+   "e": 2289.8,
+   "ar": "لأن ذلك من القول على الله بلا علم",
+   "en": "because that is speaking about Allah without knowledge."
+  },
+  {
+   "s": 2289.8,
+   "e": 2293.4,
+   "ar": "أتقدم معنا يا إخوة",
+   "en": "It has preceded with us, brothers,"
+  },
+  {
+   "s": 2293.4,
+   "e": 2307.1,
+   "ar": "أن القياس الذي فيه ضرب المثل يمتنع في حق الله",
+   "en": "that analogy in which a likeness is put forth is impossible regarding Allah,"
+  },
+  {
+   "s": 2307.1,
+   "e": 2311.2,
+   "ar": "فلا يستعمل في حق الله قياس الشمول",
+   "en": "so inclusive analogy is not used regarding Allah,"
+  },
+  {
+   "s": 2311.2,
+   "e": 2316.3,
+   "ar": "وقياس الشمول يا إخوة هو الاشتراك في الجنس",
+   "en": "and inclusive analogy, brothers, is sharing in a genus,"
+  },
+  {
+   "s": 2316.3,
+   "e": 2323.9,
+   "ar": "الاشتراك في الجنس يكون الجامع هو الجنس",
+   "en": "sharing in a genus, where the common factor is the genus,"
+  },
+  {
+   "s": 2323.9,
+   "e": 2327.8,
+   "ar": "وهذا لا يجوز استعماله في حق الله",
+   "en": "and this is not permissible to use regarding Allah,"
+  },
+  {
+   "s": 2327.8,
+   "e": 2329.9,
+   "ar": "لا في الإثبات ولا في النفي",
+   "en": "neither in affirmation nor in negation,"
+  },
+  {
+   "s": 2329.9,
+   "e": 2333.6,
+   "ar": "فما يأتي إنسان",
+   "en": "so a person should not come"
+  },
+  {
+   "s": 2333.6,
+   "e": 2335.1,
+   "ar": "يقول",
+   "en": "and say:"
+  },
+  {
+   "s": 2335.1,
+   "e": 2338.4,
+   "ar": "الله عز وجل حي",
+   "en": "Allah, the Mighty and Majestic, is living,"
+  },
+  {
+   "s": 2338.4,
+   "e": 2341.9,
+   "ar": "والإنسان حي",
+   "en": "and man is living,"
+  },
+  {
+   "s": 2341.9,
+   "e": 2346.8,
+   "ar": "فيشتركان في جنس الحياة",
+   "en": "so they share in the genus of life,"
+  },
+  {
+   "s": 2346.8,
+   "e": 2350.2,
+   "ar": "فحياة الله كحياة الإنسان",
+   "en": "so Allah's life is like man's life."
+  },
+  {
+   "s": 2350.2,
+   "e": 2352.3,
+   "ar": "نقول هذا باطل",
+   "en": "We say this is false:"
+  },
+  {
+   "s": 2352.3,
+   "e": 2354.8,
+   "ar": "الله عز وجل ليس كمثله",
+   "en": "there is nothing like Allah, the Mighty and Majestic,"
+  },
+  {
+   "s": 2354.8,
+   "e": 2358.3,
+   "ar": "شيء",
+   "en": "nothing."
+  },
+  {
+   "s": 2358.3,
+   "e": 2359.7,
+   "ar": "أو يأتي آخر",
+   "en": "Or another comes"
+  },
+  {
+   "s": 2359.7,
+   "e": 2362.5,
+   "ar": "في النفي",
+   "en": "with negation"
+  },
+  {
+   "s": 2362.5,
+   "e": 2365.8,
+   "ar": "فيقول الله حي",
+   "en": "and says: Allah is living,"
+  },
+  {
+   "s": 2365.8,
+   "e": 2368.8,
+   "ar": "والإنسان حي",
+   "en": "and man is living,"
+  },
+  {
+   "s": 2368.8,
+   "e": 2371.8,
+   "ar": "فتكون",
+   "en": "so then"
+  },
+  {
+   "s": 2371.8,
+   "e": 2373.9,
+   "ar": "حياة الله",
+   "en": "Allah's life would be"
+  },
+  {
+   "s": 2373.9,
+   "e": 2375.3,
+   "ar": "كحياة الإنسان",
+   "en": "like man's life,"
+  },
+  {
+   "s": 2375.3,
+   "e": 2376.5,
+   "ar": "وهذا باطل",
+   "en": "and this is false,"
+  },
+  {
+   "s": 2376.5,
+   "e": 2379.1,
+   "ar": "فنؤول الحياة",
+   "en": "so we reinterpret the life,"
+  },
+  {
+   "s": 2379.1,
+   "e": 2380.2,
+   "ar": "بغير ظاهرها",
+   "en": "taking it away from its apparent meaning."
+  },
+  {
+   "s": 2380.2,
+   "e": 2385.5,
+   "ar": "نقول ما دعاك إلى هذا التأويل",
+   "en": "We say: what drove you to this reinterpretation"
+  },
+  {
+   "s": 2385.5,
+   "e": 2387.6,
+   "ar": "إلا أنك ضربت لله",
+   "en": "except that you put forth for Allah"
+  },
+  {
+   "s": 2387.6,
+   "e": 2388.8,
+   "ar": "المثل",
+   "en": "a similitude"
+  },
+  {
+   "s": 2388.8,
+   "e": 2392.0,
+   "ar": "وقسط بقياس الشمول",
+   "en": "and made an analogy, with inclusive analogy,"
+  },
+  {
+   "s": 2392.0,
+   "e": 2394.9,
+   "ar": "أو قياس التمثيل",
+   "en": "or analogy of likeness,"
+  },
+  {
+   "s": 2394.9,
+   "e": 2397.2,
+   "ar": "الذي يكون الجامع فيه العلة",
+   "en": "in which the common factor is the cause,"
+  },
+  {
+   "s": 2397.2,
+   "e": 2399.6,
+   "ar": "التسوية بين الفرع والأصل",
+   "en": "equating the branch with the root"
+  },
+  {
+   "s": 2399.6,
+   "e": 2401.9,
+   "ar": "بعلة واحدة",
+   "en": "by one cause,"
+  },
+  {
+   "s": 2402.7,
+   "e": 2405.0,
+   "ar": "وهذا أيضا لا يجوز استعماله في حق الله",
+   "en": "and this too is not permissible to use regarding Allah,"
+  },
+  {
+   "s": 2405.0,
+   "e": 2407.4,
+   "ar": "هو من ضرب الأمثال لله",
+   "en": "it is part of putting forth similitudes for Allah,"
+  },
+  {
+   "s": 2407.4,
+   "e": 2410.3,
+   "ar": "فيأتي إنسان في الإثبات",
+   "en": "so a person comes in affirmation"
+  },
+  {
+   "s": 2410.3,
+   "e": 2415.5,
+   "ar": "فيقول لله يد لها أصابع",
+   "en": "and says: Allah has a hand with fingers,"
+  },
+  {
+   "s": 2415.5,
+   "e": 2419.5,
+   "ar": "وللإنسان يد لها أصابع",
+   "en": "and man has a hand with fingers,"
+  },
+  {
+   "s": 2419.5,
+   "e": 2425.5,
+   "ar": "فيد الله كيد الإنسان بجامع الأصابع في كل",
+   "en": "so Allah's hand is like man's hand, the common factor being the fingers in each."
+  },
+  {
+   "s": 2425.5,
+   "e": 2428.1,
+   "ar": "نقول هذا ضلال",
+   "en": "We say this is misguidance:"
+  },
+  {
+   "s": 2428.1,
+   "e": 2431.5,
+   "ar": "ليس كمثله شيء",
+   "en": "there is nothing like Him."
+  },
+  {
+   "s": 2433.2,
+   "e": 2435.0,
+   "ar": "أو يأتي إنسان فيقول",
+   "en": "Or a person comes and says:"
+  },
+  {
+   "s": 2435.0,
+   "e": 2439.1,
+   "ar": "النصوص تدل على أن لله يدا",
+   "en": "the texts indicate that Allah has a hand,"
+  },
+  {
+   "s": 2439.1,
+   "e": 2445.9,
+   "ar": "وللإنسان يد فيد الله كيد الإنسان",
+   "en": "and man has a hand, so Allah's hand is like man's hand,"
+  },
+  {
+   "s": 2445.9,
+   "e": 2450.2,
+   "ar": "فوجب أن نؤول اليد بالقدرة",
+   "en": "so we must reinterpret the hand as power."
+  },
+  {
+   "s": 2450.2,
+   "e": 2455.2,
+   "ar": "نقول هذا ضلال",
+   "en": "We say this is misguidance,"
+  },
+  {
+   "s": 2455.2,
+   "e": 2457.8,
+   "ar": "لأنك أولا شبهت",
+   "en": "because first you likened,"
+  },
+  {
+   "s": 2457.8,
+   "e": 2463.7,
+   "ar": "ثم بجهلك ظننت أنك نزهت",
+   "en": "then in your ignorance you thought that you had declared Him free,"
+  },
+  {
+   "s": 2464.2,
+   "e": 2470.1,
+   "ar": "فأثبت ما لم يثبت",
+   "en": "so you affirmed what is not established"
+  },
+  {
+   "s": 2470.1,
+   "e": 2474.2,
+   "ar": "ونزهت على غير الوجه الصحيح",
+   "en": "and declared Him free in an incorrect way,"
+  },
+  {
+   "s": 2475.1,
+   "e": 2477.5,
+   "ar": "لأنك في أول شيء في ذهنك",
+   "en": "because first, in your mind,"
+  },
+  {
+   "s": 2477.5,
+   "e": 2480.8,
+   "ar": "أثبتت اليد التي يمثل يد الناس",
+   "en": "you affirmed the hand that resembles people's hand,"
+  },
+  {
+   "s": 2480.8,
+   "e": 2484.8,
+   "ar": "ثم نزهت الله عن ذلك",
+   "en": "then you declared Allah free of that,"
+  },
+  {
+   "s": 2484.8,
+   "e": 2487.3,
+   "ar": "والله عز وجل ليس كمثله",
+   "en": "while there is nothing like Allah, the Mighty and Majestic,"
+  },
+  {
+   "s": 2487.3,
+   "e": 2490.3,
+   "ar": "شيء سبحانه وتعالى",
+   "en": "nothing, glorified and exalted is He."
+  },
+  {
+   "s": 2490.3,
+   "e": 2493.3,
+   "ar": "وإنما يستعمل في حق الله قياس",
+   "en": "Rather, what is used regarding Allah is the analogy"
+  },
+  {
+   "s": 2493.3,
+   "e": 2496.2,
+   "ar": "يعني الأولى",
+   "en": "that is, of the greater,"
+  },
+  {
+   "s": 2496.2,
+   "e": 2499.5,
+   "ar": "قياس الأولى",
+   "en": "the a fortiori analogy (qiyas al-awla),"
+  },
+  {
+   "s": 2499.5,
+   "e": 2503.5,
+   "ar": "وهذا القياس له كلية عند أهل العلم",
+   "en": "and this analogy has a universal rule with the people of knowledge:"
+  },
+  {
+   "s": 2503.5,
+   "e": 2511.2,
+   "ar": "المخلوق لا يكون أكمل من الخالق",
+   "en": "the creature cannot be more perfect than the Creator,"
+  },
+  {
+   "s": 2511.2,
+   "e": 2515.4,
+   "ar": "الخالق أكمل من المخلوق",
+   "en": "the Creator is more perfect than the creature,"
+  },
+  {
+   "s": 2515.4,
+   "e": 2520.6,
+   "ar": "وإذاك يستخدم قياس الأولى في الإثبات والنفي",
+   "en": "and therefore the a fortiori analogy is used in affirmation and negation:"
+  },
+  {
+   "s": 2520.6,
+   "e": 2533.9,
+   "ar": "فكل كمال لا يعد نقصا بوجه من الوجوه",
+   "en": "every perfection that is not considered a deficiency in any way,"
+  },
+  {
+   "s": 2533.9,
+   "e": 2537.7,
+   "ar": "وهبه الخالق للمخلوق",
+   "en": "which the Creator has given to the creature,"
+  },
+  {
+   "s": 2537.7,
+   "e": 2542.2,
+   "ar": "فالله أولى به على وجه الكمال",
+   "en": "then Allah is more entitled to it in its perfect form;"
+  },
+  {
+   "s": 2542.2,
+   "e": 2547.6,
+   "ar": "كل كمال لا يعد نقصا",
+   "en": "every perfection that is not considered a deficiency"
+  },
+  {
+   "s": 2547.6,
+   "e": 2549.8,
+   "ar": "بوجه من الوجوه",
+   "en": "in any way,"
+  },
+  {
+   "s": 2549.8,
+   "e": 2552.8,
+   "ar": "وهبه الخالق للمخلوق",
+   "en": "which the Creator gave to the creature,"
+  },
+  {
+   "s": 2552.8,
+   "e": 2557.4,
+   "ar": "فالله أولى به على وجه الكمال",
+   "en": "Allah is more entitled to it in its perfect form,"
+  },
+  {
+   "s": 2557.4,
+   "e": 2560.7,
+   "ar": "لأنه لو لم يكن ذلك كذلك",
+   "en": "because if it were not so,"
+  },
+  {
+   "s": 2560.7,
+   "e": 2564.4,
+   "ar": "لكان المخلوق أكمل من الخالق",
+   "en": "the creature would be more perfect than the Creator,"
+  },
+  {
+   "s": 2564.4,
+   "e": 2573.9,
+   "ar": "وكل نقص ينزه عنه المخلوق لا لنقصه",
+   "en": "and every deficiency that the creature is declared free of, not because of the creature's deficiency,"
+  },
+  {
+   "s": 2573.9,
+   "e": 2580.3,
+   "ar": "فالله أولى أن ينزه عنه",
+   "en": "Allah is even more entitled to be declared free of it,"
+  },
+  {
+   "s": 2580.3,
+   "e": 2585.9,
+   "ar": "كل نقص ينزه عنه المخلوق لا لنقصه",
+   "en": "every deficiency that the creature is declared free of, not because of its deficiency,"
+  },
+  {
+   "s": 2585.9,
+   "e": 2593.2,
+   "ar": "لأنه قد يعد الشيء نقصا في المخلوق لنقصه",
+   "en": "because a thing may be considered a deficiency in a creature due to its deficiency,"
+  },
+  {
+   "s": 2593.2,
+   "e": 2596.8,
+   "ar": "مثل أن يكون الرجل بلا ولد",
+   "en": "such as a man being without a child:"
+  },
+  {
+   "s": 2596.8,
+   "e": 2601.3,
+   "ar": "هذا يعد نقصا",
+   "en": "this is considered a deficiency"
+  },
+  {
+   "s": 2601.3,
+   "e": 2606.4,
+   "ar": "لأن الإنسان بحاجة إلى الولد",
+   "en": "because a person is in need of a child,"
+  },
+  {
+   "s": 2606.4,
+   "e": 2608.7,
+   "ar": "هذا ما يدخل معنا",
+   "en": "and this does not enter with us here,"
+  },
+  {
+   "s": 2608.7,
+   "e": 2620.6,
+   "ar": "كل نقص ينزه عنه المخلوق لا لنقصه فالله أولى أن ينزه عنه سبحانه وتعالى",
+   "en": "so every deficiency the creature is declared free of, not because of its deficiency, Allah, glorified and exalted is He, is even more entitled to be declared free of."
+  },
+  {
+   "s": 2620.6,
+   "e": 2631.7,
+   "ar": "قال رحمه الله وقوله قل إنما حرم ربي الفواحش ما ظهر منها وما بطن والإثم والبغي بغير الحق",
+   "en": "He, may Allah have mercy on him, said: \"And His saying: 'Say: My Lord has only forbidden shameful deeds, what is apparent of them and what is concealed, and sin, and oppression without right,"
+  },
+  {
+   "s": 2631.7,
+   "e": 2637.8,
+   "ar": "وأن تشركوا بالله ما لم ينزل به سلطانا وأن تقولوا على الله ما لا تعلمون",
+   "en": "and that you associate with Allah that for which He has not sent down any authority, and that you say about Allah what you do not know.'\" (7:33)"
+  },
+  {
+   "s": 2637.8,
+   "e": 2657.7,
+   "ar": "نعم قل يا محمد ما حرم ربي عليكم شيئا ليحرمكم منه",
+   "en": "Yes, say, O Muhammad: My Lord has not forbidden anything to you in order to deprive you of it,"
+  },
+  {
+   "s": 2657.7,
+   "e": 2671.7,
+   "ar": "وإنما حرم عليكم ما فيه الشر والسوء فحرم ربي الفواحش",
+   "en": "rather He forbade you what contains evil and harm, so my Lord forbade the shameful deeds (fawahish)"
+  },
+  {
+   "s": 2671.7,
+   "e": 2675.6,
+   "ar": "التي تعاظم فحشها",
+   "en": "whose shamefulness is grave,"
+  },
+  {
+   "s": 2675.6,
+   "e": 2679.2,
+   "ar": "وهي كبائر الذنوب",
+   "en": "and these are the major sins,"
+  },
+  {
+   "s": 2679.2,
+   "e": 2683.0,
+   "ar": "ما ظهر منها وما بطن",
+   "en": "\"what is apparent of them and what is concealed.\""
+  },
+  {
+   "s": 2683.0,
+   "e": 2684.3,
+   "ar": "بعض هالعلم قال",
+   "en": "Some of the people of knowledge said"
+  },
+  {
+   "s": 2684.3,
+   "e": 2688.5,
+   "ar": "ما ظهر منها أي ما يجاهر به",
+   "en": "\"what is apparent of them,\" that is, what is done openly,"
+  },
+  {
+   "s": 2688.5,
+   "e": 2693.6,
+   "ar": "وما بطن أي ما يسر به",
+   "en": "and \"what is concealed,\" that is, what is done in secret,"
+  },
+  {
+   "s": 2693.6,
+   "e": 2700.1,
+   "ar": "فالفواحش قد تكون أمورا سرية",
+   "en": "so the shameful deeds may be secret matters"
+  },
+  {
+   "s": 2700.1,
+   "e": 2701.7,
+   "ar": "وقد تكون أمورا ظاهرة",
+   "en": "and may be open matters,"
+  },
+  {
+   "s": 2701.7,
+   "e": 2710.7,
+   "ar": "وبعض هالعلم قال ما ظهر فحشه وبان وعرفه العقلاء",
+   "en": "and some of the people of knowledge said: that whose shamefulness is apparent and clear and known to the rational,"
+  },
+  {
+   "s": 2710.7,
+   "e": 2718.0,
+   "ar": "وما خفي عليهم فحشه والإثم",
+   "en": "and that whose shamefulness is hidden from them. \"And sin\":"
+  },
+  {
+   "s": 2718.0,
+   "e": 2734.0,
+   "ar": "قال أكثر هالعلم كل ذنب كل معصية وكل معصية ضارة",
+   "en": "most of the people of knowledge said: every sin, every disobedience, and every disobedience is harmful,"
+  },
+  {
+   "s": 2734.0,
+   "e": 2744.0,
+   "ar": "وقال بعض هالعلم الإثم هو الخمر لأن الخمر مجمع الآثاب",
+   "en": "and some of the people of knowledge said \"sin\" is wine, because wine is the gathering of sins:"
+  },
+  {
+   "s": 2744.0,
+   "e": 2747.6,
+   "ar": "إذا شرب الإنسان الخامر",
+   "en": "if a person drinks wine"
+  },
+  {
+   "s": 2747.6,
+   "e": 2748.6,
+   "ar": "ذهب عقله",
+   "en": "his reason leaves him"
+  },
+  {
+   "s": 2748.6,
+   "e": 2751.5,
+   "ar": "فلا يقف عند حد",
+   "en": "and he stops at no limit,"
+  },
+  {
+   "s": 2751.5,
+   "e": 2754.7,
+   "ar": "لكن الأولى أولى",
+   "en": "but the first is more fitting,"
+  },
+  {
+   "s": 2754.7,
+   "e": 2756.1,
+   "ar": "الأول أولى",
+   "en": "the first is more fitting:"
+  },
+  {
+   "s": 2756.1,
+   "e": 2758.7,
+   "ar": "أن الإثم هو كل ذنب",
+   "en": "that sin is every sin,"
+  },
+  {
+   "s": 2758.7,
+   "e": 2761.7,
+   "ar": "والبغي بغير الحق",
+   "en": "and \"oppression without right\""
+  },
+  {
+   "s": 2761.7,
+   "e": 2765.0,
+   "ar": "الظلم والاعتداء",
+   "en": "is injustice and transgression"
+  },
+  {
+   "s": 2765.0,
+   "e": 2767.6,
+   "ar": "بغير حق",
+   "en": "without right,"
+  },
+  {
+   "s": 2767.6,
+   "e": 2776.1,
+   "ar": "إلا أن تقتصوا",
+   "en": "except when you take retribution"
+  },
+  {
+   "s": 2776.1,
+   "e": 2784.2,
+   "ar": "بإذن الله على ما شرع الله فإنه ليس ظلما بل عدل",
+   "en": "by Allah's permission, according to what Allah legislated, for that is not injustice but justice,"
+  },
+  {
+   "s": 2784.2,
+   "e": 2797.9,
+   "ar": "بغير حق يا إخوة بغير الحق",
+   "en": "\"without right,\" brothers, \"without right\":"
+  },
+  {
+   "s": 2797.9,
+   "e": 2801.2,
+   "ar": "لا يوجد ظلم بحق",
+   "en": "there is no injustice that is rightful"
+  },
+  {
+   "s": 2801.2,
+   "e": 2806.2,
+   "ar": "إلا في الصورة",
+   "en": "except in appearance,"
+  },
+  {
+   "s": 2806.2,
+   "e": 2810.6,
+   "ar": "فقد تكون الصورة صورة ظلم واعتداء وهي في الحقيقة عدل",
+   "en": "for the appearance may be that of injustice and transgression while in reality it is justice,"
+  },
+  {
+   "s": 2810.6,
+   "e": 2814.9,
+   "ar": "وذلك في مقام الاقتصاص",
+   "en": "and that is in the case of retribution"
+  },
+  {
+   "s": 2814.9,
+   "e": 2819.8,
+   "ar": "الذي أذن الله به على وفق شرعه",
+   "en": "that Allah permitted according to His law,"
+  },
+  {
+   "s": 2819.8,
+   "e": 2827.8,
+   "ar": "فهذا عدل وليس ظلما",
+   "en": "so this is justice and not injustice,"
+  },
+  {
+   "s": 2827.8,
+   "e": 2833.4,
+   "ar": "وأن تشركوا بالله ما لم ينزل به سلطانا",
+   "en": "\"and that you associate with Allah that for which He has not sent down any authority\":"
+  },
+  {
+   "s": 2833.4,
+   "e": 2837.6,
+   "ar": "هذا من عطف الخاص على العام",
+   "en": "this is joining the specific to the general,"
+  },
+  {
+   "s": 2837.6,
+   "e": 2841.0,
+   "ar": "لأن هذا يا إخوة من الفواحش",
+   "en": "because this, brothers, is among the shameful deeds,"
+  },
+  {
+   "s": 2841.0,
+   "e": 2846.2,
+   "ar": "هذا من الفواحش أكبر الكبائر",
+   "en": "this is among the shameful deeds, the greatest of major sins,"
+  },
+  {
+   "s": 2846.2,
+   "e": 2852.2,
+   "ar": "وخص بالذكر لأنه أكبر الكبائر",
+   "en": "and it was singled out for mention because it is the greatest of major sins,"
+  },
+  {
+   "s": 2852.2,
+   "e": 2858.6,
+   "ar": "وأن تشركوا بالله ما لم ينزل به سلطانا",
+   "en": "\"and that you associate with Allah that for which He has not sent down any authority,\""
+  },
+  {
+   "s": 2858.6,
+   "e": 2861.5,
+   "ar": "ما لم ينزل به سلطانا",
+   "en": "\"for which He has not sent down any authority\":"
+  },
+  {
+   "s": 2861.5,
+   "e": 2866.0,
+   "ar": "قال العلماء هذا قيد لبيان الواقع",
+   "en": "the scholars said this is a qualification to show the reality,"
+  },
+  {
+   "s": 2866.0,
+   "e": 2870.6,
+   "ar": "وليس لإخراج شيء",
+   "en": "not to exclude anything:"
+  },
+  {
+   "s": 2870.6,
+   "e": 2875.9,
+   "ar": "كل الشرك لم ينزل الله به سلطانا",
+   "en": "all polytheism is that for which Allah has sent down no authority,"
+  },
+  {
+   "s": 2875.9,
+   "e": 2885.0,
+   "ar": "وأن تقولوا على الله ما لا تعلمون",
+   "en": "\"and that you say about Allah what you do not know\":"
+  },
+  {
+   "s": 2885.0,
+   "e": 2891.5,
+   "ar": "فهذا مما حرمه الله عز وجل",
+   "en": "this is among what Allah, the Mighty and Majestic, forbade:"
+  },
+  {
+   "s": 2891.5,
+   "e": 2895.8,
+   "ar": "أن تقولوا على الله ما لا تعلمون",
+   "en": "that you say about Allah what you do not know,"
+  },
+  {
+   "s": 2895.8,
+   "e": 2900.6,
+   "ar": "في ذاته في صفاته في دينه في شرعه",
+   "en": "about His essence, His attributes, His religion and His law,"
+  },
+  {
+   "s": 2900.6,
+   "e": 2910.0,
+   "ar": "فالتمثيل والتشبيه في الصفات",
+   "en": "so likening and making similar in the attributes"
+  },
+  {
+   "s": 2910.0,
+   "e": 2913.2,
+   "ar": "قول على الله بلا علم",
+   "en": "is speaking about Allah without knowledge,"
+  },
+  {
+   "s": 2913.2,
+   "e": 2914.1,
+   "ar": "حرمه الله",
+   "en": "which Allah forbade,"
+  },
+  {
+   "s": 2914.1,
+   "e": 2920.4,
+   "ar": "والتأويل وصرف اللفظ عن ظاهره بغير دليل",
+   "en": "and reinterpreting and diverting the wording from its apparent meaning without evidence"
+  },
+  {
+   "s": 2920.4,
+   "e": 2925.0,
+   "ar": "قول على الله بغير علم",
+   "en": "is speaking about Allah without knowledge,"
+  },
+  {
+   "s": 2925.0,
+   "e": 2930.6,
+   "ar": "والعلم هو ما عليه أهل السنة والجماعة",
+   "en": "and knowledge is what Ahl al-Sunnah wa'l-Jama'ah are upon,"
+  },
+  {
+   "s": 2930.6,
+   "e": 2938.8,
+   "ar": "الذي يطابق القرآن لفظاً ومعنى كما تقدم معنا",
+   "en": "which matches the Quran in wording and meaning, as preceded with us."
+  },
+  {
+   "s": 2938.8,
+   "e": 2957.3,
+   "ar": "ثم بعد ذلك سيبدأ شيخ الإسلام بن تيمين رحمه الله بذكر المسائل الكبار المتعلقة بالصفات أو مسائل الصفات الكبار التي وقع فيها النزاع من الفرق",
+   "en": "Then after that Shaykh al-Islam Ibn Taymiyyah, may Allah have mercy on him, will begin to mention the major issues related to the attributes, or the major issues of the attributes over which the sects disputed,"
+  },
+  {
+   "s": 2957.3,
+   "e": 2961.3,
+   "ar": "ونازع أهل السنة والجماعة",
+   "en": "and disputed with Ahl al-Sunnah wa'l-Jama'ah:"
+  },
+  {
+   "s": 2961.3,
+   "e": 2963.2,
+   "ar": "سيتكلم عن الاستواء",
+   "en": "he will speak about the rising over the Throne (istiwa'),"
+  },
+  {
+   "s": 2963.2,
+   "e": 2966.6,
+   "ar": "وعن علو الله سبحانه وتعالى",
+   "en": "about the highness of Allah, glorified and exalted is He,"
+  },
+  {
+   "s": 2966.6,
+   "e": 2971.7,
+   "ar": "وعن كلام الله سبحانه وتعالى",
+   "en": "and about the speech of Allah, glorified and exalted is He,"
+  },
+  {
+   "s": 2971.7,
+   "e": 2975.7,
+   "ar": "وسنستعرض هذه المسائل إن شاء الله عز وجل",
+   "en": "and we will go through these issues, if Allah, the Mighty and Majestic, wills."
+  },
+  {
+   "s": 2975.7,
+   "e": 2980.6,
+   "ar": "شيخ الإسلام يسير على طريقة علمية بديعة",
+   "en": "Shaykh al-Islam follows a marvelous scholarly method:"
+  },
+  {
+   "s": 2980.6,
+   "e": 2985.7,
+   "ar": "كما قلت لكم بدأ بالمقصد الأول",
+   "en": "as I said to you, he began with the first objective,"
+  },
+  {
+   "s": 2985.7,
+   "e": 2988.4,
+   "ar": "وهو المتعلق بالقرآن",
+   "en": "which relates to the Quran"
+  },
+  {
+   "s": 2988.4,
+   "e": 2992.9,
+   "ar": "وبيان أن عقيدة أهل السنة والجماعة",
+   "en": "and showing that the creed of Ahl al-Sunnah wa'l-Jama'ah"
+  },
+  {
+   "s": 2992.9,
+   "e": 2999.5,
+   "ar": "مطابقة للقرآن في كل شيء",
+   "en": "matches the Quran in everything,"
+  },
+  {
+   "s": 2999.5,
+   "e": 3004.6,
+   "ar": "ثم ذكر طريقة أهل السنة والجماعة في الإثبات",
+   "en": "then he mentioned the method of Ahl al-Sunnah wa'l-Jama'ah in affirmation"
+  },
+  {
+   "s": 3004.6,
+   "e": 3008.4,
+   "ar": "وبين ذلك بالآيات",
+   "en": "and showed that with the verses,"
+  },
+  {
+   "s": 3008.4,
+   "e": 3014.0,
+   "ar": "ثم ذكر طريقة أهل السنة والجماعة في النفي",
+   "en": "then he mentioned the method of Ahl al-Sunnah wa'l-Jama'ah in negation"
+  },
+  {
+   "s": 3014.0,
+   "e": 3017.0,
+   "ar": "وبين ذلك بالآيات",
+   "en": "and showed that with the verses,"
+  },
+  {
+   "s": 3017.0,
+   "e": 3021.1,
+   "ar": "ثم سيعود إلى المسائل الكبرى",
+   "en": "then he will return to the major issues"
+  },
+  {
+   "s": 3021.1,
+   "e": 3027.9,
+   "ar": "في الصفات التي وقع فيها نزاع من الفرق",
+   "en": "in the attributes over which dispute occurred from the sects"
+  },
+  {
+   "s": 3027.9,
+   "e": 3031.0,
+   "ar": "التي خالفت أهل السنة والجماعة",
+   "en": "that opposed Ahl al-Sunnah wa'l-Jama'ah,"
+  },
+  {
+   "s": 3031.0,
+   "e": 3034.4,
+   "ar": "ثم ينتقل إلى المقصد الثاني",
+   "en": "then he will move to the second objective,"
+  },
+  {
+   "s": 3034.4,
+   "e": 3038.6,
+   "ar": "وهو بيان أن عقيدة أهل السنة والجماعة",
+   "en": "which is to show that the creed of Ahl al-Sunnah wa'l-Jama'ah"
+  },
+  {
+   "s": 3038.6,
+   "e": 3040.3,
+   "ar": "هي عقيدة رسول الله",
+   "en": "is the creed of the Messenger of Allah,"
+  },
+  {
+   "s": 3040.3,
+   "e": 3043.8,
+   "ar": "صلى الله عليه وسلم",
+   "en": "peace and blessings be upon him,"
+  },
+  {
+   "s": 3043.8,
+   "e": 3046.5,
+   "ar": "ولعلنا نقف عند هذا الموطن",
+   "en": "and perhaps we stop at this point"
+  },
+  {
+   "s": 3046.5,
+   "e": 3050.1,
+   "ar": "ونجيب عن شيء من أسئلة إخواننا",
+   "en": "and answer some of our brothers' questions."
+  },
+  {
+   "s": 3050.1,
+   "e": 3053.1,
+   "ar": "جزاكم الله خيرا",
+   "en": "May Allah reward you with good,"
+  },
+  {
+   "s": 3053.1,
+   "e": 3054.5,
+   "ar": "مبارك الله فيكم",
+   "en": "may Allah bless you"
+  },
+  {
+   "s": 3054.5,
+   "e": 3056.2,
+   "ar": "ونفعنا الله بما سمعنا",
+   "en": "and benefit us by what we heard."
+  },
+  {
+   "s": 3056.2,
+   "e": 3058.7,
+   "ar": "حصل الله لكم هذا يقول",
+   "en": "May Allah grant you good. This one says:"
+  },
+  {
+   "s": 3058.7,
+   "e": 3060.9,
+   "ar": "من مقصود بفهم السلف",
+   "en": "What is meant by the understanding of the Salaf,"
+  },
+  {
+   "s": 3060.9,
+   "e": 3065.6,
+   "ar": "وهل نحن ملزمون بفهم السلف للكتاب والسنة",
+   "en": "and are we bound by the understanding of the Salaf of the Book and the Sunnah,"
+  },
+  {
+   "s": 3065.6,
+   "e": 3067.1,
+   "ar": "وما الأدلة على ذلك",
+   "en": "and what are the evidences for that?"
+  },
+  {
+   "s": 3067.1,
+   "e": 3069.1,
+   "ar": "فهم السلف",
+   "en": "The understanding of the Salaf"
+  },
+  {
+   "s": 3069.1,
+   "e": 3075.5,
+   "ar": "هو فهم صحابة رسول الله صلى الله عليه وسلم لدين الله",
+   "en": "is the understanding by the Companions of the Messenger of Allah, peace and blessings be upon him, of Allah's religion,"
+  },
+  {
+   "s": 3075.5,
+   "e": 3082.2,
+   "ar": "الذي تعلموه من رسول الله صلى الله عليه وسلم",
+   "en": "which they learned from the Messenger of Allah, peace and blessings be upon him,"
+  },
+  {
+   "s": 3082.2,
+   "e": 3084.5,
+   "ar": "ثم من بعدهم تبع لهم",
+   "en": "then those after them follow them,"
+  },
+  {
+   "s": 3084.5,
+   "e": 3089.3,
+   "ar": "فمن وافق ما عليه الصحابة فهو من السلف",
+   "en": "so whoever agrees with what the Companions were upon is of the Salaf,"
+  },
+  {
+   "s": 3089.3,
+   "e": 3094.8,
+   "ar": "ومن خالف فهو من الخلف",
+   "en": "and whoever opposes it is of the khalaf (later ones),"
+  },
+  {
+   "s": 3094.8,
+   "e": 3102.3,
+   "ar": "والواجب هو الأخذ بفهم السلف الصالح",
+   "en": "and what is obligatory is to take the understanding of the righteous Salaf,"
+  },
+  {
+   "s": 3102.3,
+   "e": 3105.4,
+   "ar": "رضوان الله عليهم",
+   "en": "may Allah be pleased with them,"
+  },
+  {
+   "s": 3105.4,
+   "e": 3111.9,
+   "ar": "فما أجمع عليه لا يجوز أن يحدث غيره",
+   "en": "so whatever they agreed upon, it is not permissible to introduce anything else,"
+  },
+  {
+   "s": 3111.9,
+   "e": 3127.5,
+   "ar": "وما اختلف فيه فيجب الترجيح بين أقوالهم في فهم النصوص",
+   "en": "and whatever they differed over, one must weigh between their sayings in understanding the texts,"
+  },
+  {
+   "s": 3127.5,
+   "e": 3131.0,
+   "ar": "يعني ما أجمع عليه مثل العقيدة",
+   "en": "that is, what they agreed upon, like creed:"
+  },
+  {
+   "s": 3131.0,
+   "e": 3139.7,
+   "ar": "أجمع عليها فيلزمنا أن نأخذ بفهم السلف في العقيدة",
+   "en": "they agreed upon it, so we are bound to take the understanding of the Salaf in creed,"
+  },
+  {
+   "s": 3139.7,
+   "e": 3141.5,
+   "ar": "قول واحدة",
+   "en": "one saying;"
+  },
+  {
+   "s": 3141.5,
+   "e": 3145.9,
+   "ar": "ما اختلفوا فيه مثل تفسير بعض النصوص في الأحكام",
+   "en": "what they differed over, such as the interpretation of some texts on rulings"
+  },
+  {
+   "s": 3145.9,
+   "e": 3152.1,
+   "ar": "ونحو ذلك لا يجوز إحداث معنى جديد",
+   "en": "and the like, it is not permissible to introduce a new meaning,"
+  },
+  {
+   "s": 3152.1,
+   "e": 3158.4,
+   "ar": "وإنما الواجب أن نجمع بين أقوالهم أو نرجح",
+   "en": "rather what is obligatory is that we combine their sayings or prefer one,"
+  },
+  {
+   "s": 3158.4,
+   "e": 3166.6,
+   "ar": "والأدلة على ذلك كثيرة جدا",
+   "en": "and the evidences for that are very many,"
+  },
+  {
+   "s": 3166.6,
+   "e": 3173.1,
+   "ar": "وقد ذكرت أهمها ورؤوسها في رسالتي",
+   "en": "and I have mentioned the most important of them and their headings in my treatise"
+  },
+  {
+   "s": 3173.1,
+   "e": 3177.6,
+   "ar": "أصول أهل السنة هداية وأمان",
+   "en": "\"The Principles of Ahl al-Sunnah: Guidance and Security,\""
+  },
+  {
+   "s": 3177.6,
+   "e": 3180.3,
+   "ar": "وهي رسالة مطبوعة",
+   "en": "and it is a printed treatise,"
+  },
+  {
+   "s": 3180.3,
+   "e": 3187.3,
+   "ar": "ويعني في الحقيقة يحسن معرفة ما فيها",
+   "en": "and in truth it is good to know what is in it"
+  },
+  {
+   "s": 3187.3,
+   "e": 3191.7,
+   "ar": "ونشره بين الناس لصيانة الحق",
+   "en": "and spread it among people to protect the truth"
+  },
+  {
+   "s": 3191.7,
+   "e": 3195.7,
+   "ar": "والدفاع عن أهل السنة والجماعة",
+   "en": "and defend Ahl al-Sunnah wa'l-Jama'ah"
+  },
+  {
+   "s": 3195.7,
+   "e": 3200.6,
+   "ar": "مما ينسبه إليهم الظالمون زورا وكذبا",
+   "en": "against what the wrongdoers attribute to them falsely and deceitfully."
+  },
+  {
+   "s": 3200.6,
+   "e": 3203.9,
+   "ar": "أحسن الله إليكم هذا يقول",
+   "en": "May Allah be good to you. This one says:"
+  },
+  {
+   "s": 3203.9,
+   "e": 3206.0,
+   "ar": "رجل له حق أن يتقاعد",
+   "en": "A man has the right to retire"
+  },
+  {
+   "s": 3206.0,
+   "e": 3207.7,
+   "ar": "في إحدى الشركات",
+   "en": "in one of the companies,"
+  },
+  {
+   "s": 3207.7,
+   "e": 3209.2,
+   "ar": "لكنهم لا",
+   "en": "but they do not"
+  },
+  {
+   "s": 3209.2,
+   "e": 3211.8,
+   "ar": "يعطونه هذا التقاعد",
+   "en": "give him this retirement"
+  },
+  {
+   "s": 3211.8,
+   "e": 3214.2,
+   "ar": "إلا أن يدفع لهم مبلغا من المال",
+   "en": "unless he pays them a sum of money;"
+  },
+  {
+   "s": 3214.2,
+   "e": 3215.8,
+   "ar": "فما حكم ذلك",
+   "en": "what is the ruling on that,"
+  },
+  {
+   "s": 3215.8,
+   "e": 3218.0,
+   "ar": "وهل يأتم في دفعه",
+   "en": "and is he sinful in paying"
+  },
+  {
+   "s": 3218.0,
+   "e": 3218.6,
+   "ar": "لهذا المال",
+   "en": "this money?"
+  },
+  {
+   "s": 3218.6,
+   "e": 3221.7,
+   "ar": "هذا غير واضح",
+   "en": "This is unclear."
+  },
+  {
+   "s": 3221.7,
+   "e": 3225.2,
+   "ar": "هل هذا المال نظامي",
+   "en": "Is this money according to regulation,"
+  },
+  {
+   "s": 3225.2,
+   "e": 3227.0,
+   "ar": "بمعنى أن النظام",
+   "en": "in the sense that the regulation"
+  },
+  {
+   "s": 3227.0,
+   "e": 3229.2,
+   "ar": "يقتضي أن من يتقاعد",
+   "en": "requires that whoever retires"
+  },
+  {
+   "s": 3229.7,
+   "e": 3231.2,
+   "ar": "يدفع",
+   "en": "pay"
+  },
+  {
+   "s": 3231.2,
+   "e": 3233.6,
+   "ar": "مبلغا من المال",
+   "en": "a sum of money"
+  },
+  {
+   "s": 3233.6,
+   "e": 3234.5,
+   "ar": "من أجل",
+   "en": "in order"
+  },
+  {
+   "s": 3234.5,
+   "e": 3237.8,
+   "ar": "أن يحصل على الراتب التقاعد أو نحو ذلك",
+   "en": "to get the retirement salary or the like,"
+  },
+  {
+   "s": 3237.8,
+   "e": 3239.5,
+   "ar": "مما تنظمه الدولة",
+   "en": "of what the state regulates?"
+  },
+  {
+   "s": 3240.3,
+   "e": 3243.5,
+   "ar": "فإن كان ذلك نظاميا مما تنظمه الدولة",
+   "en": "If that is regulated by the state,"
+  },
+  {
+   "s": 3243.5,
+   "e": 3245.9,
+   "ar": "فقد ذكرت مرارا وتكرارا",
+   "en": "then I have mentioned time and again"
+  },
+  {
+   "s": 3245.9,
+   "e": 3248.5,
+   "ar": "أن ما يكون للمتقاعدين",
+   "en": "that what goes to retirees,"
+  },
+  {
+   "s": 3249.2,
+   "e": 3251.5,
+   "ar": "سواء في التقاعد أو في التأمينات الاجتماعية",
+   "en": "whether in retirement or in social insurance,"
+  },
+  {
+   "s": 3252.2,
+   "e": 3254.5,
+   "ar": "إنما هو من التأمين التعاوني",
+   "en": "is only cooperative insurance,"
+  },
+  {
+   "s": 3255.4,
+   "e": 3258.5,
+   "ar": "الجائز الذي لا حرج فيه",
+   "en": "which is permissible with no objection,"
+  },
+  {
+   "s": 3259.4,
+   "e": 3261.8,
+   "ar": "وعلى القائمين عليه أن يتقوا الله",
+   "en": "and those in charge of it must fear Allah"
+  },
+  {
+   "s": 3261.8,
+   "e": 3264.3,
+   "ar": "وأن يجعلوه في الحلال",
+   "en": "and keep it within the lawful."
+  },
+  {
+   "s": 3264.3,
+   "e": 3282.8,
+   "ar": "أما إذا كان المقصود أن يدفع رشوة لهم حتى يحصل على تقاعده وإلا ينقصون حقه أو يضرونه ضرراً بالغاً",
+   "en": "But if what is meant is that he pays them a bribe so that he gets his retirement, otherwise they reduce his right or harm him severely,"
+  },
+  {
+   "s": 3282.8,
+   "e": 3285.0,
+   "ar": "فهذا في تفصيل",
+   "en": "then this has detail:"
+  },
+  {
+   "s": 3285.0,
+   "e": 3291.2,
+   "ar": "فإن كان يستطيع أن يشكوهم إلى المحكمة",
+   "en": "if he can complain about them to the court"
+  },
+  {
+   "s": 3291.2,
+   "e": 3293.4,
+   "ar": "أو إلى الجهة العليا",
+   "en": "or to the higher authority"
+  },
+  {
+   "s": 3293.4,
+   "e": 3295.4,
+   "ar": "ويحصل حقه",
+   "en": "and get his right,"
+  },
+  {
+   "s": 3295.4,
+   "e": 3296.9,
+   "ar": "فالواجب عليها أن يصبر",
+   "en": "then what is obligatory on him is to be patient,"
+  },
+  {
+   "s": 3296.9,
+   "e": 3300.6,
+   "ar": "ويرفع الأمر إلى الجهات المعنية",
+   "en": "raise the matter to the concerned bodies"
+  },
+  {
+   "s": 3300.6,
+   "e": 3304.6,
+   "ar": "ويصبر حتى يحصل حقه",
+   "en": "and be patient until he gets his right,"
+  },
+  {
+   "s": 3304.6,
+   "e": 3307.4,
+   "ar": "وإن كان لا يستطيع",
+   "en": "but if he cannot,"
+  },
+  {
+   "s": 3307.4,
+   "e": 3310.5,
+   "ar": "ولو فعل ما يحصل حقه",
+   "en": "and whatever he does he does not get his right,"
+  },
+  {
+   "s": 3310.5,
+   "e": 3312.0,
+   "ar": "لأنهم يسيطرون",
+   "en": "because they control"
+  },
+  {
+   "s": 3312.0,
+   "e": 3314.2,
+   "ar": "على الأمر",
+   "en": "the matter"
+  },
+  {
+   "s": 3314.2,
+   "e": 3317.0,
+   "ar": "ويحرمون حقه",
+   "en": "and deprive him of his right"
+  },
+  {
+   "s": 3317.0,
+   "e": 3318.2,
+   "ar": "اعتداءا",
+   "en": "unjustly,"
+  },
+  {
+   "s": 3318.2,
+   "e": 3319.6,
+   "ar": "وانسد الباب",
+   "en": "and the door is closed"
+  },
+  {
+   "s": 3319.6,
+   "e": 3322.1,
+   "ar": "ليحصل على حقه",
+   "en": "to getting his right"
+  },
+  {
+   "s": 3322.1,
+   "e": 3325.8,
+   "ar": "إلا بأن يدفع لهم",
+   "en": "except by paying them,"
+  },
+  {
+   "s": 3325.8,
+   "e": 3329.8,
+   "ar": "فإنه إذاك يجوز له أن يدفع لهم",
+   "en": "then in that case it is permissible for him to pay them,"
+  },
+  {
+   "s": 3329.8,
+   "e": 3332.3,
+   "ar": "وهو حرام عليهم",
+   "en": "and it is forbidden for them,"
+  },
+  {
+   "s": 3332.3,
+   "e": 3336.9,
+   "ar": "فهنا يجوز له أن يدفع",
+   "en": "so here it is permissible for him to pay."
+  },
+  {
+   "s": 3336.9,
+   "e": 3338.5,
+   "ar": "هذا ينبغي فقه",
+   "en": "This needs understanding,"
+  },
+  {
+   "s": 3338.5,
+   "e": 3340.4,
+   "ar": "لأني وجدت الناس يتوسعون",
+   "en": "because I have found people stretching"
+  },
+  {
+   "s": 3340.4,
+   "e": 3343.8,
+   "ar": "هذا متى يجوز",
+   "en": "this. When is it permissible?"
+  },
+  {
+   "s": 3343.8,
+   "e": 3346.2,
+   "ar": "إذا كان للإنسان حق",
+   "en": "If a person has a right,"
+  },
+  {
+   "s": 3346.2,
+   "e": 3349.1,
+   "ar": "حق خاص به",
+   "en": "a right specific to him,"
+  },
+  {
+   "s": 3349.1,
+   "e": 3351.1,
+   "ar": "ليس أمرا عاما",
+   "en": "not a general matter."
+  },
+  {
+   "s": 3351.1,
+   "e": 3353.2,
+   "ar": "بعض الناس مثلا يقول",
+   "en": "Some people for example say"
+  },
+  {
+   "s": 3353.2,
+   "e": 3355.6,
+   "ar": "يا أخي أنا حقي أن أتاجر في بلدي",
+   "en": "\"My brother, it is my right to trade in my country,"
+  },
+  {
+   "s": 3355.6,
+   "e": 3360.1,
+   "ar": "إذا إذا ما أعطوني إلا بأن أدفع رشوة",
+   "en": "so if they will only give it to me if I pay a bribe,"
+  },
+  {
+   "s": 3360.1,
+   "e": 3361.1,
+   "ar": "منعوني حقي لا",
+   "en": "they have denied me my right.\" No,"
+  },
+  {
+   "s": 3361.1,
+   "e": 3362.1,
+   "ar": "هذا حق عام",
+   "en": "this is a general right,"
+  },
+  {
+   "s": 3362.1,
+   "e": 3366.5,
+   "ar": "لكن إذا كان لك حق خاص",
+   "en": "but if you have a specific right"
+  },
+  {
+   "s": 3366.5,
+   "e": 3367.6,
+   "ar": "تستحقه",
+   "en": "that you are entitled to,"
+  },
+  {
+   "s": 3367.6,
+   "e": 3373.4,
+   "ar": "ومنعك منه ظالم متسلق",
+   "en": "and an overbearing wrongdoer keeps you from it:"
+  },
+  {
+   "s": 3373.4,
+   "e": 3379.8,
+   "ar": "إن أمكنك أن تصل إليه بطريق حلال",
+   "en": "if you can reach it by a lawful way,"
+  },
+  {
+   "s": 3379.8,
+   "e": 3382.8,
+   "ar": "وجب عليك ذلك ولا يجوز أن تدفع الرشوة",
+   "en": "you must do that, and it is not permissible to pay the bribe,"
+  },
+  {
+   "s": 3382.8,
+   "e": 3383.7,
+   "ar": "ولو ريالا",
+   "en": "not even one riyal;"
+  },
+  {
+   "s": 3383.7,
+   "e": 3391.7,
+   "ar": "إن سد طريق الوصول إلى حقك بالحلال تماما",
+   "en": "if the path to reaching your right lawfully is completely blocked"
+  },
+  {
+   "s": 3391.7,
+   "e": 3395.7,
+   "ar": "وكان الحق عظيما",
+   "en": "and the right is great,"
+  },
+  {
+   "s": 3395.7,
+   "e": 3404.8,
+   "ar": "فإنه يجوز لك أن تعطي ويحرم عليهم أن يأخذون",
+   "en": "then it is permissible for you to give and forbidden for them to take."
+  },
+  {
+   "s": 3404.8,
+   "e": 3433.7,
+   "ar": "لا يجوز تقديم المساوي في الحق على من هو أولى منه",
+   "en": "It is not permissible to put an equal in right ahead of one more entitled than him,"
+  },
+  {
+   "s": 3433.7,
+   "e": 3440.7,
+   "ar": "ولو كانت فيه صفة أخرى غير متعلقة بالحق",
+   "en": "even if he has another quality unrelated to the right,"
+  },
+  {
+   "s": 3440.7,
+   "e": 3445.5,
+   "ar": "مثل أن يكون زميلا أو يكون قريبا أو نحو ذلك",
+   "en": "such as being a colleague, a relative or the like;"
+  },
+  {
+   "s": 3445.5,
+   "e": 3448.0,
+   "ar": "القضية التساوث الحق",
+   "en": "the issue is equality of right:"
+  },
+  {
+   "s": 3448.0,
+   "e": 3449.3,
+   "ar": "هؤلاء مرضى",
+   "en": "these are patients,"
+  },
+  {
+   "s": 3449.3,
+   "e": 3452.3,
+   "ar": "فهم متساوون في هذا",
+   "en": "so they are equal in this,"
+  },
+  {
+   "s": 3452.3,
+   "e": 3456.8,
+   "ar": "فلا يجوز تقديم أحد على من هو أولى منه",
+   "en": "so it is not permissible to put anyone ahead of one more entitled,"
+  },
+  {
+   "s": 3456.8,
+   "e": 3462.1,
+   "ar": "فإذا كانوا ينتظرون دورهم",
+   "en": "so if they are waiting their turn,"
+  },
+  {
+   "s": 3462.1,
+   "e": 3465.0,
+   "ar": "فلا يجوز تقديم المتأخر على المتقدم",
+   "en": "it is not permissible to put the later ahead of the earlier,"
+  },
+  {
+   "s": 3465.0,
+   "e": 3469.8,
+   "ar": "وقلنا على من هو أولى منه",
+   "en": "and we said: ahead of one more entitled,"
+  },
+  {
+   "s": 3469.8,
+   "e": 3481.9,
+   "ar": "أما إذا كان في المتأخر صفة متعلقة بنفس الحق تقتضي تقديمه فإنه يقدم",
+   "en": "but if the later one has a quality related to the right itself that requires putting him first, then he is put first."
+  },
+  {
+   "s": 3481.9,
+   "e": 3490.2,
+   "ar": "يعني مثلا جاء إنسان متأخر بالنسبة للمرضى ولكن حالته صعبة",
+   "en": "For example, a patient came later than the others, but his condition is difficult:"
+  },
+  {
+   "s": 3490.2,
+   "e": 3496.3,
+   "ar": "صعب عليه أن يتحمل وينتظر والطبيب يعرف ذلك",
+   "en": "it is hard for him to endure and wait, and the doctor knows that,"
+  },
+  {
+   "s": 3496.3,
+   "e": 3500.2,
+   "ar": "فإنه في هذا الحال يجوز أن يقدمه",
+   "en": "then in this case it is permissible to put him first,"
+  },
+  {
+   "s": 3500.2,
+   "e": 3508.4,
+   "ar": "أما أن يقدم لصفة خارجة عن ذات الحق",
+   "en": "but to put him first for a quality outside the right itself,"
+  },
+  {
+   "s": 3508.4,
+   "e": 3509.8,
+   "ar": "فهذا ظلم",
+   "en": "this is injustice,"
+  },
+  {
+   "s": 3509.8,
+   "e": 3515.0,
+   "ar": "لا يجوز وهو من الشفاعة السيئة",
+   "en": "not permissible, and it is part of the evil intercession"
+  },
+  {
+   "s": 3515.6,
+   "e": 3520.0,
+   "ar": "التي لا يجوز للإنسان أن يعمل بها",
+   "en": "that a person is not permitted to practice,"
+  },
+  {
+   "s": 3520.7,
+   "e": 3522.2,
+   "ar": "ولعل في هذا كفاية",
+   "en": "and perhaps this is sufficient,"
+  },
+  {
+   "s": 3522.2,
+   "e": 3524.0,
+   "ar": "ونلتقي العصر إن شاء الله",
+   "en": "and we will meet at 'asr if Allah wills,"
+  },
+  {
+   "s": 3524.0,
+   "e": 3525.2,
+   "ar": "والله تعالى أعلى وأعلم",
+   "en": "and Allah the Exalted is Highest and knows best,"
+  },
+  {
+   "s": 3525.2,
+   "e": 3526.9,
+   "ar": "صلى الله على نبينا وسلم",
+   "en": "may Allah send blessings and peace upon our Prophet."
+  }
+ ]
+}

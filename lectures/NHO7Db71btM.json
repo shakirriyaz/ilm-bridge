@@ -1,0 +1,5538 @@
+{
+ "id": "NHO7Db71btM",
+ "title": "Al-Aqidah al-Wasitiyyah – Lesson 55 – Sh. Sulayman al-Ruhayli",
+ "segments": [
+  {
+   "s": 0.9,
+   "e": 31.9,
+   "ar": "السلام عليكم ورحمة الله وبركاته. الحمد لله رب العالمين والصلاة والسلام الأتمان الأكملان على المبعوث رحمة للعالمين وعلى آله وصحبه أجمعين أما بعد فهذا هو المجلس الأخير في شرح العقيدة الواسطية",
+   "en": "Peace be upon you, and the mercy of Allah and His blessings. All praise is for Allah, Lord of the worlds, and the most perfect and complete blessings and peace be upon the one sent as a mercy to the worlds, and upon his family and all his companions. To proceed: this is the final session in the explanation of Al-Aqidah al-Wasitiyyah"
+  },
+  {
+   "s": 31.9,
+   "e": 36.9,
+   "ar": "لشيخ الإسلام ابن تيمية رحمه الله عز وجل",
+   "en": "by Shaykh al-Islam Ibn Taymiyyah, may Allah, Mighty and Majestic, have mercy on him,"
+  },
+  {
+   "s": 36.9,
+   "e": 43.1,
+   "ar": "في مسجد رسول الله صلى الله عليه وسلم",
+   "en": "in the Mosque of the Messenger of Allah, peace and blessings be upon him."
+  },
+  {
+   "s": 43.1,
+   "e": 52.0,
+   "ar": "ولازلنا مع الفصل الذي عقده المؤلف رحمه الله عز وجل",
+   "en": "We are still with the chapter that the author, may Allah, Mighty and Majestic, have mercy on him, devoted"
+  },
+  {
+   "s": 52.0,
+   "e": 58.8,
+   "ar": "لبيان سمات أهل السنة والجماعة",
+   "en": "to explaining the characteristics of Ahl al-Sunnah wal-Jama'ah"
+  },
+  {
+   "s": 58.8,
+   "e": 64.1,
+   "ar": "التي يتميزون بها عن غيرهم",
+   "en": "by which they are distinguished from others"
+  },
+  {
+   "s": 64.1,
+   "e": 68.1,
+   "ar": "في التلقي والاستدلال",
+   "en": "in receiving knowledge and in deriving evidence."
+  },
+  {
+   "s": 68.1,
+   "e": 79.4,
+   "ar": "وقد عرفنا أن من سمات أهل السنة والجماعة في هذا الباب",
+   "en": "And we have learned that among the characteristics of Ahl al-Sunnah wal-Jama'ah in this area"
+  },
+  {
+   "s": 79.4,
+   "e": 85.4,
+   "ar": "أنهم أهل اتباع لسنة رسول الله",
+   "en": "is that they are people of following the Sunnah of the Messenger of Allah,"
+  },
+  {
+   "s": 85.4,
+   "e": 88.4,
+   "ar": "صلى الله عليه وسلم",
+   "en": "peace and blessings be upon him."
+  },
+  {
+   "s": 88.4,
+   "e": 96.6,
+   "ar": "فحيثما ثبتت سنة رسول الله صلى الله عليه وسلم",
+   "en": "So wherever the Sunnah of the Messenger of Allah, peace and blessings be upon him, is established,"
+  },
+  {
+   "s": 96.6,
+   "e": 103.0,
+   "ar": "لزموها وجعلوها أصلا للدين",
+   "en": "they hold fast to it and make it a foundation of the religion"
+  },
+  {
+   "s": 103.0,
+   "e": 107.2,
+   "ar": "واحتجوا بها",
+   "en": "and they use it as evidence."
+  },
+  {
+   "s": 107.2,
+   "e": 111.1,
+   "ar": "ومن صماتهم أيضا",
+   "en": "And among their characteristics also"
+  },
+  {
+   "s": 111.1,
+   "e": 117.0,
+   "ar": "أنهم أهل اتباع للسلف الصالح",
+   "en": "is that they are people of following the righteous predecessors,"
+  },
+  {
+   "s": 117.0,
+   "e": 133.1,
+   "ar": "رضوان الله عليهم يفهمون الدين بفهمهم ويتبعونهم بإحسان",
+   "en": "may Allah be pleased with them: they understand the religion by their understanding and follow them in excellence."
+  },
+  {
+   "s": 133.1,
+   "e": 147.0,
+   "ar": "وعرفنا أيضا أن من سماتهم أنهم يتمسكون بوصية رسول الله صلى الله عليه وسلم",
+   "en": "And we also learned that among their characteristics is that they hold fast to the counsel of the Messenger of Allah, peace and blessings be upon him,"
+  },
+  {
+   "s": 147.0,
+   "e": 156.3,
+   "ar": "فهم يلزمون سنته وسنة الخلفاء الراشدين",
+   "en": "so they adhere to his Sunnah and the Sunnah of the Rightly-Guided Caliphs,"
+  },
+  {
+   "s": 156.3,
+   "e": 161.0,
+   "ar": "ولا سيما عند الاختلاف",
+   "en": "especially at times of disagreement,"
+  },
+  {
+   "s": 161.5,
+   "e": 168.0,
+   "ar": "ويحذرون البدع دائما",
+   "en": "and they always beware of innovations,"
+  },
+  {
+   "s": 168.0,
+   "e": 175.1,
+   "ar": "ويعلمون أن كل بدعة ضلالة",
+   "en": "and they know that every innovation is misguidance,"
+  },
+  {
+   "s": 175.1,
+   "e": 180.9,
+   "ar": "بحكم رسول الله صلى الله عليه وسلم",
+   "en": "by the ruling of the Messenger of Allah, peace and blessings be upon him."
+  },
+  {
+   "s": 180.9,
+   "e": 187.7,
+   "ar": "وبالمناسبة أظن أني قلت في درس الفجر",
+   "en": "And by the way, I think I said in the Fajr lesson"
+  },
+  {
+   "s": 187.7,
+   "e": 195.4,
+   "ar": "إن الخلفاء الراشدين هم الأربعة",
+   "en": "that the Rightly-Guided Caliphs are the four:"
+  },
+  {
+   "s": 195.4,
+   "e": 198.4,
+   "ar": "أبو بكر وعمر وعثمان وعلي",
+   "en": "Abu Bakr, 'Umar, 'Uthman and 'Ali."
+  },
+  {
+   "s": 198.4,
+   "e": 200.3,
+   "ar": "وهذا صواب بلا شك",
+   "en": "And this is correct, without doubt,"
+  },
+  {
+   "s": 200.3,
+   "e": 209.6,
+   "ar": "لأن مدة الخلافة كما دلت عليه الأدلة أربعون عاماً",
+   "en": "because the period of the caliphate, as the evidences show, is forty years."
+  },
+  {
+   "s": 209.6,
+   "e": 218.6,
+   "ar": "أظن أني قلت هذا وهذا سبق لسان ومقصودي أن مدة الخلافة الراشدة",
+   "en": "I think I said this, and it was a slip of the tongue; what I meant is that the period of the Rightly-Guided Caliphate"
+  },
+  {
+   "s": 218.6,
+   "e": 227.7,
+   "ar": "تنتهي في العام الأربعين أو أول العام الحادي والأربعين من الهجرة",
+   "en": "ends in the fortieth year, or the beginning of the forty-first year, after the Hijrah."
+  },
+  {
+   "s": 227.7,
+   "e": 232.4,
+   "ar": "وإلا فالمدة ثلاثون سنة",
+   "en": "Otherwise, the period is thirty years,"
+  },
+  {
+   "s": 232.4,
+   "e": 235.4,
+   "ar": "كما ثبت بذلك الحديث",
+   "en": "as the hadith establishes."
+  },
+  {
+   "s": 235.4,
+   "e": 239.5,
+   "ar": "وحبيبنا ونبينا صلى الله عليه وسلم",
+   "en": "And our beloved Prophet, peace and blessings be upon him,"
+  },
+  {
+   "s": 239.5,
+   "e": 246.6,
+   "ar": "مات في الربع الأول من السنة الحادي عشر من الهجرة",
+   "en": "died in the first quarter of the eleventh year after the Hijrah."
+  },
+  {
+   "s": 246.6,
+   "e": 250.5,
+   "ar": "فإذا أضفت إليها ثلاثين سنة",
+   "en": "So if you add thirty years to it,"
+  },
+  {
+   "s": 250.5,
+   "e": 254.8,
+   "ar": "كانت نهاية الخلافة الراشدة",
+   "en": "the end of the Rightly-Guided Caliphate was"
+  },
+  {
+   "s": 254.8,
+   "e": 257.5,
+   "ar": "في العام الأربعين من الهجرة",
+   "en": "in the fortieth year after the Hijrah,"
+  },
+  {
+   "s": 257.5,
+   "e": 263.4,
+   "ar": "أو أول العام الحادي والأربعين من الهجرة",
+   "en": "or the beginning of the forty-first year after the Hijrah."
+  },
+  {
+   "s": 263.4,
+   "e": 270.1,
+   "ar": "كذلك عرفنا أن من سمات أهل السنة والجماعة",
+   "en": "Likewise we learned that among the characteristics of Ahl al-Sunnah wal-Jama'ah"
+  },
+  {
+   "s": 270.1,
+   "e": 274.0,
+   "ar": "أنهم يعتقدون اعتقادا جازما",
+   "en": "is that they firmly believe"
+  },
+  {
+   "s": 274.0,
+   "e": 279.6,
+   "ar": "أن أصدق الكلام وأحسن الكلام",
+   "en": "that the most truthful speech and the best speech"
+  },
+  {
+   "s": 279.6,
+   "e": 285.5,
+   "ar": "وخير الكلام كلام الله عز وجل",
+   "en": "and the finest speech is the speech of Allah, Mighty and Majestic,"
+  },
+  {
+   "s": 285.5,
+   "e": 299.8,
+   "ar": "وأن خير الطريق خير الطرق وأحسن الطرق وأصدق الطرق طريق رسول الله صلى الله عليه وسلم",
+   "en": "and that the best path, the finest paths and the most truthful paths, is the path of the Messenger of Allah, peace and blessings be upon him."
+  },
+  {
+   "s": 299.8,
+   "e": 307.5,
+   "ar": "ويعملون بهذا فلا يقدمون على كلام الله شيئا",
+   "en": "And they act upon this, so they put nothing ahead of the speech of Allah,"
+  },
+  {
+   "s": 307.5,
+   "e": 315.5,
+   "ar": "ولا يقدمون على هدي رسول الله صلى الله عليه وسلم هديا",
+   "en": "and they put no guidance ahead of the guidance of the Messenger of Allah, peace and blessings be upon him."
+  },
+  {
+   "s": 315.5,
+   "e": 324.0,
+   "ar": "فطريقهم المسلوق طريق رسول الله صلى الله عليه وسلم",
+   "en": "So their path, the one they travel, is the path of the Messenger of Allah, peace and blessings be upon him."
+  },
+  {
+   "s": 324.0,
+   "e": 332.5,
+   "ar": "وعرفنا أن من سمات أهل السنة والجماعة أنهم أهل الاجتماع",
+   "en": "And we learned that among the characteristics of Ahl al-Sunnah wal-Jama'ah is that they are people of unity,"
+  },
+  {
+   "s": 332.5,
+   "e": 335.5,
+   "ar": "وأنهم مجتمعون",
+   "en": "and that they are united."
+  },
+  {
+   "s": 336.1,
+   "e": 347.0,
+   "ar": "ولهذا يسمون بأهل السنة وأهل الكتاب والسنة وأهل السنة والجماعة",
+   "en": "And for this reason they are called Ahl al-Sunnah, Ahl al-Kitab wal-Sunnah, and Ahl al-Sunnah wal-Jama'ah."
+  },
+  {
+   "s": 347.0,
+   "e": 350.5,
+   "ar": "ووقفنا عند هذه النقطة",
+   "en": "And we stopped at this point,"
+  },
+  {
+   "s": 351.4,
+   "e": 354.0,
+   "ar": "وسنكمل بيانها إن شاء الله",
+   "en": "and we will complete its explanation, Allah willing,"
+  },
+  {
+   "s": 354.0,
+   "e": 362.0,
+   "ar": "ثم نكمل شرح بقية كلام شيخ الإسلام ابن تيمية رحمه الله",
+   "en": "and then complete the explanation of the rest of the words of Shaykh al-Islam Ibn Taymiyyah, may Allah have mercy on him."
+  },
+  {
+   "s": 362.0,
+   "e": 365.9,
+   "ar": "فيتفضل الإبن نور الدين",
+   "en": "So may our son Nur al-Din,"
+  },
+  {
+   "s": 365.9,
+   "e": 369.0,
+   "ar": "وفقه الله والسامعين",
+   "en": "may Allah grant him and those listening success,"
+  },
+  {
+   "s": 369.0,
+   "e": 371.9,
+   "ar": "يعيد لنا كلام شيخ الإسلام",
+   "en": "repeat for us the words of Shaykh al-Islam,"
+  },
+  {
+   "s": 371.9,
+   "e": 375.9,
+   "ar": "رحمه الله عز وجل من أول الفصل",
+   "en": "may Allah, Mighty and Majestic, have mercy on him, from the beginning of the chapter."
+  },
+  {
+   "s": 375.9,
+   "e": 380.1,
+   "ar": "الحمد لله رب العالمين",
+   "en": "All praise is for Allah, Lord of the worlds,"
+  },
+  {
+   "s": 380.1,
+   "e": 383.4,
+   "ar": "والصلاة والسلام على أشرف الأنبياء والمرسلين",
+   "en": "and blessings and peace be upon the noblest of the prophets and messengers,"
+  },
+  {
+   "s": 383.4,
+   "e": 387.6,
+   "ar": "نبينا محمد وعلى آله وصحبه أجمعين",
+   "en": "our Prophet Muhammad, and upon his family and all his companions."
+  },
+  {
+   "s": 387.6,
+   "e": 388.4,
+   "ar": "أما بعد",
+   "en": "To proceed:"
+  },
+  {
+   "s": 388.4,
+   "e": 391.6,
+   "ar": "فالله اغفر لنا ولشيخنا والسامعين",
+   "en": "O Allah, forgive us, our Shaykh and those listening."
+  },
+  {
+   "s": 391.6,
+   "e": 392.8,
+   "ar": "آمين",
+   "en": "Amen."
+  },
+  {
+   "s": 392.8,
+   "e": 397.9,
+   "ar": "قال شيخ الإسلام ابن تيمية رحمه الله تعالى في العقيدة الواسطية",
+   "en": "Shaykh al-Islam Ibn Taymiyyah, may Allah the Exalted have mercy on him, said in Al-Wasitiyyah:"
+  },
+  {
+   "s": 397.9,
+   "e": 401.2,
+   "ar": "ثم من طريق أهل السنة والجماعة",
+   "en": "Then, among the path of Ahl al-Sunnah wal-Jama'ah"
+  },
+  {
+   "s": 401.2,
+   "e": 406.6,
+   "ar": "اتباع آثار رسول الله صلى الله عليه وسلم باطنا وظاهرا",
+   "en": "is following the traces of the Messenger of Allah, peace and blessings be upon him, inwardly and outwardly,"
+  },
+  {
+   "s": 406.6,
+   "e": 411.9,
+   "ar": "واتباع سبيل السابقين الأولين من المهاجرين والأنصار",
+   "en": "and following the way of the foremost first ones among the Muhajirun and the Ansar,"
+  },
+  {
+   "s": 411.9,
+   "e": 417.2,
+   "ar": "واتباع وصية رسول الله صلى الله عليه وسلم حيث قال",
+   "en": "and following the counsel of the Messenger of Allah, peace and blessings be upon him, when he said:"
+  },
+  {
+   "s": 417.2,
+   "e": 422.9,
+   "ar": "عليكم بسنتي وسنة الخلفاء الراشدين المهديين من بعده",
+   "en": "\"You must follow my Sunnah and the Sunnah of the Rightly-Guided, rightly-led Caliphs after me."
+  },
+  {
+   "s": 422.9,
+   "e": 426.7,
+   "ar": "تمسكوا بها وعضوا عليها بالنواجذ",
+   "en": "Hold fast to it and bite onto it with your molar teeth."
+  },
+  {
+   "s": 426.7,
+   "e": 431.7,
+   "ar": "وإياكم ومحدثات الأمور فإن كل بدعة ضلالة",
+   "en": "And beware of newly invented matters, for every innovation is misguidance.\""
+  },
+  {
+   "s": 431.7,
+   "e": 435.9,
+   "ar": "ويعلمون أن أصدق الكلام كلام الله",
+   "en": "And they know that the most truthful speech is the speech of Allah,"
+  },
+  {
+   "s": 435.9,
+   "e": 439.8,
+   "ar": "وخير الهدي هدي محمد صلى الله عليه وسلم",
+   "en": "and the best guidance is the guidance of Muhammad, peace and blessings be upon him."
+  },
+  {
+   "s": 439.8,
+   "e": 444.4,
+   "ar": "فيؤثرون كلام الله على غيره من كلام أصناف الناس",
+   "en": "So they prefer the speech of Allah over the speech of any kind of people,"
+  },
+  {
+   "s": 444.4,
+   "e": 450.1,
+   "ar": "ويقدمون هدي محمد صلى الله عليه وسلم على هدي كل أحد",
+   "en": "and they put the guidance of Muhammad, peace and blessings be upon him, ahead of the guidance of everyone."
+  },
+  {
+   "s": 450.1,
+   "e": 453.3,
+   "ar": "ولهذا سموا أهل الكتاب والسنة",
+   "en": "And for this reason they were called Ahl al-Kitab wal-Sunnah,"
+  },
+  {
+   "s": 453.3,
+   "e": 455.5,
+   "ar": "وسموا أهل الجماعة",
+   "en": "and they were called Ahl al-Jama'ah,"
+  },
+  {
+   "s": 455.5,
+   "e": 459.1,
+   "ar": "لأن الجماعة هي الاجتماع وضدها الفرقة",
+   "en": "because al-jama'ah means unity, and its opposite is division,"
+  },
+  {
+   "s": 459.1,
+   "e": 463.9,
+   "ar": "وإن كان لفظ الجماعة قد صار اسما لنفس القوم المجتمعين",
+   "en": "even though the word al-jama'ah has become a name for the very people who are united."
+  },
+  {
+   "s": 463.9,
+   "e": 467.1,
+   "ar": "نعم أهل السنة والجماعة",
+   "en": "Yes, Ahl al-Sunnah wal-Jama'ah"
+  },
+  {
+   "s": 467.1,
+   "e": 474.0,
+   "ar": "قد حققوا الجماعة بمعنيها",
+   "en": "have realized the jama'ah in both of its meanings."
+  },
+  {
+   "s": 474.0,
+   "e": 497.1,
+   "ar": "فإن معنى الجماعة الاجتماع وأهل السنة والجماعة أهل الاجتماع يجتمعون على دينهم فدينهم واحد",
+   "en": "For the meaning of al-jama'ah is unity, and Ahl al-Sunnah wal-Jama'ah are people of unity: they unite upon their religion, so their religion is one,"
+  },
+  {
+   "s": 497.1,
+   "e": 505.1,
+   "ar": "لا يختلف باختلاف الأزمنة ولا باختلاف الأمكنة",
+   "en": "it does not differ with the difference of times or the difference of places."
+  },
+  {
+   "s": 505.1,
+   "e": 513.6,
+   "ar": "لا يفرق دينهم حد ولا يمزقه بعد",
+   "en": "No limit divides their religion and no distance tears it apart."
+  },
+  {
+   "s": 513.6,
+   "e": 518.3,
+   "ar": "كلام أهل السنة والجماعة في دينهم",
+   "en": "The words of Ahl al-Sunnah wal-Jama'ah about their religion"
+  },
+  {
+   "s": 518.3,
+   "e": 524.1,
+   "ar": "هو كلام صحابة رسول الله صلى الله عليه وسلم",
+   "en": "are the words of the Companions of the Messenger of Allah, peace and blessings be upon him."
+  },
+  {
+   "s": 524.1,
+   "e": 547.0,
+   "ar": "وأهل السنة والجماعة اليوم يقولونه ويدينون الله عز وجل به وكلام أهل السنة والجماعة في دينهم واحد مع اختلاف أماكنهم وبلدانهم",
+   "en": "And Ahl al-Sunnah wal-Jama'ah today say it and worship Allah, Mighty and Majestic, by it, and the words of Ahl al-Sunnah wal-Jama'ah about their religion are one, despite the difference of their places and lands."
+  },
+  {
+   "s": 547.0,
+   "e": 552.6,
+   "ar": "لا يختلفون إلا فيما يسوغ فيه الاختلاف",
+   "en": "They do not differ except in what it is permissible to differ about,"
+  },
+  {
+   "s": 552.6,
+   "e": 561.2,
+   "ar": "مع طيب القلوب ومحبة القلوب",
+   "en": "with good hearts and love in the hearts."
+  },
+  {
+   "s": 561.2,
+   "e": 567.0,
+   "ar": "فهم وإن اختلفوا فيما يسوغ فيه الاختلاف",
+   "en": "So even if they differ in what it is permissible to differ about,"
+  },
+  {
+   "s": 567.0,
+   "e": 569.6,
+   "ar": "فإن قلوبهم لا تختلف",
+   "en": "their hearts do not differ,"
+  },
+  {
+   "s": 569.6,
+   "e": 574.3,
+   "ar": "وإن محبتهم لبعضهم لا تنكسر",
+   "en": "and their love for one another is not broken."
+  },
+  {
+   "s": 574.3,
+   "e": 584.2,
+   "ar": "بل هي قائمة مع الاختلاف فيما يسوغ فيه الاختلاف",
+   "en": "Rather, it remains standing despite the difference in what it is permissible to differ about."
+  },
+  {
+   "s": 584.2,
+   "e": 591.0,
+   "ar": "هذا شأنهم وهذا حالهم بعلمائهم وعوامهم",
+   "en": "This is their way and their condition, scholars and common people alike."
+  },
+  {
+   "s": 591.0,
+   "e": 601.8,
+   "ar": "ويجتمعون بأبدانهم تحت راية ولي أمرهم المسلم",
+   "en": "And they are united in their bodies under the banner of their Muslim ruler."
+  },
+  {
+   "s": 601.8,
+   "e": 605.7,
+   "ar": "يأمرون بهذا",
+   "en": "They command this"
+  },
+  {
+   "s": 605.7,
+   "e": 608.8,
+   "ar": "ويعملون به",
+   "en": "and act upon it."
+  },
+  {
+   "s": 608.8,
+   "e": 616.5,
+   "ar": "كانوا يأمرون بالاجتماع تحت راية خليفة واحد",
+   "en": "They used to command unity under the banner of a single caliph"
+  },
+  {
+   "s": 616.5,
+   "e": 619.9,
+   "ar": "عندما كان الأمر كذلك",
+   "en": "when the matter was so."
+  },
+  {
+   "s": 619.9,
+   "e": 623.3,
+   "ar": "ولما تفرقت البلدان",
+   "en": "And when the lands became divided"
+  },
+  {
+   "s": 623.3,
+   "e": 625.9,
+   "ar": "وصار لكل بلد",
+   "en": "and each land came to have"
+  },
+  {
+   "s": 625.9,
+   "e": 630.7,
+   "ar": "إمام وولي أمر",
+   "en": "an imam and a ruler"
+  },
+  {
+   "s": 630.7,
+   "e": 633.2,
+   "ar": "ورئيس",
+   "en": "and a head,"
+  },
+  {
+   "s": 633.2,
+   "e": 645.8,
+   "ar": "صاروا يدعون بإجماعهم إلى الاجتماع في كل بلد تحت راية ولي الأمر المسلم",
+   "en": "they began, by their consensus, to call to unity in each land under the banner of the Muslim ruler."
+  },
+  {
+   "s": 645.8,
+   "e": 653.4,
+   "ar": "فهم أهل اجتماع الدين وهم أهل اجتماع الأبدان",
+   "en": "So they are people of unity of religion, and they are people of unity of bodies."
+  },
+  {
+   "s": 653.4,
+   "e": 659.0,
+   "ar": "ومن معنى الجماعة المجتمعون",
+   "en": "And among the meanings of al-jama'ah is \"those who are united.\""
+  },
+  {
+   "s": 659.0,
+   "e": 662.1,
+   "ar": "فتقول سلمت على الجماعة",
+   "en": "So you say, \"I greeted the jama'ah,\""
+  },
+  {
+   "s": 662.1,
+   "e": 664.7,
+   "ar": "أي على القوم المجتمعين",
+   "en": "meaning the people who were gathered together."
+  },
+  {
+   "s": 664.7,
+   "e": 668.1,
+   "ar": "وأهل السنة والجماعة",
+   "en": "And Ahl al-Sunnah wal-Jama'ah"
+  },
+  {
+   "s": 668.1,
+   "e": 671.0,
+   "ar": "مجتمعون في دينهم",
+   "en": "are united in their religion,"
+  },
+  {
+   "s": 671.0,
+   "e": 676.4,
+   "ar": "مجتمعون بأبدانهم على ما بيناه",
+   "en": "united in their bodies, as we explained"
+  },
+  {
+   "s": 676.4,
+   "e": 680.0,
+   "ar": "وذكرناه قبل قليل",
+   "en": "and mentioned a little while ago."
+  },
+  {
+   "s": 680.9,
+   "e": 684.3,
+   "ar": "ولكونهم أهل الجماعة",
+   "en": "And because they are people of unity,"
+  },
+  {
+   "s": 684.3,
+   "e": 687.0,
+   "ar": "أو الجماعة",
+   "en": "or the united body,"
+  },
+  {
+   "s": 687.0,
+   "e": 693.2,
+   "ar": "لأن إذا قلنا الجماعة بمعنى الاجتماع فهم أهل الجماعة",
+   "en": "because if we say al-jama'ah in the sense of unity, they are the people of unity,"
+  },
+  {
+   "s": 693.2,
+   "e": 699.5,
+   "ar": "وإذا قلنا الجماعة بمعنى المجتمعون فهم المجتمعون",
+   "en": "and if we say al-jama'ah in the sense of \"those who are united,\" they are the united ones,"
+  },
+  {
+   "s": 699.5,
+   "e": 700.6,
+   "ar": "هم الجماعة",
+   "en": "they are the jama'ah."
+  },
+  {
+   "s": 700.6,
+   "e": 712.0,
+   "ar": "لكونهم أهل الجماعة أو لكونهم الجماعة فإنهم يحتجون بالإجماع",
+   "en": "Because they are people of unity, or because they are the jama'ah, they use consensus (ijma') as evidence,"
+  },
+  {
+   "s": 712.0,
+   "e": 732.9,
+   "ar": "لأن هذا من الجماعة ومما يجتمع عليه وضده فرقة محرمة فالقول بخلاف الإجماع فرقة وحرام لا يجوز",
+   "en": "because this belongs to the jama'ah and to what they agree upon, and its opposite is a forbidden division; so a statement contrary to consensus is division and is forbidden, not permissible."
+  },
+  {
+   "s": 732.9,
+   "e": 736.5,
+   "ar": "ولهذا قال شيخ الإسلام رحمه الله",
+   "en": "And for this reason Shaykh al-Islam, may Allah have mercy on him, said:"
+  },
+  {
+   "s": 736.5,
+   "e": 742.7,
+   "ar": "قال رحمه الله والإجماع هو الأصل الثالث الذي يعتمد في العلم والدين",
+   "en": "He, may Allah have mercy on him, said: \"And consensus is the third foundation that is relied upon in knowledge and religion.\""
+  },
+  {
+   "s": 742.7,
+   "e": 749.7,
+   "ar": "نعم لما كان أهل السنة والجماعة أهل الجماعة وكانوا مجتمعين",
+   "en": "Yes, since Ahl al-Sunnah wal-Jama'ah are people of unity and are united,"
+  },
+  {
+   "s": 749.7,
+   "e": 752.4,
+   "ar": "كانوا آخذين بالإجماع",
+   "en": "they took consensus as a proof."
+  },
+  {
+   "s": 752.4,
+   "e": 761.7,
+   "ar": "والإجماع هو اتفاق مجتهدي أمة محمد صلى الله عليه وسلم",
+   "en": "And consensus is the agreement of the mujtahids of the Ummah of Muhammad, peace and blessings be upon him,"
+  },
+  {
+   "s": 761.7,
+   "e": 769.1,
+   "ar": "بعد موته في عصر من الأعصار على أمر ديني",
+   "en": "after his death, in any age,"
+  },
+  {
+   "s": 769.1,
+   "e": 775.6,
+   "ar": "اتفاق مجتهدي أمة محمد صلى الله عليه وسلم",
+   "en": "on a matter of religion:"
+  },
+  {
+   "s": 775.6,
+   "e": 782.0,
+   "ar": "بعد موته في عصر من الأعصار على أمر ديني",
+   "en": "the agreement of the mujtahids of the Ummah of Muhammad, peace and blessings be upon him,"
+  },
+  {
+   "s": 782.0,
+   "e": 789.0,
+   "ar": "وقد شرحنا هذا في شروحنا على كتب أصول الفقه",
+   "en": "after his death, in any age, on a matter of religion."
+  },
+  {
+   "s": 789.0,
+   "e": 800.8,
+   "ar": "والإجماع أصل معتبر في الشرع ولا تجوز مخالفته",
+   "en": "And we have explained this in our explanations of the books of the principles of jurisprudence."
+  },
+  {
+   "s": 800.8,
+   "e": 810.8,
+   "ar": "وكل إجماع لا بد له من مستند من الكتاب والسنة",
+   "en": "Consensus is a recognized foundation in the Shari'ah and it is not permissible to oppose it."
+  },
+  {
+   "s": 813.0,
+   "e": 817.9,
+   "ar": "فإن أهل الحق لن يجمعوا إلا عن دليل",
+   "en": "And every consensus must have a basis in the Book and the Sunnah,"
+  },
+  {
+   "s": 817.9,
+   "e": 823.2,
+   "ar": "لكن الإجماع يغنينا عن طلب الدليل",
+   "en": "for the people of truth would never agree except on the basis of evidence."
+  },
+  {
+   "s": 823.2,
+   "e": 827.9,
+   "ar": "نجزم أنهم قالوا بهذا لدليل",
+   "en": "But consensus spares us from seeking the evidence;"
+  },
+  {
+   "s": 827.9,
+   "e": 831.9,
+   "ar": "لكن ما نحتاج أن نعرف الدليل",
+   "en": "we are certain that they said this on the basis of evidence,"
+  },
+  {
+   "s": 832.5,
+   "e": 839.4,
+   "ar": "أغنان الإجماع فإن الإجماع أفادنا فائدتين",
+   "en": "but we do not need to know the evidence."
+  },
+  {
+   "s": 839.4,
+   "e": 845.0,
+   "ar": "الفائد الأولى أن هذا القول هو الحق",
+   "en": "Consensus has spared us. For consensus gave us two benefits:"
+  },
+  {
+   "s": 845.0,
+   "e": 851.4,
+   "ar": "والفائدة الثانية أن لهذا القول دليلا",
+   "en": "the first benefit is that this statement is the truth,"
+  },
+  {
+   "s": 851.4,
+   "e": 855.4,
+   "ar": "أن لهذا القول دليلا",
+   "en": "and the second benefit is that this statement has evidence,"
+  },
+  {
+   "s": 855.4,
+   "e": 861.0,
+   "ar": "وسيأتي كلام لشيخ الإسلام نعلق عليه إن شاء الله",
+   "en": "that this statement has evidence."
+  },
+  {
+   "s": 861.0,
+   "e": 866.6,
+   "ar": "قال رحمه الله فهم يزنون بهذه الأصول الثلاثة",
+   "en": "And there will come a statement of Shaykh al-Islam on which we will comment, Allah willing."
+  },
+  {
+   "s": 866.6,
+   "e": 871.3,
+   "ar": "جميع ما عليه الناس من أقوال وأعمال باطنة وظاهرة",
+   "en": "He, may Allah have mercy on him, said: \"So they weigh by these three foundations"
+  },
+  {
+   "s": 871.3,
+   "e": 873.4,
+   "ar": "مما له تعلق بالدين",
+   "en": "all that people hold of sayings and deeds, inward and outward,"
+  },
+  {
+   "s": 873.4,
+   "e": 887.3,
+   "ar": "نعم يتميز أهل السنة والجماعة في العقيدة وسائر أمور الدين أنهم يقدمون الاستدلال على النتيجة",
+   "en": "that relate to the religion.\""
+  },
+  {
+   "s": 887.3,
+   "e": 898.2,
+   "ar": "يقدمون الاستدلال على النتيجة فهم يستدلون ثم يعتقدون أو يقولون",
+   "en": "Yes, Ahl al-Sunnah wal-Jama'ah are distinguished in creed and in the rest of the matters of religion by putting evidence ahead of the conclusion."
+  },
+  {
+   "s": 898.2,
+   "e": 911.6,
+   "ar": "يعني فهم يستدلون ثم يعتقدون أو يقولون يعني هم يستدلون ثم يعتقدون أو يستدلون ثم يقولون",
+   "en": "They put evidence ahead of the conclusion, so they derive evidence and then believe or say."
+  },
+  {
+   "s": 911.6,
+   "e": 920.9,
+   "ar": "فالدليل عندهم مقدمة والاعتقاد أو القول عندهم نتيجة",
+   "en": "That is, they derive evidence and then believe or say; that is, they derive evidence and then believe, or derive evidence and then say."
+  },
+  {
+   "s": 920.9,
+   "e": 927.6,
+   "ar": "وهم يبنون دينهم كله على الأدلة النقلية",
+   "en": "So the evidence for them is the premise, and the belief or the statement is the conclusion."
+  },
+  {
+   "s": 927.6,
+   "e": 930.9,
+   "ar": "والأدلة النقلية ثلاثة",
+   "en": "And they build their whole religion on the transmitted evidences,"
+  },
+  {
+   "s": 930.9,
+   "e": 939.3,
+   "ar": "الكتاب وصحيح السنة وثابت الإجماع",
+   "en": "and the transmitted evidences are three:"
+  },
+  {
+   "s": 939.3,
+   "e": 948.1,
+   "ar": "الكتاب وصحيح السنة وثابت الإجماع",
+   "en": "the Book, the authentic Sunnah, and established consensus,"
+  },
+  {
+   "s": 948.1,
+   "e": 959.6,
+   "ar": "ويتفرع عن هذه الأصول الثلاثة النقلية أدلة تابعة لها هي دونها",
+   "en": "the Book, the authentic Sunnah, and established consensus."
+  },
+  {
+   "s": 959.6,
+   "e": 963.0,
+   "ar": "ولا تقام أمامها",
+   "en": "And there branch off from these three transmitted foundations subsidiary evidences that come below them,"
+  },
+  {
+   "s": 963.0,
+   "e": 969.3,
+   "ar": "قد تدل على الحق لكنها دون الأدلة النقلية",
+   "en": "and they are not set up against them."
+  },
+  {
+   "s": 969.3,
+   "e": 975.9,
+   "ar": "ولا تعارض بها الأدلة النقلية",
+   "en": "They may point to the truth, but they are below the transmitted evidences,"
+  },
+  {
+   "s": 975.9,
+   "e": 983.8,
+   "ar": "هذه طريقة أهل السنة والجماعة في دينهم كله نعم",
+   "en": "and the transmitted evidences are not opposed by them."
+  },
+  {
+   "s": 983.8,
+   "e": 990.1,
+   "ar": "قال رحمه الله والإجماع الذي ينضبط هو ما كان عليه السلف الصالح",
+   "en": "This is the way of Ahl al-Sunnah wal-Jama'ah in all of their religion. Yes."
+  },
+  {
+   "s": 990.1,
+   "e": 993.4,
+   "ar": "إذ بعدهم كثر الاختلاف وانتشرت الأمة",
+   "en": "He, may Allah have mercy on him, said: \"And the consensus that can be pinned down is what the righteous predecessors were upon,"
+  },
+  {
+   "s": 993.4,
+   "e": 1005.1,
+   "ar": "نعم قلنا إن الإجماع حجة ودليل",
+   "en": "for after them disagreement increased and the Ummah spread out.\""
+  },
+  {
+   "s": 1005.1,
+   "e": 1012.9,
+   "ar": "وأن الإجماع اتفاق المجتهدين في عصر من الأعصار",
+   "en": "Yes, we said that consensus is a proof and an evidence,"
+  },
+  {
+   "s": 1012.9,
+   "e": 1016.7,
+   "ar": "بعد موت النبي صلى الله عليه وسلم",
+   "en": "and that consensus is the agreement of the mujtahids in any age"
+  },
+  {
+   "s": 1016.7,
+   "e": 1022.0,
+   "ar": "فحيث ما وجد الإجماع",
+   "en": "after the death of the Prophet, peace and blessings be upon him."
+  },
+  {
+   "s": 1022.0,
+   "e": 1025.0,
+   "ar": "وتحقق كان حجة",
+   "en": "So wherever consensus is found"
+  },
+  {
+   "s": 1025.0,
+   "e": 1026.1,
+   "ar": "ولو في زماننا",
+   "en": "and is established, it is a proof,"
+  },
+  {
+   "s": 1026.1,
+   "e": 1029.7,
+   "ar": "ولو في زماننا",
+   "en": "even in our time,"
+  },
+  {
+   "s": 1029.7,
+   "e": 1034.3,
+   "ar": "لكن شيخ الإسلام أفادنا فائدة",
+   "en": "even in our time."
+  },
+  {
+   "s": 1034.3,
+   "e": 1039.0,
+   "ar": "وهي أن الإجماع الذي ينضبط",
+   "en": "But Shaykh al-Islam gave us a benefit,"
+  },
+  {
+   "s": 1039.0,
+   "e": 1042.8,
+   "ar": "ومن ادعاه يكون صادقا",
+   "en": "which is that the consensus that can be pinned down,"
+  },
+  {
+   "s": 1042.8,
+   "e": 1048.2,
+   "ar": "لا يكذب هو إجماع الصحابة",
+   "en": "and whoever claims it is truthful,"
+  },
+  {
+   "s": 1048.2,
+   "e": 1050.5,
+   "ar": "رضوان الله عليهم",
+   "en": "not lying, is the consensus of the Companions,"
+  },
+  {
+   "s": 1050.5,
+   "e": 1053.8,
+   "ar": "إجماع السلف الصالح",
+   "en": "may Allah be pleased with them,"
+  },
+  {
+   "s": 1053.8,
+   "e": 1058.7,
+   "ar": "الإجماع في صدر الأمة",
+   "en": "the consensus of the righteous predecessors,"
+  },
+  {
+   "s": 1058.7,
+   "e": 1066.3,
+   "ar": "لأنهم كانوا متفقين مجتمعين",
+   "en": "the consensus in the early generations of the Ummah,"
+  },
+  {
+   "s": 1066.3,
+   "e": 1071.2,
+   "ar": "ما تباعدت الأقطار وما اختلفت الآراء",
+   "en": "because they were in agreement and united."
+  },
+  {
+   "s": 1071.2,
+   "e": 1077.3,
+   "ar": "فكان الإجماع واقعا منضبطا",
+   "en": "The regions had not grown apart and opinions had not diverged,"
+  },
+  {
+   "s": 1077.3,
+   "e": 1080.2,
+   "ar": "ويمكن نقله",
+   "en": "so consensus was a real and well-defined event"
+  },
+  {
+   "s": 1080.2,
+   "e": 1082.8,
+   "ar": "ولسيما يا إخوة",
+   "en": "and it was possible to transmit it,"
+  },
+  {
+   "s": 1082.8,
+   "e": 1092.5,
+   "ar": "أن ما وقع في الصدر الأول تميز بأنه يروى بالأسانيد",
+   "en": "especially, brothers,"
+  },
+  {
+   "s": 1092.5,
+   "e": 1095.6,
+   "ar": "بخلاف ما بعدهم",
+   "en": "because what happened in the first generations was distinguished by being narrated with chains of transmission,"
+  },
+  {
+   "s": 1095.6,
+   "e": 1101.2,
+   "ar": "فما في الصدر الأول يروى بالإسناد",
+   "en": "unlike what came after them."
+  },
+  {
+   "s": 1101.2,
+   "e": 1108.9,
+   "ar": "فيعلم ويعرف ويتيقن من الإجماع",
+   "en": "So what happened in the first generations is narrated with a chain,"
+  },
+  {
+   "s": 1108.9,
+   "e": 1119.2,
+   "ar": "هل يعني هذا أن إجماع غير الصحابة أو غير التابعين",
+   "en": "so one knows, recognizes and is certain of the consensus."
+  },
+  {
+   "s": 1119.2,
+   "e": 1123.2,
+   "ar": "غير معتبر الجواب لا",
+   "en": "Does this mean that the consensus of those other than the Companions or other than the Successors"
+  },
+  {
+   "s": 1123.2,
+   "e": 1126.5,
+   "ar": "ولكنه غير منضبط",
+   "en": "is not recognized? The answer is no."
+  },
+  {
+   "s": 1126.5,
+   "e": 1131.8,
+   "ar": "بمعنى أن من ادعاه قد يكذب",
+   "en": "But it cannot be pinned down,"
+  },
+  {
+   "s": 1131.8,
+   "e": 1144.5,
+   "ar": "وإذا قال الإمام أحمد رحمه الله من ادعى الإجماع فقد كذب أي عرض نفسه لأن يقال إنه كاذب",
+   "en": "in the sense that whoever claims it may be lying."
+  },
+  {
+   "s": 1144.5,
+   "e": 1168.2,
+   "ar": "لماذا؟ لأن الناس بعد القرون الأولى تفرقوا واختلفت آراءهم وتباعدت أماكنهم فيصعب حصر أقوالهم ليعلم هل أجمعوا أو لم يجمعوا",
+   "en": "And when Imam Ahmad, may Allah have mercy on him, said, \"Whoever claims consensus has lied,\" he meant he exposed himself to being called a liar."
+  },
+  {
+   "s": 1168.2,
+   "e": 1181.1,
+   "ar": "ومع ذلك نقول إذا حكى من عرف بمعرفة الخلاف والإجماع",
+   "en": "Why? Because after the first centuries the people dispersed, their opinions differed and their places grew far apart, so it is hard to collect all their statements to know whether they agreed or did not agree."
+  },
+  {
+   "s": 1181.1,
+   "e": 1190.5,
+   "ar": "الإجماع ولم يعلم مخالف فإنه لا تجوز مخالفته",
+   "en": "Even so, we say that if someone known for his knowledge of disagreement and consensus reports"
+  },
+  {
+   "s": 1190.5,
+   "e": 1210.2,
+   "ar": "إذا حكى ابن قدامة أو النووي ومن قبلهما ابن عبدالبر أو ابن المنذر أو ابن تيمية أو ابن القيم الإجماع",
+   "en": "a consensus and no opponent is known, then it is not permissible to oppose it."
+  },
+  {
+   "s": 1210.2,
+   "e": 1223.3,
+   "ar": "ولم يعلم مخالف فإنه لا يجوز لأحد أن يحدث قولا يخالف هذا القول",
+   "en": "If Ibn Qudamah or al-Nawawi, or before them Ibn 'Abd al-Barr or Ibn al-Mundhir, or Ibn Taymiyyah or Ibn al-Qayyim, reports a consensus"
+  },
+  {
+   "s": 1223.3,
+   "e": 1228.6,
+   "ar": "بحجة أن الإجماع هذا لا ينضبط",
+   "en": "and no opponent is known, then it is not permissible for anyone to introduce a statement that opposes this statement,"
+  },
+  {
+   "s": 1228.6,
+   "e": 1239.4,
+   "ar": "لأنه لو كان هناك قول آخر",
+   "en": "on the pretext that this consensus cannot be pinned down,"
+  },
+  {
+   "s": 1239.4,
+   "e": 1241.3,
+   "ar": "هو الحق لأظهره الله",
+   "en": "because if there were another statement"
+  },
+  {
+   "s": 1241.3,
+   "e": 1249.8,
+   "ar": "وهذا أمر ينبغي فقهه وإدراكه",
+   "en": "that was the truth, Allah would have made it appear."
+  },
+  {
+   "s": 1249.8,
+   "e": 1255.7,
+   "ar": "لأني وجدت أن بعض طلاب العلم في الفقه",
+   "en": "And this is a matter that should be understood and grasped,"
+  },
+  {
+   "s": 1255.7,
+   "e": 1259.8,
+   "ar": "يقول إجماع غير السلف لا ألتفت إليه",
+   "en": "because I found that some students of knowledge in jurisprudence"
+  },
+  {
+   "s": 1259.8,
+   "e": 1262.1,
+   "ar": "وإنما أنظر إلى الدليل",
+   "en": "say, \"The consensus of those other than the predecessors, I pay no attention to,"
+  },
+  {
+   "s": 1262.1,
+   "e": 1264.2,
+   "ar": "فما دل عليه الدليل",
+   "en": "rather I look at the evidence,"
+  },
+  {
+   "s": 1264.2,
+   "e": 1265.8,
+   "ar": "عندي قلت به",
+   "en": "and whatever the evidence points to"
+  },
+  {
+   "s": 1265.8,
+   "e": 1267.6,
+   "ar": "ولو لم",
+   "en": "I say,"
+  },
+  {
+   "s": 1267.6,
+   "e": 1269.2,
+   "ar": "ينقل",
+   "en": "even if it"
+  },
+  {
+   "s": 1269.2,
+   "e": 1272.2,
+   "ar": "ولو شكي الإجماع",
+   "en": "is not reported, even if consensus is claimed.\""
+  },
+  {
+   "s": 1272.2,
+   "e": 1273.6,
+   "ar": "على خلافه",
+   "en": "contrary to it.\""
+  },
+  {
+   "s": 1273.6,
+   "e": 1274.9,
+   "ar": "وهذا باطل",
+   "en": "And this is false"
+  },
+  {
+   "s": 1274.9,
+   "e": 1277.0,
+   "ar": "وطريق غير سوي",
+   "en": "and a crooked path."
+  },
+  {
+   "s": 1277.0,
+   "e": 1283.8,
+   "ar": "أما إذا نقل الإجماع",
+   "en": "But if the consensus is reported"
+  },
+  {
+   "s": 1283.8,
+   "e": 1285.2,
+   "ar": "وعلم الخلاف",
+   "en": "and the disagreement is known,"
+  },
+  {
+   "s": 1285.2,
+   "e": 1289.0,
+   "ar": "فمن حفظ حج",
+   "en": "then whoever memorized is a proof"
+  },
+  {
+   "s": 1289.0,
+   "e": 1289.7,
+   "ar": "على من",
+   "en": "against whoever"
+  },
+  {
+   "s": 1289.7,
+   "e": 1291.6,
+   "ar": "لم يحفظ",
+   "en": "did not memorize."
+  },
+  {
+   "s": 1291.6,
+   "e": 1294.5,
+   "ar": "وهذه مسألة مهمة",
+   "en": "And this is an important issue."
+  },
+  {
+   "s": 1294.5,
+   "e": 1295.5,
+   "ar": "طيب يا إخوة",
+   "en": "Well, brothers,"
+  },
+  {
+   "s": 1295.5,
+   "e": 1303.2,
+   "ar": "لماذا ذكر شيخ الإسلام ابن تيمية رحمه الله هذه الجملة هنا",
+   "en": "why did Shaykh al-Islam Ibn Taymiyyah, may Allah have mercy on him, mention this sentence here?"
+  },
+  {
+   "s": 1303.2,
+   "e": 1308.5,
+   "ar": "قال بعض الشراح ذكرها استطرادا",
+   "en": "Some of the commentators said he mentioned it as a digression,"
+  },
+  {
+   "s": 1308.5,
+   "e": 1314.7,
+   "ar": "يعني زيادة فائدة",
+   "en": "that is, as an added benefit."
+  },
+  {
+   "s": 1314.7,
+   "e": 1322.0,
+   "ar": "والذي يظهر لي والله أعلم أنه ذكرها قصدا",
+   "en": "And what appears to me, and Allah knows best, is that he mentioned it deliberately"
+  },
+  {
+   "s": 1322.0,
+   "e": 1327.7,
+   "ar": "لبياني أن أصدق إجماع",
+   "en": "to show that the most truthful consensus"
+  },
+  {
+   "s": 1327.7,
+   "e": 1336.0,
+   "ar": "قد لزمه أهل السنة والجماعة في عقيدتهم",
+   "en": "is the one Ahl al-Sunnah wal-Jama'ah have adhered to in their creed."
+  },
+  {
+   "s": 1336.0,
+   "e": 1341.2,
+   "ar": "فإن عقيدة أهل السنة والجماعة",
+   "en": "For the creed of Ahl al-Sunnah wal-Jama'ah"
+  },
+  {
+   "s": 1341.2,
+   "e": 1344.3,
+   "ar": "مبنية على إجماع السلف",
+   "en": "is built on the consensus of the predecessors,"
+  },
+  {
+   "s": 1344.3,
+   "e": 1348.9,
+   "ar": "وإجماع السلف هو الذي ينضبط",
+   "en": "and the consensus of the predecessors is the one that can be pinned down."
+  },
+  {
+   "s": 1348.9,
+   "e": 1354.9,
+   "ar": "فقول أهل السنة والجماعة في العقيدة",
+   "en": "So the statement of Ahl al-Sunnah wal-Jama'ah in creed"
+  },
+  {
+   "s": 1354.9,
+   "e": 1359.4,
+   "ar": "أسلموا وأحكموا وأعلم",
+   "en": "is the safest, the most sound and the most knowledgeable,"
+  },
+  {
+   "s": 1359.4,
+   "e": 1366.6,
+   "ar": "بخلاف من خالف أهل السنة والجماعة في العقيدة",
+   "en": "unlike those who opposed Ahl al-Sunnah wal-Jama'ah in creed,"
+  },
+  {
+   "s": 1366.6,
+   "e": 1375.4,
+   "ar": "فإنه خالف هذا الإجماع المنضبط الثابت",
+   "en": "for they opposed this well-defined, established consensus,"
+  },
+  {
+   "s": 1375.4,
+   "e": 1381.2,
+   "ar": "مع تعظيمهم للإجماع",
+   "en": "despite their magnifying consensus"
+  },
+  {
+   "s": 1381.2,
+   "e": 1387.7,
+   "ar": "وقولهم بأنه لا يجوز إحداث قول يخالف الإجماع",
+   "en": "and their saying that it is not permissible to introduce a statement that opposes consensus."
+  },
+  {
+   "s": 1387.7,
+   "e": 1392.1,
+   "ar": "عندما جاءوا في العقيدة خالفوا هذا الإجماع القوي",
+   "en": "When they came to creed, they opposed this strong consensus,"
+  },
+  {
+   "s": 1392.1,
+   "e": 1395.4,
+   "ar": "الثابت المنضبط",
+   "en": "the established and well-defined one."
+  },
+  {
+   "s": 1395.4,
+   "e": 1398.2,
+   "ar": "وذلك يا إخوة كان شيخ الإسلام",
+   "en": "And so, brothers, Shaykh al-Islam"
+  },
+  {
+   "s": 1398.2,
+   "e": 1399.8,
+   "ar": "ابن تيمية رحمه الله",
+   "en": "Ibn Taymiyyah, may Allah have mercy on him,"
+  },
+  {
+   "s": 1399.8,
+   "e": 1403.2,
+   "ar": "إذا ناظر من يخالفه في العقيدة",
+   "en": "when he debated someone who opposed him in creed,"
+  },
+  {
+   "s": 1403.2,
+   "e": 1405.3,
+   "ar": "قال أعطيك سنة",
+   "en": "would say, \"I will give you a Sunnah,"
+  },
+  {
+   "s": 1405.3,
+   "e": 1407.9,
+   "ar": "أعطيك سنة",
+   "en": "I will give you a Sunnah:"
+  },
+  {
+   "s": 1407.9,
+   "e": 1410.2,
+   "ar": "إذا أتيت",
+   "en": "if you bring"
+  },
+  {
+   "s": 1410.2,
+   "e": 1414.1,
+   "ar": "بقول للصحابة أو السلف",
+   "en": "a statement of the Companions or the predecessors"
+  },
+  {
+   "s": 1414.1,
+   "e": 1417.6,
+   "ar": "يؤيد ما تقول وافقتك",
+   "en": "that supports what you say, I will agree with you,"
+  },
+  {
+   "s": 1417.6,
+   "e": 1420.6,
+   "ar": "لأنه لا يمكن",
+   "en": "because it is not possible"
+  },
+  {
+   "s": 1420.6,
+   "e": 1426.0,
+   "ar": "إجماع السلف على هذا قطر منضبط",
+   "en": "that the consensus of the predecessors on this is decisive.\""
+  },
+  {
+   "s": 1426.0,
+   "e": 1430.1,
+   "ar": "فمقصود شيخ الإسلام رحمه الله",
+   "en": "So what Shaykh al-Islam, may Allah have mercy on him, meant"
+  },
+  {
+   "s": 1430.1,
+   "e": 1433.9,
+   "ar": "بدكر هذه العبارة",
+   "en": "by mentioning this sentence"
+  },
+  {
+   "s": 1433.9,
+   "e": 1444.4,
+   "ar": "أن أهل السنة والجماعة تمسكوا بالإجماع المنضبط في عقيدتهم",
+   "en": "is that Ahl al-Sunnah wal-Jama'ah held fast to the well-defined consensus in their creed"
+  },
+  {
+   "s": 1444.4,
+   "e": 1450.0,
+   "ar": "ولم يحدثوا قولا يخالف هذا الإجماع",
+   "en": "and did not introduce a statement that opposes this consensus,"
+  },
+  {
+   "s": 1450.0,
+   "e": 1456.5,
+   "ar": "مع أن غيرهم مع تعظيمه للإجماع",
+   "en": "whereas others, despite their magnifying consensus,"
+  },
+  {
+   "s": 1456.5,
+   "e": 1459.0,
+   "ar": "خالف هذا الإجماع القطعي",
+   "en": "opposed this decisive consensus"
+  },
+  {
+   "s": 1459.6,
+   "e": 1463.0,
+   "ar": "وقالوا عبارتهم السيئة",
+   "en": "and said their evil phrase:"
+  },
+  {
+   "s": 1463.0,
+   "e": 1467.1,
+   "ar": "منهج السلف أسلم",
+   "en": "\"The way of the predecessors is safer,"
+  },
+  {
+   "s": 1467.1,
+   "e": 1472.1,
+   "ar": "ومنهج الخلف أعلم وأحكم",
+   "en": "and the way of the successors is more knowledgeable and wiser.\""
+  },
+  {
+   "s": 1472.1,
+   "e": 1475.9,
+   "ar": "والله ما عرفوا منهج السلف",
+   "en": "By Allah, they did not know the way of the predecessors,"
+  },
+  {
+   "s": 1475.9,
+   "e": 1478.6,
+   "ar": "ولا عرفوا السلامة ولا العلم",
+   "en": "nor did they know safety or knowledge,"
+  },
+  {
+   "s": 1478.6,
+   "e": 1481.4,
+   "ar": "أعني القائلين بهذا القول",
+   "en": "I mean those who say this statement."
+  },
+  {
+   "s": 1481.4,
+   "e": 1487.0,
+   "ar": "منهج السلف أسلم وأعلم وأحكم",
+   "en": "The way of the predecessors is the safest, the most knowledgeable and the wisest,"
+  },
+  {
+   "s": 1487.0,
+   "e": 1496.4,
+   "ar": "وقد أجمع عليه صحابة رسول الله صلى الله عليه وسلم",
+   "en": "and the Companions of the Messenger of Allah, peace and blessings be upon him, agreed upon it."
+  },
+  {
+   "s": 1496.4,
+   "e": 1499.3,
+   "ar": "قال رحمه الله",
+   "en": "He, may Allah have mercy on him, said:"
+  },
+  {
+   "s": 1499.3,
+   "e": 1502.0,
+   "ar": "ثم هم مع هذه الأصول",
+   "en": "\"Then, along with these foundations,"
+  },
+  {
+   "s": 1502.0,
+   "e": 1505.5,
+   "ar": "يأمرون بالمعروف وينهون عن المنكر",
+   "en": "they enjoin what is right and forbid what is wrong,"
+  },
+  {
+   "s": 1505.5,
+   "e": 1507.5,
+   "ar": "على ما توجبه الشريعة",
+   "en": "as the Shari'ah requires.\""
+  },
+  {
+   "s": 1507.5,
+   "e": 1528.3,
+   "ar": "نعم هذا الفصل معقود لبيان أهم المسائل العملية التي تميز أهل السنة والجماعة عن غيرهم يتميزون في فهمها ويتميزون في العمل بها",
+   "en": "Yes, this chapter is devoted to explaining the most important practical issues that distinguish Ahl al-Sunnah wal-Jama'ah from others; they are distinguished in understanding them and distinguished in acting upon them."
+  },
+  {
+   "s": 1528.3,
+   "e": 1534.5,
+   "ar": "وقد كان ذلك أثرا لمعتقدهم الصحيح",
+   "en": "And that was an effect of their sound belief"
+  },
+  {
+   "s": 1534.5,
+   "e": 1544.2,
+   "ar": "ولأخوتهم التي قامت على هذا الاعتقاد",
+   "en": "and of their brotherhood that was built on this belief."
+  },
+  {
+   "s": 1544.2,
+   "e": 1552.2,
+   "ar": "فأعظم أخوة هي أخوة أهل السنة والجماعة",
+   "en": "For the greatest brotherhood is the brotherhood of Ahl al-Sunnah wal-Jama'ah."
+  },
+  {
+   "s": 1552.2,
+   "e": 1560.8,
+   "ar": "فأخوة أهل السنة والجماعة يبنيها ويقويها",
+   "en": "The brotherhood of Ahl al-Sunnah wal-Jama'ah is built and strengthened"
+  },
+  {
+   "s": 1560.8,
+   "e": 1564.7,
+   "ar": "ويشدها الاعتقاد الصحيح",
+   "en": "and tightened by the sound belief"
+  },
+  {
+   "s": 1564.7,
+   "e": 1567.5,
+   "ar": "الذي يجتمعون عليه",
+   "en": "upon which they unite,"
+  },
+  {
+   "s": 1567.5,
+   "e": 1572.5,
+   "ar": "ولا يؤثر فيها الاختلاف السائر",
+   "en": "and the passing disagreement does not affect it,"
+  },
+  {
+   "s": 1572.5,
+   "e": 1578.6,
+   "ar": "كما أن التخلق بالأخلاق الحسنة",
+   "en": "just as adopting good character"
+  },
+  {
+   "s": 1578.6,
+   "e": 1584.3,
+   "ar": "والعمل بما يظهر الخير ويدفع الشر",
+   "en": "and acting by what brings out good and repels evil"
+  },
+  {
+   "s": 1584.3,
+   "e": 1591.2,
+   "ar": "مما يقتضيه التمسك بالكتاب والسنة",
+   "en": "is among what holding fast to the Book and the Sunnah requires."
+  },
+  {
+   "s": 1591.2,
+   "e": 1600.3,
+   "ar": "كما أن هذه المسائل المذكورة هنا عظيمة الأتري في الأمة",
+   "en": "These issues mentioned here also have a great effect on the Ummah,"
+  },
+  {
+   "s": 1600.3,
+   "e": 1611.5,
+   "ar": "ولذلك جرت عادة المؤلفين في عقيدة أهل السنة والجماعة بذكر هذه المسائل",
+   "en": "and for that reason it has been the habit of authors on the creed of Ahl al-Sunnah wal-Jama'ah to mention these issues."
+  },
+  {
+   "s": 1611.5,
+   "e": 1616.5,
+   "ar": "فاللائق بك",
+   "en": "So what is fitting for you,"
+  },
+  {
+   "s": 1616.5,
+   "e": 1621.5,
+   "ar": "يا من كنت من أهل السنة والجماعة",
+   "en": "you who are of Ahl al-Sunnah wal-Jama'ah,"
+  },
+  {
+   "s": 1621.5,
+   "e": 1627.9,
+   "ar": "اللائق بك مع صحة المعتقد",
+   "en": "what is fitting for you along with sound belief"
+  },
+  {
+   "s": 1627.9,
+   "e": 1633.5,
+   "ar": "أن تكون متميزا عن أهل البدع",
+   "en": "is to be distinguished from the people of innovation"
+  },
+  {
+   "s": 1633.5,
+   "e": 1636.9,
+   "ar": "بالأخلاق الفاضلة",
+   "en": "by excellent character,"
+  },
+  {
+   "s": 1636.9,
+   "e": 1644.2,
+   "ar": "ومؤديا للحقوق العامة والخاصة",
+   "en": "by fulfilling general and specific rights,"
+  },
+  {
+   "s": 1644.2,
+   "e": 1651.0,
+   "ar": "وعاملا بما دل عليه الكتاب",
+   "en": "and by acting on what the Book"
+  },
+  {
+   "s": 1651.0,
+   "e": 1653.2,
+   "ar": "والسنة",
+   "en": "and the Sunnah indicate."
+  },
+  {
+   "s": 1653.2,
+   "e": 1656.5,
+   "ar": "فمن هذه المسائل العظيمة",
+   "en": "So among these great issues"
+  },
+  {
+   "s": 1656.5,
+   "e": 1664.5,
+   "ar": "التي يتميز بها أهل السنة والجماعة في عملهم",
+   "en": "by which Ahl al-Sunnah wal-Jama'ah are distinguished in their practice"
+  },
+  {
+   "s": 1664.5,
+   "e": 1667.9,
+   "ar": "أنهم يأمرون بالمعروف",
+   "en": "is that they enjoin what is right"
+  },
+  {
+   "s": 1667.9,
+   "e": 1671.1,
+   "ar": "وينهون عن المنكر",
+   "en": "and forbid what is wrong."
+  },
+  {
+   "s": 1671.1,
+   "e": 1676.0,
+   "ar": "وهذا من أفضل الأعمال وأحسنها",
+   "en": "And this is among the best and finest of deeds,"
+  },
+  {
+   "s": 1676.0,
+   "e": 1680.9,
+   "ar": "وهو ركن في خيرية الأمة",
+   "en": "and it is a pillar of the Ummah's being the best,"
+  },
+  {
+   "s": 1680.9,
+   "e": 1688.7,
+   "ar": "وسبب للمحافظة على الخير في الأمة",
+   "en": "and a cause of preserving good in the Ummah."
+  },
+  {
+   "s": 1688.7,
+   "e": 1692.5,
+   "ar": "قال الله عز وجل",
+   "en": "Allah, Mighty and Majestic, said:"
+  },
+  {
+   "s": 1692.5,
+   "e": 1696.8,
+   "ar": "كنتم خير أمة أخرجت للناس",
+   "en": "\"You are the best nation produced for mankind:"
+  },
+  {
+   "s": 1696.8,
+   "e": 1701.7,
+   "ar": "تأمرون بالمعروف وتنهون عن المنكر",
+   "en": "you enjoin what is right and forbid what is wrong"
+  },
+  {
+   "s": 1701.7,
+   "e": 1704.8,
+   "ar": "وتؤمنون بالله",
+   "en": "and believe in Allah.\""
+  },
+  {
+   "s": 1704.8,
+   "e": 1709.0,
+   "ar": "فأمة محمد صلى الله عليه وسلم",
+   "en": "So the Ummah of Muhammad, peace and blessings be upon him,"
+  },
+  {
+   "s": 1709.0,
+   "e": 1710.9,
+   "ar": "خير الأمم",
+   "en": "is the best of nations,"
+  },
+  {
+   "s": 1710.9,
+   "e": 1715.9,
+   "ar": "وهم خير الناس للناس",
+   "en": "and they are the best of people for the people,"
+  },
+  {
+   "s": 1715.9,
+   "e": 1720.3,
+   "ar": "لأنهم يأمرون بالمعروف",
+   "en": "because they enjoin what is right"
+  },
+  {
+   "s": 1720.3,
+   "e": 1723.0,
+   "ar": "وينهون عن المنكر",
+   "en": "and forbid what is wrong."
+  },
+  {
+   "s": 1723.0,
+   "e": 1728.7,
+   "ar": "وخير أمة محمد صلى الله عليه وسلم",
+   "en": "And the best of the Ummah of Muhammad, peace and blessings be upon him,"
+  },
+  {
+   "s": 1728.7,
+   "e": 1732.0,
+   "ar": "هم أهل السنة والجماعة",
+   "en": "are Ahl al-Sunnah wal-Jama'ah."
+  },
+  {
+   "s": 1732.0,
+   "e": 1739.0,
+   "ar": "ومن خيريتهم أنهم يأمرون بالمعروف بمعروف",
+   "en": "And part of their being the best is that they enjoin what is right with what is right"
+  },
+  {
+   "s": 1739.0,
+   "e": 1745.7,
+   "ar": "وينهون عن المنكر بغير منكر",
+   "en": "and forbid what is wrong without doing wrong."
+  },
+  {
+   "s": 1745.7,
+   "e": 1750.1,
+   "ar": "فهم أعلم الخلق بالحق",
+   "en": "So they are the most knowledgeable of creation about the truth"
+  },
+  {
+   "s": 1750.1,
+   "e": 1754.0,
+   "ar": "وأرحم الخلق بالخلق",
+   "en": "and the most merciful of creation toward creation."
+  },
+  {
+   "s": 1754.7,
+   "e": 1760.0,
+   "ar": "لكونهم أعلم الخلق بالحق",
+   "en": "Because they are the most knowledgeable of creation about the truth"
+  },
+  {
+   "s": 1760.0,
+   "e": 1763.0,
+   "ar": "وأرحم الخلق بالخلق",
+   "en": "and the most merciful of creation toward creation,"
+  },
+  {
+   "s": 1763.6,
+   "e": 1765.0,
+   "ar": "يأمرون بالمعروف",
+   "en": "they enjoin what is right"
+  },
+  {
+   "s": 1765.0,
+   "e": 1772.1,
+   "ar": "وينهون عن المنكر على ما توجبه الشريعة",
+   "en": "and forbid what is wrong as the Shari'ah requires."
+  },
+  {
+   "s": 1772.1,
+   "e": 1779.0,
+   "ar": "فيفهمونه على ما تدل عليه الأدلة",
+   "en": "So they understand it according to what the evidences indicate"
+  },
+  {
+   "s": 1779.0,
+   "e": 1784.8,
+   "ar": "ويعملون به على ما توجبه الشريعة",
+   "en": "and act on it according to what the Shari'ah requires,"
+  },
+  {
+   "s": 1784.8,
+   "e": 1787.9,
+   "ar": "بخلاف الفرق المخالفة",
+   "en": "unlike the sects that oppose"
+  },
+  {
+   "s": 1787.9,
+   "e": 1790.6,
+   "ar": "لأهل السنة والجماعة",
+   "en": "Ahl al-Sunnah wal-Jama'ah,"
+  },
+  {
+   "s": 1790.6,
+   "e": 1794.7,
+   "ar": "التي تفسر الأمر بالمعروف",
+   "en": "which explain enjoining what is right"
+  },
+  {
+   "s": 1794.7,
+   "e": 1800.2,
+   "ar": "والنهي عن المنكر بغير ما دلت عليه الأدلة",
+   "en": "and forbidding what is wrong by other than what the evidences indicate,"
+  },
+  {
+   "s": 1800.2,
+   "e": 1805.0,
+   "ar": "وتستعمل الأمر بالمعروف",
+   "en": "and use enjoining what is right"
+  },
+  {
+   "s": 1805.0,
+   "e": 1810.6,
+   "ar": "والنهي عن المنكر في غير نصرة دين الله",
+   "en": "and forbidding what is wrong for other than supporting the religion of Allah."
+  },
+  {
+   "s": 1810.6,
+   "e": 1815.0,
+   "ar": "وإنما يظهرون الأمر بالمعروف",
+   "en": "They only display enjoining what is right"
+  },
+  {
+   "s": 1815.0,
+   "e": 1820.9,
+   "ar": "والنهي عن المنكر ليجلبوا قلوب العامة",
+   "en": "and forbidding what is wrong in order to win the hearts of the common people,"
+  },
+  {
+   "s": 1820.9,
+   "e": 1825.9,
+   "ar": "لأن العامة تحب الأمر بالمعروف والنهي عن المنكر",
+   "en": "because the common people love enjoining what is right and forbidding what is wrong."
+  },
+  {
+   "s": 1825.9,
+   "e": 1833.9,
+   "ar": "فيظهر المبتدع الأمر بالمعروف والنهي عن المنكر",
+   "en": "So the innovator displays enjoining what is right and forbidding what is wrong"
+  },
+  {
+   "s": 1833.9,
+   "e": 1837.8,
+   "ar": "ليستميل قلوب العامة",
+   "en": "to sway the hearts of the common people"
+  },
+  {
+   "s": 1837.8,
+   "e": 1843.5,
+   "ar": "ويغر العامة ببدعته",
+   "en": "and deceive the common people with his innovation."
+  },
+  {
+   "s": 1843.5,
+   "e": 1849.2,
+   "ar": "ويحصل بأمرهم بالمعروف بزعمهم",
+   "en": "And what comes of their enjoining what is right, as they claim,"
+  },
+  {
+   "s": 1849.8,
+   "e": 1852.3,
+   "ar": "ونهيهم عن المنكر",
+   "en": "and their forbidding what is wrong"
+  },
+  {
+   "s": 1852.3,
+   "e": 1854.4,
+   "ar": "إفساد للدين",
+   "en": "is the corruption of the religion,"
+  },
+  {
+   "s": 1854.4,
+   "e": 1858.2,
+   "ar": "وليس إصلاحا للدين",
+   "en": "not the reform of the religion."
+  },
+  {
+   "s": 1858.2,
+   "e": 1861.2,
+   "ar": "إذن أهل السنة والجماعة",
+   "en": "So Ahl al-Sunnah wal-Jama'ah"
+  },
+  {
+   "s": 1861.8,
+   "e": 1864.2,
+   "ar": "يفهمون الأمر بالمعروف",
+   "en": "understand enjoining what is right"
+  },
+  {
+   "s": 1864.8,
+   "e": 1867.2,
+   "ar": "والنهي عن المنكر",
+   "en": "and forbidding what is wrong"
+  },
+  {
+   "s": 1867.2,
+   "e": 1869.6,
+   "ar": "على مراد الله عز وجل",
+   "en": "according to the intent of Allah, Mighty and Majestic,"
+  },
+  {
+   "s": 1869.6,
+   "e": 1872.4,
+   "ar": "وعلى مراد رسوله",
+   "en": "and the intent of His Messenger,"
+  },
+  {
+   "s": 1872.4,
+   "e": 1874.2,
+   "ar": "صلى الله عليه وسلم",
+   "en": "peace and blessings be upon him,"
+  },
+  {
+   "s": 1874.8,
+   "e": 1877.4,
+   "ar": "ويعملون بذلك",
+   "en": "and they act on that"
+  },
+  {
+   "s": 1877.4,
+   "e": 1881.2,
+   "ar": "وفق الشريعة",
+   "en": "in accordance with the Shari'ah."
+  },
+  {
+   "s": 1881.2,
+   "e": 1881.7,
+   "ar": "نعم",
+   "en": "Yes."
+  },
+  {
+   "s": 1881.7,
+   "e": 1884.2,
+   "ar": "قال رحمه الله",
+   "en": "He, may Allah have mercy on him, said:"
+  },
+  {
+   "s": 1884.2,
+   "e": 1888.5,
+   "ar": "ويرون إقامة الحج والجهاد والجمع والأعياد",
+   "en": "\"And they hold that the Hajj, jihad, the Friday prayer and the festivals are to be established"
+  },
+  {
+   "s": 1888.5,
+   "e": 1891.7,
+   "ar": "مع الأمراء أبرارا كانوا أو فجارا",
+   "en": "with the rulers, whether righteous or wicked,"
+  },
+  {
+   "s": 1891.7,
+   "e": 1893.8,
+   "ar": "ويحافظون على الجماعات",
+   "en": "and they keep to the congregations.\""
+  },
+  {
+   "s": 1893.8,
+   "e": 1894.4,
+   "ar": "نعم",
+   "en": "Yes."
+  },
+  {
+   "s": 1894.4,
+   "e": 1898.1,
+   "ar": "من أصول أهل السنة والجماعة",
+   "en": "Among the principles of Ahl al-Sunnah wal-Jama'ah"
+  },
+  {
+   "s": 1898.1,
+   "e": 1903.7,
+   "ar": "أنهم يعظمون حق ولاة أمور المسلمين",
+   "en": "is that they honor the right of the rulers of the Muslims,"
+  },
+  {
+   "s": 1903.7,
+   "e": 1905.1,
+   "ar": "من المسلمين",
+   "en": "from among the Muslims,"
+  },
+  {
+   "s": 1905.1,
+   "e": 1911.7,
+   "ar": "فيرون وجوب السمع والطاعة لهم في غير معصية الله",
+   "en": "so they hold that hearing and obeying them is obligatory in what is not disobedience to Allah,"
+  },
+  {
+   "s": 1911.7,
+   "e": 1918.5,
+   "ar": "ويرون الصبر على ما قد يكون منهم من شر",
+   "en": "and they hold that one must be patient with whatever evil may come from them,"
+  },
+  {
+   "s": 1918.5,
+   "e": 1923.5,
+   "ar": "وعدم نزع اليد من الطاعة",
+   "en": "and not withdraw one's hand from obedience,"
+  },
+  {
+   "s": 1923.5,
+   "e": 1929.5,
+   "ar": "مع النصح بما يليق بمقامهم",
+   "en": "while giving them advice in a manner fitting their position"
+  },
+  {
+   "s": 1929.5,
+   "e": 1932.4,
+   "ar": "ويحفظ هيبتهم",
+   "en": "and preserving their dignity,"
+  },
+  {
+   "s": 1932.4,
+   "e": 1937.7,
+   "ar": "ويرون وجوب التعاون معهم على الخير",
+   "en": "and they hold that cooperating with them in good is obligatory."
+  },
+  {
+   "s": 1937.7,
+   "e": 1948.7,
+   "ar": "ومن ذلك أنهم يرون إقامة هذه الأعمال الصالحة العامة",
+   "en": "And among that is that they hold that these general righteous deeds are to be established"
+  },
+  {
+   "s": 1948.7,
+   "e": 1959.7,
+   "ar": "من الحج والجهاد والجمعة والجماعة والأعياد",
+   "en": "of Hajj, jihad, the Friday prayer, the congregational prayer and the festivals"
+  },
+  {
+   "s": 1959.7,
+   "e": 1966.3,
+   "ar": "مع كل أمير برا كان أو فاجرا",
+   "en": "with every ruler, whether righteous or wicked."
+  },
+  {
+   "s": 1966.3,
+   "e": 1971.2,
+   "ar": "والبر يا إخوة من غلب خيره شرة",
+   "en": "And the righteous one, brothers, is the one whose good outweighs his evil,"
+  },
+  {
+   "s": 1971.2,
+   "e": 1977.0,
+   "ar": "والفاجر من غلب شره خيره",
+   "en": "and the wicked one is the one whose evil outweighs his good."
+  },
+  {
+   "s": 1977.0,
+   "e": 1984.6,
+   "ar": "والأمير أو ولي الأمر قد يكون برا",
+   "en": "And the ruler or the guardian of affairs may be righteous,"
+  },
+  {
+   "s": 1984.6,
+   "e": 1988.8,
+   "ar": "يغلب خيره شره",
+   "en": "his good outweighing his evil,"
+  },
+  {
+   "s": 1988.8,
+   "e": 1991.7,
+   "ar": "وقد يكون فاجرا",
+   "en": "and he may be wicked,"
+  },
+  {
+   "s": 1991.7,
+   "e": 1995.0,
+   "ar": "يغلب شره خيره",
+   "en": "his evil outweighing his good,"
+  },
+  {
+   "s": 1995.0,
+   "e": 1998.9,
+   "ar": "ولا يخرجه ذلك عن كونه أميرا",
+   "en": "and that does not take him out of being a ruler"
+  },
+  {
+   "s": 1998.9,
+   "e": 2004.9,
+   "ar": "وعن كونه ولي أمر للمسلمين",
+   "en": "and being a guardian of the affairs of the Muslims."
+  },
+  {
+   "s": 2004.9,
+   "e": 2009.5,
+   "ar": "وأهل السنة والجماعة يعاملونه",
+   "en": "And Ahl al-Sunnah wal-Jama'ah treat him"
+  },
+  {
+   "s": 2009.5,
+   "e": 2012.7,
+   "ar": "بحقوق ولي الأمر المسلم",
+   "en": "with the rights of the Muslim ruler."
+  },
+  {
+   "s": 2012.7,
+   "e": 2016.7,
+   "ar": "ويحجون معه",
+   "en": "They perform Hajj with him"
+  },
+  {
+   "s": 2016.7,
+   "e": 2019.6,
+   "ar": "إن كان أمير الحج",
+   "en": "if he is the leader of the Hajj,"
+  },
+  {
+   "s": 2019.6,
+   "e": 2022.9,
+   "ar": "أو تحت لوائه",
+   "en": "or under his banner,"
+  },
+  {
+   "s": 2022.9,
+   "e": 2028.1,
+   "ar": "ويجاهدون معه",
+   "en": "and they fight in jihad with him,"
+  },
+  {
+   "s": 2028.1,
+   "e": 2033.8,
+   "ar": "ويصلون الجمعة خلفه",
+   "en": "and they pray the Friday prayer behind him"
+  },
+  {
+   "s": 2033.8,
+   "e": 2035.7,
+   "ar": "أو خلف من ينيبه",
+   "en": "or behind whomever he appoints,"
+  },
+  {
+   "s": 2035.7,
+   "e": 2040.7,
+   "ar": "ويصلون الجماعة خلفه",
+   "en": "and they pray the congregational prayer behind him"
+  },
+  {
+   "s": 2040.7,
+   "e": 2043.3,
+   "ar": "أو خلف من ينيبه",
+   "en": "or behind whomever he appoints."
+  },
+  {
+   "s": 2043.3,
+   "e": 2048.1,
+   "ar": "والمعلوم عند العقلاء",
+   "en": "And it is known among the intelligent"
+  },
+  {
+   "s": 2048.1,
+   "e": 2052.4,
+   "ar": "أنه إذا كان للرجل ذنوب",
+   "en": "that if a man has sins"
+  },
+  {
+   "s": 2052.4,
+   "e": 2056.5,
+   "ar": "وقد فعل برا",
+   "en": "and has done a good deed,"
+  },
+  {
+   "s": 2056.5,
+   "e": 2061.0,
+   "ar": "أنه يعان على هذا البر",
+   "en": "he is helped in this good deed,"
+  },
+  {
+   "s": 2061.0,
+   "e": 2069.6,
+   "ar": "ويكون أهل الخير معه في هذا البر",
+   "en": "and the people of goodness are with him in this good deed,"
+  },
+  {
+   "s": 2069.6,
+   "e": 2078.1,
+   "ar": "إذا لم يكن غيره أو لا منه بهذا",
+   "en": "if there is no one else, or no one better than him, for this."
+  },
+  {
+   "s": 2078.1,
+   "e": 2083.8,
+   "ar": "وهذه الأمور العامة",
+   "en": "And these general matters,"
+  },
+  {
+   "s": 2083.8,
+   "e": 2089.9,
+   "ar": "لو لم تقم مع ولاة الأمر لماتت",
+   "en": "if they were not established with the rulers, would die,"
+  },
+  {
+   "s": 2089.9,
+   "e": 2096.7,
+   "ar": "فالخير إقامتها",
+   "en": "so the good lies in establishing them."
+  },
+  {
+   "s": 2096.7,
+   "e": 2103.7,
+   "ar": "وقد ذكر شيخ الإسلام بن تيمية رحمه الله",
+   "en": "And Shaykh al-Islam Ibn Taymiyyah, may Allah have mercy on him, mentioned"
+  },
+  {
+   "s": 2103.7,
+   "e": 2105.6,
+   "ar": "أن الصحابة",
+   "en": "that the Companions,"
+  },
+  {
+   "s": 2105.6,
+   "e": 2108.3,
+   "ar": "رضوان الله عليهم",
+   "en": "may Allah be pleased with them,"
+  },
+  {
+   "s": 2108.3,
+   "e": 2112.6,
+   "ar": "كانوا يصلون الجمعة والجماعة",
+   "en": "used to pray the Friday and congregational prayers"
+  },
+  {
+   "s": 2112.6,
+   "e": 2115.1,
+   "ar": "خلف أئمة الجور",
+   "en": "behind unjust leaders."
+  },
+  {
+   "s": 2115.1,
+   "e": 2118.8,
+   "ar": "ومعروف أن الحجاج",
+   "en": "And it is well known that al-Hajjaj,"
+  },
+  {
+   "s": 2118.8,
+   "e": 2121.7,
+   "ar": "مع ما هو",
+   "en": "with what he was"
+  },
+  {
+   "s": 2121.7,
+   "e": 2124.5,
+   "ar": "من شأنه المعروف",
+   "en": "of his well-known reputation,"
+  },
+  {
+   "s": 2124.5,
+   "e": 2130.0,
+   "ar": "كان يكون أميرا للحج",
+   "en": "used to be the leader of the Hajj,"
+  },
+  {
+   "s": 2130.0,
+   "e": 2133.3,
+   "ar": "وكان ابن عمر",
+   "en": "and Ibn 'Umar"
+  },
+  {
+   "s": 2133.3,
+   "e": 2135.3,
+   "ar": "يحج معه",
+   "en": "used to perform Hajj with him,"
+  },
+  {
+   "s": 2135.3,
+   "e": 2136.3,
+   "ar": "رضي الله عنهما",
+   "en": "may Allah be pleased with them both,"
+  },
+  {
+   "s": 2136.3,
+   "e": 2140.1,
+   "ar": "وينصحه بالسنة",
+   "en": "and advise him with the Sunnah"
+  },
+  {
+   "s": 2140.1,
+   "e": 2147.6,
+   "ar": "ويخرج معه في شعائر الحج",
+   "en": "and go out with him in the rites of the Hajj."
+  },
+  {
+   "s": 2147.6,
+   "e": 2158.2,
+   "ar": "ووردت أحاديث في نص في هذا الباب",
+   "en": "And there are explicit narrations on this subject,"
+  },
+  {
+   "s": 2158.2,
+   "e": 2163.8,
+   "ar": "منها ما روي عن أبي هريرة رضي الله عنه أنه قال",
+   "en": "among them what is reported from Abu Hurayrah, may Allah be pleased with him, that he said"
+  },
+  {
+   "s": 2163.8,
+   "e": 2167.7,
+   "ar": "قال رسول الله صلى الله عليه وسلم",
+   "en": "that the Messenger of Allah, peace and blessings be upon him, said:"
+  },
+  {
+   "s": 2167.7,
+   "e": 2172.0,
+   "ar": "الجهاد واجب عليكم",
+   "en": "\"Jihad is obligatory upon you"
+  },
+  {
+   "s": 2172.0,
+   "e": 2178.4,
+   "ar": "مع كل أمير برا كان أوفاجرا",
+   "en": "with every ruler, whether righteous or wicked,"
+  },
+  {
+   "s": 2178.4,
+   "e": 2182.9,
+   "ar": "والصلاة واجبة عليكم",
+   "en": "and the prayer is obligatory upon you"
+  },
+  {
+   "s": 2182.9,
+   "e": 2189.4,
+   "ar": "خلف كل مسلم برا كان أوفاجرا",
+   "en": "behind every Muslim, whether righteous or wicked,"
+  },
+  {
+   "s": 2189.4,
+   "e": 2192.3,
+   "ar": "وإن عمل الكبائر",
+   "en": "even if he commits major sins.\""
+  },
+  {
+   "s": 2192.3,
+   "e": 2194.7,
+   "ar": "رواه أبو داود",
+   "en": "Abu Dawud narrated it,"
+  },
+  {
+   "s": 2194.7,
+   "e": 2198.7,
+   "ar": "لكن ضعفه الألباني",
+   "en": "but al-Albani graded it weak."
+  },
+  {
+   "s": 2198.7,
+   "e": 2204.7,
+   "ar": "وروي أيضا عن واثلة بن الأسقع رضي الله عنه",
+   "en": "It is also reported from Wathilah ibn al-Asqa', may Allah be pleased with him,"
+  },
+  {
+   "s": 2204.7,
+   "e": 2208.7,
+   "ar": "أن النبي صلى الله عليه وسلم قال",
+   "en": "that the Prophet, peace and blessings be upon him, said:"
+  },
+  {
+   "s": 2208.7,
+   "e": 2211.8,
+   "ar": "جاهدوا مع كل أمير",
+   "en": "\"Fight in jihad with every ruler.\""
+  },
+  {
+   "s": 2211.8,
+   "e": 2213.7,
+   "ar": "رواه بن ماجة",
+   "en": "Ibn Majah narrated it,"
+  },
+  {
+   "s": 2214.2,
+   "e": 2217.7,
+   "ar": "لكن أيضا ضعفه الألباني",
+   "en": "but al-Albani also graded it weak."
+  },
+  {
+   "s": 2218.5,
+   "e": 2224.7,
+   "ar": "لكن الأصول والأدلة الكثيرة",
+   "en": "But the many foundations and evidences"
+  },
+  {
+   "s": 2224.7,
+   "e": 2230.9,
+   "ar": "تدل على هذا الذي أجمع عليه أهل السنة والجماعة",
+   "en": "point to this, which Ahl al-Sunnah wal-Jama'ah are agreed upon,"
+  },
+  {
+   "s": 2230.9,
+   "e": 2234.2,
+   "ar": "ولا يخالف فيه إلا مبتدع",
+   "en": "and none opposes it except an innovator,"
+  },
+  {
+   "s": 2234.2,
+   "e": 2239.2,
+   "ar": "لا يخالف فيه إلا مبتدع",
+   "en": "none opposes it except an innovator."
+  },
+  {
+   "s": 2239.2,
+   "e": 2245.5,
+   "ar": "ويحافظون على الجماعة كما تقدم ذكره قبل قليل",
+   "en": "And they keep to the congregation, as was mentioned a little while ago."
+  },
+  {
+   "s": 2245.5,
+   "e": 2249.8,
+   "ar": "قال رحمه الله ويدينون بالنصيحة للأمة",
+   "en": "He, may Allah have mercy on him, said: \"And they hold sincere advice for the Ummah as part of their religion.\""
+  },
+  {
+   "s": 2249.8,
+   "e": 2273.1,
+   "ar": "نعم أن يعتقدون أن النصيحة للأمة دين يتقرب به إلى الله ويخلصون في ذلك لله ينصحون للأمة لولاة الأمور وللعامة",
+   "en": "Yes, they believe that sincere advice for the Ummah is a religious act by which one draws near to Allah, and they are sincere in that for Allah's sake. They advise the Ummah, the rulers and the common people,"
+  },
+  {
+   "s": 2273.1,
+   "e": 2284.5,
+   "ar": "لا يبتغون رفعة ولا مكانة ولا شهرة ولا مالا ولا دنيا",
+   "en": "seeking no elevation, no standing, no fame, no wealth and no worldly gain,"
+  },
+  {
+   "s": 2284.5,
+   "e": 2287.3,
+   "ar": "وإنما يريدون وجه الله",
+   "en": "but only the face of Allah."
+  },
+  {
+   "s": 2287.3,
+   "e": 2297.1,
+   "ar": "لا يريدون أن يوصفوا بالأوصاف التي يحبها الناس",
+   "en": "They do not want to be described with the descriptions that people love:"
+  },
+  {
+   "s": 2297.1,
+   "e": 2299.2,
+   "ar": "فلان شجاع",
+   "en": "\"So-and-so is brave,"
+  },
+  {
+   "s": 2299.2,
+   "e": 2303.4,
+   "ar": "فلان لا يخاف في الله لوم تلائم",
+   "en": "so-and-so fears no one's blame in the cause of Allah,"
+  },
+  {
+   "s": 2303.4,
+   "e": 2307.8,
+   "ar": "فلان كذا وفلان كذا ما يريدون هذا",
+   "en": "so-and-so is this and so-and-so is that.\" They do not want this;"
+  },
+  {
+   "s": 2307.8,
+   "e": 2309.3,
+   "ar": "يريدون وجه الله",
+   "en": "they want the face of Allah."
+  },
+  {
+   "s": 2309.3,
+   "e": 2314.8,
+   "ar": "ولذلك يلزمون في نصحهم دين الله",
+   "en": "And for that reason they hold to the religion of Allah in their advice,"
+  },
+  {
+   "s": 2314.8,
+   "e": 2321.4,
+   "ar": "على مقتضى قول النبي صلى الله عليه وسلم",
+   "en": "in accordance with the saying of the Prophet, peace and blessings be upon him:"
+  },
+  {
+   "s": 2321.4,
+   "e": 2322.9,
+   "ar": "الدين النصيحة",
+   "en": "\"The religion is sincere advice.\""
+  },
+  {
+   "s": 2322.9,
+   "e": 2325.1,
+   "ar": "قالوا لمن يا رسول الله",
+   "en": "They said, \"For whom, O Messenger of Allah?\""
+  },
+  {
+   "s": 2325.1,
+   "e": 2330.2,
+   "ar": "قال لله ولكتابه ولرسوله",
+   "en": "He said, \"For Allah, for His Book, for His Messenger,"
+  },
+  {
+   "s": 2330.2,
+   "e": 2334.0,
+   "ar": "ولأئمة المسلمين وعامتهم",
+   "en": "and for the leaders of the Muslims and their common people.\""
+  },
+  {
+   "s": 2334.0,
+   "e": 2336.2,
+   "ar": "رواه مسلم في الصحيح",
+   "en": "Muslim narrated it in his Sahih."
+  },
+  {
+   "s": 2336.2,
+   "e": 2340.2,
+   "ar": "ومعنى الدين النصيحة",
+   "en": "And the meaning of \"the religion is sincere advice\""
+  },
+  {
+   "s": 2340.2,
+   "e": 2343.0,
+   "ar": "أن الدين بني على النصيحة",
+   "en": "is that the religion is built upon sincere advice,"
+  },
+  {
+   "s": 2343.6,
+   "e": 2347.3,
+   "ar": "والنصيحة جامعة لكل خير",
+   "en": "and sincere advice gathers every good."
+  },
+  {
+   "s": 2347.3,
+   "e": 2350.0,
+   "ar": "والنصيحة للأمة",
+   "en": "And sincere advice for the Ummah"
+  },
+  {
+   "s": 2350.0,
+   "e": 2354.0,
+   "ar": "تكون للأئمة وللعامة",
+   "en": "is for the leaders and for the common people."
+  },
+  {
+   "s": 2354.5,
+   "e": 2360.0,
+   "ar": "فللأئمة تكون بمعاونتهم على الحق",
+   "en": "For the leaders it is by helping them upon the truth,"
+  },
+  {
+   "s": 2360.0,
+   "e": 2363.6,
+   "ar": "وطاعتهم في غير معصية الله",
+   "en": "obeying them in what is not disobedience to Allah,"
+  },
+  {
+   "s": 2363.6,
+   "e": 2373.1,
+   "ar": "وتنبيههم برفق ولقف بما يليق بمقامهم",
+   "en": "and alerting them gently and kindly in a manner fitting their position"
+  },
+  {
+   "s": 2373.1,
+   "e": 2375.7,
+   "ar": "ويحفظ هيبتهم",
+   "en": "and preserving their dignity,"
+  },
+  {
+   "s": 2375.7,
+   "e": 2379.6,
+   "ar": "وبترك الخروج عليهم",
+   "en": "by not rebelling against them,"
+  },
+  {
+   "s": 2379.6,
+   "e": 2384.0,
+   "ar": "وبتأليف قلوب العامة لهم",
+   "en": "by winning the hearts of the common people to them,"
+  },
+  {
+   "s": 2384.0,
+   "e": 2389.0,
+   "ar": "وبأن يدعى لهم ولا يدعى عليهم",
+   "en": "by praying for them and not praying against them,"
+  },
+  {
+   "s": 2389.0,
+   "e": 2396.3,
+   "ar": "وأن لا يثنى عليهم إلا بخير هو فيهم",
+   "en": "and by praising them only for the good that is in them."
+  },
+  {
+   "s": 2396.3,
+   "e": 2401.6,
+   "ar": "فلا يكذب لهم ولا يكذب عليهم",
+   "en": "So one neither lies for them nor lies about them."
+  },
+  {
+   "s": 2401.6,
+   "e": 2403.2,
+   "ar": "هكذا أهل السنة",
+   "en": "Thus are Ahl al-Sunnah:"
+  },
+  {
+   "s": 2403.2,
+   "e": 2408.5,
+   "ar": "ما يكذبون للأمير ويصفونه بما ليس فيه",
+   "en": "they do not lie for the ruler and describe him with what is not in him,"
+  },
+  {
+   "s": 2408.5,
+   "e": 2414.6,
+   "ar": "ولا يكذبون عليه فيلحقون به ما ليس فيه",
+   "en": "and they do not lie about him and attach to him what is not in him,"
+  },
+  {
+   "s": 2414.6,
+   "e": 2420.7,
+   "ar": "وإنما يثنون عليه بالخير الذي يعلمونه",
+   "en": "but they praise him for the good that they know."
+  },
+  {
+   "s": 2420.7,
+   "e": 2430.8,
+   "ar": "وكذلك بالنسبة لأئمة المسلمين الذين هم العلماء",
+   "en": "Likewise with the leaders of the Muslims who are the scholars:"
+  },
+  {
+   "s": 2430.8,
+   "e": 2434.3,
+   "ar": "يحسن الظن بهم",
+   "en": "one thinks well of them,"
+  },
+  {
+   "s": 2434.3,
+   "e": 2437.9,
+   "ar": "ويعرف لهم فضلهم",
+   "en": "recognizes their virtue,"
+  },
+  {
+   "s": 2437.9,
+   "e": 2442.7,
+   "ar": "ويدعى لهم",
+   "en": "prays for them,"
+  },
+  {
+   "s": 2442.7,
+   "e": 2448.5,
+   "ar": "ويأخذ الدين والعلم من طريقهم",
+   "en": "and takes religion and knowledge by their way."
+  },
+  {
+   "s": 2448.5,
+   "e": 2454.0,
+   "ar": "ومن النصيحة للأمة",
+   "en": "And part of sincere advice for the Ummah"
+  },
+  {
+   "s": 2454.0,
+   "e": 2458.1,
+   "ar": "حب صلاح جميع الأمة",
+   "en": "is loving the well-being of the whole Ummah,"
+  },
+  {
+   "s": 2458.1,
+   "e": 2463.3,
+   "ar": "وحب رشدهم",
+   "en": "loving their right guidance,"
+  },
+  {
+   "s": 2463.3,
+   "e": 2466.9,
+   "ar": "واجتماع كلمتهم",
+   "en": "and the unity of their word,"
+  },
+  {
+   "s": 2466.9,
+   "e": 2472.2,
+   "ar": "وبغض من يفرق الكلمة",
+   "en": "and hating whoever divides the word"
+  },
+  {
+   "s": 2472.9,
+   "e": 2475.7,
+   "ar": "ويخرج على الأئمة",
+   "en": "and rebels against the leaders"
+  },
+  {
+   "s": 2475.7,
+   "e": 2479.3,
+   "ar": "بلسانه أو بسنانه",
+   "en": "with his tongue or his spear."
+  },
+  {
+   "s": 2479.3,
+   "e": 2483.7,
+   "ar": "كل هذا من النصيحة للأمة",
+   "en": "All of this is part of the sincere advice for the Ummah"
+  },
+  {
+   "s": 2483.7,
+   "e": 2486.7,
+   "ar": "التي يدين بها أهل السنة",
+   "en": "that Ahl al-Sunnah"
+  },
+  {
+   "s": 2486.7,
+   "e": 2489.2,
+   "ar": "والجماعة",
+   "en": "wal-Jama'ah hold as part of their religion."
+  },
+  {
+   "s": 2489.2,
+   "e": 2489.6,
+   "ar": "نعم",
+   "en": "Yes."
+  },
+  {
+   "s": 2489.6,
+   "e": 2492.8,
+   "ar": "قال رحمه الله ويعتقدون",
+   "en": "He, may Allah have mercy on him, said: \"And they believe"
+  },
+  {
+   "s": 2492.8,
+   "e": 2495.5,
+   "ar": "معنى قوله صلى الله عليه وسلم",
+   "en": "in the meaning of the saying of the Prophet, peace and blessings be upon him:"
+  },
+  {
+   "s": 2495.5,
+   "e": 2497.2,
+   "ar": "المؤمن للمؤمن",
+   "en": "'The believer to the believer"
+  },
+  {
+   "s": 2497.2,
+   "e": 2499.6,
+   "ar": "كالبنيان يشد بعضه بعضا",
+   "en": "is like a building, each part strengthening the other,'"
+  },
+  {
+   "s": 2499.6,
+   "e": 2501.2,
+   "ar": "وشبك بين أصابعه",
+   "en": "and he interlaced his fingers,"
+  },
+  {
+   "s": 2501.2,
+   "e": 2504.3,
+   "ar": "وقوله صلى الله عليه وسلم",
+   "en": "and his saying, peace and blessings be upon him:"
+  },
+  {
+   "s": 2504.3,
+   "e": 2506.4,
+   "ar": "مثل المؤمنين في توادهم",
+   "en": "'The likeness of the believers in their mutual love,"
+  },
+  {
+   "s": 2506.4,
+   "e": 2508.4,
+   "ar": "وتراحمهم وتعاطفهم",
+   "en": "mercy and compassion"
+  },
+  {
+   "s": 2508.4,
+   "e": 2510.3,
+   "ar": "كمثل الجسد الواحد",
+   "en": "is like one body:"
+  },
+  {
+   "s": 2510.3,
+   "e": 2511.8,
+   "ar": "إذا اشتكى منه عضو",
+   "en": "when one limb complains,"
+  },
+  {
+   "s": 2511.8,
+   "e": 2513.9,
+   "ar": "تداعى له سائر الجسد",
+   "en": "the rest of the body responds"
+  },
+  {
+   "s": 2513.9,
+   "e": 2515.0,
+   "ar": "بالحمى والسهر",
+   "en": "with fever and sleeplessness.'\""
+  },
+  {
+   "s": 2515.0,
+   "e": 2517.9,
+   "ar": "هذان الحديثان متفق عليهما",
+   "en": "These two hadiths are agreed upon:"
+  },
+  {
+   "s": 2517.9,
+   "e": 2520.6,
+   "ar": "رواهم البخاري ومسلم",
+   "en": "al-Bukhari and Muslim narrated them."
+  },
+  {
+   "s": 2520.6,
+   "e": 2523.8,
+   "ar": "وأهل السنة والجماعة",
+   "en": "And Ahl al-Sunnah wal-Jama'ah"
+  },
+  {
+   "s": 2523.8,
+   "e": 2527.8,
+   "ar": "يعتقدون معنى الحديثين",
+   "en": "believe in the meaning of the two hadiths"
+  },
+  {
+   "s": 2527.8,
+   "e": 2530.4,
+   "ar": "ويعملون بهما",
+   "en": "and act upon them."
+  },
+  {
+   "s": 2530.4,
+   "e": 2535.7,
+   "ar": "المؤمن للمؤمن كالبنيان",
+   "en": "\"The believer to the believer is like a building,"
+  },
+  {
+   "s": 2535.7,
+   "e": 2540.7,
+   "ar": "يشد بعضه بعضا",
+   "en": "each part strengthening the other,\""
+  },
+  {
+   "s": 2540.7,
+   "e": 2543.9,
+   "ar": "وشبك بين أصابعه",
+   "en": "and he interlaced his fingers."
+  },
+  {
+   "s": 2543.9,
+   "e": 2546.8,
+   "ar": "الأصبع الواحد ضعيف",
+   "en": "A single finger is weak"
+  },
+  {
+   "s": 2546.8,
+   "e": 2550.4,
+   "ar": "لا يحمل شيئا",
+   "en": "and carries nothing,"
+  },
+  {
+   "s": 2550.4,
+   "e": 2554.8,
+   "ar": "لكن إذا اجتمعت الأصابع",
+   "en": "but when the fingers come together"
+  },
+  {
+   "s": 2554.8,
+   "e": 2559.7,
+   "ar": "مع أصابع اليد الأخرى",
+   "en": "with the fingers of the other hand,"
+  },
+  {
+   "s": 2559.7,
+   "e": 2562.6,
+   "ar": "اشتدت وقويت",
+   "en": "they become firm and strong."
+  },
+  {
+   "s": 2562.6,
+   "e": 2566.8,
+   "ar": "وهكذا هو حال المؤمنين",
+   "en": "And so it is with the believers:"
+  },
+  {
+   "s": 2566.8,
+   "e": 2571.3,
+   "ar": "إذا اجتمعوا وتعاونوا",
+   "en": "when they unite and cooperate,"
+  },
+  {
+   "s": 2571.3,
+   "e": 2575.7,
+   "ar": "وتآزروا وتناصحوا",
+   "en": "support one another and advise one another,"
+  },
+  {
+   "s": 2575.7,
+   "e": 2577.8,
+   "ar": "شد بعضهم بعضا",
+   "en": "they strengthen one another"
+  },
+  {
+   "s": 2577.8,
+   "e": 2581.6,
+   "ar": "وقوى بعضهم بعضا",
+   "en": "and make one another strong."
+  },
+  {
+   "s": 2581.6,
+   "e": 2587.8,
+   "ar": "والله المؤمن للمؤمن يحرص على بناء أخيه",
+   "en": "By Allah, the believer toward the believer is keen to build up his brother,"
+  },
+  {
+   "s": 2587.8,
+   "e": 2591.3,
+   "ar": "لا يحرص على هدم أخيه",
+   "en": "not keen to tear him down."
+  },
+  {
+   "s": 2591.3,
+   "e": 2596.2,
+   "ar": "إذا على أخوه بخير فرح",
+   "en": "If his brother rises in goodness he is glad"
+  },
+  {
+   "s": 2596.2,
+   "e": 2598.9,
+   "ar": "وانشرح صدره",
+   "en": "and his chest is expanded,"
+  },
+  {
+   "s": 2598.9,
+   "e": 2602.8,
+   "ar": "ودع الناس إليه",
+   "en": "and he prays for him,"
+  },
+  {
+   "s": 2602.8,
+   "e": 2609.8,
+   "ar": "ودع الله له ما يحسده",
+   "en": "and prays that Allah give him what he envies,"
+  },
+  {
+   "s": 2609.8,
+   "e": 2612.4,
+   "ar": "ما يهدمه",
+   "en": "not what tears him down."
+  },
+  {
+   "s": 2612.4,
+   "e": 2617.5,
+   "ar": "وإن رأى منه زللا نصحه",
+   "en": "And if he sees a slip from him, he advises him."
+  },
+  {
+   "s": 2617.5,
+   "e": 2623.6,
+   "ar": "يشد بعضهم بعضا",
+   "en": "They strengthen one another,"
+  },
+  {
+   "s": 2623.6,
+   "e": 2633.1,
+   "ar": "ولا يقطع إلا عضو تلف",
+   "en": "and only a ruined limb is cut off."
+  },
+  {
+   "s": 2633.1,
+   "e": 2637.4,
+   "ar": "فمن تلف بالبدعة أبعد نفسه",
+   "en": "So whoever is ruined by innovation has removed himself."
+  },
+  {
+   "s": 2637.4,
+   "e": 2641.7,
+   "ar": "والمؤمنون كالجسد",
+   "en": "And the believers are like a body:"
+  },
+  {
+   "s": 2642.5,
+   "e": 2651.2,
+   "ar": "إن تألم أصبع الرجل تألم الرأس",
+   "en": "if the toe of a man hurts, the head hurts."
+  },
+  {
+   "s": 2651.2,
+   "e": 2667.8,
+   "ar": "المسلمون يشتركون في آمالهم الخيرة وآلامهم",
+   "en": "The Muslims share in their hopes for good and in their pains:"
+  },
+  {
+   "s": 2667.8,
+   "e": 2673.8,
+   "ar": "إن وجد خير فرحوا به",
+   "en": "if good is found, they rejoice in it"
+  },
+  {
+   "s": 2673.8,
+   "e": 2676.8,
+   "ar": "وشجعوا أهله",
+   "en": "and encourage its people,"
+  },
+  {
+   "s": 2676.8,
+   "e": 2682.4,
+   "ar": "وإن وجد ألم تألموا جميعا",
+   "en": "and if pain is found, they all feel pain."
+  },
+  {
+   "s": 2682.4,
+   "e": 2690.1,
+   "ar": "لا تفرقهم حدود ولا تمزقهم بلدان",
+   "en": "Borders do not divide them and lands do not tear them apart."
+  },
+  {
+   "s": 2690.1,
+   "e": 2696.6,
+   "ar": "إن تألم مسلم في الجزائر تألم المسلم في المدينة",
+   "en": "If a Muslim in Algeria suffers, the Muslim in Madinah suffers;"
+  },
+  {
+   "s": 2697.2,
+   "e": 2703.9,
+   "ar": "إن تألم مسلم في السودان تألم مسلم في مكة إن علم",
+   "en": "if a Muslim in Sudan suffers, a Muslim in Makkah suffers, if he knows."
+  },
+  {
+   "s": 2703.9,
+   "e": 2710.1,
+   "ar": "لا يقول المسلم أنا ما يعنيني",
+   "en": "The Muslim does not say, \"It is not my concern.\""
+  },
+  {
+   "s": 2710.1,
+   "e": 2734.3,
+   "ar": "المسلمون هكذا والذين يحققون هذا في الحقيقة هم أهل السنة والجماعة حبهم لله وبغضهم لله سبحانه وتعالى",
+   "en": "The Muslims are like this, and those who realize this in truth are Ahl al-Sunnah wal-Jama'ah: their love is for Allah and their hatred is for Allah, Glorified and Exalted."
+  },
+  {
+   "s": 2734.3,
+   "e": 2737.5,
+   "ar": "قال رحمه الله",
+   "en": "He, may Allah have mercy on him, said:"
+  },
+  {
+   "s": 2737.5,
+   "e": 2743.0,
+   "ar": "وَيَأْمُرُونَ بِالصَّبْرِ عَلَى الْبَلَاءِ وَالشُّكْرِ عِنْدَ الرَّخَاءِ وَالْرِضَى بِمُرِّ الْقَضَاءِ",
+   "en": "\"And they enjoin patience in affliction, gratitude in ease, and contentment with the bitter decree.\""
+  },
+  {
+   "s": 2743.0,
+   "e": 2746.8,
+   "ar": "نعم يأمرون بالصبر عند البلاء",
+   "en": "Yes, they enjoin patience at the time of affliction,"
+  },
+  {
+   "s": 2746.8,
+   "e": 2751.2,
+   "ar": "والصبر لزوم الشرع",
+   "en": "and patience is adhering to the Shari'ah"
+  },
+  {
+   "s": 2751.2,
+   "e": 2756.6,
+   "ar": "وحبس النفس عن التسخط",
+   "en": "and restraining the self from discontent."
+  },
+  {
+   "s": 2756.6,
+   "e": 2772.7,
+   "ar": "وإلحظ قوله عند البلاء",
+   "en": "And note his saying \"at the time of affliction,\""
+  },
+  {
+   "s": 2772.7,
+   "e": 2774.6,
+   "ar": "عند البلاء",
+   "en": "at the time of affliction,"
+  },
+  {
+   "s": 2774.6,
+   "e": 2777.6,
+   "ar": "يعني عند أول نزوله",
+   "en": "that is, at its first descent,"
+  },
+  {
+   "s": 2777.6,
+   "e": 2782.8,
+   "ar": "فإنما الصبر عند الصدمة الأولى",
+   "en": "for patience is only at the first blow,"
+  },
+  {
+   "s": 2782.8,
+   "e": 2785.8,
+   "ar": "كما قال النبي صلى الله عليه وسلم",
+   "en": "as the Prophet, peace and blessings be upon him, said,"
+  },
+  {
+   "s": 2785.8,
+   "e": 2788.1,
+   "ar": "والحديث متفق عليه",
+   "en": "and the hadith is agreed upon,"
+  },
+  {
+   "s": 2788.1,
+   "e": 2790.6,
+   "ar": "لما مر النبي صلى الله عليه وسلم",
+   "en": "when the Prophet, peace and blessings be upon him, passed"
+  },
+  {
+   "s": 2790.6,
+   "e": 2792.5,
+   "ar": "على امرأة تبكي عند قبر",
+   "en": "by a woman weeping at a grave"
+  },
+  {
+   "s": 2792.5,
+   "e": 2796.6,
+   "ar": "فقال لها اتق الله واصبري",
+   "en": "and said to her, \"Fear Allah and be patient.\""
+  },
+  {
+   "s": 2796.6,
+   "e": 2799.0,
+   "ar": "أشاحت بيدها وقالت",
+   "en": "She waved her hand and said,"
+  },
+  {
+   "s": 2799.0,
+   "e": 2801.6,
+   "ar": "إليك عني فإنك لم تصب",
+   "en": "\"Get away from me, for you have not been struck"
+  },
+  {
+   "s": 2801.6,
+   "e": 2803.7,
+   "ar": "لم تصب مصيبتي",
+   "en": "by my calamity,\""
+  },
+  {
+   "s": 2803.7,
+   "e": 2806.3,
+   "ar": "مثل ما يقول العامة",
+   "en": "like what the common people say:"
+  },
+  {
+   "s": 2806.3,
+   "e": 2808.0,
+   "ar": "إذا قلت له يا أخي أصبر",
+   "en": "if you say to him, \"Brother, be patient,\""
+  },
+  {
+   "s": 2808.0,
+   "e": 2809.9,
+   "ar": "قال يعني",
+   "en": "he says, in effect,"
+  },
+  {
+   "s": 2809.9,
+   "e": 2815.4,
+   "ar": "الذي رجله في النار",
+   "en": "\"The one whose foot is in the fire"
+  },
+  {
+   "s": 2815.4,
+   "e": 2818.2,
+   "ar": "ليس كالذي ينظر إليها",
+   "en": "is not like the one who looks at it,\""
+  },
+  {
+   "s": 2818.2,
+   "e": 2820.2,
+   "ar": "أو كما تقول العامة",
+   "en": "or as the common people say."
+  },
+  {
+   "s": 2820.2,
+   "e": 2822.3,
+   "ar": "قالت إليك عني",
+   "en": "She said, \"Get away from me,"
+  },
+  {
+   "s": 2822.3,
+   "e": 2824.2,
+   "ar": "فإنك لم تصب مصيبتي",
+   "en": "for you have not been struck by my calamity.\""
+  },
+  {
+   "s": 2824.2,
+   "e": 2827.2,
+   "ar": "ثم لما علمت أنه رسول الله",
+   "en": "Then when she learned that he was the Messenger of Allah,"
+  },
+  {
+   "s": 2827.2,
+   "e": 2828.7,
+   "ar": "صلى الله عليه وسلم",
+   "en": "peace and blessings be upon him,"
+  },
+  {
+   "s": 2828.7,
+   "e": 2830.2,
+   "ar": "لحقته فأدركته",
+   "en": "she followed him and caught up with him"
+  },
+  {
+   "s": 2830.2,
+   "e": 2831.5,
+   "ar": "وقد دخل بيته",
+   "en": "when he had entered his house,"
+  },
+  {
+   "s": 2831.5,
+   "e": 2837.8,
+   "ar": "واستأذنت دخلت وقالت يا رسول الله ما علمت أنك رسول الله",
+   "en": "and asked permission, entered and said, \"O Messenger of Allah, I did not know that you were the Messenger of Allah.\""
+  },
+  {
+   "s": 2837.8,
+   "e": 2841.5,
+   "ar": "قال إنما الصبر عند الصدمة الأولى",
+   "en": "He said, \"Patience is only at the first blow.\""
+  },
+  {
+   "s": 2841.5,
+   "e": 2851.2,
+   "ar": "وذلك المصنف قال عند البلاء والشكر عند الرخاء",
+   "en": "And the author said \"at the time of affliction,\" and gratitude at the time of ease."
+  },
+  {
+   "s": 2851.2,
+   "e": 2861.2,
+   "ar": "فعند النعمة يشكر العبد ربه عن صهيب رضي الله عنه",
+   "en": "So at the time of blessing the servant thanks his Lord. On the authority of Suhayb, may Allah be pleased with him,"
+  },
+  {
+   "s": 2861.2,
+   "e": 2864.9,
+   "ar": "قال قال رسول الله صلى الله عليه وسلم",
+   "en": "he said that the Messenger of Allah, peace and blessings be upon him, said:"
+  },
+  {
+   "s": 2864.9,
+   "e": 2866.9,
+   "ar": "عجبا لأمر المؤمن",
+   "en": "\"How wonderful is the affair of the believer:"
+  },
+  {
+   "s": 2866.9,
+   "e": 2870.2,
+   "ar": "إن أمره كله له خير",
+   "en": "all of his affair is good for him,"
+  },
+  {
+   "s": 2870.2,
+   "e": 2874.6,
+   "ar": "وليس ذلك لأحد إلا للمؤمن",
+   "en": "and that is for no one except the believer."
+  },
+  {
+   "s": 2874.6,
+   "e": 2879.5,
+   "ar": "إن أصابته سراء شكرا فكان خيرا له",
+   "en": "If ease befalls him, he is grateful, and that is good for him,"
+  },
+  {
+   "s": 2879.5,
+   "e": 2882.9,
+   "ar": "وإن أصابته ضراء صبر",
+   "en": "and if hardship befalls him, he is patient,"
+  },
+  {
+   "s": 2882.9,
+   "e": 2885.1,
+   "ar": "فكان خيرا له",
+   "en": "and that is good for him.\""
+  },
+  {
+   "s": 2885.1,
+   "e": 2887.6,
+   "ar": "رواه مسلم في الصحيح",
+   "en": "Muslim narrated it in his Sahih."
+  },
+  {
+   "s": 2887.6,
+   "e": 2892.2,
+   "ar": "والرضا بمر القضاء",
+   "en": "And contentment with the bitter decree:"
+  },
+  {
+   "s": 2892.2,
+   "e": 2894.7,
+   "ar": "أن يأمر أهل السنة",
+   "en": "Ahl al-Sunnah enjoin"
+  },
+  {
+   "s": 2894.7,
+   "e": 2898.6,
+   "ar": "بالرضا بمر القضاء",
+   "en": "contentment with the bitter decree,"
+  },
+  {
+   "s": 2898.6,
+   "e": 2902.7,
+   "ar": "وهذه مرتبة أعلى من مرتبة الصبر",
+   "en": "and this is a rank higher than the rank of patience,"
+  },
+  {
+   "s": 2902.7,
+   "e": 2908.5,
+   "ar": "إذ في الرضا",
+   "en": "since in contentment"
+  },
+  {
+   "s": 2908.5,
+   "e": 2912.6,
+   "ar": "تقبل ما يقضي الله به",
+   "en": "one accepts what Allah decrees"
+  },
+  {
+   "s": 2912.6,
+   "e": 2916.6,
+   "ar": "من الأقدار المؤلمة",
+   "en": "of the painful decrees"
+  },
+  {
+   "s": 2916.6,
+   "e": 2920.1,
+   "ar": "معا شراح الصدر",
+   "en": "with an open heart"
+  },
+  {
+   "s": 2920.1,
+   "e": 2923.8,
+   "ar": "واعتقاد أنه خير",
+   "en": "and with the belief that it is good."
+  },
+  {
+   "s": 2923.8,
+   "e": 2931.4,
+   "ar": "فإذا نزلت بالمؤمن مصيبة",
+   "en": "So when a calamity befalls the believer,"
+  },
+  {
+   "s": 2931.4,
+   "e": 2937.1,
+   "ar": "علم أنها من الله",
+   "en": "he knows that it is from Allah"
+  },
+  {
+   "s": 2937.1,
+   "e": 2943.1,
+   "ar": "وأن الله أرحم به من أمه",
+   "en": "and that Allah is more merciful to him than his mother,"
+  },
+  {
+   "s": 2943.1,
+   "e": 2948.9,
+   "ar": "ولا يأتيه من ربه إلا خير",
+   "en": "and that nothing comes to him from his Lord except good,"
+  },
+  {
+   "s": 2948.9,
+   "e": 2952.4,
+   "ar": "فينشرح صدره",
+   "en": "so his chest is expanded"
+  },
+  {
+   "s": 2952.4,
+   "e": 2954.9,
+   "ar": "مع أنها مصيبة",
+   "en": "even though it is a calamity,"
+  },
+  {
+   "s": 2954.9,
+   "e": 2958.7,
+   "ar": "ويعتقد أن فيها خيرا",
+   "en": "and he believes that there is good in it."
+  },
+  {
+   "s": 2958.7,
+   "e": 2962.9,
+   "ar": "وهذا الرضا",
+   "en": "And this is contentment."
+  },
+  {
+   "s": 2962.9,
+   "e": 2976.7,
+   "ar": "وقد قال العلماء إن الرضا بالقضاء واجب وبالمقضي مستحب",
+   "en": "The scholars have said that contentment with the decree is obligatory, and contentment with what is decreed is recommended."
+  },
+  {
+   "s": 2976.7,
+   "e": 2983.3,
+   "ar": "إن الرضا بقضاء الله بفعل الله واجب",
+   "en": "Contentment with the decree of Allah, with the act of Allah, is obligatory,"
+  },
+  {
+   "s": 2986.7,
+   "e": 2992.2,
+   "ar": "فيجب على العبد أن يرضى بقضاء الله وقدره",
+   "en": "so the servant must be content with the decree and predestination of Allah"
+  },
+  {
+   "s": 2992.2,
+   "e": 3004.4,
+   "ar": "وأن يسلم وبالمقضي مستحب",
+   "en": "and submit, while contentment with what is decreed is recommended."
+  },
+  {
+   "s": 3004.4,
+   "e": 3009.2,
+   "ar": "والكلام هنا يا إخوة عن البلاء عن المصائب",
+   "en": "And the talk here, brothers, is about affliction, about calamities,"
+  },
+  {
+   "s": 3009.2,
+   "e": 3011.8,
+   "ar": "وليس عن المعايب",
+   "en": "and not about faults."
+  },
+  {
+   "s": 3011.8,
+   "e": 3017.3,
+   "ar": "عن المصائب المصيبة والبلية التي تنزل",
+   "en": "About calamities: the calamity and trial that befalls."
+  },
+  {
+   "s": 3017.3,
+   "e": 3021.1,
+   "ar": "فإذا مرض ابن العبد مثلا",
+   "en": "So if, for example, the servant's son falls ill,"
+  },
+  {
+   "s": 3021.1,
+   "e": 3027.2,
+   "ar": "فإنه من جهة أنه من قضاء الله",
+   "en": "then as it is from the decree of Allah,"
+  },
+  {
+   "s": 3027.2,
+   "e": 3029.2,
+   "ar": "يرضى بقضاء الله",
+   "en": "he is content with the decree of Allah,"
+  },
+  {
+   "s": 3029.2,
+   "e": 3030.3,
+   "ar": "لا يعترض",
+   "en": "does not object"
+  },
+  {
+   "s": 3030.3,
+   "e": 3032.9,
+   "ar": "ولا يسأل لم",
+   "en": "and does not ask \"why?\","
+  },
+  {
+   "s": 3032.9,
+   "e": 3039.2,
+   "ar": "ويعتقد أن في هذا حكمة",
+   "en": "and believes that there is wisdom in this."
+  },
+  {
+   "s": 3039.2,
+   "e": 3052.5,
+   "ar": "وجوباً أما بالنسبة للمرض نفسه ومرض ابنه الواجب عليه الصبر",
+   "en": "That is obligatory. But as for the illness itself and his son's illness, what is obligatory upon him is patience,"
+  },
+  {
+   "s": 3052.5,
+   "e": 3057.2,
+   "ar": "وأما الرضا فمستحب على الراجح",
+   "en": "and as for contentment, it is recommended according to the stronger view;"
+  },
+  {
+   "s": 3057.2,
+   "e": 3061.5,
+   "ar": "ما في دليل على وجوبه",
+   "en": "there is no evidence that it is obligatory."
+  },
+  {
+   "s": 3061.5,
+   "e": 3067.7,
+   "ar": "وأعلى من الرضا الشكر",
+   "en": "And higher than contentment is gratitude:"
+  },
+  {
+   "s": 3067.7,
+   "e": 3072.8,
+   "ar": "تنزل به مصيبة فيشكر الله",
+   "en": "a calamity befalls him and he thanks Allah"
+  },
+  {
+   "s": 3072.8,
+   "e": 3077.3,
+   "ar": "لأنه رأى ما فيها من الخير",
+   "en": "because he sees the good in it"
+  },
+  {
+   "s": 3077.3,
+   "e": 3082.3,
+   "ar": "وما فيها من الحكمة",
+   "en": "and the wisdom in it."
+  },
+  {
+   "s": 3082.3,
+   "e": 3088.5,
+   "ar": "قال رحمه الله ويدعون إلى مكارم الأخلاق ومحاسن الأعمال",
+   "en": "He, may Allah have mercy on him, said: \"And they call to noble character and good deeds.\""
+  },
+  {
+   "s": 3088.5,
+   "e": 3095.8,
+   "ar": "مكارم الأخلاق أطيب الأخلاق وأحسن الأخلاق",
+   "en": "Noble character is the best and finest character,"
+  },
+  {
+   "s": 3095.8,
+   "e": 3101.9,
+   "ar": "ومحاسن الأعمال أحسن الأعمال والتصرفات",
+   "en": "and good deeds are the finest deeds and conduct."
+  },
+  {
+   "s": 3101.9,
+   "e": 3110.5,
+   "ar": "يأمرون بها لأمر الكتاب والسنة بها",
+   "en": "They enjoin them because the Book and the Sunnah enjoin them."
+  },
+  {
+   "s": 3110.5,
+   "e": 3116.2,
+   "ar": "قال رحمه الله ويعتقدون معنى قوله صلى الله عليه وسلم",
+   "en": "He, may Allah have mercy on him, said: \"And they believe in the meaning of the saying of the Prophet, peace and blessings be upon him:"
+  },
+  {
+   "s": 3116.2,
+   "e": 3120.1,
+   "ar": "أكمل المؤمنين إيمانا أحسنهم خلقا",
+   "en": "'The most complete of the believers in faith are those best in character.'\""
+  },
+  {
+   "s": 3120.1,
+   "e": 3126.2,
+   "ar": "نعم فحسن الخلق من كمال الإيمان",
+   "en": "Yes, so good character is part of the perfection of faith."
+  },
+  {
+   "s": 3126.2,
+   "e": 3131.2,
+   "ar": "وهذا الحديث قد رواه أبو داود والترمذي",
+   "en": "And this hadith was narrated by Abu Dawud and al-Tirmidhi,"
+  },
+  {
+   "s": 3131.2,
+   "e": 3134.4,
+   "ar": "وحسنه الألباني في الصحيحة",
+   "en": "and al-Albani graded it hasan in al-Sahihah."
+  },
+  {
+   "s": 3134.4,
+   "e": 3140.6,
+   "ar": "والنصوص في الحث على حسن الخلق",
+   "en": "And the texts urging good character"
+  },
+  {
+   "s": 3140.6,
+   "e": 3142.9,
+   "ar": "كثيرة جدا",
+   "en": "are very many,"
+  },
+  {
+   "s": 3142.9,
+   "e": 3145.9,
+   "ar": "ذكرت كثيرا منها",
+   "en": "and I mentioned many of them"
+  },
+  {
+   "s": 3145.9,
+   "e": 3148.5,
+   "ar": "في شرحي على الوصية الصغرى",
+   "en": "in my explanation of al-Wasiyyah al-Sughra."
+  },
+  {
+   "s": 3148.5,
+   "e": 3152.6,
+   "ar": "لشيخ الإسلام ابن تيمية رحمه الله",
+   "en": "of Shaykh al-Islam Ibn Taymiyyah, may Allah have mercy on him."
+  },
+  {
+   "s": 3152.6,
+   "e": 3155.7,
+   "ar": "فالشاهد",
+   "en": "So the point"
+  },
+  {
+   "s": 3155.7,
+   "e": 3160.2,
+   "ar": "أن أهل السنة والجماعة",
+   "en": "is that Ahl al-Sunnah wal-Jama'ah"
+  },
+  {
+   "s": 3160.2,
+   "e": 3163.2,
+   "ar": "أهل الأخلاق الحسنة",
+   "en": "are people of good character."
+  },
+  {
+   "s": 3163.2,
+   "e": 3166.8,
+   "ar": "هذا الذي ينبغي",
+   "en": "This is what is fitting."
+  },
+  {
+   "s": 3166.8,
+   "e": 3168.7,
+   "ar": "فيا طالب العلم",
+   "en": "So, student of knowledge,"
+  },
+  {
+   "s": 3168.7,
+   "e": 3170.9,
+   "ar": "يا من أكرمك الله",
+   "en": "you whom Allah has honored"
+  },
+  {
+   "s": 3170.9,
+   "e": 3174.8,
+   "ar": "بأن كنت من أهل السنة والجماعة",
+   "en": "by making you one of Ahl al-Sunnah wal-Jama'ah,"
+  },
+  {
+   "s": 3174.8,
+   "e": 3178.3,
+   "ar": "روض نفسك على حسن الخلق",
+   "en": "train your soul to good character"
+  },
+  {
+   "s": 3178.3,
+   "e": 3186.0,
+   "ar": "ودرب نفسك على حسن الخلق",
+   "en": "and discipline yourself to good character."
+  },
+  {
+   "s": 3186.0,
+   "e": 3187.7,
+   "ar": "نعم",
+   "en": "Yes."
+  },
+  {
+   "s": 3187.7,
+   "e": 3195.4,
+   "ar": "قال رحمه الله ويندبون إلى أن تصل من قطعك وتعطي من حرمك وتعفو عن من ظلمك",
+   "en": "He, may Allah have mercy on him, said: \"And they urge that you join the one who cuts you off, give to the one who deprives you, and pardon the one who wrongs you.\""
+  },
+  {
+   "s": 3195.4,
+   "e": 3202.9,
+   "ar": "هذا من أكرم المكارم ومن أحسن الأخلاق",
+   "en": "This is among the noblest of virtues and the finest of character."
+  },
+  {
+   "s": 3202.9,
+   "e": 3218.8,
+   "ar": "أن تصل من قطعك من الخلق الحسن والديني",
+   "en": "That you join the one who cuts you off is part of good character and of religion."
+  },
+  {
+   "s": 3218.8,
+   "e": 3225.3,
+   "ar": "أن تصل من وصلك ممن أمرت بوصله",
+   "en": "That you join the one who joins you, among those you were commanded to join."
+  },
+  {
+   "s": 3225.3,
+   "e": 3229.2,
+   "ar": "لكن أعلى من ذلك",
+   "en": "But higher than that"
+  },
+  {
+   "s": 3229.2,
+   "e": 3232.0,
+   "ar": "وأكمل من ذلك",
+   "en": "and more perfect than that"
+  },
+  {
+   "s": 3232.0,
+   "e": 3236.6,
+   "ar": "أن تصل من قطعك",
+   "en": "is that you join the one who cuts you off."
+  },
+  {
+   "s": 3236.6,
+   "e": 3242.7,
+   "ar": "فليس الواصل بالمكافئ",
+   "en": "The one who joins is not the one who merely reciprocates,"
+  },
+  {
+   "s": 3242.7,
+   "e": 3249.8,
+   "ar": "ولكن الواصل الذي إذا قطعت رحمه وصلها",
+   "en": "but the one who joins is he who, when his kinship is cut, joins it,"
+  },
+  {
+   "s": 3249.8,
+   "e": 3252.2,
+   "ar": "كما رواه البخاري في الصحيح",
+   "en": "as al-Bukhari narrated in the Sahih"
+  },
+  {
+   "s": 3252.2,
+   "e": 3256.7,
+   "ar": "عن رسولنا صلى الله عليه وسلم",
+   "en": "from our Messenger, peace and blessings be upon him."
+  },
+  {
+   "s": 3256.7,
+   "e": 3260.4,
+   "ar": "هذه قمة في الخلق",
+   "en": "This is the peak of character."
+  },
+  {
+   "s": 3260.4,
+   "e": 3265.1,
+   "ar": "وأن تعطي من حرمك",
+   "en": "And that you give to the one who deprives you."
+  },
+  {
+   "s": 3265.1,
+   "e": 3268.9,
+   "ar": "أن تعطي من أعطاك خلق حسن",
+   "en": "That you give to the one who gave you is good character,"
+  },
+  {
+   "s": 3268.9,
+   "e": 3276.5,
+   "ar": "لكن الأعظم أن تعطي من حرمك",
+   "en": "but greater is that you give to the one who deprived you."
+  },
+  {
+   "s": 3276.5,
+   "e": 3280.3,
+   "ar": "إذا ذبحت ذبيحة",
+   "en": "If you slaughter an animal"
+  },
+  {
+   "s": 3280.3,
+   "e": 3283.2,
+   "ar": "وأردت أن تهدي إلى جيرانك",
+   "en": "and want to send a gift to your neighbors,"
+  },
+  {
+   "s": 3283.2,
+   "e": 3289.0,
+   "ar": "تقول لأهلك أول جار تعطونه",
+   "en": "you tell your family, the first neighbor to give to"
+  },
+  {
+   "s": 3289.0,
+   "e": 3291.3,
+   "ar": "فلان هذا الذي لا يرسل لنا",
+   "en": "is that one, the one who never sends anything to us."
+  },
+  {
+   "s": 3291.3,
+   "e": 3300.2,
+   "ar": "وأن تعفو",
+   "en": "And that you pardon"
+  },
+  {
+   "s": 3300.2,
+   "e": 3301.9,
+   "ar": "عن من ظلمك",
+   "en": "the one who wrongs you."
+  },
+  {
+   "s": 3301.9,
+   "e": 3307.3,
+   "ar": "الظلم",
+   "en": "Wrongdoing"
+  },
+  {
+   "s": 3307.3,
+   "e": 3310.1,
+   "ar": "صعب على النفس",
+   "en": "is hard on the soul,"
+  },
+  {
+   "s": 3310.1,
+   "e": 3314.2,
+   "ar": "فإذا عفوت",
+   "en": "so if you pardon"
+  },
+  {
+   "s": 3314.2,
+   "e": 3315.5,
+   "ar": "عن من ظلمك",
+   "en": "the one who wronged you,"
+  },
+  {
+   "s": 3315.5,
+   "e": 3318.3,
+   "ar": "دل ذلك على حسن خلقك",
+   "en": "that shows your good character."
+  },
+  {
+   "s": 3318.3,
+   "e": 3320.0,
+   "ar": "وقد روي",
+   "en": "And it has been reported"
+  },
+  {
+   "s": 3320.0,
+   "e": 3323.2,
+   "ar": "أن النبي صلى الله عليه وسلم",
+   "en": "that the Prophet, peace and blessings be upon him,"
+  },
+  {
+   "s": 3323.2,
+   "e": 3323.7,
+   "ar": "قال",
+   "en": "said:"
+  },
+  {
+   "s": 3323.7,
+   "e": 3325.6,
+   "ar": "الفضل",
+   "en": "\"The best virtue"
+  },
+  {
+   "s": 3325.6,
+   "e": 3328.5,
+   "ar": "أن تصل من قطعك",
+   "en": "is that you join the one who cuts you off,"
+  },
+  {
+   "s": 3328.5,
+   "e": 3331.4,
+   "ar": "وتعطي من حرمك",
+   "en": "give to the one who deprives you,"
+  },
+  {
+   "s": 3331.4,
+   "e": 3334.9,
+   "ar": "وتعفو عن من ظلمك",
+   "en": "and pardon the one who wrongs you.\""
+  },
+  {
+   "s": 3334.9,
+   "e": 3341.3,
+   "ar": "وروي أيضا أنه صلى الله عليه وسلم قال",
+   "en": "And it is also reported that he, peace and blessings be upon him, said:"
+  },
+  {
+   "s": 3341.3,
+   "e": 3347.5,
+   "ar": "ألا أدلك على أكرم أخلاق الدنيا والآخرة",
+   "en": "\"Shall I not guide you to the noblest character of this world and the Hereafter?"
+  },
+  {
+   "s": 3347.5,
+   "e": 3350.1,
+   "ar": "أن تصل من قطعك",
+   "en": "That you join the one who cuts you off,"
+  },
+  {
+   "s": 3350.1,
+   "e": 3353.2,
+   "ar": "وأن تعطي من حرمك",
+   "en": "give to the one who deprives you,"
+  },
+  {
+   "s": 3353.2,
+   "e": 3356.8,
+   "ar": "وأن تعفو عن من ظلمك",
+   "en": "and pardon the one who wrongs you.\""
+  },
+  {
+   "s": 3356.8,
+   "e": 3361.0,
+   "ar": "وهي نفس في هذا لكنها ضعيفة",
+   "en": "It has the same wording, but it is weak."
+  },
+  {
+   "s": 3361.0,
+   "e": 3365.8,
+   "ar": "ذكرها الإمام الألباني رحمه الله في السلسلة الضعيفة",
+   "en": "Imam al-Albani, may Allah have mercy on him, mentioned it in al-Silsilah al-Da'ifah"
+  },
+  {
+   "s": 3366.3,
+   "e": 3372.6,
+   "ar": "وبين ضعفها لكن الذي فيها لا شك أنه صحيح",
+   "en": "and showed its weakness, but what is in it is without doubt correct,"
+  },
+  {
+   "s": 3372.6,
+   "e": 3378.3,
+   "ar": "وأن هذا من أكرم الأخلاق وأحسنها",
+   "en": "and this is among the noblest and finest of character."
+  },
+  {
+   "s": 3378.3,
+   "e": 3379.0,
+   "ar": "نعم",
+   "en": "Yes."
+  },
+  {
+   "s": 3379.0,
+   "e": 3382.8,
+   "ar": "قال رحمه الله ويأمرون ببر الوالدين",
+   "en": "He, may Allah have mercy on him, said: \"And they enjoin dutifulness to parents,"
+  },
+  {
+   "s": 3382.8,
+   "e": 3384.6,
+   "ar": "وصيرة الأرحام",
+   "en": "joining the ties of kinship,"
+  },
+  {
+   "s": 3384.6,
+   "e": 3386.0,
+   "ar": "وحسن الجوار",
+   "en": "good neighborliness,"
+  },
+  {
+   "s": 3386.0,
+   "e": 3388.8,
+   "ar": "والإحسان إلى اليتامى والمساكين",
+   "en": "kindness to orphans and the poor,"
+  },
+  {
+   "s": 3388.8,
+   "e": 3391.2,
+   "ar": "وابن السبيل والرفق بالمملوك",
+   "en": "the wayfarer, and gentleness toward those under one's control."
+  },
+  {
+   "s": 3391.2,
+   "e": 3393.2,
+   "ar": "وينهون عن",
+   "en": "And they forbid"
+  },
+  {
+   "s": 3393.2,
+   "e": 3394.6,
+   "ar": "الفخر والخيالاء",
+   "en": "boasting and arrogance,"
+  },
+  {
+   "s": 3394.6,
+   "e": 3396.9,
+   "ar": "والبغي والاستطارة",
+   "en": "and transgression and domineering"
+  },
+  {
+   "s": 3396.9,
+   "e": 3399.2,
+   "ar": "على الخلق بحق أو بغير حق",
+   "en": "over people, with or without right.\""
+  },
+  {
+   "s": 3399.2,
+   "e": 3399.9,
+   "ar": "نعم",
+   "en": "Yes."
+  },
+  {
+   "s": 3399.9,
+   "e": 3402.3,
+   "ar": "يعني أنهم يأمرون",
+   "en": "That is, they enjoin"
+  },
+  {
+   "s": 3402.3,
+   "e": 3405.1,
+   "ar": "بأداء الحقوق الخاصة",
+   "en": "the fulfilling of specific rights;"
+  },
+  {
+   "s": 3405.1,
+   "e": 3406.7,
+   "ar": "يأمرون",
+   "en": "they enjoin"
+  },
+  {
+   "s": 3406.7,
+   "e": 3409.0,
+   "ar": "بأداء الحقوق الخاصة وهي معلومة",
+   "en": "the fulfilling of specific rights, which are well known,"
+  },
+  {
+   "s": 3409.0,
+   "e": 3410.8,
+   "ar": "لا حاجة لأن",
+   "en": "and there is no need"
+  },
+  {
+   "s": 3410.8,
+   "e": 3414.2,
+   "ar": "ندلل عليها أو نشرحها",
+   "en": "for us to give evidence for them or explain them."
+  },
+  {
+   "s": 3414.2,
+   "e": 3414.7,
+   "ar": "نعم",
+   "en": "Yes."
+  },
+  {
+   "s": 3414.7,
+   "e": 3420.2,
+   "ar": "قال رحمه الله ويأمرون بمعالي الأخلاق وينهون عن سفسافها",
+   "en": "He, may Allah have mercy on him, said: \"And they enjoin lofty character and forbid its trivial and base forms.\""
+  },
+  {
+   "s": 3420.2,
+   "e": 3424.4,
+   "ar": "نعم يأمرون بحسن الخلق",
+   "en": "Yes, they enjoin good character,"
+  },
+  {
+   "s": 3424.4,
+   "e": 3429.2,
+   "ar": "وإذا أمروا بحسن الخلق",
+   "en": "and when they enjoin good character"
+  },
+  {
+   "s": 3429.2,
+   "e": 3433.0,
+   "ar": "أمروا بأعلى الخلق حسنا",
+   "en": "they enjoin the highest in goodness of character,"
+  },
+  {
+   "s": 3433.0,
+   "e": 3437.9,
+   "ar": "وينهون عن سفسافها",
+   "en": "and they forbid its trivial forms,"
+  },
+  {
+   "s": 3437.9,
+   "e": 3441.8,
+   "ar": "أي عن رديئها ودنيئها",
+   "en": "that is, its bad and base forms."
+  },
+  {
+   "s": 3441.8,
+   "e": 3458.8,
+   "ar": "قال النبي صلى الله عليه وسلم إن الله كريم يحب الكرم ومعالي الأخلاق ويكره سفسافها",
+   "en": "The Prophet, peace and blessings be upon him, said: \"Allah is generous; He loves generosity and lofty character and dislikes their trivial forms.\""
+  },
+  {
+   "s": 3458.8,
+   "e": 3471.0,
+   "ar": "إن الله كريم يحب الكرم ومعالي الأخلاق ويكره سفسافها",
+   "en": "\"Allah is generous; He loves generosity and lofty character and dislikes their trivial forms.\""
+  },
+  {
+   "s": 3471.0,
+   "e": 3480.8,
+   "ar": "رواه معمر بن راشد والطبراني والحاكم وصححه الألباني",
+   "en": "Ma'mar ibn Rashid, al-Tabarani and al-Hakim narrated it, and al-Albani graded it sound."
+  },
+  {
+   "s": 3480.8,
+   "e": 3486.0,
+   "ar": "فأهل السنة والجماعة يحبون ما يحبه الله",
+   "en": "So Ahl al-Sunnah wal-Jama'ah love what Allah loves."
+  },
+  {
+   "s": 3486.0,
+   "e": 3489.7,
+   "ar": "يحبون معالي الأخلاق",
+   "en": "They love lofty character"
+  },
+  {
+   "s": 3489.7,
+   "e": 3493.4,
+   "ar": "ويكرهون سفسافها",
+   "en": "and dislike its trivial forms."
+  },
+  {
+   "s": 3493.4,
+   "e": 3493.9,
+   "ar": "نعم",
+   "en": "Yes."
+  },
+  {
+   "s": 3493.9,
+   "e": 3496.7,
+   "ar": "قال رحمه الله",
+   "en": "He, may Allah have mercy on him, said:"
+  },
+  {
+   "s": 3496.7,
+   "e": 3500.4,
+   "ar": "وكل ما يقولونه ويفعلونه من هذا أو غيره",
+   "en": "\"And everything they say and do of this or other than this,"
+  },
+  {
+   "s": 3500.4,
+   "e": 3503.9,
+   "ar": "فإنما هم فيه متبعون للكتاب والسنة",
+   "en": "they are in it followers of the Book and the Sunnah.\""
+  },
+  {
+   "s": 3503.9,
+   "e": 3508.5,
+   "ar": "كما تقدم هم في كل دينهم أهل اتباع",
+   "en": "As was mentioned before, in all of their religion they are people of following;"
+  },
+  {
+   "s": 3508.5,
+   "e": 3512.4,
+   "ar": "لا يبتدعون ولا يخترعون",
+   "en": "they do not innovate and do not invent."
+  },
+  {
+   "s": 3512.4,
+   "e": 3512.9,
+   "ar": "نعم",
+   "en": "Yes."
+  },
+  {
+   "s": 3512.9,
+   "e": 3515.2,
+   "ar": "قال رحمه الله",
+   "en": "He, may Allah have mercy on him, said:"
+  },
+  {
+   "s": 3515.2,
+   "e": 3521.2,
+   "ar": "وطريقهم هي دين الإسلام الذي بعث الله به محمدا صلى الله عليه وسلم",
+   "en": "\"And their way is the religion of Islam with which Allah sent Muhammad, peace and blessings be upon him.\""
+  },
+  {
+   "s": 3521.2,
+   "e": 3525.7,
+   "ar": "لما فرغ الشيخ من تقرير هذه العقيدة",
+   "en": "When the Shaykh finished establishing this creed,"
+  },
+  {
+   "s": 3525.7,
+   "e": 3529.2,
+   "ar": "ختمها بهذه الخاتمة العظيمة",
+   "en": "he closed it with this great conclusion,"
+  },
+  {
+   "s": 3529.9,
+   "e": 3536.7,
+   "ar": "وهو أن طريق أهل السنة والجماعة هو دين الإسلام",
+   "en": "which is that the way of Ahl al-Sunnah wal-Jama'ah is the religion of Islam"
+  },
+  {
+   "s": 3536.7,
+   "e": 3543.9,
+   "ar": "الذي بعث به محمد صلى الله عليه وسلم",
+   "en": "with which Muhammad, peace and blessings be upon him, was sent."
+  },
+  {
+   "s": 3543.9,
+   "e": 3559.1,
+   "ar": "قال رحمه الله لكن لما أخبر النبي صلى الله عليه وسلم أن أمته ستفترق على ثلاث وسبعين فرقة كلها في النار إلا واحدة وهي السنة والجماعة",
+   "en": "He, may Allah have mercy on him, said: \"But when the Prophet, peace and blessings be upon him, informed that his Ummah would split into seventy-three sects, all of them in the Fire except one, and it is the Sunnah and the Jama'ah,\""
+  },
+  {
+   "s": 3559.1,
+   "e": 3572.1,
+   "ar": "نعم وفي بعض النسخ وهي الجماعة وهذا الموافق للحديث والحديث بهذا رواه أبو داود وابن ماجة وصححه الألبانين",
+   "en": "yes, and in some copies \"and it is the Jama'ah,\" which agrees with the hadith. The hadith in this form was narrated by Abu Dawud and Ibn Majah, and al-Albani graded it sound."
+  },
+  {
+   "s": 3572.1,
+   "e": 3590.2,
+   "ar": "قال رحمه الله لكن لما أخبر النبي صلى الله عليه وسلم أن أمته ستفترق على ثلاث وسبعين فرقة كلها في النار إلا واحدة وهي الجماعة صار المتمسكون بالإسلام المحضي الخالص عنه",
+   "en": "He, may Allah have mercy on him, said: \"But when the Prophet, peace and blessings be upon him, informed that his Ummah would split into seventy-three sects, all of them in the Fire except one, and it is the Jama'ah, those who hold to pure, unmixed Islam became...\""
+  },
+  {
+   "s": 3590.2,
+   "e": 3599.0,
+   "ar": "نعم يعني ما في الحديث الآخر وفي الحديث عنه أنه قال هم من كان على مثل ما أنا عليه",
+   "en": "Yes, that is, what is in the other hadith: \"and in the hadith from him, that he said, 'They are those who are on the like of what I am on.'\""
+  },
+  {
+   "s": 3599.0,
+   "e": 3606.9,
+   "ar": "موجودة في نسختي وفي بعض النسخ",
+   "en": "It is present in my copy and in some copies."
+  },
+  {
+   "s": 3606.9,
+   "e": 3615.7,
+   "ar": "وفي الحديث عنه صلى الله عليه وسلم أنه قال هم من كان على مثل ما أنا عليه وأصحابي",
+   "en": "\"And in the hadith from him, peace and blessings be upon him, that he said, 'They are those who are on the like of what I am on, and my Companions.'\""
+  },
+  {
+   "s": 3615.7,
+   "e": 3620.2,
+   "ar": "رواه الترمذي وحسنه الألباني",
+   "en": "Al-Tirmidhi narrated it and al-Albani graded it hasan."
+  },
+  {
+   "s": 3620.2,
+   "e": 3624.3,
+   "ar": "يريد شيخ الإسلام ابن تيمية أن يقول",
+   "en": "Shaykh al-Islam Ibn Taymiyyah wants to say"
+  },
+  {
+   "s": 3624.3,
+   "e": 3636.7,
+   "ar": "إن الداعي لتمييز أهل السنة والجماعة باسم",
+   "en": "that the reason for distinguishing Ahl al-Sunnah wal-Jama'ah by a name"
+  },
+  {
+   "s": 3636.7,
+   "e": 3639.7,
+   "ar": "هو تفرق الأمة",
+   "en": "is the splitting of the Ummah,"
+  },
+  {
+   "s": 3639.7,
+   "e": 3649.2,
+   "ar": "وأن الفرق صار فيها خير وشر",
+   "en": "and that the sects came to have good and evil in them."
+  },
+  {
+   "s": 3649.2,
+   "e": 3659.5,
+   "ar": "ولذلك كلها في النار أي تستحق دخول النار للشر الذي فيها",
+   "en": "And for that reason all of them are in the Fire, that is, they deserve entry into the Fire for the evil in them,"
+  },
+  {
+   "s": 3659.5,
+   "e": 3663.6,
+   "ar": "إلا أهل السنة والجماعة",
+   "en": "except Ahl al-Sunnah wal-Jama'ah."
+  },
+  {
+   "s": 3663.6,
+   "e": 3672.5,
+   "ar": "فالذي عندهم هو الخير المحض",
+   "en": "For what they have is pure good,"
+  },
+  {
+   "s": 3672.5,
+   "e": 3674.6,
+   "ar": "هو الخير المحض",
+   "en": "pure good."
+  },
+  {
+   "s": 3674.6,
+   "e": 3679.4,
+   "ar": "وما من خير في فرقة",
+   "en": "And there is no good in any sect"
+  },
+  {
+   "s": 3679.4,
+   "e": 3684.0,
+   "ar": "إلا وهو عند أهل السنة والجماعة",
+   "en": "except that it is with Ahl al-Sunnah wal-Jama'ah;"
+  },
+  {
+   "s": 3684.0,
+   "e": 3687.2,
+   "ar": "بل أصله أهل السنة والجماعة",
+   "en": "rather, its source is Ahl al-Sunnah wal-Jama'ah,"
+  },
+  {
+   "s": 3687.2,
+   "e": 3692.0,
+   "ar": "لأن أصل أهل السنة والجماعة الصحابة",
+   "en": "because the source of Ahl al-Sunnah wal-Jama'ah is the Companions,"
+  },
+  {
+   "s": 3693.0,
+   "e": 3695.1,
+   "ar": "رضوان الله عليهم",
+   "en": "may Allah be pleased with them."
+  },
+  {
+   "s": 3695.1,
+   "e": 3698.8,
+   "ar": "وما من خير وجد في فرقة",
+   "en": "And no good found in any sect"
+  },
+  {
+   "s": 3698.8,
+   "e": 3702.1,
+   "ar": "إلا وهو ما خود من الصحابة",
+   "en": "is anything but taken from the Companions,"
+  },
+  {
+   "s": 3702.1,
+   "e": 3703.3,
+   "ar": "رضوان الله عليهم",
+   "en": "may Allah be pleased with them,"
+  },
+  {
+   "s": 3703.3,
+   "e": 3708.1,
+   "ar": "ولكن هذه الفرق خلطت خيرا وشر",
+   "en": "but these sects mixed good with evil."
+  },
+  {
+   "s": 3708.1,
+   "e": 3717.9,
+   "ar": "فما من خير في فرقة",
+   "en": "So there is no good in any sect"
+  },
+  {
+   "s": 3717.9,
+   "e": 3723.0,
+   "ar": "إلا وهو موجود عند أهل السنة والجماعة",
+   "en": "except that it is present with Ahl al-Sunnah wal-Jama'ah"
+  },
+  {
+   "s": 3723.0,
+   "e": 3727.2,
+   "ar": "وأصله منهم",
+   "en": "and its source is from them."
+  },
+  {
+   "s": 3727.2,
+   "e": 3730.5,
+   "ar": "يعني ما أخذوا خيرهم من غيرهم",
+   "en": "That is, they did not take their good from others;"
+  },
+  {
+   "s": 3730.5,
+   "e": 3737.1,
+   "ar": "وإنما غيرهم أخذ الخير الذي وجد عنده منهم",
+   "en": "rather, others took the good found with them from them."
+  },
+  {
+   "s": 3737.1,
+   "e": 3743.2,
+   "ar": "طبعا يا إخوة كل فرقة فيها خير شر",
+   "en": "Of course, brothers, every sect has good and evil;"
+  },
+  {
+   "s": 3743.2,
+   "e": 3747.6,
+   "ar": "لو كانت الفرقة شرا محضا ما تبعها للشيطان",
+   "en": "if a sect were pure evil, no one would follow it, for it would be of the Devil."
+  },
+  {
+   "s": 3747.6,
+   "e": 3753.8,
+   "ar": "لكن لشرها كانت فرقة",
+   "en": "But because of its evil it became a sect."
+  },
+  {
+   "s": 3753.8,
+   "e": 3769.9,
+   "ar": "فصار أهل السنة والجماعة أهل الخير الخالص ومنهم الأخيار",
+   "en": "So Ahl al-Sunnah wal-Jama'ah became the people of pure good, and among them are the best."
+  },
+  {
+   "s": 3769.9,
+   "e": 3775.1,
+   "ar": "انتبهوا هذا معنى كلام شيخ الإسلام الذي سيأتي",
+   "en": "Pay attention: this is the meaning of the words of Shaykh al-Islam that will come:"
+  },
+  {
+   "s": 3775.1,
+   "e": 3782.4,
+   "ar": "أهل السنة فيهم الخير الخالص ومنهم الأخيار",
+   "en": "Ahl al-Sunnah have pure good in them, and among them are the best."
+  },
+  {
+   "s": 3782.4,
+   "e": 3789.8,
+   "ar": "فما من خير يوصف بلقب شريف شرعا",
+   "en": "So there is no good described with a noble title in the Shari'ah"
+  },
+  {
+   "s": 3789.8,
+   "e": 3796.1,
+   "ar": "إلا ويوجد منهم في أهل السنة والجماعة",
+   "en": "except that it is found among them in Ahl al-Sunnah wal-Jama'ah."
+  },
+  {
+   "s": 3796.1,
+   "e": 3802.2,
+   "ar": "قال رحمه الله صار المتمسكون بالإسلام المحض الخالص عن الشوب",
+   "en": "He, may Allah have mercy on him, said: \"Those who hold to pure Islam, free of any mixture,"
+  },
+  {
+   "s": 3802.2,
+   "e": 3804.7,
+   "ar": "هم أهل السنة والجماعة",
+   "en": "are Ahl al-Sunnah wal-Jama'ah.\""
+  },
+  {
+   "s": 3804.7,
+   "e": 3810.2,
+   "ar": "وفي حديث عنه أنه قال هم من كان على مثل ما أنا عليه اليوم وأصحابي",
+   "en": "\"And in a hadith from him, that he said, 'They are those who are on the like of what I am on today, and my Companions.'\""
+  },
+  {
+   "s": 3810.2,
+   "e": 3816.9,
+   "ar": "في بعض النسخ كان الأمر هكذا",
+   "en": "In some copies the matter was like this,"
+  },
+  {
+   "s": 3816.9,
+   "e": 3820.0,
+   "ar": "ثم صوبه الشيخ",
+   "en": "then the Shaykh corrected it,"
+  },
+  {
+   "s": 3820.0,
+   "e": 3821.4,
+   "ar": "شيخ الإسلام",
+   "en": "Shaykh al-Islam,"
+  },
+  {
+   "s": 3821.4,
+   "e": 3825.8,
+   "ar": "فقدم الحديث على هذه الجملة",
+   "en": "and put the hadith ahead of this sentence."
+  },
+  {
+   "s": 3825.8,
+   "e": 3829.0,
+   "ar": "هي النسخة القديمة الأولى",
+   "en": "That is the old, first copy"
+  },
+  {
+   "s": 3829.0,
+   "e": 3831.9,
+   "ar": "التي كتبت",
+   "en": "that was written."
+  },
+  {
+   "s": 3831.9,
+   "e": 3833.9,
+   "ar": "قال رحمه الله",
+   "en": "He, may Allah have mercy on him, said:"
+  },
+  {
+   "s": 3833.9,
+   "e": 3837.0,
+   "ar": "وفيهم الصديقون والشهداء والصالحون",
+   "en": "\"And among them are the siddiqun, the martyrs and the righteous,"
+  },
+  {
+   "s": 3837.0,
+   "e": 3840.8,
+   "ar": "وفيهم أعلام الهدى ومصابيح الدجاء",
+   "en": "and among them are the beacons of guidance and the lamps of the darkness,"
+  },
+  {
+   "s": 3840.8,
+   "e": 3844.4,
+   "ar": "قلوا المناقب المأثورة والفضائل المذكورة",
+   "en": "those of the reported merits and the mentioned virtues,"
+  },
+  {
+   "s": 3844.4,
+   "e": 3847.6,
+   "ar": "وفيهم الأبدال ومنهم أئمة الدين",
+   "en": "and among them are the abdal, and among them are the leaders of the religion"
+  },
+  {
+   "s": 3847.6,
+   "e": 3851.4,
+   "ar": "الذين أجمع المسلمون على هدايتهم ودرايتهم",
+   "en": "whose guidance and knowledge the Muslims agreed upon.\""
+  },
+  {
+   "s": 3851.4,
+   "e": 3854.9,
+   "ar": "نعم أئمة الدين مثل الأئمة الأربعة",
+   "en": "Yes, the leaders of the religion, such as the four imams."
+  },
+  {
+   "s": 3854.9,
+   "e": 3859.8,
+   "ar": "ومقصود شيخ الإسلام بالتيمية رحمه الله",
+   "en": "And what Shaykh al-Islam Ibn Taymiyyah, may Allah have mercy on him, means"
+  },
+  {
+   "s": 3859.8,
+   "e": 3865.8,
+   "ar": "أنهم أهل الخير ومنهم الأخيار",
+   "en": "is that they are the people of good, and among them are the best,"
+  },
+  {
+   "s": 3865.8,
+   "e": 3867.3,
+   "ar": "كما قلت لكم",
+   "en": "as I told you."
+  },
+  {
+   "s": 3867.3,
+   "e": 3873.4,
+   "ar": "لكن اللفظ الغريب هنا الأبدال",
+   "en": "But the unfamiliar word here is \"al-abdal.\""
+  },
+  {
+   "s": 3873.4,
+   "e": 3876.0,
+   "ar": "الأبدال",
+   "en": "Al-abdal."
+  },
+  {
+   "s": 3876.0,
+   "e": 3883.7,
+   "ar": "ولفظ الأبدال استعمله بعض السلف في معنى صحيح",
+   "en": "The word \"abdal\" was used by some of the predecessors in a sound meaning"
+  },
+  {
+   "s": 3883.7,
+   "e": 3889.3,
+   "ar": "واستعمله أهل البدع في معنى باطل",
+   "en": "and used by the people of innovation in a false meaning."
+  },
+  {
+   "s": 3889.3,
+   "e": 3895.7,
+   "ar": "فمقصود شيخ الإسلام بتمية بالأبدال",
+   "en": "What Shaykh al-Islam Ibn Taymiyyah means by \"abdal\""
+  },
+  {
+   "s": 3895.7,
+   "e": 3900.9,
+   "ar": "الذين يجددون للناس دينهم",
+   "en": "is those who renew the people's religion for them"
+  },
+  {
+   "s": 3900.9,
+   "e": 3906.0,
+   "ar": "ويخلف بعضهم بعضا في ذلك",
+   "en": "and succeed one another in that."
+  },
+  {
+   "s": 3906.0,
+   "e": 3911.4,
+   "ar": "فهم الصالحون",
+   "en": "So they are the righteous,"
+  },
+  {
+   "s": 3911.4,
+   "e": 3913.8,
+   "ar": "العالمون",
+   "en": "the knowledgeable,"
+  },
+  {
+   "s": 3913.8,
+   "e": 3916.2,
+   "ar": "العاملون",
+   "en": "the acting,"
+  },
+  {
+   "s": 3916.2,
+   "e": 3919.3,
+   "ar": "الدعون إلى الهدى",
+   "en": "the callers to guidance."
+  },
+  {
+   "s": 3919.3,
+   "e": 3923.7,
+   "ar": "فهم يقومون في الأمة",
+   "en": "They stand in the Ummah"
+  },
+  {
+   "s": 3923.7,
+   "e": 3925.3,
+   "ar": "مقام النبي",
+   "en": "in the place of the Prophet,"
+  },
+  {
+   "s": 3925.3,
+   "e": 3928.3,
+   "ar": "صلى الله عليه وسلم",
+   "en": "peace and blessings be upon him."
+  },
+  {
+   "s": 3928.3,
+   "e": 3931.7,
+   "ar": "ومن هنا سموا",
+   "en": "And from here they were called"
+  },
+  {
+   "s": 3931.7,
+   "e": 3934.0,
+   "ar": "أبدالا بدل",
+   "en": "abdal, \"substitutes,\""
+  },
+  {
+   "s": 3934.0,
+   "e": 3937.5,
+   "ar": "عن النبي صلى الله عليه وسلم",
+   "en": "for the Prophet, peace and blessings be upon him."
+  },
+  {
+   "s": 3937.5,
+   "e": 3945.0,
+   "ar": "ويعملون على تبديل السيئات حسنات",
+   "en": "And they work to change evil deeds into good deeds."
+  },
+  {
+   "s": 3945.0,
+   "e": 3945.6,
+   "ar": "كيف؟",
+   "en": "How?"
+  },
+  {
+   "s": 3946.5,
+   "e": 3950.3,
+   "ar": "بالأمر بالمعروف والنهي عن المنكر",
+   "en": "By enjoining what is right and forbidding what is wrong."
+  },
+  {
+   "s": 3950.3,
+   "e": 3953.6,
+   "ar": "فهم أبدال أيضاً",
+   "en": "So they are also abdal,"
+  },
+  {
+   "s": 3954.5,
+   "e": 3961.2,
+   "ar": "يعني مبدلين سيئات الناس حسنات",
+   "en": "that is, changers of the people's evil deeds into good deeds"
+  },
+  {
+   "s": 3961.2,
+   "e": 3964.7,
+   "ar": "بأمرهم بالمعروف ونهيهم",
+   "en": "by their enjoining what is right and forbidding"
+  },
+  {
+   "s": 3964.7,
+   "e": 3967.5,
+   "ar": "عن المنكر",
+   "en": "what is wrong."
+  },
+  {
+   "s": 3967.5,
+   "e": 3968.8,
+   "ar": "فهذا المقصود",
+   "en": "So this is what is meant"
+  },
+  {
+   "s": 3968.8,
+   "e": 3971.0,
+   "ar": "بالأبدال هنا",
+   "en": "by abdal here,"
+  },
+  {
+   "s": 3971.0,
+   "e": 3973.1,
+   "ar": "وليس المقصود المعنى",
+   "en": "and it is not meant in the sense"
+  },
+  {
+   "s": 3974.2,
+   "e": 3975.6,
+   "ar": "الذي يذهب إليه",
+   "en": "that some go to"
+  },
+  {
+   "s": 3975.6,
+   "e": 3977.4,
+   "ar": "المبتدعان",
+   "en": "the two innovators."
+  },
+  {
+   "s": 3977.4,
+   "e": 3979.5,
+   "ar": "قال رحمه الله",
+   "en": "He, may Allah have mercy on him, said:"
+  },
+  {
+   "s": 3979.5,
+   "e": 3981.2,
+   "ar": "وهم الطائفة المنصورة",
+   "en": "\"And they are the victorious group"
+  },
+  {
+   "s": 3981.2,
+   "e": 3984.8,
+   "ar": "التي قال فيهم النبي صلى الله عليه وسلم",
+   "en": "about whom the Prophet, peace and blessings be upon him, said:"
+  },
+  {
+   "s": 3984.8,
+   "e": 3987.1,
+   "ar": "لا تزال طائفة من أمة",
+   "en": "'A group of my Ummah will not cease"
+  },
+  {
+   "s": 3987.1,
+   "e": 3988.6,
+   "ar": "ظاهرين على الحق",
+   "en": "to be victorious upon the truth;"
+  },
+  {
+   "s": 3988.6,
+   "e": 3990.7,
+   "ar": "لا يضرهم من خالفهم",
+   "en": "those who oppose them will not harm them,"
+  },
+  {
+   "s": 3990.7,
+   "e": 3993.2,
+   "ar": "ولا من خذلهم حتى تقوم الساعة",
+   "en": "nor those who forsake them, until the Hour comes.'\""
+  },
+  {
+   "s": 3993.2,
+   "e": 4000.3,
+   "ar": "نعم أهل السنة والجماعة مع كونهم أهل الخير المحضي",
+   "en": "Yes, Ahl al-Sunnah wal-Jama'ah, besides being the people of pure good"
+  },
+  {
+   "s": 4000.3,
+   "e": 4008.5,
+   "ar": "ومنهم الأخيار فإنهم الطائفة المنصورة",
+   "en": "and among them the best, are the victorious group"
+  },
+  {
+   "s": 4008.5,
+   "e": 4014.0,
+   "ar": "التي ينصرها الله وينصر دينها",
+   "en": "whom Allah gives victory, and to whose religion He gives victory,"
+  },
+  {
+   "s": 4014.0,
+   "e": 4021.9,
+   "ar": "وهي الفرقة الناجية الباقية",
+   "en": "and they are the saved sect that remains."
+  },
+  {
+   "s": 4021.9,
+   "e": 4029.0,
+   "ar": "فعن المغيرة بن شعبة رضي الله عنه عن النبي صلى الله عليه وسلم",
+   "en": "On the authority of al-Mughirah ibn Shu'bah, may Allah be pleased with him, from the Prophet, peace and blessings be upon him,"
+  },
+  {
+   "s": 4029.0,
+   "e": 4040.3,
+   "ar": "قال لا يزال الناس من أمتي ظاهرين حتى يأتيهم أمر الله وهم ظاهرون",
+   "en": "he said: \"People from my Ummah will not cease to be victorious until the command of Allah comes while they are victorious.\""
+  },
+  {
+   "s": 4040.3,
+   "e": 4042.7,
+   "ar": "رواه البخاري في الصحيح",
+   "en": "Al-Bukhari narrated it in the Sahih."
+  },
+  {
+   "s": 4042.7,
+   "e": 4054.9,
+   "ar": "وفي رواية لا تزال طائفة من أمتي ظاهرين حتى يأتيهم أمر الله وهم ظاهرون",
+   "en": "And in one narration: \"A group of my Ummah will not cease to be victorious until the command of Allah comes while they are victorious.\""
+  },
+  {
+   "s": 4054.9,
+   "e": 4057.3,
+   "ar": "رواه البخاري في الصحيح",
+   "en": "Al-Bukhari narrated it in the Sahih."
+  },
+  {
+   "s": 4057.3,
+   "e": 4062.1,
+   "ar": "وعن جابر بن عبد الله رضي الله عنه وعن أبيه قال",
+   "en": "And on the authority of Jabir ibn 'Abdullah, may Allah be pleased with him and his father, he said:"
+  },
+  {
+   "s": 4062.1,
+   "e": 4066.3,
+   "ar": "سمعت النبي صلى الله عليه وسلم يقول",
+   "en": "I heard the Prophet, peace and blessings be upon him, say:"
+  },
+  {
+   "s": 4066.3,
+   "e": 4072.7,
+   "ar": "لا تزال طائفة من أمة يقاتلون على الحق",
+   "en": "\"A group of my Ummah will not cease to fight for the truth,"
+  },
+  {
+   "s": 4072.7,
+   "e": 4076.2,
+   "ar": "ظاهرين إلى يوم القيامة",
+   "en": "victorious until the Day of Resurrection.\""
+  },
+  {
+   "s": 4076.2,
+   "e": 4078.1,
+   "ar": "رواه مسلم",
+   "en": "Muslim narrated it."
+  },
+  {
+   "s": 4078.1,
+   "e": 4082.1,
+   "ar": "وعن ثوبان رضي الله عنه قال",
+   "en": "And on the authority of Thawban, may Allah be pleased with him, he said:"
+  },
+  {
+   "s": 4082.1,
+   "e": 4086.0,
+   "ar": "قال رسول الله صلى الله عليه وسلم",
+   "en": "The Messenger of Allah, peace and blessings be upon him, said:"
+  },
+  {
+   "s": 4086.0,
+   "e": 4091.4,
+   "ar": "لا تزال طائفة من أمتي ظاهرين على الحق",
+   "en": "\"A group of my Ummah will not cease to be victorious upon the truth;"
+  },
+  {
+   "s": 4091.4,
+   "e": 4097.5,
+   "ar": "لا يضرهم من خذلهم حتى يأتي أمر الله",
+   "en": "those who forsake them will not harm them until the command of Allah comes"
+  },
+  {
+   "s": 4097.5,
+   "e": 4099.4,
+   "ar": "وهم كذلك",
+   "en": "while they are so.\""
+  },
+  {
+   "s": 4099.4,
+   "e": 4101.6,
+   "ar": "رواه مسلم في الصحيح",
+   "en": "Muslim narrated it in the Sahih."
+  },
+  {
+   "s": 4101.6,
+   "e": 4106.2,
+   "ar": "وعن معاوية رضي الله عنه وأرضاه أنه قال",
+   "en": "And on the authority of Mu'awiyah, may Allah be pleased with him and make him pleased, that he said:"
+  },
+  {
+   "s": 4106.2,
+   "e": 4110.6,
+   "ar": "سمعت رسول الله صلى الله عليه وسلم يقول",
+   "en": "I heard the Messenger of Allah, peace and blessings be upon him, say:"
+  },
+  {
+   "s": 4110.6,
+   "e": 4118.2,
+   "ar": "لا تزال طائفة من أمتي قائمة بأمر الله",
+   "en": "\"A group of my Ummah will not cease to stand by the command of Allah;"
+  },
+  {
+   "s": 4118.2,
+   "e": 4125.8,
+   "ar": "لا يضرهم من خذلهم أو خالفهم حتى يأتي أمر الله",
+   "en": "those who forsake them or oppose them will not harm them until the command of Allah comes"
+  },
+  {
+   "s": 4125.8,
+   "e": 4128.5,
+   "ar": "وهم ظاهرون على الناس",
+   "en": "while they are dominant over the people.\""
+  },
+  {
+   "s": 4128.5,
+   "e": 4132.6,
+   "ar": "رواه مسلم في الصحيح",
+   "en": "Muslim narrated it in the Sahih."
+  },
+  {
+   "s": 4132.6,
+   "e": 4133.1,
+   "ar": "نعم",
+   "en": "Yes."
+  },
+  {
+   "s": 4133.1,
+   "e": 4137.6,
+   "ar": "قال رحمه الله تعالى وجزاه عنا خيرا وجزاكم",
+   "en": "He, may Allah the Exalted have mercy on him, said (and may He reward him well on our behalf, and reward you):"
+  },
+  {
+   "s": 4137.6,
+   "e": 4140.0,
+   "ar": "جزاكم فنسأل الله العظيم",
+   "en": "May Allah reward you well. We ask Allah the Almighty"
+  },
+  {
+   "s": 4140.0,
+   "e": 4141.2,
+   "ar": "أن يجعلنا منهم",
+   "en": "to make us among them,"
+  },
+  {
+   "s": 4141.2,
+   "e": 4143.7,
+   "ar": "وأن لا يزيغ قلوبنا بعد",
+   "en": "and not to let our hearts deviate after"
+  },
+  {
+   "s": 4143.7,
+   "e": 4145.7,
+   "ar": "إذ هدانا ويهب لنا",
+   "en": "He has guided us, and to grant us"
+  },
+  {
+   "s": 4145.7,
+   "e": 4147.0,
+   "ar": "من لدنه رحمة",
+   "en": "mercy from Himself;"
+  },
+  {
+   "s": 4147.0,
+   "e": 4148.5,
+   "ar": "إنه هو الوهاب",
+   "en": "indeed, He is the Bestower."
+  },
+  {
+   "s": 4148.5,
+   "e": 4151.4,
+   "ar": "ما أعظم هذا الدعاء",
+   "en": "How great is this supplication"
+  },
+  {
+   "s": 4151.4,
+   "e": 4153.4,
+   "ar": "في هذه المناسبة",
+   "en": "on this occasion!"
+  },
+  {
+   "s": 4153.4,
+   "e": 4158.1,
+   "ar": "أعظم الإكرام",
+   "en": "The greatest honor"
+  },
+  {
+   "s": 4158.1,
+   "e": 4162.7,
+   "ar": "أن يهديك الله إلى الحق",
+   "en": "is that Allah guides you to the truth,"
+  },
+  {
+   "s": 4162.7,
+   "e": 4169.1,
+   "ar": "وأن يجعلك من أهله",
+   "en": "makes you one of its people"
+  },
+  {
+   "s": 4169.1,
+   "e": 4172.2,
+   "ar": "وأن يثبتك",
+   "en": "and keeps you firm"
+  },
+  {
+   "s": 4172.2,
+   "e": 4173.3,
+   "ar": "عليه",
+   "en": "upon it."
+  },
+  {
+   "s": 4173.3,
+   "e": 4177.7,
+   "ar": "ولذلك لا يغفل المؤمن",
+   "en": "And for that reason the believer is never heedless"
+  },
+  {
+   "s": 4177.7,
+   "e": 4179.1,
+   "ar": "عن سؤال الله",
+   "en": "of asking Allah"
+  },
+  {
+   "s": 4179.1,
+   "e": 4182.0,
+   "ar": "الثبات على الدين",
+   "en": "for steadfastness in the religion."
+  },
+  {
+   "s": 4182.0,
+   "e": 4185.7,
+   "ar": "والله",
+   "en": "By Allah,"
+  },
+  {
+   "s": 4185.7,
+   "e": 4189.6,
+   "ar": "من كان على التوحيد",
+   "en": "whoever is upon tawhid,"
+  },
+  {
+   "s": 4189.6,
+   "e": 4194.2,
+   "ar": "من كان على عقيدة أهل السنة والجماعة",
+   "en": "whoever is upon the creed of Ahl al-Sunnah wal-Jama'ah"
+  },
+  {
+   "s": 4194.2,
+   "e": 4197.0,
+   "ar": "وثبت",
+   "en": "and stays firm"
+  },
+  {
+   "s": 4197.0,
+   "e": 4201.1,
+   "ar": "حتى خرج من الدنيا وهو على ذلك",
+   "en": "until he leaves this world upon that,"
+  },
+  {
+   "s": 4201.1,
+   "e": 4204.3,
+   "ar": "فقد فاز فوزا عظيما",
+   "en": "has attained a great success."
+  },
+  {
+   "s": 4204.3,
+   "e": 4207.9,
+   "ar": "نسأل الله أن يثبتنا على ذلك",
+   "en": "We ask Allah to keep us firm upon that"
+  },
+  {
+   "s": 4207.9,
+   "e": 4210.7,
+   "ar": "وأن يبصرنا بذلك",
+   "en": "and to give us insight into it:"
+  },
+  {
+   "s": 4210.7,
+   "e": 4213.5,
+   "ar": "ربنا لا تزق قلوبنا بعد إذ هديتنا",
+   "en": "\"Our Lord, do not let our hearts deviate after You have guided us,"
+  },
+  {
+   "s": 4213.5,
+   "e": 4218.3,
+   "ar": "وهب لنا من لدنك رحمة",
+   "en": "and grant us from Yourself mercy;"
+  },
+  {
+   "s": 4218.3,
+   "e": 4223.1,
+   "ar": "إنك أنت الوهاب",
+   "en": "indeed, You are the Bestower.\""
+  },
+  {
+   "s": 4223.1,
+   "e": 4226.7,
+   "ar": "قال رحمه الله والحمد لله وحده",
+   "en": "He, may Allah have mercy on him, said: \"And all praise is for Allah alone,"
+  },
+  {
+   "s": 4226.7,
+   "e": 4231.4,
+   "ar": "وصلى على خير خلقه محمد وعلى آله وصحبه وسلم",
+   "en": "and may He send blessings upon the best of His creation, Muhammad, and upon his family and companions, and grant them peace.\""
+  },
+  {
+   "s": 4231.4,
+   "e": 4237.3,
+   "ar": "وبهذا نكون قد ختمنا",
+   "en": "And with this we have concluded"
+  },
+  {
+   "s": 4237.3,
+   "e": 4240.6,
+   "ar": "شرح هذا السفر العظيم",
+   "en": "the explanation of this great book,"
+  },
+  {
+   "s": 4240.6,
+   "e": 4243.9,
+   "ar": "الذي حوى",
+   "en": "which contained"
+  },
+  {
+   "s": 4243.9,
+   "e": 4246.2,
+   "ar": "كنوزا هي أغلى",
+   "en": "treasures more precious"
+  },
+  {
+   "s": 4246.2,
+   "e": 4247.1,
+   "ar": "عند المؤمن",
+   "en": "to the believer"
+  },
+  {
+   "s": 4247.1,
+   "e": 4249.9,
+   "ar": "من نفيس الذهب",
+   "en": "than precious gold"
+  },
+  {
+   "s": 4249.9,
+   "e": 4250.9,
+   "ar": "والفضة",
+   "en": "and silver"
+  },
+  {
+   "s": 4250.9,
+   "e": 4253.9,
+   "ar": "ونفيس أموال",
+   "en": "and the precious wealth"
+  },
+  {
+   "s": 4253.9,
+   "e": 4254.5,
+   "ar": "الناس",
+   "en": "of people."
+  },
+  {
+   "s": 4254.5,
+   "e": 4259.9,
+   "ar": "وقد حرست واجتهت",
+   "en": "I was keen and strove"
+  },
+  {
+   "s": 4259.9,
+   "e": 4262.8,
+   "ar": "على أن أشرحه",
+   "en": "to explain it"
+  },
+  {
+   "s": 4262.8,
+   "e": 4265.9,
+   "ar": "بطريقة نافعة",
+   "en": "in a beneficial way,"
+  },
+  {
+   "s": 4265.9,
+   "e": 4269.4,
+   "ar": "مرتبة",
+   "en": "well ordered"
+  },
+  {
+   "s": 4269.4,
+   "e": 4270.7,
+   "ar": "مؤصلة",
+   "en": "and well grounded."
+  },
+  {
+   "s": 4270.7,
+   "e": 4277.8,
+   "ar": "أخذت",
+   "en": "I took"
+  },
+  {
+   "s": 4277.8,
+   "e": 4281.3,
+   "ar": "كلام أهل العلم",
+   "en": "the words of the people of knowledge,"
+  },
+  {
+   "s": 4281.3,
+   "e": 4284.6,
+   "ar": "ونقيته وصفيته",
+   "en": "refined them and purified them,"
+  },
+  {
+   "s": 4284.6,
+   "e": 4287.0,
+   "ar": "وصغت بعضه",
+   "en": "I formulated some of it"
+  },
+  {
+   "s": 4287.0,
+   "e": 4290.4,
+   "ar": "ودللت لبعضه",
+   "en": "and gave evidence for some of it,"
+  },
+  {
+   "s": 4290.4,
+   "e": 4296.8,
+   "ar": "مبتغياً بذلك تقريب هذه العقيدة",
+   "en": "seeking by that to bring this creed closer"
+  },
+  {
+   "s": 4296.8,
+   "e": 4300.9,
+   "ar": "لأمة محمد صلى الله عليه وسلم",
+   "en": "to the Ummah of Muhammad, peace and blessings be upon him."
+  },
+  {
+   "s": 4300.9,
+   "e": 4304.7,
+   "ar": "وإنني في ختام هذه الدروس",
+   "en": "And at the close of these lessons"
+  },
+  {
+   "s": 4304.7,
+   "e": 4308.5,
+   "ar": "لأدعو كل مسلم ومسلمة",
+   "en": "I call every Muslim man and woman"
+  },
+  {
+   "s": 4308.5,
+   "e": 4330.9,
+   "ar": "إلى هذه العقيدة الصافية الطيبة الطاهرة المطابقة للقرآن في المضمون والألفاظ والموافقة لعقيدة رسول الله صلى الله عليه وسلم",
+   "en": "to this pure, good, clean creed that matches the Qur'an in meaning and wording and agrees with the creed of the Messenger of Allah, peace and blessings be upon him,"
+  },
+  {
+   "s": 4330.9,
+   "e": 4335.2,
+   "ar": "التي أخذ مضمونها وألفاظها",
+   "en": "whose meaning and wording"
+  },
+  {
+   "s": 4335.2,
+   "e": 4341.1,
+   "ar": "من أحاديث رسول الله صلى الله عليه وسلم",
+   "en": "were taken from the hadiths of the Messenger of Allah, peace and blessings be upon him,"
+  },
+  {
+   "s": 4341.1,
+   "e": 4346.1,
+   "ar": "الموافقة للعقل السليم",
+   "en": "which agrees with sound reason,"
+  },
+  {
+   "s": 4346.1,
+   "e": 4348.8,
+   "ar": "المريحة للنفس",
+   "en": "brings rest to the soul,"
+  },
+  {
+   "s": 4348.8,
+   "e": 4351.9,
+   "ar": "المبعدة عن الحيرة",
+   "en": "keeps away from confusion,"
+  },
+  {
+   "s": 4351.9,
+   "e": 4356.8,
+   "ar": "التي يقوم فيها المسلم بحق ربه",
+   "en": "and in which the Muslim fulfills the right of his Lord,"
+  },
+  {
+   "s": 4356.8,
+   "e": 4359.9,
+   "ar": "سبحانه وتعالى عليه",
+   "en": "Glorified and Exalted, over him."
+  },
+  {
+   "s": 4359.9,
+   "e": 4367.2,
+   "ar": "كما أني أدعو أهل السنة والجماعة",
+   "en": "I also call Ahl al-Sunnah wal-Jama'ah"
+  },
+  {
+   "s": 4367.2,
+   "e": 4374.9,
+   "ar": "في كل مكان إلى التمسك بهذه العقيدة",
+   "en": "everywhere to hold fast to this creed"
+  },
+  {
+   "s": 4374.9,
+   "e": 4379.8,
+   "ar": "والتمسك بمنهج أهل السنة والجماعة",
+   "en": "and to hold fast to the methodology of Ahl al-Sunnah wal-Jama'ah,"
+  },
+  {
+   "s": 4379.8,
+   "e": 4382.9,
+   "ar": "وشكر الله على هذه النعمة",
+   "en": "to thank Allah for this blessing,"
+  },
+  {
+   "s": 4383.6,
+   "e": 4387.8,
+   "ar": "والحرص على بيانها للناس",
+   "en": "to be keen to explain it to people"
+  },
+  {
+   "s": 4387.8,
+   "e": 4390.9,
+   "ar": "ودعوة المسلمين إليها",
+   "en": "and to call the Muslims to it,"
+  },
+  {
+   "s": 4391.4,
+   "e": 4395.9,
+   "ar": "وأن لا يشغلهم عن ذلك شاغل",
+   "en": "and that nothing distract them from that,"
+  },
+  {
+   "s": 4395.9,
+   "e": 4406.9,
+   "ar": "وأن يحرصوا على التحاب فيما بينهم",
+   "en": "and that they be keen on loving one another,"
+  },
+  {
+   "s": 4406.9,
+   "e": 4409.6,
+   "ar": "وإن أخطأ بعضهم",
+   "en": "even if some of them make mistakes"
+  },
+  {
+   "s": 4409.6,
+   "e": 4415.0,
+   "ar": "وإن أساء بعضهم لبعض",
+   "en": "or some of them wrong others,"
+  },
+  {
+   "s": 4415.0,
+   "e": 4421.5,
+   "ar": "فمقام العقيدة والسنة والمنهج أعظم وأكرم",
+   "en": "for the standing of creed, Sunnah and methodology is greater and nobler,"
+  },
+  {
+   "s": 4421.5,
+   "e": 4429.2,
+   "ar": "ويستحق أن يتسامح أهل السنة والجماعة",
+   "en": "and it deserves that Ahl al-Sunnah wal-Jama'ah overlook"
+  },
+  {
+   "s": 4429.2,
+   "e": 4433.1,
+   "ar": "في حقوقهم من أجله",
+   "en": "their own rights for its sake"
+  },
+  {
+   "s": 4433.1,
+   "e": 4441.6,
+   "ar": "وأن يتناصحوا",
+   "en": "and advise one another."
+  },
+  {
+   "s": 4441.6,
+   "e": 4445.9,
+   "ar": "وإني",
+   "en": "And I"
+  },
+  {
+   "s": 4445.9,
+   "e": 4448.8,
+   "ar": "لا أبتدئ بنفسي",
+   "en": "start with myself:"
+  },
+  {
+   "s": 4448.8,
+   "e": 4451.2,
+   "ar": "وأشهد الله",
+   "en": "I call Allah to witness,"
+  },
+  {
+   "s": 4451.2,
+   "e": 4453.5,
+   "ar": "ثم أشهدكم",
+   "en": "and then I call you to witness,"
+  },
+  {
+   "s": 4453.5,
+   "e": 4456.5,
+   "ar": "أني عفوت",
+   "en": "that I have pardoned"
+  },
+  {
+   "s": 4456.5,
+   "e": 4459.6,
+   "ar": "عن من أساء إلي",
+   "en": "whoever has wronged me,"
+  },
+  {
+   "s": 4459.6,
+   "e": 4463.4,
+   "ar": "من قديم أو جديد",
+   "en": "old or new,"
+  },
+  {
+   "s": 4463.4,
+   "e": 4466.7,
+   "ar": "علمت بذلك أو لم أعلم",
+   "en": "whether I knew of it or did not know,"
+  },
+  {
+   "s": 4466.7,
+   "e": 4470.9,
+   "ar": "إلا أن يكون مصرا على ذلك",
+   "en": "unless he persists in it."
+  },
+  {
+   "s": 4470.9,
+   "e": 4481.4,
+   "ar": "وأعتذر لكل مسلم ذكرته باسمه بسوء",
+   "en": "And I apologize to every Muslim whom I mentioned by name in a bad way,"
+  },
+  {
+   "s": 4481.4,
+   "e": 4487.6,
+   "ar": "وأسأل الله أن يغفر لي وللمسلمين",
+   "en": "and I ask Allah to forgive me and the Muslims"
+  },
+  {
+   "s": 4487.6,
+   "e": 4494.9,
+   "ar": "وأن يعيننا على التحب فيه",
+   "en": "and to help us to love one another for His sake"
+  },
+  {
+   "s": 4494.9,
+   "e": 4501.5,
+   "ar": "وعلى بيان خير منهج أهل السنة والجماعة",
+   "en": "and to explain the best methodology, that of Ahl al-Sunnah wal-Jama'ah,"
+  },
+  {
+   "s": 4501.5,
+   "e": 4505.4,
+   "ar": "وفضله وشرفه",
+   "en": "and its virtue and nobility."
+  },
+  {
+   "s": 4505.4,
+   "e": 4532.0,
+   "ar": "كما أدعو طلاب العلم إلى العناية بالعلم وتدارسه وأخذه عن العلماء وتركي الاشتغال بما لا يعنيهم أو لا يفيدهم من الأمور التي تبعدهم ولا تقربهم",
+   "en": "I also call the students of knowledge to care for knowledge, to study it together, to take it from the scholars, and to leave occupying themselves with what does not concern them or benefit them, matters that take them away from Allah rather than bringing them near,"
+  },
+  {
+   "s": 4532.0,
+   "e": 4539.8,
+   "ar": "ولا يحتاجون إليها",
+   "en": "and that they do not need"
+  },
+  {
+   "s": 4539.8,
+   "e": 4541.6,
+   "ar": "لا في إصلاح دين",
+   "en": "either for the reform of religion"
+  },
+  {
+   "s": 4541.6,
+   "e": 4545.5,
+   "ar": "ولا في إصلاح دنيا",
+   "en": "or for the reform of worldly life."
+  },
+  {
+   "s": 4545.5,
+   "e": 4550.8,
+   "ar": "وأدعوهم إلى التعاون على البر والتقوى",
+   "en": "And I call them to cooperate in righteousness and piety."
+  },
+  {
+   "s": 4551.4,
+   "e": 4554.8,
+   "ar": "تقبل الله من الجميع",
+   "en": "May Allah accept from everyone,"
+  },
+  {
+   "s": 4554.8,
+   "e": 4560.8,
+   "ar": "وجعلنا جميعا ممن طال عمره",
+   "en": "and make us all among those whose lives are long"
+  },
+  {
+   "s": 4561.3,
+   "e": 4564.0,
+   "ar": "وحسنا عمله",
+   "en": "and whose deeds are good,"
+  },
+  {
+   "s": 4564.0,
+   "e": 4572.1,
+   "ar": "وثبتنا على الحرص على نفع أمة محمد صلى الله عليه وسلم بالحق",
+   "en": "and keep us firm in being keen to benefit the Ummah of Muhammad, peace and blessings be upon him, with the truth,"
+  },
+  {
+   "s": 4572.1,
+   "e": 4576.2,
+   "ar": "وأعاننا على ذلك",
+   "en": "and help us in that."
+  },
+  {
+   "s": 4576.2,
+   "e": 4581.9,
+   "ar": "ونعوذ بالله من أن نعجز عن ذلك",
+   "en": "And we seek refuge in Allah from being unable to do so."
+  },
+  {
+   "s": 4581.9,
+   "e": 4591.7,
+   "ar": "نسأل الله عز وجل أن يجعلنا خداما للتوحيد والسنة",
+   "en": "We ask Allah, Mighty and Majestic, to make us servants of tawhid and the Sunnah,"
+  },
+  {
+   "s": 4591.7,
+   "e": 4593.9,
+   "ar": "والعلم النافع",
+   "en": "of beneficial knowledge,"
+  },
+  {
+   "s": 4593.9,
+   "e": 4598.3,
+   "ar": "ولأمة محمد صلى الله عليه وسلم",
+   "en": "and of the Ummah of Muhammad, peace and blessings be upon him,"
+  },
+  {
+   "s": 4598.3,
+   "e": 4602.1,
+   "ar": "حتى نموت ونحن على ذلك",
+   "en": "until we die upon that."
+  },
+  {
+   "s": 4602.1,
+   "e": 4604.8,
+   "ar": "والله تعالى أعلى وأعلم",
+   "en": "And Allah the Exalted is Most High and Most Knowing,"
+  },
+  {
+   "s": 4604.8,
+   "e": 4609.2,
+   "ar": "وصلى الله على نبينا وسلم",
+   "en": "and may Allah send blessings and peace upon our Prophet,"
+  },
+  {
+   "s": 4609.2,
+   "e": 4611.8,
+   "ar": "وبارك الله في الجميع",
+   "en": "and may Allah bless everyone."
+  }
+ ]
+}

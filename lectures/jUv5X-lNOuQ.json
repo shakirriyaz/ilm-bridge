@@ -1,0 +1,5910 @@
+{
+ "id": "jUv5X-lNOuQ",
+ "title": "Al-Aqidah al-Wasitiyyah – Lesson 49 – Sh. Sulayman al-Ruhayli",
+ "segments": [
+  {
+   "s": 0.0,
+   "e": 23.0,
+   "ar": "السلام عليكم ورحمة الله وبركاته. الحمد لله رب العالمين. والصلاة والسلام الأتمان الأكملان على المبعوث رحمة للعالمين. وعلى آله وصحبه أجمعين. أما بعد.",
+   "en": "Peace be upon you, and the mercy of Allah and His blessings. Praise be to Allah, Lord of the worlds, and the most perfect and complete blessings and peace upon the one sent as a mercy to the worlds, and upon his family and all his companions. To proceed."
+  },
+  {
+   "s": 23.0,
+   "e": 42.0,
+   "ar": "فيا معاشر الفضلاء صلى الناس وانصرفوا وثبتتم في مسجد رسول الله صلى الله عليه وسلم في مجلس علم وتذكير",
+   "en": "Dear virtuous people, the people have prayed and left while you remained in the Mosque of the Messenger of Allah, peace and blessings be upon him, in a gathering of knowledge and reminder,"
+  },
+  {
+   "s": 42.0,
+   "e": 55.0,
+   "ar": "في مجلس علم في مسجد رسول الله صلى الله عليه وسلم",
+   "en": "in a gathering of knowledge in the Mosque of the Messenger of Allah, peace and blessings be upon him."
+  },
+  {
+   "s": 55.0,
+   "e": 61.0,
+   "ar": "فيرجى لكم أن تتنزل عليكم السكينة",
+   "en": "So it is hoped for you that tranquility descends upon you,"
+  },
+  {
+   "s": 61.7,
+   "e": 65.0,
+   "ar": "وأن تغشاكم الرحمة",
+   "en": "that mercy envelops you,"
+  },
+  {
+   "s": 65.0,
+   "e": 69.0,
+   "ar": "وأن تحفكم الملائكة",
+   "en": "that the angels surround you,"
+  },
+  {
+   "s": 69.0,
+   "e": 83.3,
+   "ar": "وأن تجالسكم وأن تذكركم عند ربكم وأن يثني عليكم ربكم في الملأ الأعلى",
+   "en": "that they sit with you, that your Lord mentions you with Him and praises you in the highest assembly,"
+  },
+  {
+   "s": 84.0,
+   "e": 94.3,
+   "ar": "وأن يحقق لكم سؤلكم ويدفع عنكم ما تستعيذون منه",
+   "en": "that He fulfills your request and averts from you what you seek refuge from,"
+  },
+  {
+   "s": 94.3,
+   "e": 100.7,
+   "ar": "ويغفر لكم ويغفر لمن جالسكم",
+   "en": "and forgives you and forgives whoever sits with you."
+  },
+  {
+   "s": 100.7,
+   "e": 104.7,
+   "ar": "كما يرجى لكم بمجلسكم هذا",
+   "en": "It is also hoped for you, through this gathering of yours,"
+  },
+  {
+   "s": 104.7,
+   "e": 109.3,
+   "ar": "إن أخلصتم لربكم سبحانه وتعالى",
+   "en": "if you are sincere to your Lord, Glorified and Most High,"
+  },
+  {
+   "s": 110.3,
+   "e": 116.0,
+   "ar": "أن تنصرفوا منه بأجر الحاج الذي تم حجه",
+   "en": "that you leave it with the reward of the pilgrim whose Hajj is complete"
+  },
+  {
+   "s": 116.0,
+   "e": 119.8,
+   "ar": "وبأجر المجاهد في سبيل الله",
+   "en": "and the reward of the fighter in the path of Allah."
+  },
+  {
+   "s": 119.8,
+   "e": 127.5,
+   "ar": "فنسأل الله عز وجل بأسمائه الحسنى وصفاته العلا",
+   "en": "So we ask Allah, Mighty and Majestic, by His beautiful names and lofty attributes"
+  },
+  {
+   "s": 127.5,
+   "e": 131.2,
+   "ar": "أن يجمع لنا ذلك كله",
+   "en": "to gather all of that for us,"
+  },
+  {
+   "s": 131.2,
+   "e": 136.4,
+   "ar": "وأن يزيدنا من فضله أضعاف أضعاف",
+   "en": "to increase us from His bounty many times over,"
+  },
+  {
+   "s": 136.4,
+   "e": 139.6,
+   "ar": "وأن يجعل مجلسنا هذا",
+   "en": "and to make this gathering of ours"
+  },
+  {
+   "s": 139.6,
+   "e": 144.1,
+   "ar": "مما ترفع به درجة عنده",
+   "en": "among those by which a rank is raised with Him,"
+  },
+  {
+   "s": 144.1,
+   "e": 148.9,
+   "ar": "ومما ترفع به درجتنا في الجنة",
+   "en": "and by which our rank in Paradise is raised."
+  },
+  {
+   "s": 148.9,
+   "e": 151.4,
+   "ar": "معاشر الفضلاء",
+   "en": "Virtuous people,"
+  },
+  {
+   "s": 151.4,
+   "e": 159.0,
+   "ar": "درسنا في أمر هو أغلى عندنا من أرواحنا",
+   "en": "our lesson is on a matter dearer to us than our souls."
+  },
+  {
+   "s": 159.0,
+   "e": 162.9,
+   "ar": "درسنا في عقيدتنا",
+   "en": "Our lesson is on our creed,"
+  },
+  {
+   "s": 162.9,
+   "e": 167.7,
+   "ar": "في عقيدة أهل السنة والجماعة",
+   "en": "on the creed of Ahl al-Sunnah wa'l-Jama'ah,"
+  },
+  {
+   "s": 167.7,
+   "e": 173.0,
+   "ar": "في العقيدة الثابتة في كتاب الله",
+   "en": "on the creed established in the Book of Allah,"
+  },
+  {
+   "s": 173.0,
+   "e": 177.5,
+   "ar": "في عقيدة رسول الله",
+   "en": "on the creed of the Messenger of Allah,"
+  },
+  {
+   "s": 177.5,
+   "e": 180.4,
+   "ar": "صلى الله عليه وسلم",
+   "en": "peace and blessings be upon him,"
+  },
+  {
+   "s": 180.4,
+   "e": 187.3,
+   "ar": "التي نطق بها رسول الله صلى الله عليه وسلم",
+   "en": "which the Messenger of Allah, peace and blessings be upon him, proclaimed,"
+  },
+  {
+   "s": 187.3,
+   "e": 194.2,
+   "ar": "في عقيدة صحابة رسول الله صلى الله عليه وسلم",
+   "en": "on the creed of the Companions of the Messenger of Allah, peace and blessings be upon him,"
+  },
+  {
+   "s": 194.2,
+   "e": 199.5,
+   "ar": "في عقيدة أئمة الإسلام",
+   "en": "on the creed of the imams of Islam,"
+  },
+  {
+   "s": 199.5,
+   "e": 201.6,
+   "ar": "رحمهم الله",
+   "en": "may Allah have mercy on them,"
+  },
+  {
+   "s": 201.6,
+   "e": 209.1,
+   "ar": "في عقيدة هي متفقة مع لغة العرب",
+   "en": "a creed that agrees with the Arabic language,"
+  },
+  {
+   "s": 209.1,
+   "e": 212.8,
+   "ar": "متفقة مع العقل",
+   "en": "agrees with reason,"
+  },
+  {
+   "s": 212.8,
+   "e": 215.7,
+   "ar": "متفقة مع الفطرة",
+   "en": "agrees with the natural disposition,"
+  },
+  {
+   "s": 215.7,
+   "e": 218.8,
+   "ar": "لا حيرة فيها ولا الطراب",
+   "en": "with no confusion in it and no disturbance,"
+  },
+  {
+   "s": 218.8,
+   "e": 221.8,
+   "ar": "ولا تحير ولا ارتياب",
+   "en": "no bewilderment and no doubt,"
+  },
+  {
+   "s": 221.8,
+   "e": 225.0,
+   "ar": "عقيدة صافية نقية",
+   "en": "a clear, pure creed."
+  },
+  {
+   "s": 225.0,
+   "e": 229.0,
+   "ar": "هذه العقيدة",
+   "en": "This creed,"
+  },
+  {
+   "s": 229.0,
+   "e": 235.2,
+   "ar": "التي نسأل الله عز وجل أن يثبتنا عليها",
+   "en": "upon which we ask Allah, Mighty and Majestic, to keep us firm"
+  },
+  {
+   "s": 235.2,
+   "e": 237.2,
+   "ar": "حتى نلقاه",
+   "en": "until we meet Him."
+  },
+  {
+   "s": 237.2,
+   "e": 246.9,
+   "ar": "حيث نشرح كتاب العقيدة الواسطية لشيخ الإسلامي ابن تيمية رحمه الله عز وجل",
+   "en": "We are explaining the book al-Aqidah al-Wasitiyyah by Shaykh al-Islam Ibn Taymiyyah, may Allah, Mighty and Majestic, have mercy on him,"
+  },
+  {
+   "s": 246.9,
+   "e": 255.4,
+   "ar": "ولا زلنا مع منهج أهل السنة والجماعة في مسائل الإيمان",
+   "en": "and we are still with the methodology of Ahl al-Sunnah wa'l-Jama'ah on the issues of faith."
+  },
+  {
+   "s": 255.4,
+   "e": 265.4,
+   "ar": "وقد عرفنا أن أصل أصول مسائل الإيمان أن الإيمان قول باللسان",
+   "en": "And we have learned that the foundation of the principles of the issues of faith is that faith is a statement of the tongue,"
+  },
+  {
+   "s": 265.4,
+   "e": 268.6,
+   "ar": "واعتقاد بالجنان",
+   "en": "belief of the heart,"
+  },
+  {
+   "s": 268.6,
+   "e": 273.2,
+   "ar": "وعمل بالجوارح والأركان",
+   "en": "and action of the limbs and pillars."
+  },
+  {
+   "s": 273.2,
+   "e": 278.4,
+   "ar": "الإيمان تصديق ويقين",
+   "en": "Faith is affirmation and certainty,"
+  },
+  {
+   "s": 278.4,
+   "e": 281.0,
+   "ar": "واعتقاد متين",
+   "en": "and firm belief"
+  },
+  {
+   "s": 281.0,
+   "e": 284.2,
+   "ar": "بأركان الإيمان الستة",
+   "en": "in the six pillars of faith"
+  },
+  {
+   "s": 284.2,
+   "e": 290.1,
+   "ar": "وبكل ما جاء به محمد صلى الله عليه وسلم",
+   "en": "and in everything that Muhammad, peace and blessings be upon him, brought."
+  },
+  {
+   "s": 290.1,
+   "e": 294.0,
+   "ar": "ويبين هذا الإيمان",
+   "en": "And this faith is made clear by"
+  },
+  {
+   "s": 294.0,
+   "e": 299.8,
+   "ar": "نطق باللسان بشهادة أن لا إله إلا الله",
+   "en": "pronouncing with the tongue the testimony that there is no god but Allah"
+  },
+  {
+   "s": 299.8,
+   "e": 306.0,
+   "ar": "وأن محمد رسول الله لمن كان قادرا",
+   "en": "and that Muhammad is the Messenger of Allah, for whoever is able,"
+  },
+  {
+   "s": 306.0,
+   "e": 308.7,
+   "ar": "وهذا من الإيمان",
+   "en": "and this is part of faith,"
+  },
+  {
+   "s": 308.7,
+   "e": 312.0,
+   "ar": "ويصدق هذا الإيمان",
+   "en": "and this faith is confirmed by"
+  },
+  {
+   "s": 312.0,
+   "e": 316.7,
+   "ar": "عمل بالجوارح والأركان",
+   "en": "action of the limbs and pillars,"
+  },
+  {
+   "s": 316.7,
+   "e": 319.4,
+   "ar": "وهذا من الإيمان",
+   "en": "and this is part of faith."
+  },
+  {
+   "s": 319.4,
+   "e": 324.6,
+   "ar": "ومثل الإيمان في الكتاب والسنة",
+   "en": "And the likeness of faith in the Book and the Sunnah"
+  },
+  {
+   "s": 324.6,
+   "e": 327.2,
+   "ar": "مثل النخلة",
+   "en": "is that of a palm tree:"
+  },
+  {
+   "s": 327.2,
+   "e": 331.0,
+   "ar": "أصلها ثابت",
+   "en": "its root is firm"
+  },
+  {
+   "s": 331.0,
+   "e": 333.9,
+   "ar": "وفرعها في السماء",
+   "en": "and its branches are in the sky,"
+  },
+  {
+   "s": 333.9,
+   "e": 337.9,
+   "ar": "وثمارها طيبة",
+   "en": "and its fruit is good,"
+  },
+  {
+   "s": 337.9,
+   "e": 341.2,
+   "ar": "مباركة يانعة",
+   "en": "blessed and ripe."
+  },
+  {
+   "s": 341.2,
+   "e": 347.5,
+   "ar": "فالإيمان أمر ثابت في القلب",
+   "en": "So faith is something firm in the heart"
+  },
+  {
+   "s": 347.5,
+   "e": 352.8,
+   "ar": "وظاهر على الجوارح",
+   "en": "and visible on the limbs."
+  },
+  {
+   "s": 352.8,
+   "e": 357.9,
+   "ar": "والإيمان يزيد وينقص",
+   "en": "And faith increases and decreases:"
+  },
+  {
+   "s": 357.9,
+   "e": 363.0,
+   "ar": "يزيد بطاعة الله",
+   "en": "it increases through obedience to Allah,"
+  },
+  {
+   "s": 363.0,
+   "e": 368.1,
+   "ar": "يزيد بفعل الواجبات والمستحبات",
+   "en": "it increases by doing the obligations and recommended acts"
+  },
+  {
+   "s": 368.1,
+   "e": 376.0,
+   "ar": "امتثالا وإخلاصا واتباعا",
+   "en": "in compliance, sincerity and following,"
+  },
+  {
+   "s": 376.0,
+   "e": 381.2,
+   "ar": "وبترك المحرمات والمكرهات",
+   "en": "and by leaving the prohibitions and disliked acts"
+  },
+  {
+   "s": 381.2,
+   "e": 385.5,
+   "ar": "قصدا وإخلاصا",
+   "en": "deliberately and sincerely,"
+  },
+  {
+   "s": 385.5,
+   "e": 388.7,
+   "ar": "وباجتناب المشتبهات",
+   "en": "and by avoiding the doubtful matters"
+  },
+  {
+   "s": 388.7,
+   "e": 392.2,
+   "ar": "وترك فضول المباحات",
+   "en": "and leaving the excess of permissible things"
+  },
+  {
+   "s": 392.2,
+   "e": 398.1,
+   "ar": "التي لا تنفع المؤمنينه",
+   "en": "that do not benefit the believer,"
+  },
+  {
+   "s": 398.1,
+   "e": 401.4,
+   "ar": "وينقص بضد ذلك",
+   "en": "and it decreases by the opposite of that."
+  },
+  {
+   "s": 401.4,
+   "e": 405.2,
+   "ar": "فينقص بترك الواجبات",
+   "en": "It decreases by leaving the obligations"
+  },
+  {
+   "s": 405.2,
+   "e": 410.1,
+   "ar": "والمستحبات",
+   "en": "and the recommended acts,"
+  },
+  {
+   "s": 410.1,
+   "e": 413.4,
+   "ar": "وبفعل المحرمات",
+   "en": "and by doing the prohibitions"
+  },
+  {
+   "s": 413.4,
+   "e": 416.2,
+   "ar": "والمكروهات",
+   "en": "and the disliked acts,"
+  },
+  {
+   "s": 416.2,
+   "e": 420.8,
+   "ar": "وبالتقحم في المشتبهات",
+   "en": "and by plunging into the doubtful matters,"
+  },
+  {
+   "s": 420.8,
+   "e": 427.2,
+   "ar": "وبالإزدياد من فضول المباحات",
+   "en": "and by increasing in the excess of permissible things."
+  },
+  {
+   "s": 427.2,
+   "e": 432.4,
+   "ar": "وهذا النقص قد يكون مع الإثم",
+   "en": "And this decrease may be accompanied by sin"
+  },
+  {
+   "s": 432.4,
+   "e": 435.6,
+   "ar": "وقد يكون بدون إثم",
+   "en": "and may be without sin."
+  },
+  {
+   "s": 435.6,
+   "e": 450.1,
+   "ar": "فيكون مع الاثم إن كان النقص بترك الواجبات من غير عذر",
+   "en": "It is with sin if the decrease is by leaving obligations without excuse"
+  },
+  {
+   "s": 450.1,
+   "e": 458.2,
+   "ar": "أو بفعل المحرمات من غير عذر",
+   "en": "or by doing prohibitions without excuse,"
+  },
+  {
+   "s": 458.2,
+   "e": 464.2,
+   "ar": "ويكون بغير إثم فيما وراء ذلك",
+   "en": "and it is without sin in what is beyond that."
+  },
+  {
+   "s": 464.2,
+   "e": 474.6,
+   "ar": "وعلمنا أن الإنسان لا يكون إيمانه واحدا منذ أن يؤمن إلى أن يموت",
+   "en": "And we learned that a person's faith is not one level from when he believes until he dies,"
+  },
+  {
+   "s": 474.6,
+   "e": 484.5,
+   "ar": "بل إن إيمانه يزيد وينقص وهذا أمر يجده الإنسان من نفسه",
+   "en": "rather his faith increases and decreases, and this is something a person finds within himself"
+  },
+  {
+   "s": 484.5,
+   "e": 488.8,
+   "ar": "ولا يحتاج إلى إقامة دليل",
+   "en": "and needs no evidence established for it."
+  },
+  {
+   "s": 488.8,
+   "e": 498.8,
+   "ar": "كيف وقد دلت الأدلة من الكتاب والسنة وإجماع السلف على هذا",
+   "en": "How could it need any, when the evidences from the Book, the Sunnah and the consensus of the early generations show this?"
+  },
+  {
+   "s": 498.8,
+   "e": 505.7,
+   "ar": "وعلمنا أن الناس يتفاوتون في إيمانهم",
+   "en": "And we learned that people differ in their faith."
+  },
+  {
+   "s": 505.7,
+   "e": 512.2,
+   "ar": "فليس الناس على درجة واحدة في إيمانهم",
+   "en": "People are not on one level in their faith."
+  },
+  {
+   "s": 512.2,
+   "e": 517.2,
+   "ar": "بل منهم من هو ظالم لنفسه",
+   "en": "Rather some of them wrong themselves:"
+  },
+  {
+   "s": 517.2,
+   "e": 524.2,
+   "ar": "فمع إسلامه وتحصيله لأصل الإيمان",
+   "en": "with his Islam and his attaining the basis of faith,"
+  },
+  {
+   "s": 524.2,
+   "e": 527.9,
+   "ar": "هو مقصر في فعل الواجبات",
+   "en": "he is deficient in doing the obligations"
+  },
+  {
+   "s": 527.9,
+   "e": 533.3,
+   "ar": "وفاعل لشيء من المحرمات",
+   "en": "and does some of the prohibitions."
+  },
+  {
+   "s": 533.3,
+   "e": 536.7,
+   "ar": "ومنهم مقتصد",
+   "en": "And some are moderate,"
+  },
+  {
+   "s": 536.7,
+   "e": 540.8,
+   "ar": "أتى بكمال الإيمان الواجب",
+   "en": "who brought the completion of obligatory faith,"
+  },
+  {
+   "s": 540.8,
+   "e": 543.5,
+   "ar": "ففعل الواجبات",
+   "en": "so he did the obligations"
+  },
+  {
+   "s": 543.5,
+   "e": 546.7,
+   "ar": "وترك المحرمات",
+   "en": "and left the prohibitions."
+  },
+  {
+   "s": 546.7,
+   "e": 550.4,
+   "ar": "ومنهم سابق بالخيرات",
+   "en": "And some are foremost in good deeds,"
+  },
+  {
+   "s": 550.4,
+   "e": 556.3,
+   "ar": "تابك مال الإيمان الواجب والمستحب",
+   "en": "who sought the completion of obligatory and recommended faith,"
+  },
+  {
+   "s": 556.3,
+   "e": 562.3,
+   "ar": "ففعل الواجبات والمستحبات",
+   "en": "so he did the obligations and recommended acts"
+  },
+  {
+   "s": 562.3,
+   "e": 566.9,
+   "ar": "وترك المحرمات والمكروهات",
+   "en": "and left the prohibitions and disliked acts,"
+  },
+  {
+   "s": 566.9,
+   "e": 572.9,
+   "ar": "واجتنب المشتبهات",
+   "en": "and avoided the doubtful matters"
+  },
+  {
+   "s": 572.9,
+   "e": 575.7,
+   "ar": "وفضول المباحات",
+   "en": "and the excess of permissible things."
+  },
+  {
+   "s": 575.7,
+   "e": 585.4,
+   "ar": "والكل سيدخل الجنة",
+   "en": "And all will enter Paradise."
+  },
+  {
+   "s": 585.4,
+   "e": 588.8,
+   "ar": "لكن الظالم لنفسه",
+   "en": "But the one who wrongs himself"
+  },
+  {
+   "s": 589.4,
+   "e": 592.0,
+   "ar": "قد يدخل الجنة",
+   "en": "may enter Paradise"
+  },
+  {
+   "s": 592.0,
+   "e": 597.7,
+   "ar": "ابتداء بفضل الله المقترن بحكمته",
+   "en": "at the outset by the bounty of Allah joined with His wisdom,"
+  },
+  {
+   "s": 597.7,
+   "e": 600.8,
+   "ar": "وقد يدخل النار",
+   "en": "and may enter the Fire"
+  },
+  {
+   "s": 600.8,
+   "e": 604.8,
+   "ar": "بعدل الله المقترن بحكمته",
+   "en": "by the justice of Allah joined with His wisdom,"
+  },
+  {
+   "s": 604.8,
+   "e": 608.8,
+   "ar": "ثم يخرج منها إلى الجنة",
+   "en": "then come out of it into Paradise."
+  },
+  {
+   "s": 608.8,
+   "e": 629.6,
+   "ar": "وأما المقتصد والسابق بالخيرات فإنه يدخل الجنة ابتداء ولا يدخل النار ثم هم في الجنة في درجات بحسب قوة إيمانهم",
+   "en": "As for the moderate and the foremost in good deeds, they enter Paradise at the outset and do not enter the Fire, and then they are in Paradise in ranks according to the strength of their faith."
+  },
+  {
+   "s": 629.6,
+   "e": 634.9,
+   "ar": "هذا خلاصة ما تقدم بيانه",
+   "en": "This is a summary of what was explained before,"
+  },
+  {
+   "s": 634.9,
+   "e": 638.6,
+   "ar": "مما دل عليه الكتاب والسنة",
+   "en": "of what the Book and the Sunnah show"
+  },
+  {
+   "s": 638.6,
+   "e": 642.8,
+   "ar": "وأجمع عليه سلف الأمة",
+   "en": "and the early generations of the Ummah agreed upon."
+  },
+  {
+   "s": 642.8,
+   "e": 647.6,
+   "ar": "ثم نكمل شرح ما ذكره الشيخ",
+   "en": "Then we continue explaining what the Shaykh mentioned"
+  },
+  {
+   "s": 648.1,
+   "e": 652.6,
+   "ar": "وصطره رحمه الله عز وجل",
+   "en": "and wrote, may Allah, Mighty and Majestic, have mercy on him"
+  },
+  {
+   "s": 652.6,
+   "e": 656.5,
+   "ar": "وجزاه عن أمة الإسلام خيرا",
+   "en": "and reward him well on behalf of the Muslim Ummah."
+  },
+  {
+   "s": 656.5,
+   "e": 659.7,
+   "ar": "فيتفضل الإبن نور الدين",
+   "en": "So our son Nur al-Din will kindly,"
+  },
+  {
+   "s": 659.7,
+   "e": 662.8,
+   "ar": "وفقه الله والسامعين",
+   "en": "may Allah grant success to him and to the listeners,"
+  },
+  {
+   "s": 662.8,
+   "e": 667.1,
+   "ar": "يقرأ لنا من حيث وقفنا",
+   "en": "read to us from where we stopped."
+  },
+  {
+   "s": 667.1,
+   "e": 670.1,
+   "ar": "الحمد لله رب العالمين",
+   "en": "Praise be to Allah, Lord of the worlds,"
+  },
+  {
+   "s": 670.1,
+   "e": 673.5,
+   "ar": "والصلاة والسلام على أشرف الأنبياء والمرسلين",
+   "en": "and blessings and peace upon the noblest of the prophets and messengers,"
+  },
+  {
+   "s": 673.5,
+   "e": 677.2,
+   "ar": "نبينا محمد وعلى آله وصحبه أجمعين",
+   "en": "our Prophet Muhammad, and upon his family and all his companions."
+  },
+  {
+   "s": 677.2,
+   "e": 681.5,
+   "ar": "أما بعد فاللهم اغفل لنا ولشيخنا والسامعين",
+   "en": "To proceed: O Allah, forgive us, our Shaykh, and the listeners."
+  },
+  {
+   "s": 681.5,
+   "e": 685.8,
+   "ar": "قال شيخ الإسلام ابن تيمية رحمه الله تعالى",
+   "en": "Shaykh al-Islam Ibn Taymiyyah, may Allah the Most High have mercy on him, said"
+  },
+  {
+   "s": 685.8,
+   "e": 687.2,
+   "ar": "في العقيدة الواسطية",
+   "en": "in al-Aqidah al-Wasitiyyah:"
+  },
+  {
+   "s": 687.2,
+   "e": 691.1,
+   "ar": "وهم مع ذلك لا يكفرون أهل القبلة",
+   "en": "\"And they, along with that, do not declare the people of the qiblah disbelievers"
+  },
+  {
+   "s": 691.1,
+   "e": 692.9,
+   "ar": "بمطلق المعاصي والكبائر",
+   "en": "for mere sins and major sins,"
+  },
+  {
+   "s": 692.9,
+   "e": 694.5,
+   "ar": "كما يفعله الخوارج",
+   "en": "as the Khawarij do.\""
+  },
+  {
+   "s": 694.5,
+   "e": 700.0,
+   "ar": "نعم يعني أن أهل السنة والجماعة",
+   "en": "Yes, meaning that Ahl al-Sunnah wa'l-Jama'ah,"
+  },
+  {
+   "s": 700.0,
+   "e": 705.2,
+   "ar": "مع قولهم إن الأعمال من الإيمان",
+   "en": "along with their saying that deeds are part of faith,"
+  },
+  {
+   "s": 705.2,
+   "e": 709.9,
+   "ar": "لا يكفرون من ثبت إيمانه",
+   "en": "do not declare a disbeliever anyone whose faith is established,"
+  },
+  {
+   "s": 709.9,
+   "e": 714.8,
+   "ar": "فوجدت فيه حقيقة الإيمان المرتبة",
+   "en": "in whom the reality of faith was found, composed"
+  },
+  {
+   "s": 714.8,
+   "e": 719.2,
+   "ar": "من القول والاعتقاد والعمل",
+   "en": "of statement, belief and action,"
+  },
+  {
+   "s": 719.2,
+   "e": 722.0,
+   "ar": "فكان من المسلمين",
+   "en": "so he is among the Muslims,"
+  },
+  {
+   "s": 722.0,
+   "e": 725.0,
+   "ar": "من أهل القبلة",
+   "en": "among the people of the qiblah."
+  },
+  {
+   "s": 725.0,
+   "e": 730.0,
+   "ar": "لا يكفرونه بمطلق المعاصي والكبائر",
+   "en": "They do not declare him a disbeliever for mere sins and major sins."
+  },
+  {
+   "s": 730.0,
+   "e": 732.8,
+   "ar": "فلا يكفرون",
+   "en": "So they do not declare a disbeliever"
+  },
+  {
+   "s": 732.8,
+   "e": 735.6,
+   "ar": "إلا من كفره الله",
+   "en": "except whom Allah declared a disbeliever"
+  },
+  {
+   "s": 735.6,
+   "e": 740.6,
+   "ar": "أو كفره رسول الله صلى الله عليه وسلم",
+   "en": "or whom the Messenger of Allah, peace and blessings be upon him, declared a disbeliever,"
+  },
+  {
+   "s": 740.6,
+   "e": 744.0,
+   "ar": "إذا اجتمعت فيه الشروط",
+   "en": "when the conditions are met"
+  },
+  {
+   "s": 744.0,
+   "e": 746.5,
+   "ar": "وانتفت الموانع",
+   "en": "and the preventing factors are absent."
+  },
+  {
+   "s": 746.5,
+   "e": 749.8,
+   "ar": "ومطلق المعاصي",
+   "en": "And \"mere sins"
+  },
+  {
+   "s": 749.8,
+   "e": 752.3,
+   "ar": "والكبائر",
+   "en": "and major sins\""
+  },
+  {
+   "s": 752.3,
+   "e": 755.2,
+   "ar": "تعني المعاصي",
+   "en": "means the sins"
+  },
+  {
+   "s": 755.2,
+   "e": 757.8,
+   "ar": "التي لم تدل الأدلة",
+   "en": "that the evidences do not show"
+  },
+  {
+   "s": 757.8,
+   "e": 761.3,
+   "ar": "على أنها كفر بالله",
+   "en": "to be disbelief in Allah."
+  },
+  {
+   "s": 761.3,
+   "e": 764.4,
+   "ar": "والمعاصي",
+   "en": "And sins"
+  },
+  {
+   "s": 764.4,
+   "e": 768.6,
+   "ar": "كبائر وصغائر",
+   "en": "are major and minor."
+  },
+  {
+   "s": 768.6,
+   "e": 773.8,
+   "ar": "والكبائر هي الذنوب العظام",
+   "en": "And major sins are the great sins,"
+  },
+  {
+   "s": 773.8,
+   "e": 780.8,
+   "ar": "وهي كل ما رتبه عليه حدا في الدنيا",
+   "en": "and they are everything for which a legal punishment was set in this world"
+  },
+  {
+   "s": 781.8,
+   "e": 785.0,
+   "ar": "أو وعيدا في الآخرة",
+   "en": "or a threat in the Hereafter,"
+  },
+  {
+   "s": 785.0,
+   "e": 796.7,
+   "ar": "من عذاب أو غضب أو نار أو لعن أو تهديد",
+   "en": "of punishment or anger or fire or curse or warning."
+  },
+  {
+   "s": 796.7,
+   "e": 802.0,
+   "ar": "فهذا ضابط الكبائر",
+   "en": "This is the criterion of major sins:"
+  },
+  {
+   "s": 802.0,
+   "e": 812.5,
+   "ar": "كل ذنب رتب الله عليه حدا في الدنيا",
+   "en": "every sin for which Allah set a legal punishment in this world,"
+  },
+  {
+   "s": 812.5,
+   "e": 820.1,
+   "ar": "كالسرقة والزنا وشرب خمر والقذف",
+   "en": "like theft, adultery, drinking wine and false accusation,"
+  },
+  {
+   "s": 820.1,
+   "e": 827.0,
+   "ar": "أو رتب الله عليه في كتابه أو على لسان رسوله",
+   "en": "or for which Allah, in His Book or on the tongue of His Messenger,"
+  },
+  {
+   "s": 827.0,
+   "e": 830.7,
+   "ar": "صلى الله عليه وسلم وعيدا في الآخرة",
+   "en": "peace and blessings be upon him, set a threat in the Hereafter"
+  },
+  {
+   "s": 830.7,
+   "e": 841.5,
+   "ar": "من عذاب أو نار أو تهديد أو غضب أو لعن",
+   "en": "of punishment or fire or warning or anger or curse."
+  },
+  {
+   "s": 841.5,
+   "e": 848.2,
+   "ar": "ففاعل هذه المعاصي عند أهل السنة والجماعة",
+   "en": "So the one who commits these sins, according to Ahl al-Sunnah wa'l-Jama'ah,"
+  },
+  {
+   "s": 848.2,
+   "e": 853.2,
+   "ar": "مؤمن ناقص الإيمان بمعصيته",
+   "en": "is a believer with deficient faith because of his sin,"
+  },
+  {
+   "s": 853.2,
+   "e": 859.1,
+   "ar": "وبحسب معاصيه يكون نقص إيمانه",
+   "en": "and his faith is deficient according to his sins,"
+  },
+  {
+   "s": 859.1,
+   "e": 864.1,
+   "ar": "يكون نقص إيمانه",
+   "en": "his faith is deficient."
+  },
+  {
+   "s": 864.7,
+   "e": 872.9,
+   "ar": "أما الوعيدية المخالفون لأهل السنة والجماعة",
+   "en": "As for the Wa'idiyyah who oppose Ahl al-Sunnah wa'l-Jama'ah,"
+  },
+  {
+   "s": 873.7,
+   "e": 880.8,
+   "ar": "فإنهم يخرجون فاعل الكبيرة من الإيمان",
+   "en": "they remove the one who commits a major sin from faith"
+  },
+  {
+   "s": 880.8,
+   "e": 884.9,
+   "ar": "ومن مصير أهل الإيمان",
+   "en": "and from the fate of the people of faith."
+  },
+  {
+   "s": 884.9,
+   "e": 905.6,
+   "ar": "إذا ارتكب المؤمن الكبيرة أخرجوه من الإيمان في الدنيا وأخرجوه من مصير أهل الإيمان في الآخرة",
+   "en": "If a believer commits a major sin, they remove him from faith in this world and remove him from the fate of the people of faith in the Hereafter."
+  },
+  {
+   "s": 905.6,
+   "e": 912.5,
+   "ar": "فجمهور الخوارج يكفرونه",
+   "en": "So most of the Khawarij declare him a disbeliever"
+  },
+  {
+   "s": 912.5,
+   "e": 917.6,
+   "ar": "ويطلقون عليه اسم الكافر",
+   "en": "and apply to him the name of disbeliever."
+  },
+  {
+   "s": 917.6,
+   "e": 924.0,
+   "ar": "ويلحقون به أحكام الكافر في الدنيا",
+   "en": "and apply to him the rulings of a disbeliever in this world."
+  },
+  {
+   "s": 929.0,
+   "e": 930.3,
+   "ar": "فيرون قتله",
+   "en": "So they hold that he should be killed,"
+  },
+  {
+   "s": 930.3,
+   "e": 934.6,
+   "ar": "ويرون سبي نسائه",
+   "en": "and they hold that his women may be taken captive."
+  },
+  {
+   "s": 934.6,
+   "e": 939.2,
+   "ar": "وهذا ما ترونه في زماننا",
+   "en": "And this is what you see in our time,"
+  },
+  {
+   "s": 939.2,
+   "e": 946.3,
+   "ar": "وتسمعون عنه في زماننا من خوارج عصرنا",
+   "en": "and hear about in our time from the Khawarij of our era,"
+  },
+  {
+   "s": 946.3,
+   "e": 957.2,
+   "ar": "الذين هم الدواعج والقاعدة ومن لف لفهم",
+   "en": "who are Daesh, al-Qaeda and those aligned with them."
+  },
+  {
+   "s": 957.2,
+   "e": 960.9,
+   "ar": "هم في بلاد المسلمين",
+   "en": "They are in the lands of the Muslims,"
+  },
+  {
+   "s": 960.9,
+   "e": 966.5,
+   "ar": "يكفرون المسلمين بالكبائر",
+   "en": "declaring Muslims disbelievers for major sins,"
+  },
+  {
+   "s": 966.5,
+   "e": 969.8,
+   "ar": "ويسبون نساءهم",
+   "en": "and taking their women captive,"
+  },
+  {
+   "s": 969.8,
+   "e": 974.7,
+   "ar": "ويأتون إلى البيوت ويدخلون البيت",
+   "en": "and they come to the houses and enter the house"
+  },
+  {
+   "s": 974.7,
+   "e": 977.0,
+   "ar": "ويأخذون المرأة",
+   "en": "and take the woman"
+  },
+  {
+   "s": 977.0,
+   "e": 981.7,
+   "ar": "بحجة أنها كافرة",
+   "en": "on the pretext that she is a disbeliever,"
+  },
+  {
+   "s": 981.7,
+   "e": 984.2,
+   "ar": "ويسبونها",
+   "en": "and take her captive,"
+  },
+  {
+   "s": 984.2,
+   "e": 987.3,
+   "ar": "وتبقى عند أحدهم يوما",
+   "en": "and she stays with one of them a day,"
+  },
+  {
+   "s": 987.3,
+   "e": 988.9,
+   "ar": "ثم يهديها",
+   "en": "then he gifts her"
+  },
+  {
+   "s": 988.9,
+   "e": 991.2,
+   "ar": "ويهبها للآخر",
+   "en": "and gives her to another,"
+  },
+  {
+   "s": 991.2,
+   "e": 993.8,
+   "ar": "والآخر يهب له ما عنده",
+   "en": "and the other gives him what he has."
+  },
+  {
+   "s": 993.8,
+   "e": 1001.4,
+   "ar": "وهذا أمر علمناه علم اليقين",
+   "en": "And this is a matter we have known with certainty,"
+  },
+  {
+   "s": 1001.4,
+   "e": 1006.2,
+   "ar": "ومن عانى من نارهم من إخواننا",
+   "en": "and whoever of our brothers suffered from their fire"
+  },
+  {
+   "s": 1006.2,
+   "e": 1009.5,
+   "ar": "يدرك أكثر مما أدركنا",
+   "en": "knows more than we know."
+  },
+  {
+   "s": 1009.5,
+   "e": 1012.7,
+   "ar": "هكذا هم الخوارج",
+   "en": "Such are the Khawarij,"
+  },
+  {
+   "s": 1012.7,
+   "e": 1015.6,
+   "ar": "كلاب أهل النار",
+   "en": "the dogs of the people of the Fire."
+  },
+  {
+   "s": 1015.6,
+   "e": 1022.8,
+   "ar": "نعوذ بالله من شرهم",
+   "en": "We seek refuge in Allah from their evil."
+  },
+  {
+   "s": 1022.8,
+   "e": 1026.2,
+   "ar": "فجمهور الخوارج",
+   "en": "So most of the Khawarij,"
+  },
+  {
+   "s": 1026.2,
+   "e": 1032.3,
+   "ar": "إذا ارتكب المؤمن كبيرة",
+   "en": "if a believer commits a major sin,"
+  },
+  {
+   "s": 1032.3,
+   "e": 1038.3,
+   "ar": "سلبوا منه اسم الإيمان وأخرجوه عن حد الإيمان",
+   "en": "take from him the name of faith and remove him from the bounds of faith,"
+  },
+  {
+   "s": 1038.3,
+   "e": 1041.1,
+   "ar": "وأدخلوه في حد الكفر",
+   "en": "and enter him into the bounds of disbelief,"
+  },
+  {
+   "s": 1041.1,
+   "e": 1044.1,
+   "ar": "وسموه كافرا",
+   "en": "and call him a disbeliever,"
+  },
+  {
+   "s": 1044.1,
+   "e": 1051.7,
+   "ar": "وألحقوا به أحكام الكفر",
+   "en": "and apply to him the rulings of disbelief."
+  },
+  {
+   "s": 1051.7,
+   "e": 1054.7,
+   "ar": "وأما المعتزلة",
+   "en": "As for the Mu'tazilah,"
+  },
+  {
+   "s": 1054.7,
+   "e": 1059.9,
+   "ar": "فيسلبونه اسم الإيمان بالكلية",
+   "en": "they take from him the name of faith entirely"
+  },
+  {
+   "s": 1059.9,
+   "e": 1063.6,
+   "ar": "ويخرجونه عن اسم الإيمان",
+   "en": "and remove him from the name of faith,"
+  },
+  {
+   "s": 1063.6,
+   "e": 1068.0,
+   "ar": "لكن لا يدخلونه في اسم الكفر",
+   "en": "but they do not enter him into the name of disbelief."
+  },
+  {
+   "s": 1068.0,
+   "e": 1071.0,
+   "ar": "ولكن يقولون",
+   "en": "Rather they say,"
+  },
+  {
+   "s": 1071.0,
+   "e": 1073.6,
+   "ar": "هو في الدنيا",
+   "en": "he is in this world"
+  },
+  {
+   "s": 1073.6,
+   "e": 1077.0,
+   "ar": "في منزلة بين المنزلتين",
+   "en": "in a position between the two positions."
+  },
+  {
+   "s": 1077.0,
+   "e": 1081.2,
+   "ar": "يقول لا نسميه مؤمنا",
+   "en": "They say, \"We do not call him a believer,"
+  },
+  {
+   "s": 1081.2,
+   "e": 1085.0,
+   "ar": "بل ننفي عنه الإيمان بالكلية",
+   "en": "rather we negate faith from him entirely,"
+  },
+  {
+   "s": 1085.0,
+   "e": 1088.5,
+   "ar": "ولا نسميه كافرا",
+   "en": "and we do not call him a disbeliever,"
+  },
+  {
+   "s": 1088.5,
+   "e": 1093.4,
+   "ar": "ولكن نقول هو في منزلة بين المنزلتين",
+   "en": "but we say he is in a position between the two positions.\""
+  },
+  {
+   "s": 1093.4,
+   "e": 1099.4,
+   "ar": "ثم تتفق الطائفتان الخوارج والمعتزلة",
+   "en": "Then the two groups, the Khawarij and the Mu'tazilah, agree"
+  },
+  {
+   "s": 1099.4,
+   "e": 1107.1,
+   "ar": "على أنه خالد مخلد في النار يوم القيامة",
+   "en": "that he will abide eternally in the Fire on the Day of Resurrection."
+  },
+  {
+   "s": 1107.1,
+   "e": 1111.2,
+   "ar": "فعندنا يا فضلاء ثلاث مسائل",
+   "en": "So we have, virtuous people, three issues."
+  },
+  {
+   "s": 1111.2,
+   "e": 1134.4,
+   "ar": "المسألة الأولى مسألة سلب اسم الإيمان عن الفاسق الملي عن العاصي ممن أسلم وهذه يتفق عليها الخوارج والمعتزلة",
+   "en": "The first issue is taking the name of faith from the sinful Muslim, the disobedient one of those who submitted to Islam, and the Khawarij and Mu'tazilah agree on this."
+  },
+  {
+   "s": 1134.4,
+   "e": 1137.4,
+   "ar": "يسلبون عنه اسم الإيمان",
+   "en": "They take from him the name of faith."
+  },
+  {
+   "s": 1137.4,
+   "e": 1140.7,
+   "ar": "والمسألة الثانية",
+   "en": "The second issue"
+  },
+  {
+   "s": 1140.7,
+   "e": 1145.4,
+   "ar": "مسألة تسمية العاصي",
+   "en": "is the issue of naming the disobedient one"
+  },
+  {
+   "s": 1145.4,
+   "e": 1149.8,
+   "ar": "ممن انتسب إلى الإسلام في الدنيا",
+   "en": "of those who ascribe themselves to Islam, in this world:"
+  },
+  {
+   "s": 1149.8,
+   "e": 1152.0,
+   "ar": "ماذا يسمى",
+   "en": "what is he called?"
+  },
+  {
+   "s": 1152.0,
+   "e": 1155.9,
+   "ar": "وهنا اختلف الخوارج والمعتزلة",
+   "en": "And here the Khawarij and Mu'tazilah differ."
+  },
+  {
+   "s": 1155.9,
+   "e": 1161.0,
+   "ar": "فالخوارج يسمونه كافرا",
+   "en": "The Khawarij call him a disbeliever,"
+  },
+  {
+   "s": 1161.0,
+   "e": 1168.0,
+   "ar": "والمعتزلة يقولون هو في منزلة بين المنزلتين",
+   "en": "and the Mu'tazilah say he is in a position between the two positions."
+  },
+  {
+   "s": 1168.0,
+   "e": 1171.8,
+   "ar": "والمسألة الثالثة",
+   "en": "And the third issue"
+  },
+  {
+   "s": 1171.8,
+   "e": 1175.9,
+   "ar": "مسألة مصير العاصي",
+   "en": "is the issue of the fate of the disobedient one"
+  },
+  {
+   "s": 1175.9,
+   "e": 1181.8,
+   "ar": "ممن انتسب إلى الإسلام يوم القيامة",
+   "en": "of those who ascribe themselves to Islam, on the Day of Resurrection."
+  },
+  {
+   "s": 1181.8,
+   "e": 1187.5,
+   "ar": "وهذه تتفق فيها الخوارج والمعتزلة",
+   "en": "And in this the Khawarij and Mu'tazilah agree"
+  },
+  {
+   "s": 1187.5,
+   "e": 1192.7,
+   "ar": "أنه خالد مخلد في النار أبدا",
+   "en": "that he abides eternally in the Fire forever."
+  },
+  {
+   "s": 1192.7,
+   "e": 1196.5,
+   "ar": "فالناس عندهم يوم القيامة",
+   "en": "So, according to them, people on the Day of Resurrection"
+  },
+  {
+   "s": 1196.5,
+   "e": 1203.2,
+   "ar": "إما سعيد منعب لا يعذب",
+   "en": "are either fortunate and blessed, never punished,"
+  },
+  {
+   "s": 1203.2,
+   "e": 1210.3,
+   "ar": "وإما شقي معذب لا ينعم",
+   "en": "or wretched and punished, never blessed."
+  },
+  {
+   "s": 1210.3,
+   "e": 1216.1,
+   "ar": "هكذا يقولون",
+   "en": "This is what they say,"
+  },
+  {
+   "s": 1216.1,
+   "e": 1222.8,
+   "ar": "ويقولون لا يخرج من النار أحد دخلها",
+   "en": "and they say no one who enters the Fire ever comes out."
+  },
+  {
+   "s": 1222.8,
+   "e": 1233.0,
+   "ar": "لكن الخوارج يقولون",
+   "en": "But the Khawarij say"
+  },
+  {
+   "s": 1233.0,
+   "e": 1236.6,
+   "ar": "هو في دركات الكفار",
+   "en": "he is in the depths of the disbelievers,"
+  },
+  {
+   "s": 1236.6,
+   "e": 1240.2,
+   "ar": "لأنه عندهم كافر",
+   "en": "because according to them he is a disbeliever,"
+  },
+  {
+   "s": 1240.2,
+   "e": 1243.9,
+   "ar": "والمعتزلة يقولون",
+   "en": "and the Mu'tazilah say"
+  },
+  {
+   "s": 1243.9,
+   "e": 1250.9,
+   "ar": "هو في دركة أخف من دركات الكفار",
+   "en": "he is in a depth lighter than the depths of the disbelievers."
+  },
+  {
+   "s": 1250.9,
+   "e": 1260.0,
+   "ar": "فعندهم المنافقون في الدرك الأسفل من النار",
+   "en": "So according to them the hypocrites are in the lowest depth of the Fire,"
+  },
+  {
+   "s": 1260.0,
+   "e": 1261.5,
+   "ar": "وهذا معلوم",
+   "en": "and this is known,"
+  },
+  {
+   "s": 1261.5,
+   "e": 1265.4,
+   "ar": "وفوقهم الكفار",
+   "en": "and above them are the disbelievers,"
+  },
+  {
+   "s": 1265.4,
+   "e": 1271.6,
+   "ar": "وفوقهم العصاة الذين انتسبوا إلى الإسلام",
+   "en": "and above them are the disobedient who ascribed themselves to Islam,"
+  },
+  {
+   "s": 1271.6,
+   "e": 1280.3,
+   "ar": "والكل خالد مخلد في النار عندهم",
+   "en": "and all abide eternally in the Fire according to them."
+  },
+  {
+   "s": 1280.3,
+   "e": 1286.4,
+   "ar": "وهؤلاء كما سمعنا يسمون بالوعيدية",
+   "en": "And these, as we heard, are called the Wa'idiyyah."
+  },
+  {
+   "s": 1286.4,
+   "e": 1292.6,
+   "ar": "وأما أهل الوعد وهم المرجئة",
+   "en": "And the people of the promise, who are the Murji'ah,"
+  },
+  {
+   "s": 1292.6,
+   "e": 1302.6,
+   "ar": "فيسمون العاصية المنتسبة للإسلام مؤمنا بإطلاق",
+   "en": "call the disobedient one who ascribes himself to Islam a believer absolutely,"
+  },
+  {
+   "s": 1303.1,
+   "e": 1307.8,
+   "ar": "ويثبتون له الإيمان المطلق",
+   "en": "and affirm for him absolute faith."
+  },
+  {
+   "s": 1307.8,
+   "e": 1319.2,
+   "ar": "وفي مصيره في الآخرة هم ثلاثة أصنات",
+   "en": "And on his fate in the Hereafter they are three types."
+  },
+  {
+   "s": 1319.2,
+   "e": 1325.3,
+   "ar": "المرجعة في مصير العاصي الملي",
+   "en": "The Murji'ah on the fate of the disobedient Muslim"
+  },
+  {
+   "s": 1325.3,
+   "e": 1329.4,
+   "ar": "يوم القيامة ثلاثة أصناف",
+   "en": "on the Day of Resurrection are three types."
+  },
+  {
+   "s": 1329.4,
+   "e": 1332.1,
+   "ar": "صنف يقولون",
+   "en": "One type says"
+  },
+  {
+   "s": 1332.1,
+   "e": 1336.9,
+   "ar": "هو مستهق للمغفرة ولا بد",
+   "en": "he deserves forgiveness without fail,"
+  },
+  {
+   "s": 1336.9,
+   "e": 1343.7,
+   "ar": "ولا يدخل النار أحد من أهل التوحيد",
+   "en": "and none of the people of tawhid enters the Fire,"
+  },
+  {
+   "s": 1343.7,
+   "e": 1346.9,
+   "ar": "لا يدخل النار إلا الكفار",
+   "en": "none enters the Fire except the disbelievers."
+  },
+  {
+   "s": 1346.9,
+   "e": 1352.7,
+   "ar": "وصنف يقولون",
+   "en": "And one type says"
+  },
+  {
+   "s": 1352.7,
+   "e": 1354.4,
+   "ar": "لا ندري",
+   "en": "we do not know"
+  },
+  {
+   "s": 1354.4,
+   "e": 1359.7,
+   "ar": "هل يدخل أحد من أهل التوحيد النار",
+   "en": "whether any of the people of tawhid enters the Fire"
+  },
+  {
+   "s": 1359.7,
+   "e": 1360.5,
+   "ar": "أو لا",
+   "en": "or not."
+  },
+  {
+   "s": 1360.5,
+   "e": 1362.9,
+   "ar": "يسمون",
+   "en": "They are called"
+  },
+  {
+   "s": 1362.9,
+   "e": 1366.9,
+   "ar": "يسمون الواقفية من المرجعة",
+   "en": "the Waqifiyyah among the Murji'ah,"
+  },
+  {
+   "s": 1366.9,
+   "e": 1370.1,
+   "ar": "متوقفون يقولون ما ندري",
+   "en": "the withholders, saying, \"We do not know"
+  },
+  {
+   "s": 1370.1,
+   "e": 1374.6,
+   "ar": "هل يدخل أحد من أهل التوحيد النار",
+   "en": "whether any of the people of tawhid enters the Fire"
+  },
+  {
+   "s": 1374.6,
+   "e": 1375.3,
+   "ar": "أو لا",
+   "en": "or not.\""
+  },
+  {
+   "s": 1375.3,
+   "e": 1382.0,
+   "ar": "وصنف يجوزون",
+   "en": "And one type allows"
+  },
+  {
+   "s": 1382.0,
+   "e": 1387.7,
+   "ar": "أن يعذب الله بعض أهل التوحيد",
+   "en": "that Allah may punish some of the people of tawhid"
+  },
+  {
+   "s": 1387.7,
+   "e": 1402.4,
+   "ar": "ويجوزون أن يغفر الله لجميع المذنبين من أهل التوحيد",
+   "en": "and allows that Allah may forgive all the sinners among the people of tawhid."
+  },
+  {
+   "s": 1402.4,
+   "e": 1408.5,
+   "ar": "فهم يجوزون أن يدخل بعض الموحدين النار",
+   "en": "So they allow that some monotheists may enter the Fire"
+  },
+  {
+   "s": 1408.5,
+   "e": 1417.3,
+   "ar": "ويجوزون أن لا يدخل بعض الموحدين النار",
+   "en": "and allow that some monotheists may not enter the Fire."
+  },
+  {
+   "s": 1417.3,
+   "e": 1427.7,
+   "ar": "وأصل ضلال الطائفتين يعود إلى أمرين",
+   "en": "And the root of the misguidance of the two groups goes back to two matters."
+  },
+  {
+   "s": 1427.7,
+   "e": 1435.0,
+   "ar": "الأول أنهم لم يجمعوا بين النصوص",
+   "en": "The first is that they did not combine the texts."
+  },
+  {
+   "s": 1435.0,
+   "e": 1446.1,
+   "ar": "فالمعتزلة والخوارج نظروا إلى نصوص الوعيد",
+   "en": "The Mu'tazilah and Khawarij looked at the texts of threat"
+  },
+  {
+   "s": 1446.1,
+   "e": 1449.9,
+   "ar": "وأهملوا نصوص الوعيد",
+   "en": "and neglected the texts of promise,"
+  },
+  {
+   "s": 1449.9,
+   "e": 1453.1,
+   "ar": "والمرجئة",
+   "en": "and the Murji'ah"
+  },
+  {
+   "s": 1453.1,
+   "e": 1456.4,
+   "ar": "نظروا إلى نصوص الوعدي",
+   "en": "looked at the texts of promise"
+  },
+  {
+   "s": 1456.4,
+   "e": 1460.2,
+   "ar": "وأهملوا نصوص الوعيد",
+   "en": "and neglected the texts of threat."
+  },
+  {
+   "s": 1460.2,
+   "e": 1464.1,
+   "ar": "ولو عملوا الواجب",
+   "en": "Had they done what is obligatory,"
+  },
+  {
+   "s": 1464.1,
+   "e": 1468.3,
+   "ar": "كما عليه أهل السنة والجماعة",
+   "en": "as Ahl al-Sunnah wa'l-Jama'ah do,"
+  },
+  {
+   "s": 1468.3,
+   "e": 1471.6,
+   "ar": "بالتأليف بين الأدلة",
+   "en": "reconciling the evidences"
+  },
+  {
+   "s": 1471.6,
+   "e": 1474.1,
+   "ar": "وجمع الأدلة",
+   "en": "and gathering the evidences,"
+  },
+  {
+   "s": 1474.1,
+   "e": 1476.3,
+   "ar": "لاهتدوا",
+   "en": "they would have been guided."
+  },
+  {
+   "s": 1476.3,
+   "e": 1492.0,
+   "ar": "والأصل الثاني أنهم اعتقدوا أن الإيمان شيء واحد لا يتجزأ",
+   "en": "And the second principle is that they believed that faith is one thing that is not divisible."
+  },
+  {
+   "s": 1492.0,
+   "e": 1501.8,
+   "ar": "فقال الطائفة منهم الإيمان إذا ذهب بعضه ذهب كله",
+   "en": "So one group of them said that if part of faith goes, all of it goes,"
+  },
+  {
+   "s": 1501.8,
+   "e": 1504.5,
+   "ar": "فلم يبق منه شيء",
+   "en": "so nothing remains of it."
+  },
+  {
+   "s": 1504.5,
+   "e": 1508.0,
+   "ar": "فإذا ذهب منه شيء",
+   "en": "So if something of it goes,"
+  },
+  {
+   "s": 1508.0,
+   "e": 1513.9,
+   "ar": "لم يبق مع صاحبه من الإيمان شيء",
+   "en": "nothing of faith remains with its owner."
+  },
+  {
+   "s": 1513.9,
+   "e": 1519.1,
+   "ar": "وأما أهل السنة والجماعة",
+   "en": "As for Ahl al-Sunnah wa'l-Jama'ah,"
+  },
+  {
+   "s": 1519.1,
+   "e": 1523.7,
+   "ar": "فيقولون العاصي الملي",
+   "en": "they say the disobedient Muslim"
+  },
+  {
+   "s": 1523.7,
+   "e": 1527.5,
+   "ar": "ظالم لنفسه بمعصيته",
+   "en": "wrongs himself by his sin,"
+  },
+  {
+   "s": 1527.5,
+   "e": 1533.4,
+   "ar": "والمعاصي منقصة لإيمانه",
+   "en": "and sins diminish his faith,"
+  },
+  {
+   "s": 1533.4,
+   "e": 1537.8,
+   "ar": "وفاعلها إن لم يتب منها",
+   "en": "and whoever commits them, if he does not repent from them,"
+  },
+  {
+   "s": 1537.8,
+   "e": 1543.6,
+   "ar": "يستحق العقوبة من الله",
+   "en": "deserves punishment from Allah,"
+  },
+  {
+   "s": 1543.6,
+   "e": 1547.8,
+   "ar": "لكنه ليس كافرا",
+   "en": "but he is not a disbeliever,"
+  },
+  {
+   "s": 1547.8,
+   "e": 1553.6,
+   "ar": "وإنما هو مؤمن ناقص الإيمان",
+   "en": "rather he is a believer with deficient faith,"
+  },
+  {
+   "s": 1553.6,
+   "e": 1557.4,
+   "ar": "وهو يوم القيامة",
+   "en": "and on the Day of Resurrection"
+  },
+  {
+   "s": 1557.4,
+   "e": 1560.2,
+   "ar": "تحت مشيئة الله",
+   "en": "he is under the will of Allah,"
+  },
+  {
+   "s": 1560.2,
+   "e": 1563.1,
+   "ar": "سبحانه وتعالى",
+   "en": "Glorified and Most High:"
+  },
+  {
+   "s": 1563.1,
+   "e": 1569.7,
+   "ar": "إن شاء عذبه بعدله فأدخله النار",
+   "en": "if He wills, He punishes him by His justice and enters him into the Fire,"
+  },
+  {
+   "s": 1569.7,
+   "e": 1577.2,
+   "ar": "وإن شاء عفى عنه بفضله فأدخله الجنة",
+   "en": "and if He wills, He pardons him by His bounty and enters him into Paradise,"
+  },
+  {
+   "s": 1577.2,
+   "e": 1581.1,
+   "ar": "والكل مقترن بالحكمة",
+   "en": "and all of it is joined with wisdom."
+  },
+  {
+   "s": 1584.6,
+   "e": 1588.9,
+   "ar": "من يعفو الله عنه فبالحكمة",
+   "en": "Whoever Allah pardons, it is by wisdom,"
+  },
+  {
+   "s": 1589.5,
+   "e": 1594.0,
+   "ar": "بفضل الله فالمقترن بحكمته",
+   "en": "by the bounty of Allah, joined with His wisdom,"
+  },
+  {
+   "s": 1594.0,
+   "e": 1601.8,
+   "ar": "ومن يعذبه الله فبعدله",
+   "en": "and whoever Allah punishes, it is by His justice,"
+  },
+  {
+   "s": 1601.8,
+   "e": 1605.9,
+   "ar": "المخترم بحكمته",
+   "en": "bound with His wisdom."
+  },
+  {
+   "s": 1605.9,
+   "e": 1614.1,
+   "ar": "ويعتقدون أعني أهل السنة والجماعة",
+   "en": "And they believe, I mean Ahl al-Sunnah wa'l-Jama'ah,"
+  },
+  {
+   "s": 1614.1,
+   "e": 1621.2,
+   "ar": "أن من الموحدين من يستحق دخول النار",
+   "en": "that among the monotheists are those who deserve to enter the Fire,"
+  },
+  {
+   "s": 1621.2,
+   "e": 1628.8,
+   "ar": "فيشفع له النبي صلى الله عليه وسلم",
+   "en": "and the Prophet, peace and blessings be upon him, intercedes for him"
+  },
+  {
+   "s": 1628.8,
+   "e": 1632.0,
+   "ar": "ألا يدخل النار",
+   "en": "that he not enter the Fire,"
+  },
+  {
+   "s": 1632.0,
+   "e": 1636.9,
+   "ar": "كما قال النبي صلى الله عليه وسلم",
+   "en": "as the Prophet, peace and blessings be upon him, said:"
+  },
+  {
+   "s": 1636.9,
+   "e": 1641.6,
+   "ar": "شفاعتي لأهل الكبائر من أمتي",
+   "en": "\"My intercession is for those of my Ummah who committed major sins.\""
+  },
+  {
+   "s": 1641.6,
+   "e": 1648.5,
+   "ar": "وقد يشفع لهم بعض الصالحين",
+   "en": "And some righteous people may intercede for them,"
+  },
+  {
+   "s": 1648.5,
+   "e": 1654.3,
+   "ar": "كما أخبر النبي صلى الله عليه وسلم",
+   "en": "as the Prophet, peace and blessings be upon him, informed"
+  },
+  {
+   "s": 1654.3,
+   "e": 1659.5,
+   "ar": "أن رجلا من أمته",
+   "en": "that a man from his Ummah"
+  },
+  {
+   "s": 1659.5,
+   "e": 1664.2,
+   "ar": "يدخل بشفاعته الجنة",
+   "en": "will, through his intercession, enter Paradise"
+  },
+  {
+   "s": 1664.2,
+   "e": 1667.4,
+   "ar": "عدد كبير من الناس",
+   "en": "with a great number of people."
+  },
+  {
+   "s": 1667.4,
+   "e": 1673.4,
+   "ar": "ومن الموحدين",
+   "en": "And among the monotheists"
+  },
+  {
+   "s": 1673.4,
+   "e": 1677.0,
+   "ar": "من يدخل النار",
+   "en": "are those who enter the Fire"
+  },
+  {
+   "s": 1677.0,
+   "e": 1686.0,
+   "ar": "ويسقط عن الصراط في النار",
+   "en": "and fall off the Sirat into the Fire,"
+  },
+  {
+   "s": 1686.0,
+   "e": 1689.7,
+   "ar": "فتشفع له الملائكة",
+   "en": "so the angels intercede for him,"
+  },
+  {
+   "s": 1689.7,
+   "e": 1693.9,
+   "ar": "ويشفع له الصالحون",
+   "en": "the righteous intercede for him,"
+  },
+  {
+   "s": 1693.9,
+   "e": 1697.9,
+   "ar": "ويشفع له الأنبياء",
+   "en": "the prophets intercede for him"
+  },
+  {
+   "s": 1697.9,
+   "e": 1702.5,
+   "ar": "حتى يخرج منها",
+   "en": "until he comes out of it."
+  },
+  {
+   "s": 1702.5,
+   "e": 1709.0,
+   "ar": "ومنهم من يدخل النار",
+   "en": "And among them are those who enter the Fire"
+  },
+  {
+   "s": 1709.0,
+   "e": 1716.2,
+   "ar": "ويخرج منها بعفو الله ورحمته",
+   "en": "and come out of it by the pardon and mercy of Allah,"
+  },
+  {
+   "s": 1716.2,
+   "e": 1719.7,
+   "ar": "حيث يقول الله",
+   "en": "where Allah says:"
+  },
+  {
+   "s": 1719.7,
+   "e": 1722.5,
+   "ar": "شفعت الملائكة",
+   "en": "\"The angels have interceded,"
+  },
+  {
+   "s": 1722.5,
+   "e": 1725.2,
+   "ar": "وشفع النبيون",
+   "en": "the prophets have interceded,"
+  },
+  {
+   "s": 1725.2,
+   "e": 1728.4,
+   "ar": "وشفع المؤمنون",
+   "en": "the believers have interceded,"
+  },
+  {
+   "s": 1728.4,
+   "e": 1731.8,
+   "ar": "وبقي أرحم الراحمين",
+   "en": "and the Most Merciful of the merciful remains,\""
+  },
+  {
+   "s": 1733.6,
+   "e": 1738.2,
+   "ar": "فيقبض قبضة أو قبضتين من النار",
+   "en": "so He takes a handful or two handfuls from the Fire."
+  },
+  {
+   "s": 1738.2,
+   "e": 1742.5,
+   "ar": "ومنهم من يدخلها",
+   "en": "And among them are those who enter it"
+  },
+  {
+   "s": 1742.5,
+   "e": 1745.7,
+   "ar": "ويعذب فيها",
+   "en": "and are punished in it"
+  },
+  {
+   "s": 1745.7,
+   "e": 1748.8,
+   "ar": "ثم يخرج منها",
+   "en": "and then come out of it."
+  },
+  {
+   "s": 1748.8,
+   "e": 1753.9,
+   "ar": "فلا يخلد فيها موحد",
+   "en": "So no monotheist abides eternally in it."
+  },
+  {
+   "s": 1753.9,
+   "e": 1758.5,
+   "ar": "فلن يعفو الله",
+   "en": "Allah will not pardon"
+  },
+  {
+   "s": 1758.5,
+   "e": 1764.2,
+   "ar": "عن كل أهل الكبائر من الموحدين",
+   "en": "all the people of major sins among the monotheists"
+  },
+  {
+   "s": 1764.2,
+   "e": 1766.8,
+   "ar": "يوم القيامة",
+   "en": "on the Day of Resurrection,"
+  },
+  {
+   "s": 1766.8,
+   "e": 1767.8,
+   "ar": "بل",
+   "en": "rather"
+  },
+  {
+   "s": 1767.8,
+   "e": 1772.8,
+   "ar": "سيدخل بعض أهل الكبائر",
+   "en": "some of the people of major sins"
+  },
+  {
+   "s": 1772.8,
+   "e": 1774.3,
+   "ar": "من الموحدين",
+   "en": "among the monotheists"
+  },
+  {
+   "s": 1774.3,
+   "e": 1776.9,
+   "ar": "النار يقينا",
+   "en": "will certainly enter"
+  },
+  {
+   "s": 1776.9,
+   "e": 1783.6,
+   "ar": "لدلالة الأدلة على ذلك",
+   "en": "the Fire, because the evidences show that."
+  },
+  {
+   "s": 1783.6,
+   "e": 1787.6,
+   "ar": "وكل من معه إيمان",
+   "en": "And everyone who has faith"
+  },
+  {
+   "s": 1787.6,
+   "e": 1790.7,
+   "ar": "سيدخل الجنة",
+   "en": "will enter Paradise,"
+  },
+  {
+   "s": 1790.7,
+   "e": 1792.8,
+   "ar": "ابتداءا",
+   "en": "at the outset"
+  },
+  {
+   "s": 1792.8,
+   "e": 1795.0,
+   "ar": "أو مآلا",
+   "en": "or in the end."
+  },
+  {
+   "s": 1795.0,
+   "e": 1801.2,
+   "ar": "هذه عقيدة أهل السنة والجماعة",
+   "en": "This is the creed of Ahl al-Sunnah wa'l-Jama'ah,"
+  },
+  {
+   "s": 1801.2,
+   "e": 1805.1,
+   "ar": "وعقيدة أهل السنة والجماعة",
+   "en": "and the creed of Ahl al-Sunnah wa'l-Jama'ah"
+  },
+  {
+   "s": 1805.1,
+   "e": 1808.7,
+   "ar": "هي التي دلت عليها الأدلة",
+   "en": "is what the evidences show."
+  },
+  {
+   "s": 1808.7,
+   "e": 1817.8,
+   "ar": "فمن الأدلة التي دلت على أن مرتكب الكبير من الموحدين",
+   "en": "Among the evidences that show that one who commits a major sin among the monotheists"
+  },
+  {
+   "s": 1817.8,
+   "e": 1820.5,
+   "ar": "لا يقفر بذلك",
+   "en": "does not become a disbeliever by that"
+  },
+  {
+   "s": 1820.5,
+   "e": 1830.1,
+   "ar": "أن الله رتب على بعض التبائر حدودا متنوعة",
+   "en": "is that Allah set various legal punishments for some major sins."
+  },
+  {
+   "s": 1830.1,
+   "e": 1839.2,
+   "ar": "فرتب القطع على السرقة",
+   "en": "He set the cutting off of the hand for theft,"
+  },
+  {
+   "s": 1839.2,
+   "e": 1849.2,
+   "ar": "والجلد على الذنى إن كان الزاني بترا يجلد مئة جلدة",
+   "en": "and flogging for adultery, if the adulterer is unmarried he is flogged a hundred lashes,"
+  },
+  {
+   "s": 1849.2,
+   "e": 1856.9,
+   "ar": "والجلد على شرب الخمر وعلى القذف",
+   "en": "and flogging for drinking wine and for false accusation,"
+  },
+  {
+   "s": 1856.9,
+   "e": 1863.2,
+   "ar": "ولم يرتب عليها القتل",
+   "en": "and He did not set execution for them."
+  },
+  {
+   "s": 1863.2,
+   "e": 1869.3,
+   "ar": "ولو كان ارتكاب الكبيرة كفرا",
+   "en": "If committing a major sin were disbelief,"
+  },
+  {
+   "s": 1869.3,
+   "e": 1874.8,
+   "ar": "لما تنوعت الحدود عليها",
+   "en": "the punishments for them would not vary,"
+  },
+  {
+   "s": 1874.8,
+   "e": 1878.8,
+   "ar": "بل كان الحد واحدا",
+   "en": "rather the punishment would be one,"
+  },
+  {
+   "s": 1878.8,
+   "e": 1886.3,
+   "ar": "ولرتب الله عليها القتل",
+   "en": "and Allah would have set execution for them,"
+  },
+  {
+   "s": 1886.3,
+   "e": 1891.1,
+   "ar": "لأن من ارتد يقتل",
+   "en": "because whoever apostatizes is executed."
+  },
+  {
+   "s": 1891.1,
+   "e": 1902.6,
+   "ar": "لكن دلت الأدلة من الكتاب والسنة والإجماع على غير هذا",
+   "en": "But the evidences from the Book, the Sunnah and consensus show otherwise."
+  },
+  {
+   "s": 1902.6,
+   "e": 1911.5,
+   "ar": "فعلمنا يقينا أن مرتكب الكبير من الموحدين ليس كافرا",
+   "en": "So we know with certainty that one who commits a major sin among the monotheists is not a disbeliever."
+  },
+  {
+   "s": 1911.5,
+   "e": 1912.9,
+   "ar": "هذا وجه",
+   "en": "This is one point."
+  },
+  {
+   "s": 1912.9,
+   "e": 1920.1,
+   "ar": "والوجه الثاني أن النبي صلى الله عليه وسلم",
+   "en": "The second point is that the Prophet, peace and blessings be upon him,"
+  },
+  {
+   "s": 1920.1,
+   "e": 1933.3,
+   "ar": "قد أقام الحد على بعض مرتكب الكبائر في زمنه صلى الله عليه وسلم",
+   "en": "carried out the punishment on some who committed major sins in his time, peace and blessings be upon him,"
+  },
+  {
+   "s": 1933.3,
+   "e": 1940.3,
+   "ar": "ولم يأتي عنه صلى الله عليه وسلم",
+   "en": "and it was not reported from him, peace and blessings be upon him,"
+  },
+  {
+   "s": 1940.3,
+   "e": 1946.0,
+   "ar": "أنه أمرهم بالدخول في الإسلام",
+   "en": "that he ordered them to enter Islam"
+  },
+  {
+   "s": 1946.0,
+   "e": 1951.2,
+   "ar": "بعد أن أقام عليهم الحد",
+   "en": "after he carried out the punishment on them."
+  },
+  {
+   "s": 1951.2,
+   "e": 1955.8,
+   "ar": "ولو كان ارتكابهم للكبيرة كفرا",
+   "en": "If their committing the major sin were disbelief,"
+  },
+  {
+   "s": 1955.8,
+   "e": 1962.2,
+   "ar": "لستتابهم النبي صلى الله عليه وسلم من الكفر",
+   "en": "the Prophet, peace and blessings be upon him, would have asked them to repent from disbelief"
+  },
+  {
+   "s": 1962.2,
+   "e": 1968.2,
+   "ar": "وأمرهم بالإسلام",
+   "en": "and commanded them to accept Islam."
+  },
+  {
+   "s": 1968.2,
+   "e": 1974.3,
+   "ar": "فلما لم يقع ذلك من النبي صلى الله عليه وسلم",
+   "en": "Since that did not happen from the Prophet, peace and blessings be upon him,"
+  },
+  {
+   "s": 1974.3,
+   "e": 1984.0,
+   "ar": "أن مرتقب الكبيرة الموحد ليس بكافر",
+   "en": "the monotheist who commits a major sin is not a disbeliever."
+  },
+  {
+   "s": 1984.0,
+   "e": 1990.7,
+   "ar": "ومن الأدلة على ذلك أيضا أن النبي صلى الله عليه وسلم قال",
+   "en": "And among the evidences for that also is that the Prophet, peace and blessings be upon him, said:"
+  },
+  {
+   "s": 1990.7,
+   "e": 1997.2,
+   "ar": "بايعوني على أن لا تشركوا بالله شيئا",
+   "en": "\"Pledge to me that you will not associate anything with Allah,"
+  },
+  {
+   "s": 1997.2,
+   "e": 2003.7,
+   "ar": "ولا تسرقوا ولا تزنوا ولا تقتلوا أولادكم",
+   "en": "nor steal, nor commit adultery, nor kill your children,"
+  },
+  {
+   "s": 2003.7,
+   "e": 2010.5,
+   "ar": "ولا تأتوا ببهتان تفترونه بين أيديكم وأرجلكم",
+   "en": "nor bring a slander you invent between your hands and feet,"
+  },
+  {
+   "s": 2010.5,
+   "e": 2018.2,
+   "ar": "ولا تعصوا في معروف",
+   "en": "nor disobey in what is right."
+  },
+  {
+   "s": 2018.2,
+   "e": 2025.0,
+   "ar": "فمن وفى منكم فأجره على الله",
+   "en": "Whoever fulfills it among you, his reward is with Allah,"
+  },
+  {
+   "s": 2025.0,
+   "e": 2028.9,
+   "ar": "ومن أصاب من ذلك شيئا",
+   "en": "and whoever commits any of that"
+  },
+  {
+   "s": 2028.9,
+   "e": 2032.5,
+   "ar": "فعوقب به في الدنيا",
+   "en": "and is punished for it in this world,"
+  },
+  {
+   "s": 2032.5,
+   "e": 2035.1,
+   "ar": "فهو كفارة له",
+   "en": "it is an expiation for him."
+  },
+  {
+   "s": 2035.1,
+   "e": 2043.8,
+   "ar": "ومن أصاب من ذلك شيئا فستره الله فأمره إلى الله",
+   "en": "And whoever commits any of that and Allah conceals it, his matter is with Allah:"
+  },
+  {
+   "s": 2043.8,
+   "e": 2048.9,
+   "ar": "إن شاء عذبه وإن شاء عفا عنه",
+   "en": "if He wills, He punishes him, and if He wills, He pardons him.\""
+  },
+  {
+   "s": 2048.9,
+   "e": 2050.4,
+   "ar": "رواه البخاري في الصحيح",
+   "en": "Narrated by al-Bukhari in the Sahih."
+  },
+  {
+   "s": 2050.4,
+   "e": 2056.3,
+   "ar": "ووجه الدلالة أن النبي صلى الله عليه وسلم ذكر",
+   "en": "The point of the evidence is that the Prophet, peace and blessings be upon him, mentioned"
+  },
+  {
+   "s": 2056.3,
+   "e": 2063.7,
+   "ar": "أن من أصاب شيئا من هذه الكبائر فعوقب به في الدنيا",
+   "en": "that whoever commits any of these major sins and is punished for it in this world,"
+  },
+  {
+   "s": 2063.7,
+   "e": 2066.2,
+   "ar": "كان كفارة له",
+   "en": "it is an expiation for him."
+  },
+  {
+   "s": 2066.2,
+   "e": 2068.7,
+   "ar": "ولو كان شركا",
+   "en": "If it were shirk,"
+  },
+  {
+   "s": 2068.7,
+   "e": 2072.2,
+   "ar": "لما كان ذلك كفارة",
+   "en": "that would not be an expiation."
+  },
+  {
+   "s": 2072.2,
+   "e": 2076.7,
+   "ar": "أيضا قال أخبر النبي صلى الله عليه وسلم",
+   "en": "He also said, the Prophet, peace and blessings be upon him, informed"
+  },
+  {
+   "s": 2076.7,
+   "e": 2082.9,
+   "ar": "أن من أصاب من هذه الكبائر شيئا فستره الله",
+   "en": "that whoever commits any of these major sins and Allah conceals it,"
+  },
+  {
+   "s": 2082.9,
+   "e": 2086.8,
+   "ar": "فأمره يوم القيامة إلى الله",
+   "en": "his matter on the Day of Resurrection is with Allah:"
+  },
+  {
+   "s": 2086.8,
+   "e": 2089.5,
+   "ar": "إن شاء عذبه",
+   "en": "if He wills, He punishes him,"
+  },
+  {
+   "s": 2089.5,
+   "e": 2092.7,
+   "ar": "وإن شاء عفى عنه",
+   "en": "and if He wills, He pardons him."
+  },
+  {
+   "s": 2092.7,
+   "e": 2098.7,
+   "ar": "ولو كان كافرا ما عفى الله عنه أبدا",
+   "en": "If he were a disbeliever, Allah would never pardon him:"
+  },
+  {
+   "s": 2099.2,
+   "e": 2102.7,
+   "ar": "إن الله لا يغفر أن يشرك به",
+   "en": "\"Indeed, Allah does not forgive association with Him,"
+  },
+  {
+   "s": 2102.7,
+   "e": 2106.9,
+   "ar": "ويغفر ما دون ذلك لمن يشاء",
+   "en": "but He forgives what is less than that for whom He wills.\""
+  },
+  {
+   "s": 2106.9,
+   "e": 2113.7,
+   "ar": "ومن الأدلة أيضا ما جاء عن عمر بن الخطاب رضي الله عنه",
+   "en": "And among the evidences also is what came from Umar ibn al-Khattab, may Allah be pleased with him,"
+  },
+  {
+   "s": 2113.7,
+   "e": 2119.9,
+   "ar": "أن رجلا اسمه عبد الله يلقب حمارا",
+   "en": "that a man named Abdullah, nicknamed \"Donkey,\""
+  },
+  {
+   "s": 2119.9,
+   "e": 2125.7,
+   "ar": "كان يضحك النبي صلى الله عليه وسلم",
+   "en": "used to make the Prophet, peace and blessings be upon him, laugh,"
+  },
+  {
+   "s": 2125.7,
+   "e": 2130.8,
+   "ar": "وكان النبي صلى الله عليه وسلم",
+   "en": "and the Prophet, peace and blessings be upon him,"
+  },
+  {
+   "s": 2130.8,
+   "e": 2133.7,
+   "ar": "قد جلده في الشراب",
+   "en": "had flogged him for drink,"
+  },
+  {
+   "s": 2133.7,
+   "e": 2136.0,
+   "ar": "أي في شرب الخمر",
+   "en": "that is, for drinking wine."
+  },
+  {
+   "s": 2136.0,
+   "e": 2144.7,
+   "ar": "فأتي به مرة بعد مرة بعد مرة",
+   "en": "He was brought again and again and again,"
+  },
+  {
+   "s": 2144.7,
+   "e": 2150.0,
+   "ar": "فقال رجل من القوم",
+   "en": "and a man among the people said,"
+  },
+  {
+   "s": 2150.0,
+   "e": 2153.2,
+   "ar": "اللهم العنه",
+   "en": "\"O Allah, curse him."
+  },
+  {
+   "s": 2153.2,
+   "e": 2157.2,
+   "ar": "ما أكثر ما يؤتى به",
+   "en": "How often he is brought!\""
+  },
+  {
+   "s": 2157.2,
+   "e": 2160.9,
+   "ar": "اللهم العن",
+   "en": "\"O Allah, curse him."
+  },
+  {
+   "s": 2160.9,
+   "e": 2163.6,
+   "ar": "ما أكثر ما يؤتى به",
+   "en": "How often he is brought!\""
+  },
+  {
+   "s": 2163.6,
+   "e": 2164.6,
+   "ar": "يعني يشرب الخمر",
+   "en": "Meaning he drinks wine"
+  },
+  {
+   "s": 2164.6,
+   "e": 2167.1,
+   "ar": "ويؤتى به إلى النبي صلى الله عليه وسلم",
+   "en": "and is brought to the Prophet, peace and blessings be upon him,"
+  },
+  {
+   "s": 2167.1,
+   "e": 2167.8,
+   "ar": "فيجلده",
+   "en": "who flogs him,"
+  },
+  {
+   "s": 2167.8,
+   "e": 2171.4,
+   "ar": "ثم يذهب يشرب الخمر",
+   "en": "then he goes and drinks wine,"
+  },
+  {
+   "s": 2171.4,
+   "e": 2172.5,
+   "ar": "فيؤتى به",
+   "en": "and is brought,"
+  },
+  {
+   "s": 2172.5,
+   "e": 2173.7,
+   "ar": "وهكذا",
+   "en": "and so on."
+  },
+  {
+   "s": 2173.7,
+   "e": 2178.1,
+   "ar": "فقال النبي صلى الله عليه وسلم",
+   "en": "So the Prophet, peace and blessings be upon him, said:"
+  },
+  {
+   "s": 2178.1,
+   "e": 2180.1,
+   "ar": "لا تلعنوه",
+   "en": "\"Do not curse him,"
+  },
+  {
+   "s": 2180.1,
+   "e": 2183.6,
+   "ar": "فوالله ما علمت",
+   "en": "for by Allah, what I know"
+  },
+  {
+   "s": 2183.6,
+   "e": 2187.8,
+   "ar": "أنه محب لله ورسوله",
+   "en": "is that he loves Allah and His Messenger.\""
+  },
+  {
+   "s": 2187.8,
+   "e": 2188.8,
+   "ar": "رواه البخاري",
+   "en": "Narrated by al-Bukhari."
+  },
+  {
+   "s": 2188.8,
+   "e": 2190.8,
+   "ar": "فوالله ما",
+   "en": "\"For by Allah, what\""
+  },
+  {
+   "s": 2190.8,
+   "e": 2193.8,
+   "ar": "ما هنا يا أخوة ليست نافية",
+   "en": "the \"ma\" here, brothers, is not a negation,"
+  },
+  {
+   "s": 2193.8,
+   "e": 2196.6,
+   "ar": "ما هنا موصولة",
+   "en": "the \"ma\" here is a relative pronoun,"
+  },
+  {
+   "s": 2196.6,
+   "e": 2199.8,
+   "ar": "فالمعنى فوالله",
+   "en": "so the meaning is \"by Allah,"
+  },
+  {
+   "s": 2199.8,
+   "e": 2203.8,
+   "ar": "الذي علمت أنه يحب الله ورسوله",
+   "en": "what I know is that he loves Allah and His Messenger.\""
+  },
+  {
+   "s": 2203.8,
+   "e": 2208.2,
+   "ar": "رواه البخاري",
+   "en": "Narrated by al-Bukhari."
+  },
+  {
+   "s": 2208.2,
+   "e": 2210.8,
+   "ar": "فمع شربه للخمر",
+   "en": "So despite his drinking of wine,"
+  },
+  {
+   "s": 2210.8,
+   "e": 2216.5,
+   "ar": "وهو من كبائر الذنوب بلا شك",
+   "en": "which is among the major sins without doubt,"
+  },
+  {
+   "s": 2216.5,
+   "e": 2221.8,
+   "ar": "وجلد النبي صلى الله عليه وسلم له",
+   "en": "and the Prophet's, peace and blessings be upon him, flogging him,"
+  },
+  {
+   "s": 2221.8,
+   "e": 2226.6,
+   "ar": "نهى النبي صلى الله عليه وسلم عن لعنه",
+   "en": "the Prophet, peace and blessings be upon him, forbade cursing him"
+  },
+  {
+   "s": 2226.6,
+   "e": 2231.6,
+   "ar": "وأثبت له أنه يحب الله",
+   "en": "and affirmed that he loves Allah"
+  },
+  {
+   "s": 2231.6,
+   "e": 2237.0,
+   "ar": "ويحب رسوله صلى الله عليه وسلم",
+   "en": "and loves His Messenger, peace and blessings be upon him."
+  },
+  {
+   "s": 2237.0,
+   "e": 2239.8,
+   "ar": "ومن الأدلة أيضا",
+   "en": "And among the evidences also"
+  },
+  {
+   "s": 2239.8,
+   "e": 2243.4,
+   "ar": "أن النبي صلى الله عليه وسلم",
+   "en": "is that the Prophet, peace and blessings be upon him,"
+  },
+  {
+   "s": 2243.4,
+   "e": 2247.2,
+   "ar": "أتي بسكران",
+   "en": "was brought a drunk man,"
+  },
+  {
+   "s": 2247.2,
+   "e": 2250.4,
+   "ar": "فأمر بضربه",
+   "en": "and ordered him to be beaten."
+  },
+  {
+   "s": 2250.4,
+   "e": 2254.6,
+   "ar": "فقال رجل ما له أخزاها الله",
+   "en": "A man said, \"What is wrong with him? May Allah disgrace him,"
+  },
+  {
+   "s": 2254.6,
+   "e": 2257.8,
+   "ar": "ما له أخزاها الله",
+   "en": "what is wrong with him, may Allah disgrace him!"
+  },
+  {
+   "s": 2257.8,
+   "e": 2258.7,
+   "ar": "كيف يشرب الخمر",
+   "en": "How can he drink wine?"
+  },
+  {
+   "s": 2258.7,
+   "e": 2260.6,
+   "ar": "أخزاها الله",
+   "en": "May Allah disgrace him.\""
+  },
+  {
+   "s": 2260.6,
+   "e": 2265.1,
+   "ar": "فقال رسول الله صلى الله عليه وسلم",
+   "en": "So the Messenger of Allah, peace and blessings be upon him, said:"
+  },
+  {
+   "s": 2265.1,
+   "e": 2271.7,
+   "ar": "لا تكونوا عون الشيطان على أخيكم",
+   "en": "\"Do not be a helper of Satan against your brother.\""
+  },
+  {
+   "s": 2271.7,
+   "e": 2274.5,
+   "ar": "رواه البخاري",
+   "en": "Narrated by al-Bukhari."
+  },
+  {
+   "s": 2274.5,
+   "e": 2279.7,
+   "ar": "لا تكونوا عون الشيطان على أخيكم",
+   "en": "\"Do not be a helper of Satan against your brother.\""
+  },
+  {
+   "s": 2279.7,
+   "e": 2283.1,
+   "ar": "فسماه أثن للصحابة",
+   "en": "So he called him a brother to the Companions,"
+  },
+  {
+   "s": 2284.1,
+   "e": 2286.8,
+   "ar": "مع أنه شريب الخمر",
+   "en": "even though he was a drinker of wine."
+  },
+  {
+   "s": 2286.8,
+   "e": 2290.1,
+   "ar": "ولو كان كافرا بشربه",
+   "en": "And if he were a disbeliever through his drinking,"
+  },
+  {
+   "s": 2290.1,
+   "e": 2293.2,
+   "ar": "لما كان أخا للمؤمنين",
+   "en": "he would not be a brother of the believers,"
+  },
+  {
+   "s": 2293.2,
+   "e": 2299.8,
+   "ar": "ولما كان أخا لصحابة رسول الله صلى الله عليه وسلم",
+   "en": "and would not be a brother of the Companions of the Messenger of Allah, peace and blessings be upon him."
+  },
+  {
+   "s": 2299.8,
+   "e": 2303.2,
+   "ar": "هذا الأمر الأول",
+   "en": "This is the first matter."
+  },
+  {
+   "s": 2303.2,
+   "e": 2310.4,
+   "ar": "وأما كونه لا يسلب اسم الإيمان بالكلية",
+   "en": "And as for his not being stripped of the name of faith entirely"
+  },
+  {
+   "s": 2310.4,
+   "e": 2315.3,
+   "ar": "وتبقى له الأخوة الإيمانية",
+   "en": "and his keeping the brotherhood of faith,"
+  },
+  {
+   "s": 2315.3,
+   "e": 2318.7,
+   "ar": "فعلى ذلك أدلة كثيرة",
+   "en": "there are many evidences for that,"
+  },
+  {
+   "s": 2318.7,
+   "e": 2320.6,
+   "ar": "منها بعد ما تقدم",
+   "en": "among them, besides what preceded,"
+  },
+  {
+   "s": 2320.6,
+   "e": 2328.3,
+   "ar": "ومنها ما ذكره الشيخ رحمه الله حيث قال نعم",
+   "en": "what the Shaykh, may Allah have mercy on him, mentioned when he said, yes:"
+  },
+  {
+   "s": 2328.3,
+   "e": 2334.3,
+   "ar": "قال رحمه الله بل الأخوة الإيمانية ثابتة مع المعاصي",
+   "en": "He, may Allah have mercy on him, said: \"Rather the brotherhood of faith remains despite sins,"
+  },
+  {
+   "s": 2334.3,
+   "e": 2340.6,
+   "ar": "كما قال سبحانه في آية القصاص فمن عفي له من أخيه شيء فاتباع بالمعروف",
+   "en": "as He, Glorified, said in the verse on retaliation: 'But whoever is pardoned something by his brother, then there should be a following in what is right.'\""
+  },
+  {
+   "s": 2340.6,
+   "e": 2342.8,
+   "ar": "وقال",
+   "en": "And He said,"
+  },
+  {
+   "s": 2342.8,
+   "e": 2343.5,
+   "ar": "نعم",
+   "en": "yes,"
+  },
+  {
+   "s": 2343.5,
+   "e": 2346.0,
+   "ar": "هذا دليل",
+   "en": "this is evidence"
+  },
+  {
+   "s": 2346.0,
+   "e": 2349.4,
+   "ar": "على أن مرتكب الكبير",
+   "en": "that one who commits a major sin"
+  },
+  {
+   "s": 2349.4,
+   "e": 2351.4,
+   "ar": "لا يسلب",
+   "en": "is not stripped"
+  },
+  {
+   "s": 2351.4,
+   "e": 2353.4,
+   "ar": "اسم الإيمان بالكلية",
+   "en": "of the name of faith entirely"
+  },
+  {
+   "s": 2353.4,
+   "e": 2357.2,
+   "ar": "ولا تنفى عنه",
+   "en": "and the brotherhood of faith"
+  },
+  {
+   "s": 2357.2,
+   "e": 2359.1,
+   "ar": "الأخوة الإيمانية",
+   "en": "is not negated from him,"
+  },
+  {
+   "s": 2359.1,
+   "e": 2361.8,
+   "ar": "فإن هذه الآية",
+   "en": "for this verse"
+  },
+  {
+   "s": 2361.8,
+   "e": 2366.0,
+   "ar": "في قاتل العبد",
+   "en": "is about the one who kills intentionally,"
+  },
+  {
+   "s": 2366.0,
+   "e": 2369.7,
+   "ar": "وقتل العبد",
+   "en": "and intentional killing,"
+  },
+  {
+   "s": 2369.7,
+   "e": 2371.0,
+   "ar": "قتل النفس",
+   "en": "killing a soul"
+  },
+  {
+   "s": 2371.0,
+   "e": 2372.3,
+   "ar": "التي حرم الله",
+   "en": "that Allah has forbidden"
+  },
+  {
+   "s": 2372.3,
+   "e": 2374.7,
+   "ar": "بغير حق",
+   "en": "without right,"
+  },
+  {
+   "s": 2374.7,
+   "e": 2376.3,
+   "ar": "من أكبر الكبائر",
+   "en": "is among the greatest major sins"
+  },
+  {
+   "s": 2376.3,
+   "e": 2379.5,
+   "ar": "ومن أعظم الورطات",
+   "en": "and the gravest ruin,"
+  },
+  {
+   "s": 2379.5,
+   "e": 2384.3,
+   "ar": "ومع ذلك قال الله",
+   "en": "and yet Allah said:"
+  },
+  {
+   "s": 2384.3,
+   "e": 2391.8,
+   "ar": "فمن عفيا له من أخيه شيء",
+   "en": "\"But whoever is pardoned something by his brother,\""
+  },
+  {
+   "s": 2391.8,
+   "e": 2392.8,
+   "ar": "أي",
+   "en": "that is,"
+  },
+  {
+   "s": 2392.8,
+   "e": 2396.2,
+   "ar": "إذا عفى أولياء الدم",
+   "en": "if the heirs of the slain pardon"
+  },
+  {
+   "s": 2396.2,
+   "e": 2399.9,
+   "ar": "عن قاتل العمد",
+   "en": "the intentional killer"
+  },
+  {
+   "s": 2399.9,
+   "e": 2402.4,
+   "ar": "بالدية",
+   "en": "for blood money,"
+  },
+  {
+   "s": 2402.4,
+   "e": 2403.9,
+   "ar": "عفوا إلى الدية",
+   "en": "pardon in return for the blood money,"
+  },
+  {
+   "s": 2403.9,
+   "e": 2407.8,
+   "ar": "فاتباع بالمعروف",
+   "en": "\"then there should be a following in what is right"
+  },
+  {
+   "s": 2407.8,
+   "e": 2411.2,
+   "ar": "وأداء إليه بإحسان",
+   "en": "and payment to him with good conduct.\""
+  },
+  {
+   "s": 2411.2,
+   "e": 2413.9,
+   "ar": "والشاهد أن الله قال",
+   "en": "The point is that Allah said:"
+  },
+  {
+   "s": 2413.9,
+   "e": 2417.6,
+   "ar": "فمن عفيا له من أخيه",
+   "en": "\"whoever is pardoned something by his brother,\""
+  },
+  {
+   "s": 2417.6,
+   "e": 2422.5,
+   "ar": "فكان القاتل عمدا",
+   "en": "so the intentional killer"
+  },
+  {
+   "s": 2422.5,
+   "e": 2426.2,
+   "ar": "أخا لأولياء المقتول",
+   "en": "is a brother to the heirs of the one killed."
+  },
+  {
+   "s": 2426.2,
+   "e": 2433.8,
+   "ar": "ولو كان مرتكب الكبير",
+   "en": "And if one who commits a major sin"
+  },
+  {
+   "s": 2433.8,
+   "e": 2438.5,
+   "ar": "يسلب اسم الإيمان بالكلية",
+   "en": "were stripped of the name of faith entirely"
+  },
+  {
+   "s": 2438.5,
+   "e": 2442.5,
+   "ar": "ويفقد الأخوة الإيمانية",
+   "en": "and lost the brotherhood of faith,"
+  },
+  {
+   "s": 2442.5,
+   "e": 2447.2,
+   "ar": "لمن قال الله فمن عفي له من أخيه",
+   "en": "for whom would Allah say \"whoever is pardoned something by his brother\"?"
+  },
+  {
+   "s": 2447.2,
+   "e": 2451.4,
+   "ar": "فالله سماه أخا",
+   "en": "So Allah called him a brother,"
+  },
+  {
+   "s": 2451.4,
+   "e": 2458.0,
+   "ar": "ونحن نعتقد أنه مع كبيرته ونقص إيمانه",
+   "en": "and we believe that despite his major sin and the deficiency of his faith"
+  },
+  {
+   "s": 2458.0,
+   "e": 2464.8,
+   "ar": "أخ للمؤمنين نعم",
+   "en": "he is a brother of the believers. Yes."
+  },
+  {
+   "s": 2464.8,
+   "e": 2468.2,
+   "ar": "قال رحمه الله وقال سبحانه",
+   "en": "He, may Allah have mercy on him, said, and He, Glorified, said:"
+  },
+  {
+   "s": 2468.2,
+   "e": 2471.9,
+   "ar": "وإن طائفتان من المؤمنين اقتتلوا فأصلحوا بينهما",
+   "en": "\"And if two groups of the believers fight each other, make settlement between them."
+  },
+  {
+   "s": 2471.9,
+   "e": 2477.4,
+   "ar": "فإن بغت إحداهما على الأخرى فقاتلوا التي تبغي حتى تفيئة إلى أمر الله",
+   "en": "But if one of them transgresses against the other, then fight the one that transgresses until it returns to the ordinance of Allah."
+  },
+  {
+   "s": 2477.4,
+   "e": 2481.2,
+   "ar": "فإن فاءت فأصلحوا بينهما بالعدل وأقسطوا",
+   "en": "And if it returns, then make settlement between them with justice and act justly."
+  },
+  {
+   "s": 2481.2,
+   "e": 2485.0,
+   "ar": "إن الله يحب المقسطين إنما المؤمنون إخوة",
+   "en": "Indeed, Allah loves those who act justly. The believers are but brothers.\""
+  },
+  {
+   "s": 2485.0,
+   "e": 2498.3,
+   "ar": "هذه الآية أيضا دليل على أن مرتكب الكبيرة لا يسلب اسم الإيمان بالكلية",
+   "en": "This verse is also evidence that one who commits a major sin is not stripped of the name of faith entirely"
+  },
+  {
+   "s": 2498.3,
+   "e": 2503.1,
+   "ar": "ولا يفقد الأخوة الإيمانية",
+   "en": "and does not lose the brotherhood of faith,"
+  },
+  {
+   "s": 2503.1,
+   "e": 2508.6,
+   "ar": "فإن البغي من أكبر الكبائر",
+   "en": "for transgression is among the greatest major sins,"
+  },
+  {
+   "s": 2508.6,
+   "e": 2513.3,
+   "ar": "ومع ذلك الحظ أن الله قال",
+   "en": "and yet notice that Allah said:"
+  },
+  {
+   "s": 2513.3,
+   "e": 2519.1,
+   "ar": "وإن طائفتان من المؤمنين اقتتلوا",
+   "en": "\"And if two groups of the believers fight each other,\""
+  },
+  {
+   "s": 2519.1,
+   "e": 2522.4,
+   "ar": "فسماهم مؤمنين",
+   "en": "so He called them believers,"
+  },
+  {
+   "s": 2522.4,
+   "e": 2523.9,
+   "ar": "سمى الطائفتين",
+   "en": "He called the two groups"
+  },
+  {
+   "s": 2523.9,
+   "e": 2526.0,
+   "ar": "مؤمنين",
+   "en": "believers."
+  },
+  {
+   "s": 2526.0,
+   "e": 2536.2,
+   "ar": "ثم قال إنما المؤمنون إخوة فأصلحوا بين أخويكم",
+   "en": "Then He said, \"The believers are but brothers, so make settlement between your two brothers.\""
+  },
+  {
+   "s": 2536.2,
+   "e": 2547.1,
+   "ar": "فسمى الطائفة الباغية إخوة للطائفة المبغي عليها",
+   "en": "So He called the transgressing group brothers of the group transgressed against,"
+  },
+  {
+   "s": 2547.1,
+   "e": 2553.4,
+   "ar": "وقال فأصلحوا بين أخويكم",
+   "en": "and He said, \"so make settlement between your two brothers.\""
+  },
+  {
+   "s": 2553.4,
+   "e": 2560.7,
+   "ar": "فدل هذا على هذه العقيدة العظيمة",
+   "en": "So this shows this great creed,"
+  },
+  {
+   "s": 2560.7,
+   "e": 2564.6,
+   "ar": "عقيدة أهل السنة والجماعة",
+   "en": "the creed of Ahl al-Sunnah wa'l-Jama'ah."
+  },
+  {
+   "s": 2564.6,
+   "e": 2567.4,
+   "ar": "قال رحمه الله",
+   "en": "He, may Allah have mercy on him, said:"
+  },
+  {
+   "s": 2567.4,
+   "e": 2571.1,
+   "ar": "ولا يسلبون الفاسق الملي اسم الإيمان بالكلية",
+   "en": "\"And they do not strip the sinful Muslim of the name of faith entirely"
+  },
+  {
+   "s": 2571.1,
+   "e": 2574.2,
+   "ar": "ويخلدونه في النار كما تقوله المعتزلة",
+   "en": "and make him abide eternally in the Fire, as the Mu'tazilah say.\""
+  },
+  {
+   "s": 2574.2,
+   "e": 2577.7,
+   "ar": "ولا يسلبون الفاسق الملي",
+   "en": "\"And they do not strip the sinful Muslim.\""
+  },
+  {
+   "s": 2577.7,
+   "e": 2586.9,
+   "ar": "الفاسق الملي هو الخارج عن طاعة الله مع إسلامه",
+   "en": "The sinful Muslim (al-fasiq al-milli) is the one who departs from obedience to Allah despite his Islam."
+  },
+  {
+   "s": 2586.9,
+   "e": 2591.1,
+   "ar": "يعص الله وهو مسلم",
+   "en": "He disobeys Allah while being a Muslim."
+  },
+  {
+   "s": 2591.1,
+   "e": 2594.0,
+   "ar": "هذا يسمى الفاسق الملي",
+   "en": "This is called the sinful Muslim,"
+  },
+  {
+   "s": 2594.0,
+   "e": 2598.8,
+   "ar": "وهذا احتراز عن الفاسق الكافر",
+   "en": "and this is to exclude the sinful disbeliever,"
+  },
+  {
+   "s": 2598.8,
+   "e": 2601.9,
+   "ar": "الذي فسق بكفره",
+   "en": "who is sinful through his disbelief."
+  },
+  {
+   "s": 2601.9,
+   "e": 2605.9,
+   "ar": "وخرج عن طاعة الله بكفره",
+   "en": "and departs from obedience to Allah through his disbelief,"
+  },
+  {
+   "s": 2605.9,
+   "e": 2610.0,
+   "ar": "فهذا لا يدخل معنا",
+   "en": "so this one is not included with us."
+  },
+  {
+   "s": 2610.0,
+   "e": 2617.9,
+   "ar": "قال رحمه الله بل الفاسق يدخل في اسم الإيمان في مثل قوله فتحرير رقبة مؤمنة",
+   "en": "He, may Allah have mercy on him, said: \"Rather the sinner is included in the name of faith, as in His saying, 'then the freeing of a believing slave.'\""
+  },
+  {
+   "s": 2617.9,
+   "e": 2619.5,
+   "ar": "هكذا عندك في اسم الإيمان",
+   "en": "This is what you have: \"in the name of faith.\""
+  },
+  {
+   "s": 2619.5,
+   "e": 2623.3,
+   "ar": "ما قال الإيمان المطلق",
+   "en": "He did not say \"absolute faith.\""
+  },
+  {
+   "s": 2623.3,
+   "e": 2631.1,
+   "ar": "في بعض نسخ الواسطية يدخل في اسم الإيمان المطلق",
+   "en": "In some copies of al-Wasitiyyah it says \"is included in the name of absolute faith.\""
+  },
+  {
+   "s": 2631.1,
+   "e": 2633.1,
+   "ar": "نعم وسأفسره إن شاء الله",
+   "en": "Yes, and I will explain it, Allah willing."
+  },
+  {
+   "s": 2633.1,
+   "e": 2635.5,
+   "ar": "قال رحمه الله",
+   "en": "He, may Allah have mercy on him, said:"
+  },
+  {
+   "s": 2635.5,
+   "e": 2638.3,
+   "ar": "بل الفاسق يدخل في اسم الإيمان في مثل قوله",
+   "en": "\"Rather the sinner is included in the name of faith, as in His saying,"
+  },
+  {
+   "s": 2638.3,
+   "e": 2640.1,
+   "ar": "فتحرير رقبة مؤمنة",
+   "en": "'then the freeing of a believing slave,'"
+  },
+  {
+   "s": 2640.1,
+   "e": 2642.6,
+   "ar": "وقد لا يدخل في اسم الإيمان المطلق",
+   "en": "and he may not be included in the name of absolute faith,"
+  },
+  {
+   "s": 2642.6,
+   "e": 2644.2,
+   "ar": "كما في قوله",
+   "en": "as in His saying,"
+  },
+  {
+   "s": 2644.2,
+   "e": 2648.0,
+   "ar": "إنما المؤمنون الذين إذا ذكر الله وجلت قلوبهم",
+   "en": "'The believers are only those who, when Allah is mentioned, their hearts tremble,'"
+  },
+  {
+   "s": 2648.0,
+   "e": 2651.1,
+   "ar": "وقول النبي صلى الله",
+   "en": "and the saying of the Prophet, peace\""
+  },
+  {
+   "s": 2651.1,
+   "e": 2651.4,
+   "ar": "نعم",
+   "en": "Yes."
+  },
+  {
+   "s": 2651.4,
+   "e": 2656.2,
+   "ar": "عند أهل السنة والجماعة",
+   "en": "According to Ahl al-Sunnah wa'l-Jama'ah,"
+  },
+  {
+   "s": 2656.2,
+   "e": 2659.4,
+   "ar": "الفاسق الملي",
+   "en": "the sinful Muslim"
+  },
+  {
+   "s": 2659.4,
+   "e": 2663.8,
+   "ar": "قد يدخل في الإيمان المطلق",
+   "en": "may be included in faith"
+  },
+  {
+   "s": 2663.8,
+   "e": 2665.7,
+   "ar": "في النصوص",
+   "en": "in the texts."
+  },
+  {
+   "s": 2665.7,
+   "e": 2668.5,
+   "ar": "ما المقصود هنا في هذا الموضع",
+   "en": "What is meant here in this place"
+  },
+  {
+   "s": 2668.5,
+   "e": 2670.4,
+   "ar": "بالإيمان المطلق",
+   "en": "by \"absolute faith\""
+  },
+  {
+   "s": 2670.4,
+   "e": 2671.6,
+   "ar": "أي",
+   "en": "is"
+  },
+  {
+   "s": 2671.6,
+   "e": 2674.9,
+   "ar": "إطلاق الإيمان في النصوص",
+   "en": "the unrestricted use of faith in the texts,"
+  },
+  {
+   "s": 2674.9,
+   "e": 2677.8,
+   "ar": "إطلاق",
+   "en": "the unrestricted use"
+  },
+  {
+   "s": 2677.8,
+   "e": 2679.1,
+   "ar": "لفظ الإيمان",
+   "en": "of the word \"faith\""
+  },
+  {
+   "s": 2679.1,
+   "e": 2680.6,
+   "ar": "في النصوص",
+   "en": "in the texts."
+  },
+  {
+   "s": 2680.6,
+   "e": 2683.6,
+   "ar": "فعند أهل السنة",
+   "en": "So according to Ahl al-Sunnah"
+  },
+  {
+   "s": 2683.6,
+   "e": 2684.5,
+   "ar": "والجماعة",
+   "en": "wa'l-Jama'ah,"
+  },
+  {
+   "s": 2684.5,
+   "e": 2688.7,
+   "ar": "الفاسق الملي",
+   "en": "the sinful Muslim"
+  },
+  {
+   "s": 2688.7,
+   "e": 2691.1,
+   "ar": "قد يدخل في",
+   "en": "may be included in"
+  },
+  {
+   "s": 2691.1,
+   "e": 2693.4,
+   "ar": "لفظ الإيمان في النصوص",
+   "en": "the word \"faith\" in the texts."
+  },
+  {
+   "s": 2693.4,
+   "e": 2696.5,
+   "ar": "وذلك متى",
+   "en": "And that is when?"
+  },
+  {
+   "s": 2696.5,
+   "e": 2702.7,
+   "ar": "أولا في الأحكام المعلقة بالإيمان",
+   "en": "First, in the rulings tied to faith,"
+  },
+  {
+   "s": 2702.7,
+   "e": 2707.6,
+   "ar": "في الأحكام المعلقة بالإيمان",
+   "en": "in the rulings tied to faith,"
+  },
+  {
+   "s": 2707.6,
+   "e": 2710.1,
+   "ar": "كقول الله عز وجل",
+   "en": "like the saying of Allah, Mighty and Majestic:"
+  },
+  {
+   "s": 2710.1,
+   "e": 2714.7,
+   "ar": "فتحرير رقبة مؤمنة",
+   "en": "\"then the freeing of a believing slave.\""
+  },
+  {
+   "s": 2714.7,
+   "e": 2719.5,
+   "ar": "فهذا بإجماع العلماء",
+   "en": "This, by the consensus of the scholars,"
+  },
+  {
+   "s": 2719.5,
+   "e": 2724.4,
+   "ar": "يشمل الرقبة المؤمنة",
+   "en": "includes the believing slave"
+  },
+  {
+   "s": 2724.4,
+   "e": 2728.1,
+   "ar": "التي جاءت بتمال الإيمان",
+   "en": "who has complete faith"
+  },
+  {
+   "s": 2728.1,
+   "e": 2733.0,
+   "ar": "والرقبها المؤمنة الفاسقة",
+   "en": "and the believing, sinful slave."
+  },
+  {
+   "s": 2733.0,
+   "e": 2735.7,
+   "ar": "فلو أن رجلا",
+   "en": "So if a man"
+  },
+  {
+   "s": 2735.7,
+   "e": 2742.6,
+   "ar": "اعتقى رقبة مؤمنة عاصية",
+   "en": "freed a believing, disobedient slave,"
+  },
+  {
+   "s": 2742.6,
+   "e": 2747.8,
+   "ar": "فإنها تجزئ عنه بالإجمع",
+   "en": "it suffices for him by consensus,"
+  },
+  {
+   "s": 2747.8,
+   "e": 2751.6,
+   "ar": "تجزئ عنه بالإجمع",
+   "en": "it suffices for him by consensus."
+  },
+  {
+   "s": 2751.6,
+   "e": 2758.9,
+   "ar": "والثاني في نصوص التكليف",
+   "en": "And the second is in the texts of obligation,"
+  },
+  {
+   "s": 2758.9,
+   "e": 2765.2,
+   "ar": "وإن شئ تقول في كل أمر للمؤمنين",
+   "en": "and if you wish, say in every command to the believers"
+  },
+  {
+   "s": 2765.2,
+   "e": 2768.6,
+   "ar": "وفي كل نهي للمؤمنين",
+   "en": "and every prohibition to the believers,"
+  },
+  {
+   "s": 2768.6,
+   "e": 2772.6,
+   "ar": "فإن الفاسقة يدخل فيها",
+   "en": "the sinner is included in it."
+  },
+  {
+   "s": 2772.6,
+   "e": 2777.9,
+   "ar": "فليس للفاسق أن يقول أنا ما أدخل في هذه الآيات",
+   "en": "So the sinner cannot say, \"I am not included in these verses,"
+  },
+  {
+   "s": 2777.9,
+   "e": 2780.9,
+   "ar": "أنا لست مخاطباً",
+   "en": "I am not addressed.\""
+  },
+  {
+   "s": 2780.9,
+   "e": 2783.1,
+   "ar": "بل هو مخاطب",
+   "en": "Rather he is addressed,"
+  },
+  {
+   "s": 2783.1,
+   "e": 2789.2,
+   "ar": "كقول الله عز وجل يا أيها الذين آمنوا اتقوا الله",
+   "en": "like the saying of Allah, Mighty and Majestic: \"O you who have believed, fear Allah.\""
+  },
+  {
+   "s": 2789.2,
+   "e": 2797.0,
+   "ar": "هذا يشمل الفاسق وغير الفاسق بل الفاسق أولى",
+   "en": "This includes the sinner and the non-sinner, indeed the sinner more so."
+  },
+  {
+   "s": 2797.0,
+   "e": 2806.2,
+   "ar": "فهو يدخل في خطاب التكليف المصدر بالإيمان",
+   "en": "So he is included in the address of obligation that begins with faith,"
+  },
+  {
+   "s": 2806.2,
+   "e": 2813.2,
+   "ar": "يدخل في خطاب التكليف المصدر بالإيمان",
+   "en": "he is included in the address of obligation that begins with faith."
+  },
+  {
+   "s": 2813.2,
+   "e": 2822.9,
+   "ar": "والأمر الثالث يدخل في الإيمان المقابل للكفر",
+   "en": "And the third matter is that he is included in the faith opposed to disbelief."
+  },
+  {
+   "s": 2823.4,
+   "e": 2834.0,
+   "ar": "فالإيمان الذي يقابل الكفر يدخل فيه الفاسق الملي",
+   "en": "So in the faith that is the opposite of disbelief, the sinful Muslim is included."
+  },
+  {
+   "s": 2834.0,
+   "e": 2842.7,
+   "ar": "وقد لا يدخل في لفظ الإيمان في النصوص",
+   "en": "And he may not be included in the word \"faith\" in the texts"
+  },
+  {
+   "s": 2842.7,
+   "e": 2850.1,
+   "ar": "وذلك إذا كان النص في مقام الثناء",
+   "en": "when the text is in a place of praise,"
+  },
+  {
+   "s": 2850.1,
+   "e": 2855.9,
+   "ar": "إذا كان النص في مقام الثناء",
+   "en": "when the text is in a place of praise,"
+  },
+  {
+   "s": 2855.9,
+   "e": 2857.7,
+   "ar": "كما في قوله",
+   "en": "as in His saying:"
+  },
+  {
+   "s": 2857.7,
+   "e": 2864.9,
+   "ar": "إنما المؤمنون الذين إذا ذكر الله وجلت قلوبهم",
+   "en": "\"The believers are only those who, when Allah is mentioned, their hearts tremble,"
+  },
+  {
+   "s": 2864.9,
+   "e": 2870.8,
+   "ar": "وإذا تليت عليهم آياته زادتهم إيمانا",
+   "en": "and when His verses are recited to them, they increase them in faith,"
+  },
+  {
+   "s": 2870.8,
+   "e": 2873.8,
+   "ar": "وعلى ربهم يتوكلون",
+   "en": "and upon their Lord they rely.\""
+  },
+  {
+   "s": 2873.8,
+   "e": 2878.1,
+   "ar": "هذه الآية سيقت للثناء على المؤمنين",
+   "en": "This verse was given to praise the believers,"
+  },
+  {
+   "s": 2878.1,
+   "e": 2885.0,
+   "ar": "فلا يدخل فيها الفاسق الملي",
+   "en": "so the sinful Muslim is not included in it."
+  },
+  {
+   "s": 2885.0,
+   "e": 2885.9,
+   "ar": "نعم",
+   "en": "Yes."
+  },
+  {
+   "s": 2885.9,
+   "e": 2890.5,
+   "ar": "قال رحمه الله وقول النبي صلى الله عليه وسلم",
+   "en": "He, may Allah have mercy on him, said: \"and the saying of the Prophet, peace and blessings be upon him,\""
+  },
+  {
+   "s": 2890.5,
+   "e": 2892.2,
+   "ar": "إذا عرفتم المسألة يا إخوة",
+   "en": "If you understood the issue, brothers:"
+  },
+  {
+   "s": 2892.2,
+   "e": 2898.0,
+   "ar": "هل يدخل الفاسق الملي في لفظ الإيمان في النصوص",
+   "en": "is the sinful Muslim included in the word \"faith\" in the texts?"
+  },
+  {
+   "s": 2898.0,
+   "e": 2901.6,
+   "ar": "في لفظ الإيمان في النصوص قد يدخل",
+   "en": "In the word \"faith\" in the texts he may be included,"
+  },
+  {
+   "s": 2901.6,
+   "e": 2904.5,
+   "ar": "وذلك في مقامات ثلاث",
+   "en": "and that is in three places,"
+  },
+  {
+   "s": 2904.5,
+   "e": 2909.5,
+   "ar": "وقد لا يدخل وذلك في مقام واحد",
+   "en": "and he may not be included, and that is in one place."
+  },
+  {
+   "s": 2909.8,
+   "e": 2939.8,
+   "ar": "نعم",
+   "en": "Yes."
+  },
+  {
+   "s": 2939.8,
+   "e": 2941.4,
+   "ar": "الفاسق الملي",
+   "en": "The sinful Muslim"
+  },
+  {
+   "s": 2941.4,
+   "e": 2943.9,
+   "ar": "ينفى عنه",
+   "en": "has absolute faith"
+  },
+  {
+   "s": 2943.9,
+   "e": 2945.7,
+   "ar": "الإيمان المطلق",
+   "en": "negated from him"
+  },
+  {
+   "s": 2945.7,
+   "e": 2949.1,
+   "ar": "ولا يسلب",
+   "en": "and is not stripped"
+  },
+  {
+   "s": 2949.1,
+   "e": 2951.8,
+   "ar": "اسم الإيمان بإطلاق",
+   "en": "of the name of faith absolutely,"
+  },
+  {
+   "s": 2951.8,
+   "e": 2953.6,
+   "ar": "لأن",
+   "en": "because"
+  },
+  {
+   "s": 2953.6,
+   "e": 2955.6,
+   "ar": "النبي صلى الله عليه وسلم قال",
+   "en": "the Prophet, peace and blessings be upon him, said:"
+  },
+  {
+   "s": 2955.6,
+   "e": 2957.4,
+   "ar": "لا يزني الزاني",
+   "en": "\"The adulterer does not commit adultery"
+  },
+  {
+   "s": 2958.3,
+   "e": 2959.8,
+   "ar": "حين يزني",
+   "en": "while"
+  },
+  {
+   "s": 2959.8,
+   "e": 2961.5,
+   "ar": "وهو مؤمن",
+   "en": "he is a believer,"
+  },
+  {
+   "s": 2961.5,
+   "e": 2965.3,
+   "ar": "ولا يسرق السارق",
+   "en": "and the thief does not steal"
+  },
+  {
+   "s": 2965.3,
+   "e": 2966.8,
+   "ar": "حين يسرق",
+   "en": "while"
+  },
+  {
+   "s": 2966.8,
+   "e": 2968.3,
+   "ar": "وهو مؤمن",
+   "en": "he is a believer,"
+  },
+  {
+   "s": 2968.3,
+   "e": 2971.1,
+   "ar": "ولا يشرب الخمر",
+   "en": "and one does not drink wine"
+  },
+  {
+   "s": 2971.1,
+   "e": 2973.9,
+   "ar": "حين يشربها وهو مؤمن",
+   "en": "while he is a believer,"
+  },
+  {
+   "s": 2973.9,
+   "e": 2977.9,
+   "ar": "ولا ينتهب نهبة ذات شرث",
+   "en": "and one does not plunder a valuable plunder"
+  },
+  {
+   "s": 2977.9,
+   "e": 2982.2,
+   "ar": "يرفع الناس إليه فيها أبصارهم",
+   "en": "at which people raise their eyes to him"
+  },
+  {
+   "s": 2982.2,
+   "e": 2986.0,
+   "ar": "حين ينتهبها وهو مؤمن",
+   "en": "while he is a believer.\""
+  },
+  {
+   "s": 2986.0,
+   "e": 2989.0,
+   "ar": "ومعناه وهو مؤمن",
+   "en": "And its meaning is \"while he is a believer\""
+  },
+  {
+   "s": 2989.0,
+   "e": 2992.2,
+   "ar": "الإيمان الكامل",
+   "en": "with complete faith."
+  },
+  {
+   "s": 2992.2,
+   "e": 2998.0,
+   "ar": "فنفي عنه الإيمان الكامل",
+   "en": "So complete faith is negated from him,"
+  },
+  {
+   "s": 2998.0,
+   "e": 3001.0,
+   "ar": "بل إيمانه ناقص",
+   "en": "rather his faith is deficient,"
+  },
+  {
+   "s": 3001.0,
+   "e": 3006.3,
+   "ar": "بدلالة الأدلة الأخرى",
+   "en": "as the other evidences show,"
+  },
+  {
+   "s": 3006.3,
+   "e": 3011.4,
+   "ar": "التي تدل على أنه مؤمن",
+   "en": "which show that he is a believer"
+  },
+  {
+   "s": 3011.4,
+   "e": 3013.5,
+   "ar": "وليس كافرا",
+   "en": "and not a disbeliever."
+  },
+  {
+   "s": 3013.5,
+   "e": 3015.8,
+   "ar": "ألم تمر بنا بعض الأدلة",
+   "en": "Did we not pass some of the evidences,"
+  },
+  {
+   "s": 3015.8,
+   "e": 3017.0,
+   "ar": "وليس كل الأدلة",
+   "en": "not all of the evidences,"
+  },
+  {
+   "s": 3017.0,
+   "e": 3018.6,
+   "ar": "على أنه مؤمن",
+   "en": "that he is a believer?"
+  },
+  {
+   "s": 3018.6,
+   "e": 3022.6,
+   "ar": "إذن نجمع بين الأدلة",
+   "en": "So we combine the evidences:"
+  },
+  {
+   "s": 3022.6,
+   "e": 3027.1,
+   "ar": "لا يزني الزاني حين يزني",
+   "en": "\"The adulterer does not commit adultery"
+  },
+  {
+   "s": 3027.1,
+   "e": 3030.9,
+   "ar": "وهو مؤمن الإيمان الكامل",
+   "en": "while he is a believer,\" with complete faith,"
+  },
+  {
+   "s": 3030.9,
+   "e": 3035.8,
+   "ar": "الإيمان الكامل",
+   "en": "complete faith,"
+  },
+  {
+   "s": 3035.8,
+   "e": 3038.6,
+   "ar": "سيأتي الكلام عليه بعد قليل",
+   "en": "which will be discussed shortly,"
+  },
+  {
+   "s": 3038.6,
+   "e": 3043.9,
+   "ar": "وإنما هو مؤمن ناقص",
+   "en": "but he is a believer with deficient"
+  },
+  {
+   "s": 3043.9,
+   "e": 3046.7,
+   "ar": "الإيمان",
+   "en": "faith."
+  },
+  {
+   "s": 3046.7,
+   "e": 3051.2,
+   "ar": "كذلك مما يدل على هذا قول النبي صلى الله عليه وسلم",
+   "en": "Likewise, what shows this is the saying of the Prophet, peace and blessings be upon him:"
+  },
+  {
+   "s": 3051.2,
+   "e": 3059.2,
+   "ar": "لا يؤمن أحدكم حتى يحب لأخيه ما يحب لنفسه",
+   "en": "\"None of you believes until he loves for his brother what he loves for himself.\""
+  },
+  {
+   "s": 3059.2,
+   "e": 3062.5,
+   "ar": "وقول النبي صلى الله عليه وسلم",
+   "en": "And the saying of the Prophet, peace and blessings be upon him:"
+  },
+  {
+   "s": 3062.5,
+   "e": 3063.7,
+   "ar": "والله لا يؤمن",
+   "en": "\"By Allah, he does not believe,"
+  },
+  {
+   "s": 3063.7,
+   "e": 3066.1,
+   "ar": "والله لا يؤمن",
+   "en": "by Allah, he does not believe,"
+  },
+  {
+   "s": 3066.1,
+   "e": 3068.4,
+   "ar": "والله لا يؤمن",
+   "en": "by Allah, he does not believe.\""
+  },
+  {
+   "s": 3068.4,
+   "e": 3070.8,
+   "ar": "قالوا من يا رسول الله",
+   "en": "They said, \"Who, O Messenger of Allah?\""
+  },
+  {
+   "s": 3070.8,
+   "e": 3074.2,
+   "ar": "قال الذي لا يأمن جاره بوائق",
+   "en": "He said, \"The one whose neighbor is not safe from his harm.\""
+  },
+  {
+   "s": 3074.2,
+   "e": 3079.2,
+   "ar": "وقد تقدم معنا يا إخوة في الدرس الماضي",
+   "en": "And it was covered with us, brothers, in the last lesson"
+  },
+  {
+   "s": 3079.8,
+   "e": 3083.4,
+   "ar": "أن من سمن العرب في لغتها",
+   "en": "that it is among the ways of the Arabs in their language"
+  },
+  {
+   "s": 3083.4,
+   "e": 3088.2,
+   "ar": "أنهم ينفون الشيء",
+   "en": "that they negate a thing"
+  },
+  {
+   "s": 3088.2,
+   "e": 3093.5,
+   "ar": "عن من فقد صفة عظمى من صفاته",
+   "en": "from whoever lacks one of its great attributes."
+  },
+  {
+   "s": 3093.5,
+   "e": 3098.4,
+   "ar": "وقلت لكم لا زال الناس إلى اليوم",
+   "en": "And I told you that people to this day"
+  },
+  {
+   "s": 3098.4,
+   "e": 3104.7,
+   "ar": "يقولون عن رجل مثلا ليس بإنسان",
+   "en": "say of a man, for example, \"He is not a human being,\""
+  },
+  {
+   "s": 3104.7,
+   "e": 3109.6,
+   "ar": "ليس بإنسان",
+   "en": "\"not a human being,\""
+  },
+  {
+   "s": 3110.3,
+   "e": 3111.3,
+   "ar": "مع أنه رجل",
+   "en": "even though he is a man,"
+  },
+  {
+   "s": 3111.3,
+   "e": 3114.6,
+   "ar": "لكن يقول ليس بإنسان",
+   "en": "but he says \"not a human being.\""
+  },
+  {
+   "s": 3114.6,
+   "e": 3115.7,
+   "ar": "لما؟",
+   "en": "Why?"
+  },
+  {
+   "s": 3115.7,
+   "e": 3120.1,
+   "ar": "لأنه فقد صفة عظمى من صفات الإنسانية",
+   "en": "Because he lacks a great attribute of humanity,"
+  },
+  {
+   "s": 3120.1,
+   "e": 3124.8,
+   "ar": "إذا كان مثلا غليظ القلب",
+   "en": "if for example he is hard-hearted"
+  },
+  {
+   "s": 3124.8,
+   "e": 3128.2,
+   "ar": "على الأيتام والضعفة وكذا",
+   "en": "toward orphans and the weak and so on."
+  },
+  {
+   "s": 3128.2,
+   "e": 3131.0,
+   "ar": "يقولون فلان ذاك ما هو إنسان",
+   "en": "They say, \"That person is not a human being.\""
+  },
+  {
+   "s": 3131.0,
+   "e": 3137.0,
+   "ar": "وهذا من سنن العرب في اللغة",
+   "en": "And this is among the ways of the Arabs in the language."
+  },
+  {
+   "s": 3137.0,
+   "e": 3139.8,
+   "ar": "ولذلك يقول العلماء",
+   "en": "And for that reason the scholars say:"
+  },
+  {
+   "s": 3139.8,
+   "e": 3147.7,
+   "ar": "الأمر الذي ينفى الإيمان عن صاحبه",
+   "en": "the matter for which faith is negated from its doer,"
+  },
+  {
+   "s": 3147.7,
+   "e": 3151.9,
+   "ar": "إن لم يدل دليل على أنه كفر",
+   "en": "if no evidence shows it is disbelief,"
+  },
+  {
+   "s": 3151.9,
+   "e": 3161.5,
+   "ar": "يدل على أن ذلك الشيء من حقيقة الإيمان الواجبة",
+   "en": "shows that that thing is from the obligatory reality of faith,"
+  },
+  {
+   "s": 3161.5,
+   "e": 3170.1,
+   "ar": "فإنه لا ينفى الإيمان إلا بفقد حقيقة منه واجبة",
+   "en": "for faith is not negated except through the lack of an obligatory part of it."
+  },
+  {
+   "s": 3170.1,
+   "e": 3179.1,
+   "ar": "إذن يا إخوة عدم الزناء من الإيمان",
+   "en": "So, brothers, not committing adultery is part of faith,"
+  },
+  {
+   "s": 3179.1,
+   "e": 3187.9,
+   "ar": "الإحسان للجار من الإيمان",
+   "en": "and being good to the neighbor is part of faith,"
+  },
+  {
+   "s": 3187.9,
+   "e": 3193.3,
+   "ar": "لأنه نفي الإيمان عمن فقد هذا",
+   "en": "because faith is negated from whoever lacks this,"
+  },
+  {
+   "s": 3193.3,
+   "e": 3205.8,
+   "ar": "وهذا يدل على أن ذلك الأمر أعني تركه إن كان منهيا عنه",
+   "en": "and this shows that that matter, I mean leaving it if it is forbidden"
+  },
+  {
+   "s": 3205.8,
+   "e": 3212.8,
+   "ar": "وفعله إن كان واجبا من حقيقة الإيمان الواجبا",
+   "en": "and doing it if it is obligatory, is part of the obligatory reality of faith."
+  },
+  {
+   "s": 3212.8,
+   "e": 3213.2,
+   "ar": "نعم",
+   "en": "Yes."
+  },
+  {
+   "s": 3213.2,
+   "e": 3220.8,
+   "ar": "قال رحمه الله ويقولون هو مؤمن ناقص الإيمان أو مؤمن بإيمانه فاسق بكبيرته",
+   "en": "He, may Allah have mercy on him, said: \"And they say he is a believer with deficient faith, or a believer by his faith and a sinner by his major sin.\""
+  },
+  {
+   "s": 3221.5,
+   "e": 3223.4,
+   "ar": "نعم هذه مسألة مهمة جدا",
+   "en": "Yes, this is a very important issue:"
+  },
+  {
+   "s": 3223.4,
+   "e": 3233.4,
+   "ar": "ماذا يسمى الفاسق الملي عند أهل السنة والجماعة",
+   "en": "what is the sinful Muslim called according to Ahl al-Sunnah wa'l-Jama'ah?"
+  },
+  {
+   "s": 3233.4,
+   "e": 3235.4,
+   "ar": "انتبهوا يا إخوة",
+   "en": "Pay attention, brothers."
+  },
+  {
+   "s": 3235.4,
+   "e": 3241.4,
+   "ar": "اتفق أهل السنة والجماعة بلا خلاف بينهم",
+   "en": "Ahl al-Sunnah wa'l-Jama'ah agree, with no disagreement among them,"
+  },
+  {
+   "s": 3242.1,
+   "e": 3248.8,
+   "ar": "على أنه لا يسلب الدين بارتكابه الكبيرة",
+   "en": "that he is not stripped of the religion by committing a major sin."
+  },
+  {
+   "s": 3248.8,
+   "e": 3252.3,
+   "ar": "لكن ماذا يسمى",
+   "en": "But what is he called?"
+  },
+  {
+   "s": 3252.3,
+   "e": 3262.3,
+   "ar": "ذهب بعض أهل السنة والجماعة إلى أن كل من ارتكب أمرا",
+   "en": "Some of Ahl al-Sunnah wa'l-Jama'ah held that everyone who commits a matter"
+  },
+  {
+   "s": 3262.3,
+   "e": 3278.8,
+   "ar": "نفى النبي صلى الله عليه وسلم الإيمان عن صاحبه لا يسمى مؤمنا وإنما يسمى مسلما",
+   "en": "for which the Prophet, peace and blessings be upon him, negated faith from its doer is not called a believer but is called a Muslim."
+  },
+  {
+   "s": 3278.8,
+   "e": 3285.1,
+   "ar": "وهذا جاء عن الإمام أحمد رحمه الله",
+   "en": "And this came from Imam Ahmad, may Allah have mercy on him."
+  },
+  {
+   "s": 3285.1,
+   "e": 3289.1,
+   "ar": "فالزاني مثلا",
+   "en": "So the adulterer, for example,"
+  },
+  {
+   "s": 3289.1,
+   "e": 3295.2,
+   "ar": "الإمام أحمد لا يسميه اسم المؤمن",
+   "en": "Imam Ahmad does not call him by the name \"believer,\""
+  },
+  {
+   "s": 3295.2,
+   "e": 3298.4,
+   "ar": "وإنما يسميه اسم المسلم",
+   "en": "but calls him by the name \"Muslim.\""
+  },
+  {
+   "s": 3298.4,
+   "e": 3300.6,
+   "ar": "فهو مسلم لم يخرج من الدين",
+   "en": "So he is a Muslim who has not left the religion,"
+  },
+  {
+   "s": 3300.6,
+   "e": 3307.3,
+   "ar": "لكن يرى أنه ما دام أن النبي صلى الله عليه وسلم قال لا يؤمن",
+   "en": "but he holds that since the Prophet, peace and blessings be upon him, said \"he does not believe,\""
+  },
+  {
+   "s": 3307.3,
+   "e": 3311.5,
+   "ar": "لا يسميه مؤمنا",
+   "en": "he does not call him a believer,"
+  },
+  {
+   "s": 3311.5,
+   "e": 3316.2,
+   "ar": "لكنه لا يخرجه عن حد الإيمان وحد الدين",
+   "en": "though he does not remove him from the bounds of faith and the bounds of religion."
+  },
+  {
+   "s": 3316.2,
+   "e": 3321.5,
+   "ar": "وأكثر أهل السنة والجماعة",
+   "en": "And most of Ahl al-Sunnah wa'l-Jama'ah"
+  },
+  {
+   "s": 3321.5,
+   "e": 3328.0,
+   "ar": "على أنه يسمى مؤمنا ناقص الإيمان",
+   "en": "hold that he is called a believer with deficient faith."
+  },
+  {
+   "s": 3328.0,
+   "e": 3337.6,
+   "ar": "يسمى مؤمنا ناقص الإيمان",
+   "en": "He is called a believer with deficient faith,"
+  },
+  {
+   "s": 3337.6,
+   "e": 3342.0,
+   "ar": "ويسمى مؤمنا ناصيا",
+   "en": "and he is called a believer who is deficient,"
+  },
+  {
+   "s": 3342.0,
+   "e": 3346.0,
+   "ar": "ويقال مؤمن بإيمانه",
+   "en": "and it is said, \"a believer by his faith,"
+  },
+  {
+   "s": 3346.0,
+   "e": 3349.1,
+   "ar": "فاسق بكبيرته",
+   "en": "a sinner by his major sin.\""
+  },
+  {
+   "s": 3349.1,
+   "e": 3355.1,
+   "ar": "وهذا الذي عليه أكثر أهل السنة والجماعة",
+   "en": "And this is what most of Ahl al-Sunnah wa'l-Jama'ah hold,"
+  },
+  {
+   "s": 3355.1,
+   "e": 3357.4,
+   "ar": "وهو الذي ذكره الشيخ",
+   "en": "and it is what the Shaykh mentioned."
+  },
+  {
+   "s": 3357.4,
+   "e": 3360.6,
+   "ar": "قال رحمه الله ويقولون",
+   "en": "He, may Allah have mercy on him, said, \"And they say"
+  },
+  {
+   "s": 3360.6,
+   "e": 3362.4,
+   "ar": "هو مؤمن ناقص الإيمان",
+   "en": "he is a believer with deficient faith,"
+  },
+  {
+   "s": 3362.4,
+   "e": 3365.3,
+   "ar": "أو مؤمن بإيمانه فاسق بكبيرته",
+   "en": "or a believer by his faith and a sinner by his major sin,"
+  },
+  {
+   "s": 3365.3,
+   "e": 3367.2,
+   "ar": "فلا يعطى الاسم المطلق",
+   "en": "so he is not given the absolute name"
+  },
+  {
+   "s": 3367.2,
+   "e": 3369.3,
+   "ar": "ولا يسلب مطلق الاسم",
+   "en": "and is not stripped of the mere name.\""
+  },
+  {
+   "s": 3369.3,
+   "e": 3371.5,
+   "ar": "نعم",
+   "en": "Yes."
+  },
+  {
+   "s": 3371.5,
+   "e": 3374.2,
+   "ar": "الاسم المطلق يا إخوة",
+   "en": "The absolute name, brothers,"
+  },
+  {
+   "s": 3374.2,
+   "e": 3377.4,
+   "ar": "هو الإيمان المطلق",
+   "en": "is absolute faith,"
+  },
+  {
+   "s": 3377.4,
+   "e": 3382.4,
+   "ar": "ومطلق الاسم هو مطلق الإيمان",
+   "en": "and the mere name is mere faith."
+  },
+  {
+   "s": 3382.4,
+   "e": 3383.6,
+   "ar": "فما معناه ما",
+   "en": "So what is the meaning of"
+  },
+  {
+   "s": 3383.6,
+   "e": 3386.5,
+   "ar": "الإيمان المطلق",
+   "en": "absolute faith?"
+  },
+  {
+   "s": 3386.5,
+   "e": 3389.8,
+   "ar": "هو الإيمان الكامل",
+   "en": "It is complete faith."
+  },
+  {
+   "s": 3389.8,
+   "e": 3393.8,
+   "ar": "الإيمان الكامل",
+   "en": "complete faith,"
+  },
+  {
+   "s": 3393.8,
+   "e": 3396.1,
+   "ar": "وهو درجتان",
+   "en": "and it has two degrees."
+  },
+  {
+   "s": 3396.1,
+   "e": 3400.1,
+   "ar": "الإيمان الكامل",
+   "en": "Complete faith:"
+  },
+  {
+   "s": 3400.1,
+   "e": 3403.7,
+   "ar": "الكمال الواجب",
+   "en": "the obligatory completeness,"
+  },
+  {
+   "s": 3403.7,
+   "e": 3407.9,
+   "ar": "وذلك بفعل الواجبات وترك المحرمات",
+   "en": "which is by doing the obligations and leaving the prohibitions,"
+  },
+  {
+   "s": 3407.9,
+   "e": 3411.2,
+   "ar": "والدرجة الثانية",
+   "en": "and the second degree"
+  },
+  {
+   "s": 3411.2,
+   "e": 3414.4,
+   "ar": "الإيمان الكامل",
+   "en": "is complete faith,"
+  },
+  {
+   "s": 3414.4,
+   "e": 3417.7,
+   "ar": "الكمال المستحب",
+   "en": "the recommended completeness,"
+  },
+  {
+   "s": 3417.7,
+   "e": 3419.7,
+   "ar": "وهو فوق",
+   "en": "which is above"
+  },
+  {
+   "s": 3419.7,
+   "e": 3424.4,
+   "ar": "الإيمان الكامل",
+   "en": "complete faith,"
+  },
+  {
+   "s": 3424.4,
+   "e": 3427.0,
+   "ar": "الكمال الواجب",
+   "en": "the obligatory completeness,"
+  },
+  {
+   "s": 3427.0,
+   "e": 3433.4,
+   "ar": "كما بينا فيما",
+   "en": "as we explained in what"
+  },
+  {
+   "s": 3433.4,
+   "e": 3435.2,
+   "ar": "مضى",
+   "en": "came before."
+  },
+  {
+   "s": 3435.2,
+   "e": 3437.1,
+   "ar": "ما الذي يقابله",
+   "en": "What is opposite to it?"
+  },
+  {
+   "s": 3437.1,
+   "e": 3440.4,
+   "ar": "يقابله الإيمان الناقص",
+   "en": "Deficient faith is opposite to it,"
+  },
+  {
+   "s": 3440.4,
+   "e": 3445.2,
+   "ar": "يقابله الإيمان الناقص",
+   "en": "deficient faith is opposite to it,"
+  },
+  {
+   "s": 3445.2,
+   "e": 3446.6,
+   "ar": "أو الإسلام",
+   "en": "or Islam,"
+  },
+  {
+   "s": 3446.6,
+   "e": 3450.6,
+   "ar": "كما قال الله عز وجل",
+   "en": "as Allah, Mighty and Majestic, said:"
+  },
+  {
+   "s": 3450.6,
+   "e": 3453.1,
+   "ar": "قالت الأعراب آمنا",
+   "en": "\"The Bedouins say, 'We have believed.'"
+  },
+  {
+   "s": 3453.1,
+   "e": 3455.8,
+   "ar": "قل لم تؤمنوا",
+   "en": "Say, 'You have not believed,"
+  },
+  {
+   "s": 3455.8,
+   "e": 3459.3,
+   "ar": "ولكن قولوا أسلمنا",
+   "en": "but say, we have submitted.'\""
+  },
+  {
+   "s": 3459.3,
+   "e": 3465.6,
+   "ar": "فهذا يقابل الإيمان الكامل",
+   "en": "So this is opposite to complete faith."
+  },
+  {
+   "s": 3465.6,
+   "e": 3470.3,
+   "ar": "قل لم تؤمنوا الإيمان الكامل",
+   "en": "\"Say, 'You have not believed,'\" meaning complete faith,"
+  },
+  {
+   "s": 3470.3,
+   "e": 3474.7,
+   "ar": "ولكن قولوا أسلمنا",
+   "en": "\"but say, we have submitted.\""
+  },
+  {
+   "s": 3474.7,
+   "e": 3481.2,
+   "ar": "وهذا الإيمان هو الذي يمنع دخول النار",
+   "en": "And this faith is what prevents entering the Fire,"
+  },
+  {
+   "s": 3481.2,
+   "e": 3484.0,
+   "ar": "يمنع من دخول النار",
+   "en": "prevents entering the Fire."
+  },
+  {
+   "s": 3484.0,
+   "e": 3491.4,
+   "ar": "ومطلق الإيمان هو أصل الإيمان",
+   "en": "And mere faith is the basis of faith,"
+  },
+  {
+   "s": 3491.4,
+   "e": 3497.7,
+   "ar": "وهو الذي يخرج به الإنسان عن حد الكفر",
+   "en": "and it is what takes a person out of the bounds of disbelief,"
+  },
+  {
+   "s": 3497.7,
+   "e": 3504.1,
+   "ar": "يخرج به الإنسان عن حد الكفر ويدخل في الدين",
+   "en": "by which a person leaves the bounds of disbelief and enters the religion,"
+  },
+  {
+   "s": 3504.1,
+   "e": 3508.9,
+   "ar": "ويقابله الكفر",
+   "en": "and disbelief is opposite to it."
+  },
+  {
+   "s": 3508.9,
+   "e": 3515.5,
+   "ar": "الذي يقابل مطلق الإيمان الكفر",
+   "en": "Disbelief is what is opposite to mere faith,"
+  },
+  {
+   "s": 3515.5,
+   "e": 3520.4,
+   "ar": "وهو أيضا درجات",
+   "en": "and it also has degrees."
+  },
+  {
+   "s": 3520.4,
+   "e": 3524.2,
+   "ar": "فقد ينقص جدا",
+   "en": "It may be greatly deficient"
+  },
+  {
+   "s": 3524.2,
+   "e": 3528.2,
+   "ar": "وقد ينقص شيئا",
+   "en": "and may be slightly deficient,"
+  },
+  {
+   "s": 3528.2,
+   "e": 3532.2,
+   "ar": "بحسب المنقصات",
+   "en": "according to what diminishes it."
+  },
+  {
+   "s": 3532.2,
+   "e": 3535.0,
+   "ar": "وهذا الإيمان",
+   "en": "And this faith"
+  },
+  {
+   "s": 3535.0,
+   "e": 3539.2,
+   "ar": "هو الذي يمنع الخلود في النار",
+   "en": "is what prevents eternal stay in the Fire,"
+  },
+  {
+   "s": 3539.2,
+   "e": 3542.3,
+   "ar": "يمنع الخلود في النار",
+   "en": "prevents eternal stay in the Fire."
+  },
+  {
+   "s": 3542.3,
+   "e": 3547.4,
+   "ar": "فصاحبه قد يدخل الجنة ابتداء بفضل الله",
+   "en": "So its holder may enter Paradise at the outset by the bounty of Allah"
+  },
+  {
+   "s": 3547.4,
+   "e": 3550.0,
+   "ar": "المقترن بحكمته",
+   "en": "joined with His wisdom,"
+  },
+  {
+   "s": 3550.0,
+   "e": 3554.9,
+   "ar": "وقد يدخل النار ابتداءا بعدل الله",
+   "en": "and may enter the Fire at the outset by the justice of Allah"
+  },
+  {
+   "s": 3554.9,
+   "e": 3557.7,
+   "ar": "المقترن بحكمته",
+   "en": "joined with His wisdom,"
+  },
+  {
+   "s": 3557.7,
+   "e": 3560.6,
+   "ar": "ثم يطرج منها",
+   "en": "and then be brought out of it."
+  },
+  {
+   "s": 3560.6,
+   "e": 3566.1,
+   "ar": "وأما كونه تحت المشيئة",
+   "en": "And as for his being under the will,"
+  },
+  {
+   "s": 3566.1,
+   "e": 3574.5,
+   "ar": "فلأدلة كثيرة",
+   "en": "that is for many evidences,"
+  },
+  {
+   "s": 3574.5,
+   "e": 3577.0,
+   "ar": "منها بعض ما تقدم",
+   "en": "among them some of what preceded,"
+  },
+  {
+   "s": 3577.0,
+   "e": 3579.9,
+   "ar": "ومنها قول الله عز وجل",
+   "en": "and among them the saying of Allah, Mighty and Majestic:"
+  },
+  {
+   "s": 3579.9,
+   "e": 3583.3,
+   "ar": "إن الله لا يغفر أن يشرك به",
+   "en": "\"Indeed, Allah does not forgive association with Him,"
+  },
+  {
+   "s": 3583.3,
+   "e": 3587.8,
+   "ar": "ويغفر ما دون ذلك لمن يشاء",
+   "en": "but He forgives what is less than that for whom He wills.\""
+  },
+  {
+   "s": 3587.8,
+   "e": 3591.7,
+   "ar": "وقول النبي صلى الله عليه وسلم",
+   "en": "And the saying of the Prophet, peace and blessings be upon him,"
+  },
+  {
+   "s": 3591.7,
+   "e": 3593.5,
+   "ar": "عن مانع الزكاة",
+   "en": "about the one who withholds zakah:"
+  },
+  {
+   "s": 3593.5,
+   "e": 3598.8,
+   "ar": "ثم يرى سبيله",
+   "en": "\"Then he will be shown his way,"
+  },
+  {
+   "s": 3598.8,
+   "e": 3604.5,
+   "ar": "إما إلى الجنة وإما إلى النار",
+   "en": "either to Paradise or to the Fire.\""
+  },
+  {
+   "s": 3604.5,
+   "e": 3606.2,
+   "ar": "رواه مسلم",
+   "en": "Narrated by Muslim."
+  },
+  {
+   "s": 3606.2,
+   "e": 3609.2,
+   "ar": "مانع الزكاة مرتكب لكبيرة",
+   "en": "The one who withholds zakah has committed a major sin,"
+  },
+  {
+   "s": 3609.2,
+   "e": 3611.0,
+   "ar": "من كبائر الذنوب",
+   "en": "one of the major sins,"
+  },
+  {
+   "s": 3611.0,
+   "e": 3612.4,
+   "ar": "من أعظم الكبائر",
+   "en": "among the greatest major sins,"
+  },
+  {
+   "s": 3612.4,
+   "e": 3617.4,
+   "ar": "ومع ذلك قال النبي صلى الله عليه وسلم عنه يوم القيامة",
+   "en": "and yet the Prophet, peace and blessings be upon him, said of him on the Day of Resurrection:"
+  },
+  {
+   "s": 3617.4,
+   "e": 3623.3,
+   "ar": "ثم يرى سبيله إما إلى الجنة وإما إلى النار",
+   "en": "\"Then he will be shown his way, either to Paradise or to the Fire,\""
+  },
+  {
+   "s": 3623.3,
+   "e": 3627.3,
+   "ar": "لأنه تحت المشيئة",
+   "en": "because he is under the will."
+  },
+  {
+   "s": 3627.3,
+   "e": 3636.6,
+   "ar": "وأما كونه لا بد أن يدخل بعض أهل الكبائر النار",
+   "en": "And as for the necessity that some people of major sins enter the Fire"
+  },
+  {
+   "s": 3636.6,
+   "e": 3639.5,
+   "ar": "ثم يخرجون منها",
+   "en": "and then come out of it,"
+  },
+  {
+   "s": 3639.5,
+   "e": 3643.0,
+   "ar": "فللأخبار بدخولها",
+   "en": "that is because of the reports of their entering it,"
+  },
+  {
+   "s": 3643.0,
+   "e": 3646.8,
+   "ar": "ولابد من صدق الخبر",
+   "en": "and the report must be true,"
+  },
+  {
+   "s": 3646.8,
+   "e": 3650.1,
+   "ar": "لابد من صدق الخبر",
+   "en": "the report must be true."
+  },
+  {
+   "s": 3650.1,
+   "e": 3651.5,
+   "ar": "محال",
+   "en": "It is impossible"
+  },
+  {
+   "s": 3651.5,
+   "e": 3654.8,
+   "ar": "أن يخبر النبي صلى الله عليه وسلم",
+   "en": "that the Prophet, peace and blessings be upon him, would report"
+  },
+  {
+   "s": 3654.8,
+   "e": 3656.0,
+   "ar": "بشيء ولا يطع",
+   "en": "something and it not occur."
+  },
+  {
+   "s": 3656.0,
+   "e": 3659.0,
+   "ar": "والنبي صلى الله عليه وسلم",
+   "en": "And the Prophet, peace and blessings be upon him,"
+  },
+  {
+   "s": 3659.0,
+   "e": 3660.0,
+   "ar": "أخبرنا",
+   "en": "informed us"
+  },
+  {
+   "s": 3660.0,
+   "e": 3664.1,
+   "ar": "أن بعض أهل الكبائر من الموحدين",
+   "en": "that some of the people of major sins among the monotheists"
+  },
+  {
+   "s": 3664.1,
+   "e": 3665.7,
+   "ar": "سيدخلون النار",
+   "en": "will enter the Fire."
+  },
+  {
+   "s": 3665.7,
+   "e": 3676.3,
+   "ar": "فنحن نجزم يقينا أن بعض أهل الكبائر من الموحدين سيدخلون النار",
+   "en": "So we are certain that some of the people of major sins among the monotheists will enter the Fire."
+  },
+  {
+   "s": 3676.3,
+   "e": 3689.7,
+   "ar": "النبي صلى الله عليه وسلم قال حتى إذا أراد الله رحمة من أراد من أهل النار",
+   "en": "The Prophet, peace and blessings be upon him, said: \"Until, when Allah wills mercy for whom He wills of the people of the Fire,"
+  },
+  {
+   "s": 3689.7,
+   "e": 3700.2,
+   "ar": "أمر الله الملائكة أن يخرجوا من كان يعبد الله",
+   "en": "He commands the angels to bring out whoever used to worship Allah.\""
+  },
+  {
+   "s": 3700.2,
+   "e": 3706.0,
+   "ar": "إذن دخل النار بعض من كان يعبد الله",
+   "en": "So some of those who used to worship Allah entered the Fire."
+  },
+  {
+   "s": 3706.0,
+   "e": 3713.5,
+   "ar": "فيخرجونهم ويعرفونهم بآثار السجود",
+   "en": "\"So they bring them out and recognize them by the marks of prostration,"
+  },
+  {
+   "s": 3713.5,
+   "e": 3721.6,
+   "ar": "وحرم الله على النار أن تأكل أثر السجود",
+   "en": "and Allah has forbidden the Fire to consume the mark of prostration,"
+  },
+  {
+   "s": 3721.6,
+   "e": 3725.0,
+   "ar": "فيخرجون من النار",
+   "en": "so they come out of the Fire.\""
+  },
+  {
+   "s": 3725.0,
+   "e": 3726.7,
+   "ar": "متفق عليه",
+   "en": "Agreed upon."
+  },
+  {
+   "s": 3726.7,
+   "e": 3729.6,
+   "ar": "هذا يدل على أن بعض المصلين",
+   "en": "This shows that some of those who prayed,"
+  },
+  {
+   "s": 3729.6,
+   "e": 3730.9,
+   "ar": "نعوذ بالله من سوء الحال",
+   "en": "we seek refuge in Allah from a bad state,"
+  },
+  {
+   "s": 3730.9,
+   "e": 3733.9,
+   "ar": "بعض المصلين سيدخلون النار",
+   "en": "some of those who prayed will enter the Fire,"
+  },
+  {
+   "s": 3733.9,
+   "e": 3741.7,
+   "ar": "ولكن النار لا تأكل أعضاء السجود",
+   "en": "but the Fire does not consume the limbs of prostration,"
+  },
+  {
+   "s": 3741.7,
+   "e": 3744.7,
+   "ar": "لا تأكل أعضاء السجود",
+   "en": "does not consume the limbs of prostration."
+  },
+  {
+   "s": 3744.7,
+   "e": 3747.2,
+   "ar": "النار",
+   "en": "The Fire,"
+  },
+  {
+   "s": 3747.2,
+   "e": 3752.7,
+   "ar": "للموحد إذا استحق العذاب",
+   "en": "for the monotheist when he deserves punishment"
+  },
+  {
+   "s": 3752.7,
+   "e": 3754.0,
+   "ar": "ولم يعفوا الله عنه",
+   "en": "and Allah does not pardon him,"
+  },
+  {
+   "s": 3754.0,
+   "e": 3759.5,
+   "ar": "لا تصيب جرهته وأنفه",
+   "en": "does not touch his forehead and nose,"
+  },
+  {
+   "s": 3759.5,
+   "e": 3762.4,
+   "ar": "ولا تصيب كفه",
+   "en": "nor touch his palms,"
+  },
+  {
+   "s": 3762.4,
+   "e": 3765.6,
+   "ar": "ولا تصيب ركبتيه",
+   "en": "nor touch his knees,"
+  },
+  {
+   "s": 3765.6,
+   "e": 3770.4,
+   "ar": "ولا تصيب أطراف قدميه",
+   "en": "nor touch the tips of his feet."
+  },
+  {
+   "s": 3770.4,
+   "e": 3777.1,
+   "ar": "يظهر هذا عليهم في النار",
+   "en": "This appears on them in the Fire,"
+  },
+  {
+   "s": 3777.1,
+   "e": 3778.4,
+   "ar": "نعوذ بالله",
+   "en": "we seek refuge in Allah,"
+  },
+  {
+   "s": 3778.4,
+   "e": 3782.7,
+   "ar": "يظهر هذا عليهم في النار",
+   "en": "this appears on them in the Fire,"
+  },
+  {
+   "s": 3782.8,
+   "e": 3786.8,
+   "ar": "فيعرفوا أنهم موحدون معذبون",
+   "en": "so it is known that they are monotheists being punished."
+  },
+  {
+   "s": 3786.8,
+   "e": 3793.5,
+   "ar": "فإذا أراد الله أن يخرجهم من النار",
+   "en": "So when Allah wills to bring them out of the Fire,"
+  },
+  {
+   "s": 3793.5,
+   "e": 3797.1,
+   "ar": "أمر الملائكة أن يخرجوهم",
+   "en": "He commands the angels to bring them out."
+  },
+  {
+   "s": 3797.1,
+   "e": 3801.0,
+   "ar": "كيف يعرفونهم بهذه العلامة",
+   "en": "How do they recognize them? By this mark."
+  },
+  {
+   "s": 3801.0,
+   "e": 3809.9,
+   "ar": "وهذا أحد الأدلة",
+   "en": "And this is one of the evidences"
+  },
+  {
+   "s": 3809.9,
+   "e": 3815.3,
+   "ar": "على أن تارك الصلاة كافر",
+   "en": "that the one who abandons the prayer is a disbeliever,"
+  },
+  {
+   "s": 3815.3,
+   "e": 3821.0,
+   "ar": "فإنه إذا كان في النار لن تخرجه الملائكة",
+   "en": "for if he is in the Fire the angels will not bring him out,"
+  },
+  {
+   "s": 3821.0,
+   "e": 3828.0,
+   "ar": "لأنهم لن يرون عليه أثر الإيمان",
+   "en": "because they will not see on him the mark of faith."
+  },
+  {
+   "s": 3828.0,
+   "e": 3836.2,
+   "ar": "وهذا دليل من الأذلة الكثيرة",
+   "en": "And this is one of the many evidences."
+  },
+  {
+   "s": 3836.2,
+   "e": 3840.1,
+   "ar": "أيضا في حديث الشفاعة",
+   "en": "Also in the hadith of intercession,"
+  },
+  {
+   "s": 3840.1,
+   "e": 3844.3,
+   "ar": "يقول الله عز وجل وعزتي",
+   "en": "Allah, Mighty and Majestic, says: \"By My might,"
+  },
+  {
+   "s": 3844.3,
+   "e": 3846.4,
+   "ar": "وجلالي",
+   "en": "My majesty,"
+  },
+  {
+   "s": 3846.4,
+   "e": 3848.4,
+   "ar": "وكبريائي",
+   "en": "My grandeur,"
+  },
+  {
+   "s": 3848.4,
+   "e": 3850.1,
+   "ar": "وعظمتي",
+   "en": "and My greatness,"
+  },
+  {
+   "s": 3850.1,
+   "e": 3855.2,
+   "ar": "لأخرجن منها من قال لا إله إلا الله",
+   "en": "I will bring out of it whoever said 'there is no god but Allah.'"
+  },
+  {
+   "s": 3855.2,
+   "e": 3862.9,
+   "ar": "وعزتي وجلالي وكبرياءي وعظمتي",
+   "en": "By My might, My majesty, My grandeur and My greatness,"
+  },
+  {
+   "s": 3862.9,
+   "e": 3868.6,
+   "ar": "لأخرجن منها من قال لا إله إلا الله",
+   "en": "I will bring out of it whoever said 'there is no god but Allah,'\""
+  },
+  {
+   "s": 3868.6,
+   "e": 3870.4,
+   "ar": "من كان موحدا",
+   "en": "whoever was a monotheist."
+  },
+  {
+   "s": 3870.4,
+   "e": 3872.6,
+   "ar": "رواه البخاري في الصحيح",
+   "en": "Narrated by al-Bukhari in the Sahih."
+  },
+  {
+   "s": 3872.6,
+   "e": 3876.1,
+   "ar": "فإن قال قائل",
+   "en": "If someone says,"
+  },
+  {
+   "s": 3876.1,
+   "e": 3879.5,
+   "ar": "فما تقولون في النصوص",
+   "en": "what do you say about the texts"
+  },
+  {
+   "s": 3879.5,
+   "e": 3882.5,
+   "ar": "التي فيها خلود",
+   "en": "that speak of the eternal stay"
+  },
+  {
+   "s": 3882.5,
+   "e": 3887.3,
+   "ar": "بعض أهل الكبائر في النار",
+   "en": "of some people of major sins in the Fire,"
+  },
+  {
+   "s": 3887.3,
+   "e": 3889.5,
+   "ar": "كقول الله عز وجل",
+   "en": "like the saying of Allah, Mighty and Majestic:"
+  },
+  {
+   "s": 3889.5,
+   "e": 3893.0,
+   "ar": "ومن يقتل مؤمنا متعمدا",
+   "en": "\"And whoever kills a believer intentionally,"
+  },
+  {
+   "s": 3893.0,
+   "e": 3897.9,
+   "ar": "فجزاؤه جهنم خالدا فيها",
+   "en": "his recompense is Hell, abiding eternally therein\"?"
+  },
+  {
+   "s": 3897.9,
+   "e": 3900.4,
+   "ar": "قلنا",
+   "en": "We say:"
+  },
+  {
+   "s": 3900.4,
+   "e": 3903.9,
+   "ar": "الخلود في لغة العرب",
+   "en": "abiding (khulud) in the language of the Arabs"
+  },
+  {
+   "s": 3903.9,
+   "e": 3907.7,
+   "ar": "هو المقس الطويل",
+   "en": "is a long stay"
+  },
+  {
+   "s": 3907.7,
+   "e": 3910.8,
+   "ar": "والمقام الطويل",
+   "en": "and a long residence."
+  },
+  {
+   "s": 3910.8,
+   "e": 3912.8,
+   "ar": "ولذلك يا إخوة",
+   "en": "And for that reason, brothers,"
+  },
+  {
+   "s": 3912.8,
+   "e": 3914.7,
+   "ar": "العرب",
+   "en": "the Arabs"
+  },
+  {
+   "s": 3914.7,
+   "e": 3918.8,
+   "ar": "تسمي المعمرة من البشر",
+   "en": "call a long-lived person"
+  },
+  {
+   "s": 3918.8,
+   "e": 3922.6,
+   "ar": "الذي لم يظهر عليه أثر الشيب",
+   "en": "on whom the signs of gray hair have not appeared"
+  },
+  {
+   "s": 3922.6,
+   "e": 3925.7,
+   "ar": "مخلدا",
+   "en": "\"mukhallad,\""
+  },
+  {
+   "s": 3925.7,
+   "e": 3928.7,
+   "ar": "يقولون هذا مخلد",
+   "en": "they say, \"This one is mukhallad,\""
+  },
+  {
+   "s": 3928.7,
+   "e": 3931.2,
+   "ar": "يعني الرجل كبير الصن",
+   "en": "meaning an old man"
+  },
+  {
+   "s": 3931.2,
+   "e": 3934.7,
+   "ar": "الذي ما يظهر عليه أثر الشيب",
+   "en": "on whom the signs of gray hair do not appear."
+  },
+  {
+   "s": 3934.7,
+   "e": 3936.9,
+   "ar": "بعض الناس ما شاء الله",
+   "en": "Some people, masha'Allah,"
+  },
+  {
+   "s": 3936.9,
+   "e": 3939.7,
+   "ar": "يبلغ الستين يبلغ السبعين",
+   "en": "reach sixty, reach seventy,"
+  },
+  {
+   "s": 3939.7,
+   "e": 3943.7,
+   "ar": "ما تكاتر شعرة بيضاء في لحيته",
+   "en": "and not a white hair is seen in their beard"
+  },
+  {
+   "s": 3943.7,
+   "e": 3945.5,
+   "ar": "أو في رأسه",
+   "en": "or on their head,"
+  },
+  {
+   "s": 3945.5,
+   "e": 3949.7,
+   "ar": "وتجده نشيط الحركة",
+   "en": "and you find him active in movement."
+  },
+  {
+   "s": 3950.5,
+   "e": 3954.9,
+   "ar": "العرب تسمي هذا مخلدا",
+   "en": "The Arabs call this mukhallad."
+  },
+  {
+   "s": 3954.9,
+   "e": 3961.1,
+   "ar": "هل يدور في خلد أحد أنهم يقصدون أنه لا يموت",
+   "en": "Does it cross anyone's mind that they mean he does not die?"
+  },
+  {
+   "s": 3961.1,
+   "e": 3966.2,
+   "ar": "كل الناس وكل العقلاء يدرفون أنه يموت",
+   "en": "All people and all rational persons know that he dies,"
+  },
+  {
+   "s": 3966.2,
+   "e": 3968.4,
+   "ar": "لكن لطول بقائه",
+   "en": "but because of his long survival"
+  },
+  {
+   "s": 3968.4,
+   "e": 3972.1,
+   "ar": "وطول مكته يسمونه مخلدا",
+   "en": "and long stay they call him mukhallad."
+  },
+  {
+   "s": 3972.1,
+   "e": 3981.5,
+   "ar": "إذن الخلود في لغة العرب هو المكس الطويل والمقام الطويل",
+   "en": "So abiding in the language of the Arabs is a long stay and a long residence."
+  },
+  {
+   "s": 3981.5,
+   "e": 3990.2,
+   "ar": "ثم هذا المكس قد يكون مؤبدا لا نهاية له",
+   "en": "Then this stay may be eternal, with no end,"
+  },
+  {
+   "s": 3990.2,
+   "e": 3995.5,
+   "ar": "وقد يكون مؤمدا له نهاية",
+   "en": "and may be limited, with an end."
+  },
+  {
+   "s": 3995.5,
+   "e": 4005.4,
+   "ar": "والخلود في النصوص جاء على ثلاثة أنحاء",
+   "en": "And abiding in the texts came in three ways."
+  },
+  {
+   "s": 4005.4,
+   "e": 4015.9,
+   "ar": "الأول جاء الخلود في الجنة مقيدا بالأبد",
+   "en": "First, abiding in Paradise came restricted by \"forever,\""
+  },
+  {
+   "s": 4015.9,
+   "e": 4023.0,
+   "ar": "فأهل الجنة خالدون فيها أبدا",
+   "en": "so the people of Paradise abide in it forever,"
+  },
+  {
+   "s": 4023.0,
+   "e": 4026.7,
+   "ar": "وما أطلق",
+   "en": "and what is left unrestricted"
+  },
+  {
+   "s": 4026.7,
+   "e": 4030.0,
+   "ar": "يحمل على المقيد",
+   "en": "is read in light of the restricted,"
+  },
+  {
+   "s": 4030.0,
+   "e": 4031.8,
+   "ar": "يحمل على المقيد",
+   "en": "read in light of the restricted."
+  },
+  {
+   "s": 4031.8,
+   "e": 4034.9,
+   "ar": "إذن",
+   "en": "So"
+  },
+  {
+   "s": 4034.9,
+   "e": 4039.5,
+   "ar": "مقث أهل الجنة في الجنة",
+   "en": "the stay of the people of Paradise in Paradise"
+  },
+  {
+   "s": 4039.5,
+   "e": 4043.8,
+   "ar": "مقث طويل لا نهاية له",
+   "en": "is a long stay with no end."
+  },
+  {
+   "s": 4043.8,
+   "e": 4045.5,
+   "ar": "لما؟",
+   "en": "Why?"
+  },
+  {
+   "s": 4045.5,
+   "e": 4048.3,
+   "ar": "لأنه قيد في النصوص بالأبد",
+   "en": "Because it is restricted in the texts by \"forever.\""
+  },
+  {
+   "s": 4048.3,
+   "e": 4051.5,
+   "ar": "ناحية الأولى",
+   "en": "The first way."
+  },
+  {
+   "s": 4051.5,
+   "e": 4056.9,
+   "ar": "خلود الكفار والمنافقين في النار",
+   "en": "The abiding of the disbelievers and hypocrites in the Fire"
+  },
+  {
+   "s": 4056.9,
+   "e": 4060.2,
+   "ar": "قيد بالأبد",
+   "en": "is restricted by \"forever,\""
+  },
+  {
+   "s": 4060.2,
+   "e": 4066.8,
+   "ar": "وما أطلق يحمل على المقيت",
+   "en": "and what is left unrestricted is read in light of the restricted,"
+  },
+  {
+   "s": 4066.8,
+   "e": 4073.7,
+   "ar": "فالكفار والمنافقون خالدون في النار أبدا",
+   "en": "so the disbelievers and hypocrites abide in the Fire forever."
+  },
+  {
+   "s": 4073.7,
+   "e": 4077.3,
+   "ar": "والناحية الثالثة",
+   "en": "And the third way:"
+  },
+  {
+   "s": 4077.3,
+   "e": 4080.0,
+   "ar": "خلود أهل الكبائر",
+   "en": "the abiding of the people of major sins"
+  },
+  {
+   "s": 4080.0,
+   "e": 4082.9,
+   "ar": "جاء مطلقا",
+   "en": "came unrestricted,"
+  },
+  {
+   "s": 4082.9,
+   "e": 4086.1,
+   "ar": "فهو مؤمد",
+   "en": "so it is a limited stay,"
+  },
+  {
+   "s": 4086.1,
+   "e": 4090.5,
+   "ar": "له أمد ينتهي إليه",
+   "en": "with a term at which it ends,"
+  },
+  {
+   "s": 4090.5,
+   "e": 4096.9,
+   "ar": "وقد دل على ذلك الأدلة التي ذكرناها",
+   "en": "and the evidences we mentioned show that."
+  },
+  {
+   "s": 4096.9,
+   "e": 4102.2,
+   "ar": "وأختم بفائدة ونصيحة",
+   "en": "And I conclude with a benefit and a piece of advice."
+  },
+  {
+   "s": 4102.2,
+   "e": 4105.0,
+   "ar": "وسامحون اليوم على الإطالة نريد أن نختم المسألة",
+   "en": "Forgive me today for the length, we want to conclude the issue."
+  },
+  {
+   "s": 4105.0,
+   "e": 4108.0,
+   "ar": "ما الفائدة؟",
+   "en": "What is the benefit?"
+  },
+  {
+   "s": 4108.0,
+   "e": 4112.2,
+   "ar": "وهي فائدة ذكرها العلماء في مسائل الإيمان",
+   "en": "It is a benefit mentioned by the scholars in the issues of faith,"
+  },
+  {
+   "s": 4112.2,
+   "e": 4121.4,
+   "ar": "وهي أن أهل الإسلام أكثر من أهل الإيمان",
+   "en": "which is that the people of Islam are more than the people of faith,"
+  },
+  {
+   "s": 4121.4,
+   "e": 4128.8,
+   "ar": "وأن أهل الإيمان أكثر من أهل الإحسان",
+   "en": "and the people of faith are more than the people of ihsan."
+  },
+  {
+   "s": 4128.8,
+   "e": 4138.2,
+   "ar": "فأقل الناس هم أهل الإحسان",
+   "en": "So the fewest of people are the people of ihsan,"
+  },
+  {
+   "s": 4138.2,
+   "e": 4144.6,
+   "ar": "ثم أكثر منهم أهل الإيمان",
+   "en": "then more than them are the people of faith,"
+  },
+  {
+   "s": 4144.6,
+   "e": 4148.9,
+   "ar": "ثم أكثر منهم أهل الإسلام",
+   "en": "then more than them are the people of Islam."
+  },
+  {
+   "s": 4148.9,
+   "e": 4168.1,
+   "ar": "ومن جهة أخرى أن حقائق الإحسان أكثر من حقائق الإيمان",
+   "en": "And from another side, the realities of ihsan are more than the realities of faith,"
+  },
+  {
+   "s": 4168.1,
+   "e": 4173.8,
+   "ar": "وأن حقائق الإيمان أكثر من حقائق الإسلام",
+   "en": "and the realities of faith are more than the realities of Islam."
+  },
+  {
+   "s": 4173.8,
+   "e": 4176.8,
+   "ar": "كيف؟",
+   "en": "How?"
+  },
+  {
+   "s": 4176.8,
+   "e": 4187.8,
+   "ar": "الإحسان تدخل في حقائق الإسلام وحقائق الإيمان مع التمام والكمال",
+   "en": "Ihsan includes the realities of Islam and the realities of faith, with completeness and perfection."
+  },
+  {
+   "s": 4187.8,
+   "e": 4197.1,
+   "ar": "فحقائق الإحسان أكثر وحقائق الإيمان أكثر من حقائق الإسلام",
+   "en": "So the realities of ihsan are more, and the realities of faith are more than the realities of Islam,"
+  },
+  {
+   "s": 4197.1,
+   "e": 4204.3,
+   "ar": "لأن حقائق الإيمان تدخل فيها حقائق الإسلام وحقائق الإيمان",
+   "en": "because the realities of faith include the realities of Islam and the realities of faith."
+  },
+  {
+   "s": 4204.3,
+   "e": 4213.6,
+   "ar": "وهذا من عرفها يفهم العلاقة بين الإسلام والإيمان",
+   "en": "And whoever knows this understands the relationship between Islam and faith"
+  },
+  {
+   "s": 4213.6,
+   "e": 4217.4,
+   "ar": "وبين الإيمان والإحسان",
+   "en": "and between faith and ihsan."
+  },
+  {
+   "s": 4217.4,
+   "e": 4220.6,
+   "ar": "ثم أختم بتنبيه ووصية",
+   "en": "Then I conclude with a warning and an exhortation."
+  },
+  {
+   "s": 4220.6,
+   "e": 4223.9,
+   "ar": "أنبه نفسي وإخواني",
+   "en": "I warn myself and my brothers"
+  },
+  {
+   "s": 4223.9,
+   "e": 4231.4,
+   "ar": "إلى أنه لا ينبغي لأحد أن يتساهل في معاصي الله",
+   "en": "that no one should be lax about the disobedience of Allah"
+  },
+  {
+   "s": 4231.4,
+   "e": 4236.0,
+   "ar": "اتكالا على عفو الله",
+   "en": "relying on the pardon of Allah,"
+  },
+  {
+   "s": 4236.0,
+   "e": 4244.2,
+   "ar": "فإن قد علمنا أن بعض العصاة من الموحدين",
+   "en": "for we have learned that some of the disobedient among the monotheists"
+  },
+  {
+   "s": 4244.2,
+   "e": 4247.4,
+   "ar": "يدخلون النار ولابد",
+   "en": "will certainly enter the Fire."
+  },
+  {
+   "s": 4247.4,
+   "e": 4255.1,
+   "ar": "فمن الذي يؤمن العبد إن عصا أن يكون منهم",
+   "en": "So who gives the servant security, if he disobeys, that he will not be one of them?"
+  },
+  {
+   "s": 4255.1,
+   "e": 4261.2,
+   "ar": "من الذي يؤمنك يا عبد الله إن عصيت الله",
+   "en": "Who gives you security, servant of Allah, if you disobey Allah,"
+  },
+  {
+   "s": 4261.2,
+   "e": 4264.5,
+   "ar": "لا تكون من الذين سيدخلون النار",
+   "en": "that you will not be among those who will enter the Fire?"
+  },
+  {
+   "s": 4264.5,
+   "e": 4272.8,
+   "ar": "ولا ينبغي أيضاً",
+   "en": "And it is also not right"
+  },
+  {
+   "s": 4276.5,
+   "e": 4278.5,
+   "ar": "أن يتساهل في المعاصي",
+   "en": "to be lax about sins"
+  },
+  {
+   "s": 4279.2,
+   "e": 4284.6,
+   "ar": "اتكاءاً على أنه حتى لو دخل النار",
+   "en": "leaning on the idea that even if he enters the Fire"
+  },
+  {
+   "s": 4284.6,
+   "e": 4286.5,
+   "ar": "سيخرج منها",
+   "en": "he will come out of it"
+  },
+  {
+   "s": 4287.0,
+   "e": 4288.3,
+   "ar": "ولا بد",
+   "en": "certainly."
+  },
+  {
+   "s": 4288.3,
+   "e": 4292.6,
+   "ar": "فإن قليل النار شديد",
+   "en": "For even a little of the Fire is severe,"
+  },
+  {
+   "s": 4292.6,
+   "e": 4297.9,
+   "ar": "إن قليل النار شديد",
+   "en": "even a little of the Fire is severe."
+  },
+  {
+   "s": 4297.9,
+   "e": 4301.0,
+   "ar": "قال رسول الله صلى الله عليه وسلم",
+   "en": "The Messenger of Allah, peace and blessings be upon him, said:"
+  },
+  {
+   "s": 4301.0,
+   "e": 4309.7,
+   "ar": "يؤتى بأنعم أهل الدنيا من أهل النار يوم القيامة",
+   "en": "\"The most blessed of the people of this world who is among the people of the Fire will be brought on the Day of Resurrection"
+  },
+  {
+   "s": 4309.7,
+   "e": 4313.7,
+   "ar": "فيصبغ في النار صبغة",
+   "en": "and dipped once in the Fire,"
+  },
+  {
+   "s": 4313.7,
+   "e": 4316.4,
+   "ar": "أي يغمس غمسة",
+   "en": "that is, immersed once."
+  },
+  {
+   "s": 4316.4,
+   "e": 4325.4,
+   "ar": "ثم يقال يا ابن آدم هل رأيت خيرا قط؟",
+   "en": "Then it will be said, 'O son of Adam, did you ever see any good?"
+  },
+  {
+   "s": 4325.4,
+   "e": 4328.4,
+   "ar": "هل مر بك نعيم قط؟",
+   "en": "Did any bliss ever pass over you?'"
+  },
+  {
+   "s": 4329.4,
+   "e": 4333.4,
+   "ar": "فيقول لا والله يا ربي",
+   "en": "He will say, 'No, by Allah, my Lord.'\""
+  },
+  {
+   "s": 4333.4,
+   "e": 4336.5,
+   "ar": "رواه مسلم في الصحيح",
+   "en": "Narrated by Muslim in the Sahih."
+  },
+  {
+   "s": 4336.5,
+   "e": 4340.4,
+   "ar": "وقال الأن يصلى الله عليه وسلم",
+   "en": "And the Prophet, peace and blessings be upon him, said:"
+  },
+  {
+   "s": 4340.4,
+   "e": 4345.4,
+   "ar": "إن أهون أهل النار عذابا",
+   "en": "\"The lightest of the people of the Fire in punishment"
+  },
+  {
+   "s": 4345.4,
+   "e": 4347.4,
+   "ar": "يوم القيامة",
+   "en": "on the Day of Resurrection"
+  },
+  {
+   "s": 4348.1,
+   "e": 4352.4,
+   "ar": "رجل على أخمص قدميه جمرتان",
+   "en": "is a man with two embers under the soles of his feet"
+  },
+  {
+   "s": 4353.0,
+   "e": 4355.4,
+   "ar": "يغلي منهما دماغه",
+   "en": "from which his brain boils"
+  },
+  {
+   "s": 4355.4,
+   "e": 4360.5,
+   "ar": "كما يغلي المرجل والقمقم",
+   "en": "as a cauldron or a kettle boils,\""
+  },
+  {
+   "s": 4360.5,
+   "e": 4366.8,
+   "ar": "يعني كما يغلي قدر النحاس",
+   "en": "that is, as a copper pot boils"
+  },
+  {
+   "s": 4366.8,
+   "e": 4372.9,
+   "ar": "إذا وضع على النار",
+   "en": "when placed on the fire."
+  },
+  {
+   "s": 4372.9,
+   "e": 4377.2,
+   "ar": "والنحاس موصل للحرارة",
+   "en": "Copper conducts heat,"
+  },
+  {
+   "s": 4378.0,
+   "e": 4385.4,
+   "ar": "وكما يغلي الإناء الذي يسخن فيه الماء",
+   "en": "and as a vessel boils in which water is heated."
+  },
+  {
+   "s": 4385.4,
+   "e": 4388.8,
+   "ar": "والحديث بالصحيحين",
+   "en": "The hadith is in the two Sahihs."
+  },
+  {
+   "s": 4388.8,
+   "e": 4400.0,
+   "ar": "وفي رواية عند مسلم ما يرى أن أحدا أشد منه عذابا",
+   "en": "And in a narration in Muslim: \"He thinks no one is punished more severely than he,"
+  },
+  {
+   "s": 4400.0,
+   "e": 4403.6,
+   "ar": "وإنه لأهونهم عذابا",
+   "en": "and he is in fact the lightest of them in punishment.\""
+  },
+  {
+   "s": 4403.6,
+   "e": 4418.8,
+   "ar": "هذا أهون أهل النار في أخمص قدمي جمرة من شدة حرارتهما",
+   "en": "This lightest of the people of the Fire has under the soles of his feet embers, from the intensity of their heat"
+  },
+  {
+   "s": 4418.8,
+   "e": 4421.8,
+   "ar": "يغلي منهما دماغه",
+   "en": "his brain boils,"
+  },
+  {
+   "s": 4421.8,
+   "e": 4427.6,
+   "ar": "وهو يرى",
+   "en": "and he sees"
+  },
+  {
+   "s": 4427.6,
+   "e": 4429.6,
+   "ar": "أنه أشد أهل النار",
+   "en": "that he is the most severely punished"
+  },
+  {
+   "s": 4429.6,
+   "e": 4430.2,
+   "ar": "عذابا",
+   "en": "of the people of the Fire,"
+  },
+  {
+   "s": 4430.2,
+   "e": 4434.2,
+   "ar": "وإنه لأهونهم عذابا",
+   "en": "and he is in fact the lightest of them in punishment."
+  },
+  {
+   "s": 4434.2,
+   "e": 4435.8,
+   "ar": "ومعنى ذلك",
+   "en": "And the meaning of that"
+  },
+  {
+   "s": 4435.8,
+   "e": 4438.1,
+   "ar": "أن كل من يدخل النار",
+   "en": "is that everyone who enters the Fire"
+  },
+  {
+   "s": 4438.1,
+   "e": 4439.9,
+   "ar": "سيكون أشد عذابا",
+   "en": "will be punished more severely"
+  },
+  {
+   "s": 4439.9,
+   "e": 4440.4,
+   "ar": "من هذا",
+   "en": "than this one."
+  },
+  {
+   "s": 4440.4,
+   "e": 4446.2,
+   "ar": "كيف يستهين الإنسان بالنار",
+   "en": "How can a person take the Fire lightly"
+  },
+  {
+   "s": 4446.2,
+   "e": 4447.0,
+   "ar": "ويقول",
+   "en": "and say,"
+  },
+  {
+   "s": 4447.0,
+   "e": 4449.4,
+   "ar": "حتى لو عصيت",
+   "en": "\"Even if I disobey"
+  },
+  {
+   "s": 4449.4,
+   "e": 4450.9,
+   "ar": "وأنا موحد",
+   "en": "and I am a monotheist,"
+  },
+  {
+   "s": 4450.9,
+   "e": 4452.8,
+   "ar": "سأخرج من النار",
+   "en": "I will come out of the Fire\"?"
+  },
+  {
+   "s": 4452.8,
+   "e": 4463.2,
+   "ar": "ولا ينبغي أيضا لأحد أن يتساهل في المعصية",
+   "en": "And it is also not right for anyone to be lax about sin,"
+  },
+  {
+   "s": 4463.2,
+   "e": 4469.1,
+   "ar": "فإنه لا يدري ما تبلغ به المعصية في الدنيا",
+   "en": "for he does not know where sin will take him in this world."
+  },
+  {
+   "s": 4469.1,
+   "e": 4476.7,
+   "ar": "وقد قال بعض السلف المعاصي بريد الكفر",
+   "en": "And some of the early generations said, \"Sins are the messengers of disbelief.\""
+  },
+  {
+   "s": 4476.7,
+   "e": 4480.5,
+   "ar": "المعاصي بريد الكفر",
+   "en": "\"Sins are the messengers of disbelief.\""
+  },
+  {
+   "s": 4480.5,
+   "e": 4484.0,
+   "ar": "قال النبي صلى الله عليه وسلم",
+   "en": "The Prophet, peace and blessings be upon him, said:"
+  },
+  {
+   "s": 4484.0,
+   "e": 4491.9,
+   "ar": "إن المؤمن إذا أذنب نكتت في قلبه نكتة سوداء",
+   "en": "\"When a believer sins, a black spot is placed on his heart."
+  },
+  {
+   "s": 4491.9,
+   "e": 4499.2,
+   "ar": "فإن تاب ونزع واستغفر سقل قلبه",
+   "en": "If he repents, gives it up and seeks forgiveness, his heart is polished,"
+  },
+  {
+   "s": 4499.2,
+   "e": 4507.6,
+   "ar": "فإن زاد زادت فذلك الران الذي ذكر الله في كتابه",
+   "en": "and if he adds more, it increases, and that is the rust that Allah mentioned in His Book:"
+  },
+  {
+   "s": 4507.6,
+   "e": 4511.5,
+   "ar": "كلا بران على قلوبهم",
+   "en": "'No! Rather, the rust has covered their hearts"
+  },
+  {
+   "s": 4511.5,
+   "e": 4513.9,
+   "ar": "ما كانوا يكسبون",
+   "en": "from what they used to earn.'\""
+  },
+  {
+   "s": 4513.9,
+   "e": 4516.0,
+   "ar": "رواه الترمذي وابن ماجة",
+   "en": "Narrated by al-Tirmidhi and Ibn Majah,"
+  },
+  {
+   "s": 4516.0,
+   "e": 4518.5,
+   "ar": "وحسنه الألباني",
+   "en": "and al-Albani graded it hasan."
+  },
+  {
+   "s": 4518.5,
+   "e": 4519.7,
+   "ar": "فيا عبد الله",
+   "en": "So, servant of Allah,"
+  },
+  {
+   "s": 4519.7,
+   "e": 4522.0,
+   "ar": "لا تستهم بالمعصية",
+   "en": "do not take sin lightly,"
+  },
+  {
+   "s": 4522.0,
+   "e": 4525.8,
+   "ar": "فإن المعصية تجر المعصية",
+   "en": "for sin leads to sin,"
+  },
+  {
+   "s": 4525.8,
+   "e": 4529.8,
+   "ar": "ولا تدري والعياذ بالله",
+   "en": "and you do not know, we seek refuge in Allah,"
+  },
+  {
+   "s": 4529.8,
+   "e": 4534.4,
+   "ar": "قد يكون من شؤم المعاصي",
+   "en": "it may be from the ill omen of sins"
+  },
+  {
+   "s": 4534.4,
+   "e": 4536.2,
+   "ar": "أن ترين على القلب",
+   "en": "that rust covers the heart"
+  },
+  {
+   "s": 4536.2,
+   "e": 4538.3,
+   "ar": "حتى تغلبه",
+   "en": "until it overpowers it,"
+  },
+  {
+   "s": 4538.3,
+   "e": 4542.8,
+   "ar": "وقد تقود العبد إلى أن يكفر",
+   "en": "and it may lead a servant to disbelieve."
+  },
+  {
+   "s": 4542.8,
+   "e": 4548.5,
+   "ar": "يقول ابن القيم رحمه الله",
+   "en": "Ibn al-Qayyim, may Allah have mercy on him, says:"
+  },
+  {
+   "s": 4548.5,
+   "e": 4552.3,
+   "ar": "إن استمر العبد على الذنوب",
+   "en": "\"If a servant continues in sins"
+  },
+  {
+   "s": 4552.3,
+   "e": 4556.7,
+   "ar": "وأصر عليها خيفة",
+   "en": "and persists in them, there is fear"
+  },
+  {
+   "s": 4556.7,
+   "e": 4559.6,
+   "ar": "أن ترين على قلبه",
+   "en": "that rust will cover his heart"
+  },
+  {
+   "s": 4559.6,
+   "e": 4563.9,
+   "ar": "حتى تخرجه من الإسلام بالكلية",
+   "en": "until it removes him from Islam entirely.\""
+  },
+  {
+   "s": 4563.9,
+   "e": 4567.1,
+   "ar": "وهنا اشتد خوف السلف",
+   "en": "And here the fear of the early generations intensified."
+  },
+  {
+   "s": 4567.1,
+   "e": 4569.8,
+   "ar": "معاشر الفضلاء",
+   "en": "Virtuous people,"
+  },
+  {
+   "s": 4569.8,
+   "e": 4574.1,
+   "ar": "ما خلقنا إلا لنعبد الله",
+   "en": "we were created only to worship Allah,"
+  },
+  {
+   "s": 4574.1,
+   "e": 4578.6,
+   "ar": "وإنا والله لتادحون إلى ربنا",
+   "en": "and by Allah we are striving toward our Lord,"
+  },
+  {
+   "s": 4578.6,
+   "e": 4584.6,
+   "ar": "وإنا لملاقون ربنا وأعمالنا",
+   "en": "and we will meet our Lord and our deeds."
+  },
+  {
+   "s": 4584.6,
+   "e": 4587.9,
+   "ar": "فالله الله",
+   "en": "So fear Allah, fear Allah,"
+  },
+  {
+   "s": 4587.9,
+   "e": 4590.6,
+   "ar": "اصبروا على الطاعة",
+   "en": "be patient upon obedience"
+  },
+  {
+   "s": 4590.6,
+   "e": 4593.5,
+   "ar": "واصبروا عن المعصية",
+   "en": "and be patient away from disobedience,"
+  },
+  {
+   "s": 4593.5,
+   "e": 4597.2,
+   "ar": "فإن الرحيل قريب",
+   "en": "for the departure is near."
+  },
+  {
+   "s": 4597.2,
+   "e": 4601.1,
+   "ar": "أسأل الله عز وجل",
+   "en": "I ask Allah, Mighty and Majestic,"
+  },
+  {
+   "s": 4601.1,
+   "e": 4605.8,
+   "ar": "أن يجعل ذي وإياكم ممن عرف الله فاتقاه",
+   "en": "to make me and you among those who knew Allah and so feared Him,"
+  },
+  {
+   "s": 4605.8,
+   "e": 4609.8,
+   "ar": "وعرف دين الله فلزمه",
+   "en": "knew the religion of Allah and so held to it,"
+  },
+  {
+   "s": 4609.8,
+   "e": 4616.2,
+   "ar": "وعرف رسول الله صلى الله عليه وسلم فأدى حقه",
+   "en": "and knew the Messenger of Allah, peace and blessings be upon him, and so fulfilled his right."
+  },
+  {
+   "s": 4616.2,
+   "e": 4618.6,
+   "ar": "تقبل الله من الجميع",
+   "en": "May Allah accept from everyone"
+  },
+  {
+   "s": 4618.6,
+   "e": 4620.9,
+   "ar": "وكتب أجر الجميع",
+   "en": "and record the reward of everyone,"
+  },
+  {
+   "s": 4620.9,
+   "e": 4624.2,
+   "ar": "وجزاكم الله خيرا على صبركم",
+   "en": "and may Allah reward you well for your patience,"
+  },
+  {
+   "s": 4624.2,
+   "e": 4626.1,
+   "ar": "وبقائكم",
+   "en": "your staying,"
+  },
+  {
+   "s": 4626.1,
+   "e": 4628.0,
+   "ar": "واستماعكم",
+   "en": "and your listening,"
+  },
+  {
+   "s": 4628.0,
+   "e": 4633.5,
+   "ar": "وجعل ذلك رفعة لكم في الدنيا والآخرة",
+   "en": "and make that an elevation for you in this world and the Hereafter."
+  },
+  {
+   "s": 4633.5,
+   "e": 4635.8,
+   "ar": "والله تعالى أعلى وأعلم",
+   "en": "And Allah the Most High knows best."
+  },
+  {
+   "s": 4635.8,
+   "e": 4638.5,
+   "ar": "وصلى الله على نبينا وسلم",
+   "en": "And may Allah send blessings and peace upon our Prophet."
+  },
+  {
+   "s": 4638.5,
+   "e": 4640.8,
+   "ar": "والسلام عليكم ورحمة الله",
+   "en": "And peace be upon you, and the mercy of Allah."
+  }
+ ]
+}

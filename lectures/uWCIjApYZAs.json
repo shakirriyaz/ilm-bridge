@@ -1,0 +1,5910 @@
+{
+ "id": "uWCIjApYZAs",
+ "title": "Al-Aqidah al-Wasitiyyah – Lesson 23 – Sh. Sulayman al-Ruhayli",
+ "segments": [
+  {
+   "s": 2.0,
+   "e": 5.8,
+   "ar": "السلام عليكم ورحمة الله وبركاته",
+   "en": "Peace be upon you and the mercy of Allah and His blessings."
+  },
+  {
+   "s": 5.8,
+   "e": 11.2,
+   "ar": "إن الحمد لله نحمده ونستعينه ونستغفره",
+   "en": "Indeed all praise is for Allah; we praise Him, seek His help and ask His forgiveness,"
+  },
+  {
+   "s": 11.2,
+   "e": 17.1,
+   "ar": "ونعوذ بالله من شرور أنفسنا ومن سيئات أعمالنا",
+   "en": "and we seek refuge in Allah from the evils of our souls and from our bad deeds."
+  },
+  {
+   "s": 17.1,
+   "e": 20.2,
+   "ar": "من يهدي الله فلا مضل له",
+   "en": "Whomever Allah guides, none can misguide,"
+  },
+  {
+   "s": 20.2,
+   "e": 23.5,
+   "ar": "ومن يضلل فلا هادي له",
+   "en": "and whomever He misguides, none can guide."
+  },
+  {
+   "s": 23.5,
+   "e": 29.0,
+   "ar": "وأشهد أن لا إله إلا الله وحده لا شريك له",
+   "en": "And I bear witness that there is no god but Allah alone, without partner,"
+  },
+  {
+   "s": 29.0,
+   "e": 33.4,
+   "ar": "وأشهد أن محمدا عبده ورسوله",
+   "en": "and I bear witness that Muhammad is His servant and Messenger."
+  },
+  {
+   "s": 33.4,
+   "e": 38.7,
+   "ar": "يا أيها الذين آمنوا اتقوا الله حق تقاته",
+   "en": "\"O you who believe, fear Allah as He should be feared"
+  },
+  {
+   "s": 38.7,
+   "e": 43.1,
+   "ar": "ولا تموتن إلا وأنتم مسلمون",
+   "en": "and do not die except as Muslims.\" (3:102)"
+  },
+  {
+   "s": 43.1,
+   "e": 49.2,
+   "ar": "يا أيها الناس اتقوا ربكم الذي خلقكم من نفس واحدة",
+   "en": "\"O mankind, fear your Lord, who created you from one soul"
+  },
+  {
+   "s": 49.2,
+   "e": 51.5,
+   "ar": "وخلق منها زوجها",
+   "en": "and created from it its mate"
+  },
+  {
+   "s": 51.5,
+   "e": 56.2,
+   "ar": "وبث منهما رجالا كثيرا ونساء",
+   "en": "and dispersed from both many men and women."
+  },
+  {
+   "s": 56.2,
+   "e": 65.2,
+   "ar": "واتقوا الله الذي تساءلون به والأرحم إن الله كان عليكم رقيبا",
+   "en": "And fear Allah, through whom you ask one another, and the wombs. Indeed Allah is ever, over you, an Observer.\" (4:1)"
+  },
+  {
+   "s": 65.2,
+   "e": 70.7,
+   "ar": "يا أيها الذين آمنوا اتقوا الله وقولوا قولا سديدا",
+   "en": "\"O you who believe, fear Allah and speak a word of appropriate justice."
+  },
+  {
+   "s": 70.7,
+   "e": 81.0,
+   "ar": "يصلح لكم أعمالكم ويغفر لكم ذنوبكم ومن يطع الله ورسوله فقد فاز فوزا عظيما",
+   "en": "He will amend for you your deeds and forgive you your sins. And whoever obeys Allah and His Messenger has certainly achieved a great triumph.\" (33:70-71)"
+  },
+  {
+   "s": 81.0,
+   "e": 85.6,
+   "ar": "أما بعد فإن أحسن الحديث كتاب الله",
+   "en": "To proceed: indeed the best speech is the Book of Allah,"
+  },
+  {
+   "s": 85.6,
+   "e": 90.0,
+   "ar": "وخير الهدى هدى محمد صلى الله عليه وسلم",
+   "en": "and the best guidance is the guidance of Muhammad, peace and blessings be upon him,"
+  },
+  {
+   "s": 90.0,
+   "e": 92.0,
+   "ar": "وشر الأمور محدثاتها",
+   "en": "and the worst of matters are the newly invented ones,"
+  },
+  {
+   "s": 92.7,
+   "e": 95.2,
+   "ar": "وكل محدثة بدعة",
+   "en": "every innovation is a bid'ah,"
+  },
+  {
+   "s": 95.2,
+   "e": 97.0,
+   "ar": "وكل بدعة ضلالة",
+   "en": "every bid'ah is misguidance,"
+  },
+  {
+   "s": 97.7,
+   "e": 100.5,
+   "ar": "وكل ضلالة في النار",
+   "en": "and every misguidance is in the Fire."
+  },
+  {
+   "s": 100.5,
+   "e": 104.8,
+   "ar": "ثم مرحبا بطلاب العلم",
+   "en": "Then welcome to the students of knowledge,"
+  },
+  {
+   "s": 104.8,
+   "e": 110.4,
+   "ar": "مرحبا بوصية رسول الله صلى الله عليه وسلم",
+   "en": "welcome to the advice of the Messenger of Allah, peace and blessings be upon him,"
+  },
+  {
+   "s": 110.4,
+   "e": 116.8,
+   "ar": "مرحبا بمن قال فيهم رسول الله صلى الله عليه وسلم",
+   "en": "welcome to those about whom the Messenger of Allah, peace and blessings be upon him, said"
+  },
+  {
+   "s": 116.8,
+   "e": 119.2,
+   "ar": "مرحبا بطالب العلم",
+   "en": "\"Welcome to the seeker of knowledge\":"
+  },
+  {
+   "s": 119.2,
+   "e": 124.9,
+   "ar": "إن طالب العلم تحفه الملائكة بأجنحتها",
+   "en": "indeed the seeker of knowledge, the angels surround him with their wings,"
+  },
+  {
+   "s": 124.9,
+   "e": 128.0,
+   "ar": "ثم يركب بعضهم بعضا",
+   "en": "then some of them mount upon others"
+  },
+  {
+   "s": 128.0,
+   "e": 133.4,
+   "ar": "حتى يبلغ السماء الدنيا من محبتهم لما يطلب",
+   "en": "until they reach the lowest heaven, out of their love for what he seeks,"
+  },
+  {
+   "s": 133.4,
+   "e": 139.4,
+   "ar": "فهنيئا لعباد من عباد الله عز وجل",
+   "en": "so glad tidings to servants among the servants of Allah, the Mighty and Majestic,"
+  },
+  {
+   "s": 139.4,
+   "e": 144.9,
+   "ar": "اجتمعوا في مسجد رسول الله صلى الله عليه وسلم",
+   "en": "who gathered in the mosque of the Messenger of Allah, peace and blessings be upon him,"
+  },
+  {
+   "s": 144.9,
+   "e": 152.0,
+   "ar": "على العلم يتعلمون ويعلمون",
+   "en": "upon knowledge, learning and teaching,"
+  },
+  {
+   "s": 152.0,
+   "e": 159.1,
+   "ar": "هنيئا لهم هذه المكانة وهذه المنزلة الرفيعة",
+   "en": "glad tidings to them for this position and this elevated rank,"
+  },
+  {
+   "s": 159.1,
+   "e": 165.0,
+   "ar": "هنيئا لهم بفضل الله سبحانه وتعالى عليهم",
+   "en": "glad tidings to them for the bounty of Allah, glorified and exalted is He, upon them,"
+  },
+  {
+   "s": 165.0,
+   "e": 168.3,
+   "ar": "هنيئا لهم بالأجور الكريمة",
+   "en": "glad tidings to them for the noble rewards."
+  },
+  {
+   "s": 168.3,
+   "e": 170.1,
+   "ar": "سبحان الله",
+   "en": "Glory be to Allah,"
+  },
+  {
+   "s": 170.1,
+   "e": 172.9,
+   "ar": "ما أعظمه من مجلس",
+   "en": "how great is a gathering"
+  },
+  {
+   "s": 172.9,
+   "e": 174.8,
+   "ar": "تجلس فيه",
+   "en": "you sit in,"
+  },
+  {
+   "s": 174.8,
+   "e": 176.8,
+   "ar": "فتسمع خيرا",
+   "en": "in which you hear good"
+  },
+  {
+   "s": 176.8,
+   "e": 180.2,
+   "ar": "وتأوب بخير عظيم",
+   "en": "and return with great good!"
+  },
+  {
+   "s": 180.2,
+   "e": 182.3,
+   "ar": "مجلس واحد",
+   "en": "A single gathering:"
+  },
+  {
+   "s": 182.3,
+   "e": 186.0,
+   "ar": "إن جلسته مخلصا لله عز وجل",
+   "en": "if you sit in it sincerely for Allah, the Mighty and Majestic,"
+  },
+  {
+   "s": 186.0,
+   "e": 187.9,
+   "ar": "قمت منه",
+   "en": "you rise from it"
+  },
+  {
+   "s": 187.9,
+   "e": 192.2,
+   "ar": "بمغفرة من الله سبحانه وتعالى",
+   "en": "with forgiveness from Allah, glorified and exalted is He,"
+  },
+  {
+   "s": 192.2,
+   "e": 194.5,
+   "ar": "وبشرف عظيم",
+   "en": "and with great honor,"
+  },
+  {
+   "s": 194.5,
+   "e": 198.9,
+   "ar": "حيث يذكرك الله عز وجل في من عنده",
+   "en": "where Allah, the Mighty and Majestic, mentions you among those with Him,"
+  },
+  {
+   "s": 198.9,
+   "e": 203.0,
+   "ar": "وبفوائد عظيمة",
+   "en": "and with great benefits,"
+  },
+  {
+   "s": 203.0,
+   "e": 207.3,
+   "ar": "حيث تنزل عليك السكينة",
+   "en": "where tranquility descends upon you,"
+  },
+  {
+   "s": 207.3,
+   "e": 210.4,
+   "ar": "وتغشاك الرحمة",
+   "en": "mercy covers you,"
+  },
+  {
+   "s": 210.4,
+   "e": 213.6,
+   "ar": "وتحفك الملائكة",
+   "en": "the angels surround you"
+  },
+  {
+   "s": 213.6,
+   "e": 217.8,
+   "ar": "وترجع بأجر من حج بيت الله",
+   "en": "and you return with the reward of one who performed hajj to the House of Allah"
+  },
+  {
+   "s": 217.8,
+   "e": 221.4,
+   "ar": "فأتم الله حجه",
+   "en": "and Allah completed his hajj,"
+  },
+  {
+   "s": 221.4,
+   "e": 226.8,
+   "ar": "وبأجر من جاهد في سبيل الله عز وجل",
+   "en": "and with the reward of one who strove in the cause of Allah, the Mighty and Majestic,"
+  },
+  {
+   "s": 226.8,
+   "e": 231.2,
+   "ar": "وبأجر من مشى في طلب العلم",
+   "en": "and with the reward of one who walked in seeking knowledge."
+  },
+  {
+   "s": 231.2,
+   "e": 233.7,
+   "ar": "ما أكرمه من مجلس",
+   "en": "How noble is this gathering,"
+  },
+  {
+   "s": 233.7,
+   "e": 236.8,
+   "ar": "وما أعظمها من فوائد",
+   "en": "how great are its benefits"
+  },
+  {
+   "s": 236.8,
+   "e": 239.5,
+   "ar": "وما أعظمها من عوائد",
+   "en": "and how great are its returns!"
+  },
+  {
+   "s": 239.5,
+   "e": 243.8,
+   "ar": "فاللهم يا ربنا ارزقنا الإخلاص في القول والعمل",
+   "en": "O Allah, our Lord, grant us sincerity in word and deed,"
+  },
+  {
+   "s": 243.8,
+   "e": 246.7,
+   "ar": "واجعلنا من أهل هذا الفضل",
+   "en": "make us among the people of this bounty,"
+  },
+  {
+   "s": 246.7,
+   "e": 248.9,
+   "ar": "واجعل هذا المجلس",
+   "en": "make this gathering"
+  },
+  {
+   "s": 248.9,
+   "e": 252.8,
+   "ar": "مما يسرنا عند لقائك يا ربنا",
+   "en": "among what delights us when we meet You, our Lord,"
+  },
+  {
+   "s": 252.8,
+   "e": 255.7,
+   "ar": "واجعلنا يا ربنا",
+   "en": "and make us, our Lord,"
+  },
+  {
+   "s": 255.7,
+   "e": 258.3,
+   "ar": "كما اجتمعنا في هذا المجلس",
+   "en": "just as we gathered in this gathering"
+  },
+  {
+   "s": 258.3,
+   "e": 260.6,
+   "ar": "إخوانا متجاورين",
+   "en": "as brothers, neighbors,"
+  },
+  {
+   "s": 260.6,
+   "e": 263.7,
+   "ar": "نجلس في الفردوس الأعلى",
+   "en": "sit in al-Firdaws the Highest"
+  },
+  {
+   "s": 263.7,
+   "e": 267.4,
+   "ar": "إخوانا على سرور متقابلين",
+   "en": "as brothers on thrones facing one another."
+  },
+  {
+   "s": 267.4,
+   "e": 269.6,
+   "ar": "أيها الفضلاء",
+   "en": "O virtuous ones,"
+  },
+  {
+   "s": 269.6,
+   "e": 274.0,
+   "ar": "درسنا في فجر السبت في مسجد رسولنا",
+   "en": "our lesson at Saturday dawn in the mosque of our Messenger,"
+  },
+  {
+   "s": 274.0,
+   "e": 276.6,
+   "ar": "صلى الله عليه وسلم",
+   "en": "peace and blessings be upon him,"
+  },
+  {
+   "s": 276.6,
+   "e": 280.8,
+   "ar": "في شرح العقيدة الواسطية",
+   "en": "is in explaining al-'Aqidah al-Wasitiyyah,"
+  },
+  {
+   "s": 280.8,
+   "e": 289.0,
+   "ar": "حيث نسمع ما يتعلق بعقيدتنا",
+   "en": "where we hear what relates to our creed;"
+  },
+  {
+   "s": 289.0,
+   "e": 293.5,
+   "ar": "نتكلم عن ربنا سبحانه وتعالى",
+   "en": "we speak about our Lord, glorified and exalted is He,"
+  },
+  {
+   "s": 294.0,
+   "e": 296.8,
+   "ar": "بعلم وبصيرة",
+   "en": "with knowledge and insight,"
+  },
+  {
+   "s": 296.8,
+   "e": 301.2,
+   "ar": "حيث نسمع كلام ربنا عن ربنا",
+   "en": "where we hear the speech of our Lord about our Lord,"
+  },
+  {
+   "s": 301.2,
+   "e": 303.5,
+   "ar": "سبحانه وتعالى",
+   "en": "glorified and exalted is He,"
+  },
+  {
+   "s": 304.4,
+   "e": 307.2,
+   "ar": "وقد تقدم معنا في المجلس الماضي",
+   "en": "and it preceded with us in the last gathering"
+  },
+  {
+   "s": 307.2,
+   "e": 311.3,
+   "ar": "أن ربنا سبحانه وتعالى أعلمنا",
+   "en": "that our Lord, glorified and exalted is He, informed us"
+  },
+  {
+   "s": 311.3,
+   "e": 316.3,
+   "ar": "بالنص القطعي الثبوت القطعي الدلالة",
+   "en": "with a text definitive in transmission and definitive in indication"
+  },
+  {
+   "s": 316.3,
+   "e": 319.2,
+   "ar": "أنه سبحانه يتكلم",
+   "en": "that He, glorified is He, speaks,"
+  },
+  {
+   "s": 319.2,
+   "e": 322.0,
+   "ar": "فربنا العلي الأعلى",
+   "en": "for our Lord, the Most High, the Highest,"
+  },
+  {
+   "s": 322.0,
+   "e": 324.7,
+   "ar": "كما أخبرنا عن نفسه",
+   "en": "as He informed us about Himself,"
+  },
+  {
+   "s": 324.7,
+   "e": 327.0,
+   "ar": "يتكلم ويقول",
+   "en": "speaks and says,"
+  },
+  {
+   "s": 327.0,
+   "e": 329.9,
+   "ar": "ويحدث ويقص",
+   "en": "relates and narrates,"
+  },
+  {
+   "s": 329.9,
+   "e": 333.1,
+   "ar": "وينادي ويناجي",
+   "en": "calls and converses intimately,"
+  },
+  {
+   "s": 333.1,
+   "e": 337.8,
+   "ar": "وكلامه يسمع",
+   "en": "and His speech is heard,"
+  },
+  {
+   "s": 337.8,
+   "e": 343.6,
+   "ar": "فربنا يسمع من شاء من عباده كلامه",
+   "en": "so our Lord makes whomever He wills of His servants hear His speech:"
+  },
+  {
+   "s": 343.6,
+   "e": 348.4,
+   "ar": "فإن شاء أسمع كلامه القريب والبعيد",
+   "en": "if He wills, He makes the near and the far hear His speech,"
+  },
+  {
+   "s": 348.4,
+   "e": 352.4,
+   "ar": "كما في ندائه في يوم القيامة",
+   "en": "as in His calling on the Day of Resurrection,"
+  },
+  {
+   "s": 352.4,
+   "e": 357.3,
+   "ar": "وإن شاء أسمع كلامه بعض عباده",
+   "en": "and if He wills, He makes some of His servants hear His speech,"
+  },
+  {
+   "s": 357.3,
+   "e": 360.8,
+   "ar": "كما يسمعه جبريل عليه السلام",
+   "en": "as Jibril, peace be upon him, hears it,"
+  },
+  {
+   "s": 360.8,
+   "e": 364.8,
+   "ar": "وكما أسمعه موسى عليه السلام",
+   "en": "and as He made Musa, peace be upon him, hear it,"
+  },
+  {
+   "s": 364.8,
+   "e": 371.9,
+   "ar": "وكما أسمعه نبينا محمدا صلى الله عليه وسلم",
+   "en": "and as He made our Prophet Muhammad, peace and blessings be upon him, hear it,"
+  },
+  {
+   "s": 371.9,
+   "e": 378.9,
+   "ar": "وقد تقدمت الإبانة في هذا الأمر",
+   "en": "and the clarification of this matter has preceded,"
+  },
+  {
+   "s": 378.9,
+   "e": 384.0,
+   "ar": "ومن كلام ربنا سبحانه وتعالى كتبه",
+   "en": "and of the speech of our Lord, glorified and exalted is He, are His books,"
+  },
+  {
+   "s": 384.0,
+   "e": 389.5,
+   "ar": "فنحن نؤمن بكتب ربنا سبحانه وتعالى",
+   "en": "so we believe in the books of our Lord, glorified and exalted is He,"
+  },
+  {
+   "s": 389.5,
+   "e": 395.1,
+   "ar": "وأنها من كلام ربنا سبحانه وتعالى",
+   "en": "and that they are of the speech of our Lord, glorified and exalted is He,"
+  },
+  {
+   "s": 395.1,
+   "e": 397.5,
+   "ar": "فربنا سبحانه وتعالى",
+   "en": "so our Lord, glorified and exalted is He,"
+  },
+  {
+   "s": 398.5,
+   "e": 402.0,
+   "ar": "تكلم بالتوراة بالعبرية",
+   "en": "spoke the Torah in Hebrew"
+  },
+  {
+   "s": 402.0,
+   "e": 408.5,
+   "ar": "وأنزلها على موسى عليه السلام",
+   "en": "and sent it down upon Musa, peace be upon him,"
+  },
+  {
+   "s": 408.5,
+   "e": 412.5,
+   "ar": "وتكلم بالإنجيل بالسريانية",
+   "en": "and spoke the Injil in Syriac"
+  },
+  {
+   "s": 412.5,
+   "e": 416.1,
+   "ar": "وأنزله على عيسى عليه السلام",
+   "en": "and sent it down upon 'Isa, peace be upon him,"
+  },
+  {
+   "s": 416.1,
+   "e": 420.6,
+   "ar": "وتكلما بالقرآن بالعربية",
+   "en": "and spoke the Quran in Arabic"
+  },
+  {
+   "s": 420.6,
+   "e": 425.8,
+   "ar": "وأنزله على محمد صلى الله عليه وسلم",
+   "en": "and sent it down upon Muhammad, peace and blessings be upon him,"
+  },
+  {
+   "s": 425.8,
+   "e": 431.8,
+   "ar": "وهذا مجال درسنا في هذا المجلس",
+   "en": "and this is the field of our lesson in this gathering,"
+  },
+  {
+   "s": 431.8,
+   "e": 433.9,
+   "ar": "فيتفضل",
+   "en": "so may"
+  },
+  {
+   "s": 433.9,
+   "e": 436.1,
+   "ar": "الابن نور الدين",
+   "en": "the son Nur al-Din"
+  },
+  {
+   "s": 436.1,
+   "e": 437.9,
+   "ar": "يقرأ لنا",
+   "en": "kindly read for us"
+  },
+  {
+   "s": 437.9,
+   "e": 443.2,
+   "ar": "ما ذكره شيخ الإسلام ابن تيمية رحمه الله عز وجل",
+   "en": "what Shaykh al-Islam Ibn Taymiyyah, may Allah, the Mighty and Majestic, have mercy on him, mentioned"
+  },
+  {
+   "s": 443.2,
+   "e": 449.8,
+   "ar": "في هذا الكتاب العظيم النفع العقيدة الواسطية",
+   "en": "in this book of great benefit, al-'Aqidah al-Wasitiyyah."
+  },
+  {
+   "s": 449.8,
+   "e": 452.5,
+   "ar": "الحمد لله رب العالمين",
+   "en": "All praise is for Allah, Lord of the worlds,"
+  },
+  {
+   "s": 452.5,
+   "e": 457.9,
+   "ar": "والصلاة والسلام على نبينا محمد وعلى آله وصحبه أجمعين",
+   "en": "and blessings and peace upon our Prophet Muhammad and upon all his family and companions."
+  },
+  {
+   "s": 457.9,
+   "e": 459.5,
+   "ar": "رما بعد",
+   "en": "To proceed:"
+  },
+  {
+   "s": 459.5,
+   "e": 462.9,
+   "ar": "فاللهم اغفر لنا ولشيخنا والسامعين",
+   "en": "O Allah, forgive us, our Shaykh and the listeners."
+  },
+  {
+   "s": 462.9,
+   "e": 468.9,
+   "ar": "قال شيخ الإسلام بن تيمية رحمه الله تعالى في العقيدة الواسطية",
+   "en": "Shaykh al-Islam Ibn Taymiyyah, may Allah the Exalted have mercy on him, said in al-'Aqidah al-Wasitiyyah:"
+  },
+  {
+   "s": 468.9,
+   "e": 471.4,
+   "ar": "وقوله تعالى",
+   "en": "\"And His saying, the Exalted:"
+  },
+  {
+   "s": 471.4,
+   "e": 476.6,
+   "ar": "وإن أحد من المشركين استجارك فأجره حتى يسمع كلام الله",
+   "en": "'And if anyone of the polytheists seeks your protection, then grant him protection so that he may hear the speech of Allah.'\" (9:6)"
+  },
+  {
+   "s": 476.6,
+   "e": 485.5,
+   "ar": "نعم القرآن كلام الله عز وجل منزل من ربنا",
+   "en": "Yes, the Quran is the speech of Allah, the Mighty and Majestic, sent down from our Lord;"
+  },
+  {
+   "s": 485.5,
+   "e": 489.4,
+   "ar": "منه بدأ لا من غيره",
+   "en": "from Him it began, not from other than Him,"
+  },
+  {
+   "s": 489.4,
+   "e": 495.8,
+   "ar": "وإليه يعود في آخر الزمان",
+   "en": "and to Him it returns at the end of time:"
+  },
+  {
+   "s": 495.8,
+   "e": 501.9,
+   "ar": "كما نزل من الله يرفع إلى الله",
+   "en": "as it came down from Allah, it is raised to Allah,"
+  },
+  {
+   "s": 501.9,
+   "e": 509.6,
+   "ar": "وإليه يعود وصفا تكلم به ربنا",
+   "en": "and to Him it returns as an attribute with which our Lord spoke,"
+  },
+  {
+   "s": 509.6,
+   "e": 513.8,
+   "ar": "فسامعه منه جبريل عليه السلام",
+   "en": "and the one who heard it from Him was Jibril, peace be upon him,"
+  },
+  {
+   "s": 513.8,
+   "e": 521.8,
+   "ar": "فنزل به من الله على محمد صلى الله عليه وسلم",
+   "en": "who brought it down from Allah to Muhammad, peace and blessings be upon him,"
+  },
+  {
+   "s": 521.8,
+   "e": 528.3,
+   "ar": "فسمعه محمد صلى الله عليه وسلم من جبريل",
+   "en": "and Muhammad, peace and blessings be upon him, heard it from Jibril,"
+  },
+  {
+   "s": 528.3,
+   "e": 533.7,
+   "ar": "وأسمع نبينا صلى الله عليه وسلم",
+   "en": "and our Prophet, peace and blessings be upon him, made"
+  },
+  {
+   "s": 533.7,
+   "e": 537.6,
+   "ar": "كلام الله أصحابه",
+   "en": "his companions hear the speech of Allah,"
+  },
+  {
+   "s": 537.6,
+   "e": 542.9,
+   "ar": "وأسمع أصحابه كلام الله من بعدهم",
+   "en": "and his companions made those after them hear the speech of Allah,"
+  },
+  {
+   "s": 542.9,
+   "e": 544.9,
+   "ar": "وهكذا",
+   "en": "and so on,"
+  },
+  {
+   "s": 544.9,
+   "e": 549.6,
+   "ar": "وحيث ما كان فهو كلام الله",
+   "en": "and wherever it is, it is the speech of Allah,"
+  },
+  {
+   "s": 549.6,
+   "e": 555.0,
+   "ar": "فعندما يقرأه الأئمة في الصلاة",
+   "en": "so when the imams recite it in prayer"
+  },
+  {
+   "s": 555.0,
+   "e": 557.2,
+   "ar": "فهو كلام الله",
+   "en": "it is the speech of Allah,"
+  },
+  {
+   "s": 557.2,
+   "e": 561.6,
+   "ar": "وعندما يقرأه الحفاظ",
+   "en": "and when the memorizers recite it"
+  },
+  {
+   "s": 561.6,
+   "e": 564.0,
+   "ar": "فهو كلام الله",
+   "en": "it is the speech of Allah:"
+  },
+  {
+   "s": 564.0,
+   "e": 568.6,
+   "ar": "الصوت صوت القاري",
+   "en": "the voice is the voice of the reciter"
+  },
+  {
+   "s": 568.6,
+   "e": 572.5,
+   "ar": "والكلام كلام الباري",
+   "en": "and the speech is the speech of the Creator."
+  },
+  {
+   "s": 572.5,
+   "e": 574.7,
+   "ar": "نحن قبل قليل",
+   "en": "We, a little while ago,"
+  },
+  {
+   "s": 574.7,
+   "e": 577.7,
+   "ar": "كنا نسمع كلام الله",
+   "en": "were hearing the speech of Allah"
+  },
+  {
+   "s": 577.7,
+   "e": 580.5,
+   "ar": "في صلاة الفجر",
+   "en": "in the Fajr prayer;"
+  },
+  {
+   "s": 580.5,
+   "e": 585.9,
+   "ar": "سمعنا قول ربنا سبحانه وتعالى",
+   "en": "we heard the saying of our Lord, glorified and exalted is He:"
+  },
+  {
+   "s": 585.9,
+   "e": 588.4,
+   "ar": "الحمد لله رب العالمين",
+   "en": "\"All praise is for Allah, Lord of the worlds,\""
+  },
+  {
+   "s": 588.4,
+   "e": 590.4,
+   "ar": "وهذا ورب الكعبة",
+   "en": "and this, by the Lord of the Ka'bah,"
+  },
+  {
+   "s": 590.4,
+   "e": 594.1,
+   "ar": "كلام ربنا سبحانه وتعالى",
+   "en": "is the speech of our Lord, glorified and exalted is He;"
+  },
+  {
+   "s": 594.1,
+   "e": 598.0,
+   "ar": "سمعنا قول ربنا سبحانه وتعالى",
+   "en": "we heard the saying of our Lord, glorified and exalted is He:"
+  },
+  {
+   "s": 598.0,
+   "e": 600.6,
+   "ar": "تبارك الذي بيده الملك",
+   "en": "\"Blessed is He in whose hand is the dominion,\" (67:1)"
+  },
+  {
+   "s": 600.6,
+   "e": 602.6,
+   "ar": "وهذا ورب الكعبة",
+   "en": "and this, by the Lord of the Ka'bah,"
+  },
+  {
+   "s": 602.6,
+   "e": 606.3,
+   "ar": "كلام ربنا سبحانه وتعالى",
+   "en": "is the speech of our Lord, glorified and exalted is He;"
+  },
+  {
+   "s": 606.3,
+   "e": 609.6,
+   "ar": "سمعناه بصوت إمامنا",
+   "en": "we heard it with the voice of our imam,"
+  },
+  {
+   "s": 609.6,
+   "e": 614.4,
+   "ar": "الشيخ خالد جزاه الله عنا خيرا",
+   "en": "Shaykh Khalid, may Allah reward him with good on our behalf,"
+  },
+  {
+   "s": 614.4,
+   "e": 618.2,
+   "ar": "وعندما يحفظ القرآن في الصدور",
+   "en": "and when the Quran is memorized in the breasts"
+  },
+  {
+   "s": 618.2,
+   "e": 620.2,
+   "ar": "فهو كلام الله",
+   "en": "it is the speech of Allah,"
+  },
+  {
+   "s": 620.2,
+   "e": 623.1,
+   "ar": "وعندما يكتب في الصطور",
+   "en": "and when it is written in the lines"
+  },
+  {
+   "s": 623.1,
+   "e": 625.3,
+   "ar": "فهو كلام الله",
+   "en": "it is the speech of Allah,"
+  },
+  {
+   "s": 625.3,
+   "e": 627.7,
+   "ar": "سبحانه وتعالى",
+   "en": "glorified and exalted is He,"
+  },
+  {
+   "s": 627.7,
+   "e": 630.7,
+   "ar": "فالمقرؤ كلام الله",
+   "en": "so what is recited is the speech of Allah,"
+  },
+  {
+   "s": 630.7,
+   "e": 634.2,
+   "ar": "والمسموع كلام الله",
+   "en": "what is heard is the speech of Allah,"
+  },
+  {
+   "s": 634.2,
+   "e": 637.9,
+   "ar": "والمحفوظ كلام الله",
+   "en": "what is memorized is the speech of Allah"
+  },
+  {
+   "s": 637.9,
+   "e": 643.3,
+   "ar": "والمكتوب كلام الله سبحانه وتعالى",
+   "en": "and what is written is the speech of Allah, glorified and exalted is He."
+  },
+  {
+   "s": 643.3,
+   "e": 645.8,
+   "ar": "هذا ما دل عليه القرآن",
+   "en": "This is what the Quran indicated,"
+  },
+  {
+   "s": 645.8,
+   "e": 650.1,
+   "ar": "ودلت عليه سنة سيد ولد عدنان",
+   "en": "what the Sunnah of the master of the children of 'Adnan indicated,"
+  },
+  {
+   "s": 650.1,
+   "e": 654.6,
+   "ar": "واعتقده الصحابة وخير الأمة",
+   "en": "and what the Companions and the best of the Ummah believed;"
+  },
+  {
+   "s": 654.6,
+   "e": 661.4,
+   "ar": "ما جاء عنهم حرف واحد بغير هذا",
+   "en": "not a single letter came from them other than this,"
+  },
+  {
+   "s": 661.4,
+   "e": 668.5,
+   "ar": "وعندما بعد العهد بزمن الخير",
+   "en": "And when the covenant became distant from the time of goodness,"
+  },
+  {
+   "s": 668.5,
+   "e": 671.7,
+   "ar": "بزمن النبوة",
+   "en": "the time of prophethood,"
+  },
+  {
+   "s": 671.7,
+   "e": 675.7,
+   "ar": "فتفرقت الأمة إلى فرق",
+   "en": "and the Ummah divided into sects,"
+  },
+  {
+   "s": 675.7,
+   "e": 681.0,
+   "ar": "ابتدع أقوام في القرآن أقوالا",
+   "en": "people innovated sayings about the Quran"
+  },
+  {
+   "s": 681.0,
+   "e": 684.2,
+   "ar": "ما دل عليها القرآن",
+   "en": "which the Quran did not indicate,"
+  },
+  {
+   "s": 684.2,
+   "e": 690.2,
+   "ar": "ولا أرشد إليها النبي صلى الله عليه وسلم",
+   "en": "nor did the Prophet, peace and blessings be upon him, guide to them,"
+  },
+  {
+   "s": 690.2,
+   "e": 694.1,
+   "ar": "ولا اعتقدها أحد من السلف",
+   "en": "nor did any of the Salaf believe them,"
+  },
+  {
+   "s": 694.1,
+   "e": 702.1,
+   "ar": "بل ما اعتقدها أحد من العقلاء قبل أولئك الأقوام",
+   "en": "indeed none of the rational believed them before those people,"
+  },
+  {
+   "s": 702.1,
+   "e": 707.9,
+   "ar": "فلا يدل عليها عقل ولا تدعو إليها ضرورة",
+   "en": "so no reason indicates them and no necessity calls to them,"
+  },
+  {
+   "s": 707.9,
+   "e": 716.8,
+   "ar": "فقال بعضهم والعياذ بالله إن القرآن مخلوق",
+   "en": "so some of them said, Allah forbid, the Quran is created,"
+  },
+  {
+   "s": 716.8,
+   "e": 721.5,
+   "ar": "ليس كلام الله بل هو مخلوق",
+   "en": "it is not the speech of Allah but is created,"
+  },
+  {
+   "s": 721.5,
+   "e": 731.3,
+   "ar": "وقد أطبق السلف على أن من قال إن القرآن مخلوق كافر",
+   "en": "and the Salaf were unanimous that whoever says the Quran is created is a disbeliever;"
+  },
+  {
+   "s": 731.3,
+   "e": 747.5,
+   "ar": "نقل ذلك عن خلق كثيرين جدا من السلف الصالح من الصحابة والتابعين وأئمة الدين وأئمة الفقه",
+   "en": "that is transmitted from very many people of the righteous Salaf among the Companions, Successors, imams of religion, imams of jurisprudence"
+  },
+  {
+   "s": 747.5,
+   "e": 758.5,
+   "ar": "وأتباعي الأئمة عد بعض العلماء منهم خمسمائة وخمسين",
+   "en": "and the followers of the imams; one scholar counted among them five hundred and fifty,"
+  },
+  {
+   "s": 758.5,
+   "e": 763.9,
+   "ar": "والكلام عنهم أكثر من هذا",
+   "en": "and the speech about them is more than this,"
+  },
+  {
+   "s": 763.9,
+   "e": 769.2,
+   "ar": "ومن قرأ سير أعلام النبلاء للذهب",
+   "en": "and whoever reads \"Siyar A'lam al-Nubala'\" by al-Dhahabi"
+  },
+  {
+   "s": 769.2,
+   "e": 776.5,
+   "ar": "وجد هذه الجملة من قال بخلق القرآن فهو كافر",
+   "en": "finds this sentence, \"whoever says the Quran is created is a disbeliever,\""
+  },
+  {
+   "s": 776.5,
+   "e": 782.7,
+   "ar": "كثيرة جدا في لسان السلف الصالح",
+   "en": "very frequent on the tongues of the righteous Salaf,"
+  },
+  {
+   "s": 782.7,
+   "e": 785.0,
+   "ar": "رضوان الله عليهم",
+   "en": "may Allah be pleased with them,"
+  },
+  {
+   "s": 785.0,
+   "e": 787.7,
+   "ar": "وأصحاب هذا القول",
+   "en": "and those who hold this saying,"
+  },
+  {
+   "s": 787.7,
+   "e": 790.1,
+   "ar": "والعياذ بالله",
+   "en": "Allah forbid,"
+  },
+  {
+   "s": 790.1,
+   "e": 793.3,
+   "ar": "ينفون الكلام عن الله",
+   "en": "negate speech from Allah"
+  },
+  {
+   "s": 793.3,
+   "e": 798.9,
+   "ar": "وبالتالي ينفون الألوهية عن الله",
+   "en": "and thereby negate divinity from Allah,"
+  },
+  {
+   "s": 798.9,
+   "e": 800.5,
+   "ar": "لكنهم لا يعلمون",
+   "en": "but they do not know,"
+  },
+  {
+   "s": 801.0,
+   "e": 805.0,
+   "ar": "فإن من لا يتكلم",
+   "en": "for one who does not speak"
+  },
+  {
+   "s": 805.0,
+   "e": 808.0,
+   "ar": "لا يصلح أن يكون إلها",
+   "en": "is not fit to be a god."
+  },
+  {
+   "s": 808.0,
+   "e": 812.7,
+   "ar": "قال ربنا سبحانه وتعالى",
+   "en": "Our Lord, glorified and exalted is He, said:"
+  },
+  {
+   "s": 812.7,
+   "e": 817.5,
+   "ar": "واتخذ قوم موسى من بعده من حليهم عجلا",
+   "en": "\"And the people of Musa made, after him, from their ornaments a calf,"
+  },
+  {
+   "s": 817.5,
+   "e": 820.1,
+   "ar": "جسدا له خوار",
+   "en": "a body that had a lowing sound."
+  },
+  {
+   "s": 820.1,
+   "e": 823.9,
+   "ar": "ألم يروا أنه لا يكلمهم",
+   "en": "Did they not see that it does not speak to them?\" (7:148)"
+  },
+  {
+   "s": 823.9,
+   "e": 830.1,
+   "ar": "يكفي أنهم يرون أنه لا يكلمهم",
+   "en": "It suffices that they see it does not speak to them"
+  },
+  {
+   "s": 830.1,
+   "e": 833.4,
+   "ar": "ليعلموا أنه ليس إلها",
+   "en": "to know that it is not a god,"
+  },
+  {
+   "s": 833.4,
+   "e": 839.9,
+   "ar": "فالذي لا يتكلم لا يصلح أن يكون إله",
+   "en": "for one who does not speak is not fit to be a god,"
+  },
+  {
+   "s": 839.9,
+   "e": 843.7,
+   "ar": "وقال سبحانه وتعالى",
+   "en": "and He, glorified and exalted is He, said:"
+  },
+  {
+   "s": 843.7,
+   "e": 846.4,
+   "ar": "فكذلك ألقى السامري",
+   "en": "\"And thus did al-Samiri throw,"
+  },
+  {
+   "s": 846.4,
+   "e": 850.2,
+   "ar": "فأخرج لهم عجلا جسدا له خوار",
+   "en": "and brought out for them a calf, a body that had a lowing sound,"
+  },
+  {
+   "s": 850.2,
+   "e": 855.0,
+   "ar": "فقالوا هذا إلهكم وإله موسى فنسي",
+   "en": "and they said: This is your god and the god of Musa, but he forgot."
+  },
+  {
+   "s": 855.0,
+   "e": 860.4,
+   "ar": "أفلا يرون ألا يرجع إليهم قولا",
+   "en": "Did they not see that it does not return to them any word?\" (20:87-89)"
+  },
+  {
+   "s": 860.4,
+   "e": 861.2,
+   "ar": "الآية",
+   "en": "The verse."
+  },
+  {
+   "s": 861.2,
+   "e": 864.8,
+   "ar": "وهؤلاء أصحاب هذا القول",
+   "en": "And these holders of this saying"
+  },
+  {
+   "s": 864.8,
+   "e": 867.8,
+   "ar": "إما أن يقولوا",
+   "en": "either say"
+  },
+  {
+   "s": 867.8,
+   "e": 871.2,
+   "ar": "إن الله عز وجل لم يخلق",
+   "en": "that Allah, the Mighty and Majestic, did not create,"
+  },
+  {
+   "s": 871.2,
+   "e": 874.3,
+   "ar": "وإما أن يقولوا",
+   "en": "or say"
+  },
+  {
+   "s": 874.3,
+   "e": 878.6,
+   "ar": "إن الله يخلق بغير ما أخبر به",
+   "en": "that Allah creates by other than what He informed of;"
+  },
+  {
+   "s": 878.6,
+   "e": 881.6,
+   "ar": "هذا لازم لهم ولابد",
+   "en": "this is necessarily binding on them."
+  },
+  {
+   "s": 881.6,
+   "e": 882.4,
+   "ar": "لما",
+   "en": "Why?"
+  },
+  {
+   "s": 882.4,
+   "e": 887.1,
+   "ar": "لأن ربنا سبحانه وتعالى قال",
+   "en": "Because our Lord, glorified and exalted is He, said:"
+  },
+  {
+   "s": 887.1,
+   "e": 890.5,
+   "ar": "بديع السماوات والأرض",
+   "en": "\"Originator of the heavens and the earth,"
+  },
+  {
+   "s": 890.5,
+   "e": 897.9,
+   "ar": "وإذا قضى أمرا فإنما يقول له كن فيكون",
+   "en": "and when He decrees a matter, He only says to it: Be, and it is.\" (2:117)"
+  },
+  {
+   "s": 897.9,
+   "e": 904.2,
+   "ar": "فربنا سبحانه وتعالى يخلق بقوله كن",
+   "en": "So our Lord, glorified and exalted is He, creates by His saying \"Be,\""
+  },
+  {
+   "s": 904.2,
+   "e": 913.9,
+   "ar": "وقال سبحانه إنما قولنا لشيء إذا أردناه أن نقول له كن فيكون",
+   "en": "and He, glorified is He, said: \"Our saying to a thing when We will it is only that We say to it: Be, and it is.\" (16:40)"
+  },
+  {
+   "s": 913.9,
+   "e": 917.7,
+   "ar": "فهؤلاء الذين ينفون الكلام عن ربنا",
+   "en": "So these who negate speech from our Lord,"
+  },
+  {
+   "s": 917.7,
+   "e": 920.0,
+   "ar": "سبحانه وتعالى",
+   "en": "glorified and exalted is He,"
+  },
+  {
+   "s": 920.0,
+   "e": 922.8,
+   "ar": "إما أن يقولوا إن الله لم يخلق",
+   "en": "either say Allah did not create,"
+  },
+  {
+   "s": 922.8,
+   "e": 925.3,
+   "ar": "والعياذ بالله",
+   "en": "Allah forbid,"
+  },
+  {
+   "s": 925.3,
+   "e": 927.2,
+   "ar": "وهذا جحد للربوبية",
+   "en": "and this is a denial of lordship,"
+  },
+  {
+   "s": 927.2,
+   "e": 932.5,
+   "ar": "وإما أن يقولوا إن الله لم يخلق بقوله كن",
+   "en": "or say Allah did not create by His saying \"Be,\""
+  },
+  {
+   "s": 932.5,
+   "e": 935.5,
+   "ar": "وهذا تكذيب للقرآن",
+   "en": "and this is belying the Quran"
+  },
+  {
+   "s": 935.5,
+   "e": 938.0,
+   "ar": "وتكذيب للرحمن",
+   "en": "and belying al-Rahman,"
+  },
+  {
+   "s": 938.0,
+   "e": 941.2,
+   "ar": "سبحانه وتعالى",
+   "en": "glorified and exalted is He,"
+  },
+  {
+   "s": 941.2,
+   "e": 943.9,
+   "ar": "وأصحاب هذا القول",
+   "en": "and those who hold this saying,"
+  },
+  {
+   "s": 943.9,
+   "e": 945.2,
+   "ar": "والعياذ بالله",
+   "en": "Allah forbid,"
+  },
+  {
+   "s": 945.2,
+   "e": 948.2,
+   "ar": "وافق الكفار الأولين",
+   "en": "agreed with the first disbelievers"
+  },
+  {
+   "s": 948.2,
+   "e": 950.5,
+   "ar": "الذين يقولون",
+   "en": "who say"
+  },
+  {
+   "s": 950.5,
+   "e": 953.5,
+   "ar": "إن القرآن كلام البشر",
+   "en": "the Quran is the speech of a human"
+  },
+  {
+   "s": 953.5,
+   "e": 956.3,
+   "ar": "وليس كلام رب البشر",
+   "en": "and not the speech of the Lord of humans,"
+  },
+  {
+   "s": 956.3,
+   "e": 959.2,
+   "ar": "وقد توعد الله",
+   "en": "and Allah threatened"
+  },
+  {
+   "s": 959.2,
+   "e": 962.5,
+   "ar": "من قال ذلك بسقر",
+   "en": "whoever said that with Saqar (the Fire),"
+  },
+  {
+   "s": 962.5,
+   "e": 966.4,
+   "ar": "وأصحابها هذا القول",
+   "en": "and those who hold this saying"
+  },
+  {
+   "s": 966.4,
+   "e": 970.1,
+   "ar": "يقولون بضد ما قال الله",
+   "en": "say the opposite of what Allah said"
+  },
+  {
+   "s": 970.1,
+   "e": 976.1,
+   "ar": "وبغد ما قال رسول الله صلى الله عليه وسلم",
+   "en": "and after what the Messenger of Allah, peace and blessings be upon him, said,"
+  },
+  {
+   "s": 976.1,
+   "e": 978.9,
+   "ar": "وهذا عين الكفر",
+   "en": "and this is disbelief itself,"
+  },
+  {
+   "s": 978.9,
+   "e": 982.5,
+   "ar": "وهؤلاء من جهلهم",
+   "en": "and these, out of their ignorance,"
+  },
+  {
+   "s": 982.5,
+   "e": 987.0,
+   "ar": "أرادوا تنزيه الله عن النقص",
+   "en": "wanted to declare Allah free of deficiency"
+  },
+  {
+   "s": 987.0,
+   "e": 991.0,
+   "ar": "فنفوا عنه الكمال",
+   "en": "and so negated from Him the perfection"
+  },
+  {
+   "s": 991.0,
+   "e": 994.1,
+   "ar": "الذي يتفق عليه العقلاء",
+   "en": "which the rational agree upon,"
+  },
+  {
+   "s": 994.1,
+   "e": 996.7,
+   "ar": "وأثبتوا له النقص",
+   "en": "and affirmed for Him the deficiency"
+  },
+  {
+   "s": 996.7,
+   "e": 999.2,
+   "ar": "الذي يتفق عليه العقلاء",
+   "en": "which the rational agree upon,"
+  },
+  {
+   "s": 999.2,
+   "e": 1005.6,
+   "ar": "فإن العقلاء يتفقون على أن الكلام صفة كمال",
+   "en": "for the rational agree that speech is an attribute of perfection"
+  },
+  {
+   "s": 1005.6,
+   "e": 1011.4,
+   "ar": "وعلى أن عدم الكلام صفة نقص",
+   "en": "and that the absence of speech is an attribute of deficiency,"
+  },
+  {
+   "s": 1011.4,
+   "e": 1019.2,
+   "ar": "فهؤلاء من جهلهم أرادوا تنزيه الله عن نقص موهوم",
+   "en": "so these, out of their ignorance, wanted to declare Allah free of an imagined deficiency"
+  },
+  {
+   "s": 1019.2,
+   "e": 1024.8,
+   "ar": "فوقعوا في تنقيص الله المعلوم",
+   "en": "and fell into the known belittling of Allah,"
+  },
+  {
+   "s": 1024.8,
+   "e": 1029.8,
+   "ar": "والعياذ بالله من سوء الحال",
+   "en": "and we seek refuge in Allah from a bad state,"
+  },
+  {
+   "s": 1029.8,
+   "e": 1032.8,
+   "ar": "وقال بعضهم",
+   "en": "and some of those"
+  },
+  {
+   "s": 1032.8,
+   "e": 1038.7,
+   "ar": "ممن ابتدع في القرآن كلاما ما سبق إليه",
+   "en": "who innovated about the Quran a saying none preceded them in"
+  },
+  {
+   "s": 1038.7,
+   "e": 1043.3,
+   "ar": "قالوا إن كلام الله نفسي",
+   "en": "said that the speech of Allah is a speech of the self,"
+  },
+  {
+   "s": 1043.3,
+   "e": 1046.7,
+   "ar": "لازم لذاته",
+   "en": "inseparable from His essence,"
+  },
+  {
+   "s": 1046.7,
+   "e": 1051.3,
+   "ar": "وهو قديم",
+   "en": "and it is eternal:"
+  },
+  {
+   "s": 1051.3,
+   "e": 1056.2,
+   "ar": "لا يتكلم الله متى شاء",
+   "en": "Allah does not speak when He wills,"
+  },
+  {
+   "s": 1056.2,
+   "e": 1061.2,
+   "ar": "وهو معنا واحد لا يتعدد",
+   "en": "and it is a single meaning that does not multiply,"
+  },
+  {
+   "s": 1061.2,
+   "e": 1065.5,
+   "ar": "وإنما يعبر عنه",
+   "en": "and it is only expressed,"
+  },
+  {
+   "s": 1065.5,
+   "e": 1069.9,
+   "ar": "فإن عبر عنه بالعربية كان قرآنا",
+   "en": "so if it is expressed in Arabic it is a Quran,"
+  },
+  {
+   "s": 1069.9,
+   "e": 1073.7,
+   "ar": "وإن عبر عنه بالعبرية كان توراة",
+   "en": "if it is expressed in Hebrew it is a Torah,"
+  },
+  {
+   "s": 1073.7,
+   "e": 1079.5,
+   "ar": "وإن عبر عنه بالسريانية كان إنجيلا",
+   "en": "and if it is expressed in Syriac it is an Injil,"
+  },
+  {
+   "s": 1079.5,
+   "e": 1085.2,
+   "ar": "فالقرآن عندهم حكاية عن كلام الله",
+   "en": "so the Quran according to them is a narration of the speech of Allah"
+  },
+  {
+   "s": 1085.2,
+   "e": 1091.2,
+   "ar": "أو عبارة لكلام الله لم يتكلم به الله",
+   "en": "or an expression of the speech of Allah, which Allah did not speak,"
+  },
+  {
+   "s": 1091.2,
+   "e": 1099.3,
+   "ar": "فعندهم معنى القرآن من الله غير مخلوق",
+   "en": "so according to them the meaning of the Quran is from Allah, uncreated,"
+  },
+  {
+   "s": 1099.3,
+   "e": 1103.6,
+   "ar": "وأما ألفاظ القرآن فمخلوقه",
+   "en": "but as for the words of the Quran, they are created,"
+  },
+  {
+   "s": 1104.2,
+   "e": 1108.6,
+   "ar": "فهذا القرآن الذي نتلوه ونسمعه",
+   "en": "so this Quran which we recite and hear,"
+  },
+  {
+   "s": 1109.5,
+   "e": 1114.1,
+   "ar": "يقولون هو مخلوق",
+   "en": "they say it is created,"
+  },
+  {
+   "s": 1114.1,
+   "e": 1117.3,
+   "ar": "خلقه الله في الهواء",
+   "en": "Allah created it in the air"
+  },
+  {
+   "s": 1117.3,
+   "e": 1120.4,
+   "ar": "فأخذه جبريل",
+   "en": "and Jibril took it,"
+  },
+  {
+   "s": 1120.4,
+   "e": 1127.6,
+   "ar": "أحدثه جبريل عليه السلام",
+   "en": "Jibril, peace be upon him, produced it"
+  },
+  {
+   "s": 1127.6,
+   "e": 1133.7,
+   "ar": "أو أحدثه محمد صلى الله عليه وسلم",
+   "en": "or Muhammad, peace and blessings be upon him, produced it;"
+  },
+  {
+   "s": 1133.7,
+   "e": 1136.4,
+   "ar": "نعوذ بالله من الظلام",
+   "en": "we seek refuge in Allah from the darkness,"
+  },
+  {
+   "s": 1136.4,
+   "e": 1139.4,
+   "ar": "وهذا الكلام هرطقة",
+   "en": "and this speech is heresy;"
+  },
+  {
+   "s": 1139.4,
+   "e": 1144.6,
+   "ar": "ما قال بها أحد من المتقدمين",
+   "en": "none of the earlier people held it,"
+  },
+  {
+   "s": 1144.6,
+   "e": 1147.9,
+   "ar": "لا من المسلمين ولا من غير",
+   "en": "neither of the Muslims nor of non-"
+  },
+  {
+   "s": 1147.9,
+   "e": 1150.3,
+   "ar": "المسلمين",
+   "en": "Muslims,"
+  },
+  {
+   "s": 1150.3,
+   "e": 1153.9,
+   "ar": "وإنما أحدثها",
+   "en": "and it was only originated"
+  },
+  {
+   "s": 1153.9,
+   "e": 1155.0,
+   "ar": "وابتدعها",
+   "en": "and innovated"
+  },
+  {
+   "s": 1155.0,
+   "e": 1156.9,
+   "ar": "ابن كلاب",
+   "en": "by Ibn Kullab,"
+  },
+  {
+   "s": 1156.9,
+   "e": 1159.8,
+   "ar": "فأول من أحدث",
+   "en": "so the first to originate"
+  },
+  {
+   "s": 1159.8,
+   "e": 1160.8,
+   "ar": "هذا الكلام",
+   "en": "this speech"
+  },
+  {
+   "s": 1160.8,
+   "e": 1163.9,
+   "ar": "ابن كلاب لم يعرف",
+   "en": "was Ibn Kullab; this speech"
+  },
+  {
+   "s": 1163.9,
+   "e": 1166.0,
+   "ar": "هذا الكلام قبله قط",
+   "en": "was never known before him,"
+  },
+  {
+   "s": 1166.0,
+   "e": 1167.8,
+   "ar": "وتلقاه",
+   "en": "and"
+  },
+  {
+   "s": 1167.8,
+   "e": 1169.8,
+   "ar": "عنه بعض الناس واعتقدوه",
+   "en": "some people received it from him and believed it,"
+  },
+  {
+   "s": 1169.8,
+   "e": 1172.3,
+   "ar": "وهو مخالف",
+   "en": "while it contradicts"
+  },
+  {
+   "s": 1172.3,
+   "e": 1173.6,
+   "ar": "لنص القرآن",
+   "en": "the text of the Quran,"
+  },
+  {
+   "s": 1173.6,
+   "e": 1175.6,
+   "ar": "ونص السنة",
+   "en": "the text of the Sunnah,"
+  },
+  {
+   "s": 1175.6,
+   "e": 1177.2,
+   "ar": "وإجماع",
+   "en": "the consensus"
+  },
+  {
+   "s": 1177.2,
+   "e": 1178.8,
+   "ar": "السلف",
+   "en": "of the Salaf"
+  },
+  {
+   "s": 1178.8,
+   "e": 1181.7,
+   "ar": "ودلالة العقل",
+   "en": "and the indication of reason,"
+  },
+  {
+   "s": 1181.7,
+   "e": 1183.9,
+   "ar": "وفيه نفي",
+   "en": "and in it is the negation"
+  },
+  {
+   "s": 1183.9,
+   "e": 1185.5,
+   "ar": "الكمال عن الله",
+   "en": "of perfection from Allah"
+  },
+  {
+   "s": 1185.5,
+   "e": 1187.7,
+   "ar": "وإثبات النقص",
+   "en": "and affirmation of deficiency"
+  },
+  {
+   "s": 1187.7,
+   "e": 1188.9,
+   "ar": "عليه",
+   "en": "upon Him"
+  },
+  {
+   "s": 1188.9,
+   "e": 1191.2,
+   "ar": "بضد ذلك",
+   "en": "by its opposite,"
+  },
+  {
+   "s": 1191.2,
+   "e": 1193.5,
+   "ar": "ولو تأمل",
+   "en": "and if"
+  },
+  {
+   "s": 1193.5,
+   "e": 1196.2,
+   "ar": "كل الذين خالفوا",
+   "en": "all those who opposed"
+  },
+  {
+   "s": 1196.2,
+   "e": 1197.4,
+   "ar": "في القرآن",
+   "en": "regarding the Quran"
+  },
+  {
+   "s": 1197.4,
+   "e": 1200.2,
+   "ar": "فلم يثبتوا",
+   "en": "and did not affirm"
+  },
+  {
+   "s": 1200.2,
+   "e": 1201.8,
+   "ar": "أنه كلام الله",
+   "en": "that it is the speech of Allah"
+  },
+  {
+   "s": 1201.8,
+   "e": 1203.6,
+   "ar": "القرآن",
+   "en": "had reflected on the Quran"
+  },
+  {
+   "s": 1203.6,
+   "e": 1206.0,
+   "ar": "وتدبروه",
+   "en": "and pondered it,"
+  },
+  {
+   "s": 1206.0,
+   "e": 1208.1,
+   "ar": "لعلموا يقينا",
+   "en": "they would have known with certainty"
+  },
+  {
+   "s": 1208.1,
+   "e": 1210.2,
+   "ar": "أنهم",
+   "en": "that they"
+  },
+  {
+   "s": 1210.2,
+   "e": 1212.3,
+   "ar": "في ضلال كبير",
+   "en": "are in great misguidance."
+  },
+  {
+   "s": 1212.3,
+   "e": 1214.0,
+   "ar": "انظر معي رعاك الله",
+   "en": "Look with me, may Allah protect you,"
+  },
+  {
+   "s": 1214.0,
+   "e": 1216.9,
+   "ar": "قول الله عز وجل",
+   "en": "at the saying of Allah, the Mighty and Majestic:"
+  },
+  {
+   "s": 1216.9,
+   "e": 1218.8,
+   "ar": "إنني",
+   "en": "\"Indeed,"
+  },
+  {
+   "s": 1218.8,
+   "e": 1219.9,
+   "ar": "أنا الله",
+   "en": "I am Allah;"
+  },
+  {
+   "s": 1219.9,
+   "e": 1222.9,
+   "ar": "لا إله إلا أنا",
+   "en": "there is no god but Me.\" (20:14)"
+  },
+  {
+   "s": 1222.9,
+   "e": 1227.5,
+   "ar": "هل يمكن",
+   "en": "Is it possible"
+  },
+  {
+   "s": 1227.5,
+   "e": 1229.3,
+   "ar": "أن يكون القائل غير الله",
+   "en": "that the speaker be other than Allah?"
+  },
+  {
+   "s": 1229.3,
+   "e": 1231.5,
+   "ar": "إنني",
+   "en": "\"Indeed,"
+  },
+  {
+   "s": 1231.5,
+   "e": 1233.9,
+   "ar": "أنا الله لا إله",
+   "en": "I am Allah, there is no god"
+  },
+  {
+   "s": 1233.9,
+   "e": 1235.0,
+   "ar": "إلا أنا",
+   "en": "but Me,"
+  },
+  {
+   "s": 1235.0,
+   "e": 1236.5,
+   "ar": "فاعبدني",
+   "en": "so worship Me\":"
+  },
+  {
+   "s": 1236.5,
+   "e": 1240.5,
+   "ar": "هل يمكن أن يكون هذا من قول جبريل",
+   "en": "is it possible that this is from the saying of Jibril?"
+  },
+  {
+   "s": 1240.5,
+   "e": 1242.7,
+   "ar": "والله لا يمكن",
+   "en": "By Allah, it is not possible,"
+  },
+  {
+   "s": 1242.7,
+   "e": 1243.8,
+   "ar": "ولو قال أحد",
+   "en": "and if anyone said"
+  },
+  {
+   "s": 1243.8,
+   "e": 1245.6,
+   "ar": "إنه من قول جبريل",
+   "en": "it is from the saying of Jibril,"
+  },
+  {
+   "s": 1245.6,
+   "e": 1248.6,
+   "ar": "لكان كفرا صريحا بإطباق العقلة",
+   "en": "it would be explicit disbelief by the agreement of the rational."
+  },
+  {
+   "s": 1248.6,
+   "e": 1252.2,
+   "ar": "هل يمكن أن يقول أحد",
+   "en": "Is it possible that anyone says"
+  },
+  {
+   "s": 1252.2,
+   "e": 1253.6,
+   "ar": "إنه كلام محمد",
+   "en": "it is the speech of Muhammad,"
+  },
+  {
+   "s": 1253.6,
+   "e": 1255.8,
+   "ar": "صلى الله عليه وسلم",
+   "en": "peace and blessings be upon him?"
+  },
+  {
+   "s": 1255.8,
+   "e": 1256.6,
+   "ar": "لا والله",
+   "en": "No, by Allah,"
+  },
+  {
+   "s": 1256.6,
+   "e": 1259.4,
+   "ar": "ولو قاله أحد",
+   "en": "and if anyone said it"
+  },
+  {
+   "s": 1259.4,
+   "e": 1262.2,
+   "ar": "لكان كافرا أو مجنون",
+   "en": "he would be a disbeliever or a madman:"
+  },
+  {
+   "s": 1262.2,
+   "e": 1265.4,
+   "ar": "إنني أنا الله",
+   "en": "\"Indeed I am Allah\""
+  },
+  {
+   "s": 1265.4,
+   "e": 1267.5,
+   "ar": "لا يمكن أن ينسب إلا إلى الله",
+   "en": "can only be attributed to Allah,"
+  },
+  {
+   "s": 1267.5,
+   "e": 1272.4,
+   "ar": "ولا يمكن أن يكون قائله إلا الله",
+   "en": "and it cannot be that its speaker is other than Allah,"
+  },
+  {
+   "s": 1272.4,
+   "e": 1276.8,
+   "ar": "سبحانه وتعالى",
+   "en": "glorified and exalted is He,"
+  },
+  {
+   "s": 1276.8,
+   "e": 1280.0,
+   "ar": "وليس الغرض في هذا الشرح",
+   "en": "and the purpose in this explanation is not"
+  },
+  {
+   "s": 1280.0,
+   "e": 1286.3,
+   "ar": "أن نذكر أقوال المخالفين بالتفصيل وأن نرد عليها",
+   "en": "that we mention the sayings of the opponents in detail and refute them,"
+  },
+  {
+   "s": 1286.3,
+   "e": 1289.4,
+   "ar": "وإنما نعرض لها",
+   "en": "but we only present them"
+  },
+  {
+   "s": 1289.4,
+   "e": 1298.0,
+   "ar": "لنبين أن عقيدة أهل السنة والجماعة",
+   "en": "to show that the creed of Ahl al-Sunnah wa'l-Jama'ah"
+  },
+  {
+   "s": 1298.0,
+   "e": 1304.6,
+   "ar": "عقيدة وسطية سهلة موافقة للقرآن والسنة",
+   "en": "is a moderate, easy creed that agrees with the Quran and Sunnah,"
+  },
+  {
+   "s": 1304.6,
+   "e": 1307.8,
+   "ar": "ليس فيها تكلف",
+   "en": "with no affectation in it,"
+  },
+  {
+   "s": 1307.8,
+   "e": 1316.3,
+   "ar": "وأن الأقوال التي تخالف عقيدة أهل السنة والجماعة",
+   "en": "and that the sayings contrary to the creed of Ahl al-Sunnah wa'l-Jama'ah"
+  },
+  {
+   "s": 1316.3,
+   "e": 1320.9,
+   "ar": "تخالف القرآن وتخالف السنة",
+   "en": "contradict the Quran and contradict the Sunnah,"
+  },
+  {
+   "s": 1320.9,
+   "e": 1323.5,
+   "ar": "وفيها تكلفات",
+   "en": "and in them are affectations"
+  },
+  {
+   "s": 1323.5,
+   "e": 1325.8,
+   "ar": "وفيها صعوبة",
+   "en": "and difficulty."
+  },
+  {
+   "s": 1325.8,
+   "e": 1328.5,
+   "ar": "الله أكبر أيها الإخوة",
+   "en": "Allahu Akbar, brothers,"
+  },
+  {
+   "s": 1328.5,
+   "e": 1331.8,
+   "ar": "ما أجمل أن تقول ما قاله الله",
+   "en": "how beautiful it is that you say what Allah said:"
+  },
+  {
+   "s": 1331.8,
+   "e": 1337.1,
+   "ar": "الرحمن على العرش استوى",
+   "en": "\"Al-Rahman rose over the Throne\" (20:5),"
+  },
+  {
+   "s": 1337.1,
+   "e": 1338.8,
+   "ar": "ما أجمل هذا",
+   "en": "how beautiful is this,"
+  },
+  {
+   "s": 1338.8,
+   "e": 1343.6,
+   "ar": "وأن تعتقد ما اعتقده رسول الله",
+   "en": "and that you believe what the Messenger of Allah believed,"
+  },
+  {
+   "s": 1343.6,
+   "e": 1346.1,
+   "ar": "صلى الله عليه وسلم",
+   "en": "peace and blessings be upon him,"
+  },
+  {
+   "s": 1346.1,
+   "e": 1351.0,
+   "ar": "وما اعتقده صحابة رسول الله",
+   "en": "and what the Companions of the Messenger of Allah,"
+  },
+  {
+   "s": 1351.0,
+   "e": 1353.7,
+   "ar": "صلى الله عليه وسلم",
+   "en": "peace and blessings be upon him, believed,"
+  },
+  {
+   "s": 1353.7,
+   "e": 1356.7,
+   "ar": "وخيار الأمة",
+   "en": "and the best of the Ummah."
+  },
+  {
+   "s": 1356.7,
+   "e": 1359.5,
+   "ar": "أعذكرات الآية شيخ",
+   "en": "I will repeat the verses, Shaykh."
+  },
+  {
+   "s": 1359.5,
+   "e": 1363.6,
+   "ar": "قال رحمه الله وقوله تعالى",
+   "en": "He, may Allah have mercy on him, said: \"And His saying, the Exalted:"
+  },
+  {
+   "s": 1363.6,
+   "e": 1369.3,
+   "ar": "وإن أحد من المشركين استجارك فأجره حتى يسمع كلام الله",
+   "en": "'And if anyone of the polytheists seeks your protection, then grant him protection so that he may hear the speech of Allah.'\" (9:6)"
+  },
+  {
+   "s": 1369.3,
+   "e": 1370.0,
+   "ar": "نعم",
+   "en": "Yes,"
+  },
+  {
+   "s": 1370.0,
+   "e": 1371.8,
+   "ar": "يعني",
+   "en": "meaning"
+  },
+  {
+   "s": 1371.8,
+   "e": 1375.3,
+   "ar": "إن طلب أحد من المشركين",
+   "en": "if anyone of the polytheists asks for"
+  },
+  {
+   "s": 1375.3,
+   "e": 1377.7,
+   "ar": "جوارك",
+   "en": "your protection,"
+  },
+  {
+   "s": 1377.7,
+   "e": 1379.8,
+   "ar": "وأمانك",
+   "en": "your security"
+  },
+  {
+   "s": 1379.8,
+   "e": 1384.9,
+   "ar": "وحمايتك له ليسمع كلام الله",
+   "en": "and your guarding of him so that he may hear the speech of Allah,"
+  },
+  {
+   "s": 1384.9,
+   "e": 1389.6,
+   "ar": "فأجره حتى يسمع كلام الله",
+   "en": "then grant him protection so that he may hear the speech of Allah,"
+  },
+  {
+   "s": 1389.6,
+   "e": 1393.6,
+   "ar": "وكلام الله هنا بالاتفاق هو القرآن",
+   "en": "and the speech of Allah here, by agreement, is the Quran,"
+  },
+  {
+   "s": 1393.6,
+   "e": 1396.0,
+   "ar": "هو القرآن",
+   "en": "it is the Quran,"
+  },
+  {
+   "s": 1396.0,
+   "e": 1399.5,
+   "ar": "فدلت هذه الآية",
+   "en": "so this verse indicates"
+  },
+  {
+   "s": 1399.5,
+   "e": 1402.5,
+   "ar": "دلالة بينة",
+   "en": "with a clear indication"
+  },
+  {
+   "s": 1402.5,
+   "e": 1405.6,
+   "ar": "على أن القرآن كلام الله",
+   "en": "that the Quran is the speech of Allah,"
+  },
+  {
+   "s": 1405.6,
+   "e": 1408.5,
+   "ar": "سبحانه وتعالى",
+   "en": "glorified and exalted is He,"
+  },
+  {
+   "s": 1408.5,
+   "e": 1416.0,
+   "ar": "لأن الله أضافه إلى نفسه إضافة الصفة إلى الموصوف",
+   "en": "because Allah attributed it to Himself as an attribute is attributed to the one described,"
+  },
+  {
+   "s": 1416.0,
+   "e": 1425.1,
+   "ar": "وهذا يدل على أنه صفة قائمة به سبحانه وتعالى",
+   "en": "and this indicates that it is an attribute subsisting in Him, glorified and exalted is He,"
+  },
+  {
+   "s": 1425.1,
+   "e": 1432.6,
+   "ar": "فالله عز وجل متصف بها",
+   "en": "so Allah, the Mighty and Majestic, is described by it,"
+  },
+  {
+   "s": 1432.6,
+   "e": 1440.2,
+   "ar": "كما تدل الآية على أن القرآن المسموع",
+   "en": "just as the verse indicates that the Quran which is heard,"
+  },
+  {
+   "s": 1440.2,
+   "e": 1444.5,
+   "ar": "الذي يسمعه الناس كلام الله",
+   "en": "which people hear, is the speech of Allah,"
+  },
+  {
+   "s": 1444.5,
+   "e": 1448.3,
+   "ar": "وأنه غير مخلوق",
+   "en": "and that it is uncreated,"
+  },
+  {
+   "s": 1448.3,
+   "e": 1450.6,
+   "ar": "ولا عبارة عن كلام الله",
+   "en": "not an expression of the speech of Allah,"
+  },
+  {
+   "s": 1450.6,
+   "e": 1452.6,
+   "ar": "ولا حكاية عن كلام الله",
+   "en": "nor a narration of the speech of Allah,"
+  },
+  {
+   "s": 1452.6,
+   "e": 1457.2,
+   "ar": "وإنما هو كلام الله",
+   "en": "but it is the speech of Allah,"
+  },
+  {
+   "s": 1457.2,
+   "e": 1459.9,
+   "ar": "سبحانه وتعالى",
+   "en": "glorified and exalted is He."
+  },
+  {
+   "s": 1459.9,
+   "e": 1461.3,
+   "ar": "يقول ابن جرير",
+   "en": "Ibn Jarir"
+  },
+  {
+   "s": 1461.3,
+   "e": 1464.4,
+   "ar": "الطبر رحمه الله عز وجل",
+   "en": "al-Tabari, may Allah, the Mighty and Majestic, have mercy on him, says:"
+  },
+  {
+   "s": 1464.4,
+   "e": 1466.9,
+   "ar": "يقول تعالى ذكره",
+   "en": "\"The Exalted says"
+  },
+  {
+   "s": 1466.9,
+   "e": 1470.3,
+   "ar": "لنبيه صلى الله عليه وسلم",
+   "en": "to His Prophet, peace and blessings be upon him:"
+  },
+  {
+   "s": 1470.3,
+   "e": 1475.4,
+   "ar": "وإن استأمنك يا محمد من المشركين",
+   "en": "If anyone, O Muhammad, of the polytheists"
+  },
+  {
+   "s": 1475.4,
+   "e": 1478.8,
+   "ar": "الذين أمرتك بقتالهم",
+   "en": "whom I commanded you to fight seeks security from you"
+  },
+  {
+   "s": 1478.8,
+   "e": 1484.6,
+   "ar": "ليسمع كلام الله منك وهو القرآن",
+   "en": "to hear the speech of Allah from you, which is the Quran"
+  },
+  {
+   "s": 1484.6,
+   "e": 1487.8,
+   "ar": "الذي أنزله الله عليه",
+   "en": "that Allah sent down upon him,"
+  },
+  {
+   "s": 1487.8,
+   "e": 1493.2,
+   "ar": "فأجره حتى يسمع كلام الله",
+   "en": "then grant him protection so that he may hear the speech of Allah"
+  },
+  {
+   "s": 1493.2,
+   "e": 1496.0,
+   "ar": "وتتلوه عليه",
+   "en": "and you recite it to him.\""
+  },
+  {
+   "s": 1496.0,
+   "e": 1503.9,
+   "ar": "إذن دلت هذه الآية على أن القرآن كلام الله",
+   "en": "So this verse indicates that the Quran is the speech of Allah"
+  },
+  {
+   "s": 1503.9,
+   "e": 1507.3,
+   "ar": "وأن الله متكلم",
+   "en": "and that Allah speaks,"
+  },
+  {
+   "s": 1507.3,
+   "e": 1512.8,
+   "ar": "وعلى أن الذي يسمع هو كلام الله",
+   "en": "and that what is heard is the speech of Allah,"
+  },
+  {
+   "s": 1512.8,
+   "e": 1519.4,
+   "ar": "فعندما نسمع القرآن فنحن نسمع كلام الله",
+   "en": "so when we hear the Quran we hear the speech of Allah:"
+  },
+  {
+   "s": 1519.4,
+   "e": 1526.0,
+   "ar": "المتلو كلام الباري",
+   "en": "what is recited is the speech of the Creator"
+  },
+  {
+   "s": 1526.0,
+   "e": 1530.1,
+   "ar": "والصوت صوت القاري",
+   "en": "and the voice is the voice of the reciter,"
+  },
+  {
+   "s": 1530.1,
+   "e": 1542.5,
+   "ar": "فالقراء عندما يقرؤون القرآن يسمعوننا كلام الله سبحانه وتعالى",
+   "en": "so the reciters when they recite the Quran make us hear the speech of Allah, glorified and exalted is He."
+  },
+  {
+   "s": 1542.5,
+   "e": 1546.6,
+   "ar": "قال رحمه الله وقوله تعالى",
+   "en": "He, may Allah have mercy on him, said: \"And His saying, the Exalted:"
+  },
+  {
+   "s": 1546.6,
+   "e": 1554.0,
+   "ar": "وقد كان فريق منهم يسمعون كلام الله ثم يحرفونه من بعد ما عقلوه وهم يعلمون",
+   "en": "'While a party of them used to hear the speech of Allah and then distort it after they had understood it, while they were knowing?'\" (2:75)"
+  },
+  {
+   "s": 1554.0,
+   "e": 1561.4,
+   "ar": "نعم هذا تيئيس من إسلام طائفة من أهل الكتاب",
+   "en": "Yes, this is causing despair of the acceptance of Islam by a group of the People of the Book:"
+  },
+  {
+   "s": 1561.4,
+   "e": 1572.1,
+   "ar": "وقد كان فريق من أهل الكتاب يسمعون كلام الله",
+   "en": "a party of the People of the Book used to hear the speech of Allah,"
+  },
+  {
+   "s": 1572.1,
+   "e": 1577.7,
+   "ar": "وكلام الله ناء للعلماء في ثلاثة أقوال",
+   "en": "and regarding \"the speech of Allah\" here the scholars have three sayings:"
+  },
+  {
+   "s": 1577.7,
+   "e": 1582.2,
+   "ar": "كلام الله هو التوراة",
+   "en": "the speech of Allah is the Torah,"
+  },
+  {
+   "s": 1582.2,
+   "e": 1586.2,
+   "ar": "يعني كلام الله ناء هو التوراة",
+   "en": "meaning \"the speech of Allah\" here is the Torah,"
+  },
+  {
+   "s": 1586.2,
+   "e": 1587.1,
+   "ar": "هذا قول",
+   "en": "this is one saying,"
+  },
+  {
+   "s": 1587.1,
+   "e": 1598.7,
+   "ar": "القول الثاني كلام الله ما كلم الله به موسى عندما بعثه إلى فرعون",
+   "en": "the second saying: the speech of Allah is what Allah spoke to Musa with when He sent him to Fir'awn,"
+  },
+  {
+   "s": 1598.7,
+   "e": 1609.7,
+   "ar": "والقول الثالث كلام الله هنا هو القرآن",
+   "en": "and the third saying: the speech of Allah here is the Quran,"
+  },
+  {
+   "s": 1609.7,
+   "e": 1621.4,
+   "ar": "ثم يحرفونه من بعد ما عقلوه وعلموه",
+   "en": "\"and then distort it after they had understood it\" and known it,"
+  },
+  {
+   "s": 1621.4,
+   "e": 1625.3,
+   "ar": "وهم يعلمون أنه كلام الله",
+   "en": "while they know it is the speech of Allah,"
+  },
+  {
+   "s": 1625.3,
+   "e": 1629.9,
+   "ar": "أنه كلام الله وأنهم يحرفونه",
+   "en": "that it is the speech of Allah and that they are distorting it,"
+  },
+  {
+   "s": 1629.9,
+   "e": 1632.9,
+   "ar": "وفي هذه الآية من الدلالة",
+   "en": "and in this verse is an indication"
+  },
+  {
+   "s": 1632.9,
+   "e": 1636.5,
+   "ar": "على المقصود ما في الآية السابقة",
+   "en": "of the intended point like that in the previous verse:"
+  },
+  {
+   "s": 1636.5,
+   "e": 1640.8,
+   "ar": "فإن الله يتكلم",
+   "en": "that Allah speaks,"
+  },
+  {
+   "s": 1640.8,
+   "e": 1644.8,
+   "ar": "سواء قلنا إن كلام الله هنا هو التوراة",
+   "en": "whether we say that the speech of Allah here is the Torah,"
+  },
+  {
+   "s": 1644.8,
+   "e": 1647.9,
+   "ar": "فإنه يدل على أن التوراة كلام الله",
+   "en": "for it indicates that the Torah is the speech of Allah,"
+  },
+  {
+   "s": 1647.9,
+   "e": 1649.2,
+   "ar": "يعني من كلام الله",
+   "en": "that is, of the speech of Allah,"
+  },
+  {
+   "s": 1649.2,
+   "e": 1655.5,
+   "ar": "أو قلنا إنه ما سمعه موسى من الله في الوادي",
+   "en": "or we say it is what Musa heard from Allah in the valley,"
+  },
+  {
+   "s": 1655.5,
+   "e": 1660.3,
+   "ar": "فطلب فريق من اليهود أن يسمعوه",
+   "en": "and a party of the Jews asked to hear it,"
+  },
+  {
+   "s": 1660.3,
+   "e": 1664.8,
+   "ar": "على طريقتهم في التعنت مع أنبيائهم",
+   "en": "in their way of being obstinate with their prophets,"
+  },
+  {
+   "s": 1664.8,
+   "e": 1671.1,
+   "ar": "فأسمعهم الله ما قاله لموسى عليه السلام عندما بعثه",
+   "en": "so Allah made them hear what He had said to Musa, peace be upon him, when He sent him,"
+  },
+  {
+   "s": 1671.1,
+   "e": 1675.3,
+   "ar": "أو قلنا إن القرآن كلام الله",
+   "en": "or we say the Quran is the speech of Allah,"
+  },
+  {
+   "s": 1675.3,
+   "e": 1678.1,
+   "ar": "فإنه يدل على المقصود",
+   "en": "for it indicates the intended point,"
+  },
+  {
+   "s": 1678.1,
+   "e": 1685.2,
+   "ar": "لأن الله أضافه إلى نفسه إضافة الصفة إلى الموصوف",
+   "en": "because Allah attributed it to Himself as an attribute is attributed to the one described,"
+  },
+  {
+   "s": 1685.2,
+   "e": 1693.3,
+   "ar": "وهذا يدل على أن الله متصف بصفة الكلام قطعا",
+   "en": "and this indicates that Allah is certainly described with the attribute of speech"
+  },
+  {
+   "s": 1693.3,
+   "e": 1696.7,
+   "ar": "وعلى أن الله يتكلم متى شاء",
+   "en": "and that Allah speaks when He wills,"
+  },
+  {
+   "s": 1696.7,
+   "e": 1706.5,
+   "ar": "فالكلام كما قلنا صفة ذات وصفة فعل اختيارية",
+   "en": "for speech, as we said, is an attribute of essence and an attribute of chosen action:"
+  },
+  {
+   "s": 1706.5,
+   "e": 1709.8,
+   "ar": "يتكلم الله متى شاء",
+   "en": "Allah speaks when He wills,"
+  },
+  {
+   "s": 1709.8,
+   "e": 1716.7,
+   "ar": "فالله عز وجل عندما شاء",
+   "en": "so Allah, the Mighty and Majestic, when He willed"
+  },
+  {
+   "s": 1716.7,
+   "e": 1721.3,
+   "ar": "أن يوحي التوراة إلى موسى عليه السلام",
+   "en": "to reveal the Torah to Musa, peace be upon him,"
+  },
+  {
+   "s": 1721.3,
+   "e": 1722.4,
+   "ar": "تكلم بها",
+   "en": "spoke it"
+  },
+  {
+   "s": 1722.4,
+   "e": 1725.3,
+   "ar": "وأنزلها على موسى عليه السلام",
+   "en": "and sent it down upon Musa, peace be upon him,"
+  },
+  {
+   "s": 1725.3,
+   "e": 1727.5,
+   "ar": "وعندما شاء",
+   "en": "and when He willed"
+  },
+  {
+   "s": 1727.5,
+   "e": 1733.2,
+   "ar": "أن ينزل القرآن على محمد صلى الله عليه وسلم",
+   "en": "to send down the Quran to Muhammad, peace and blessings be upon him,"
+  },
+  {
+   "s": 1733.2,
+   "e": 1735.0,
+   "ar": "تكلم بالقرآن",
+   "en": "He spoke the Quran"
+  },
+  {
+   "s": 1735.0,
+   "e": 1740.1,
+   "ar": "وأنزله على محمد صلى الله عليه",
+   "en": "and sent it down upon Muhammad, peace and blessings"
+  },
+  {
+   "s": 1740.1,
+   "e": 1742.4,
+   "ar": "وسلم",
+   "en": "be upon him."
+  },
+  {
+   "s": 1742.4,
+   "e": 1744.1,
+   "ar": "نعم",
+   "en": "Yes."
+  },
+  {
+   "s": 1744.1,
+   "e": 1749.8,
+   "ar": "قوله تعالى يريدون أن يبدلوا كلام الله",
+   "en": "His saying, the Exalted: \"They wish to change the speech of Allah."
+  },
+  {
+   "s": 1749.8,
+   "e": 1751.4,
+   "ar": "قل لن تتبعونا",
+   "en": "Say: You will not follow us.\" (48:15)"
+  },
+  {
+   "s": 1751.4,
+   "e": 1757.1,
+   "ar": "أن يقول أولئك الأعراب",
+   "en": "That is, that those Bedouins"
+  },
+  {
+   "s": 1757.1,
+   "e": 1760.4,
+   "ar": "الذين تخلفوا عن رسول الله",
+   "en": "who stayed behind from the Messenger of Allah,"
+  },
+  {
+   "s": 1760.4,
+   "e": 1763.1,
+   "ar": "صلى الله عليه وسلم",
+   "en": "peace and blessings be upon him, say:"
+  },
+  {
+   "s": 1763.1,
+   "e": 1764.8,
+   "ar": "فأخبر الله",
+   "en": "so Allah informed"
+  },
+  {
+   "s": 1764.8,
+   "e": 1770.7,
+   "ar": "أنهم لا يخرجون مع محمد صلى الله عليه وسلم",
+   "en": "that they would not go out with Muhammad, peace and blessings be upon him,"
+  },
+  {
+   "s": 1770.7,
+   "e": 1774.6,
+   "ar": "ولا ينالون الغنيمة معه",
+   "en": "and would not obtain the spoils with him;"
+  },
+  {
+   "s": 1774.6,
+   "e": 1780.8,
+   "ar": "يقول أولئك الأعراب للنبي صلى الله عليه وسلم",
+   "en": "those Bedouins say to the Prophet, peace and blessings be upon him:"
+  },
+  {
+   "s": 1780.8,
+   "e": 1783.4,
+   "ar": "اتركنا نخرج معكم",
+   "en": "\"Let us go out with you.\""
+  },
+  {
+   "s": 1783.4,
+   "e": 1790.2,
+   "ar": "يريدون أن يبدلوا كلام الله",
+   "en": "They wish to change the speech of Allah,"
+  },
+  {
+   "s": 1790.2,
+   "e": 1797.5,
+   "ar": "إذا ما أوحاه الله إلى نبيه صلى الله عليه وسلم",
+   "en": "that is, what Allah revealed to His Prophet, peace and blessings be upon him,"
+  },
+  {
+   "s": 1797.5,
+   "e": 1801.3,
+   "ar": "من أنهم لا يخرجون معه",
+   "en": "that they would not go out with him"
+  },
+  {
+   "s": 1801.3,
+   "e": 1804.2,
+   "ar": "ولا ينالون الغنيمة",
+   "en": "nor obtain the spoils:"
+  },
+  {
+   "s": 1804.2,
+   "e": 1807.0,
+   "ar": "كلام الله",
+   "en": "the speech of Allah,"
+  },
+  {
+   "s": 1807.0,
+   "e": 1812.6,
+   "ar": "وهؤلاء الأعراب المتخلفون",
+   "en": "and these Bedouins who stayed behind"
+  },
+  {
+   "s": 1812.6,
+   "e": 1815.9,
+   "ar": "عن رسول الله صلى الله عليه وسلم",
+   "en": "from the Messenger of Allah, peace and blessings be upon him,"
+  },
+  {
+   "s": 1815.9,
+   "e": 1821.1,
+   "ar": "يريدون أن يبدلوا كلام الله",
+   "en": "wish to change the speech of Allah,"
+  },
+  {
+   "s": 1821.1,
+   "e": 1823.8,
+   "ar": "سبحانه وتعالى",
+   "en": "glorified and exalted is He,"
+  },
+  {
+   "s": 1823.8,
+   "e": 1828.8,
+   "ar": "ولذلك قال الله عز وجل",
+   "en": "and therefore Allah, the Mighty and Majestic, said"
+  },
+  {
+   "s": 1828.8,
+   "e": 1834.0,
+   "ar": "لنبيه صلى الله عليه وسلم",
+   "en": "to His Prophet, peace and blessings be upon him,"
+  },
+  {
+   "s": 1834.0,
+   "e": 1837.5,
+   "ar": "هذا الأمر العظيم",
+   "en": "this great matter,"
+  },
+  {
+   "s": 1837.5,
+   "e": 1841.3,
+   "ar": "وهذا يدل على المقصود",
+   "en": "and this indicates the intended point,"
+  },
+  {
+   "s": 1841.3,
+   "e": 1845.6,
+   "ar": "وهو أن القرآن كلام الله",
+   "en": "which is that the Quran is the speech of Allah,"
+  },
+  {
+   "s": 1845.6,
+   "e": 1852.6,
+   "ar": "فإن هذا الخبر الذي قاله الله من قبل موجود في القرآن",
+   "en": "for this report which Allah said beforehand is found in the Quran,"
+  },
+  {
+   "s": 1852.6,
+   "e": 1857.2,
+   "ar": "فهو كلام الله عز وجل",
+   "en": "so it is the speech of Allah, the Mighty and Majestic,"
+  },
+  {
+   "s": 1857.2,
+   "e": 1864.4,
+   "ar": "وعلى أن الله يتكلم ما يشاء",
+   "en": "and that Allah speaks what He wills."
+  },
+  {
+   "s": 1864.4,
+   "e": 1865.5,
+   "ar": "نعم",
+   "en": "Yes."
+  },
+  {
+   "s": 1865.5,
+   "e": 1867.8,
+   "ar": "وقوله تعالى",
+   "en": "\"And His saying, the Exalted:"
+  },
+  {
+   "s": 1867.8,
+   "e": 1882.3,
+   "ar": "واتل ما أوحي إليك من كتاب ربك لا مبدل لكلماته",
+   "en": "'And recite what has been revealed to you of the Book of your Lord; there is no changer of His words.'\" (18:27)"
+  },
+  {
+   "s": 1882.3,
+   "e": 1889.8,
+   "ar": "فهذا القرآن المكتوب كلام الله سبحانه وتعالى",
+   "en": "So this written Quran is the speech of Allah, glorified and exalted is He,"
+  },
+  {
+   "s": 1889.8,
+   "e": 1896.2,
+   "ar": "والمعلوم عند العقلاء كافة",
+   "en": "and it is known to all the rational"
+  },
+  {
+   "s": 1896.2,
+   "e": 1899.1,
+   "ar": "أن الذي يكتب هو الكلام",
+   "en": "that what is written is speech,"
+  },
+  {
+   "s": 1899.1,
+   "e": 1903.9,
+   "ar": "أن الذي يكتب هو الكلام",
+   "en": "that what is written is speech,"
+  },
+  {
+   "s": 1903.9,
+   "e": 1909.2,
+   "ar": "فكونه كتابا يدل على أنه كلام",
+   "en": "so its being a book indicates that it is speech,"
+  },
+  {
+   "s": 1909.2,
+   "e": 1912.4,
+   "ar": "وهو كلام الله",
+   "en": "and it is the speech of Allah"
+  },
+  {
+   "s": 1912.4,
+   "e": 1917.3,
+   "ar": "لأن الله قال لا مبدل لكلماته",
+   "en": "because Allah said \"there is no changer of His words,\""
+  },
+  {
+   "s": 1917.3,
+   "e": 1919.5,
+   "ar": "أي لكلمات ربك",
+   "en": "that is, of the words of your Lord,"
+  },
+  {
+   "s": 1919.5,
+   "e": 1922.5,
+   "ar": "إذن القرآن كلام الله",
+   "en": "so the Quran is the speech of Allah,"
+  },
+  {
+   "s": 1922.5,
+   "e": 1925.1,
+   "ar": "سبحانه وتعالى",
+   "en": "glorified and exalted is He,"
+  },
+  {
+   "s": 1925.1,
+   "e": 1927.5,
+   "ar": "تكلم به",
+   "en": "He spoke it."
+  },
+  {
+   "s": 1927.5,
+   "e": 1929.4,
+   "ar": "انتبهوا لدلالة هذه الآية",
+   "en": "Pay attention to the indication of this verse,"
+  },
+  {
+   "s": 1929.4,
+   "e": 1934.3,
+   "ar": "لأن هنا الدلالة",
+   "en": "because here the indication"
+  },
+  {
+   "s": 1934.3,
+   "e": 1935.4,
+   "ar": "في",
+   "en": "is in"
+  },
+  {
+   "s": 1935.4,
+   "e": 1938.3,
+   "ar": "كون القرآن كتابا",
+   "en": "the Quran's being a book,"
+  },
+  {
+   "s": 1938.3,
+   "e": 1941.3,
+   "ar": "لأن الذي يتلوه النبي صلى الله عليه وسلم",
+   "en": "because what the Prophet, peace and blessings be upon him, recites"
+  },
+  {
+   "s": 1941.3,
+   "e": 1942.1,
+   "ar": "هو القرآن",
+   "en": "is the Quran,"
+  },
+  {
+   "s": 1942.1,
+   "e": 1945.4,
+   "ar": "وكونه كتابا",
+   "en": "and its being a book"
+  },
+  {
+   "s": 1945.4,
+   "e": 1947.5,
+   "ar": "يدل على أنه كلام",
+   "en": "indicates that it is speech,"
+  },
+  {
+   "s": 1947.5,
+   "e": 1950.3,
+   "ar": "لأن الذي يكتب",
+   "en": "because what is written"
+  },
+  {
+   "s": 1950.3,
+   "e": 1952.0,
+   "ar": "هو الكلام",
+   "en": "is speech,"
+  },
+  {
+   "s": 1952.0,
+   "e": 1954.2,
+   "ar": "الذي يكتب كتابه",
+   "en": "what is written as a book"
+  },
+  {
+   "s": 1954.2,
+   "e": 1956.7,
+   "ar": "هو الكلام غير الكلام مما أن يرسم",
+   "en": "is speech; other than speech is only drawn,"
+  },
+  {
+   "s": 1956.7,
+   "e": 1958.0,
+   "ar": "أو نحو ذلك",
+   "en": "or the like,"
+  },
+  {
+   "s": 1958.0,
+   "e": 1959.2,
+   "ar": "أما الذي يكتب",
+   "en": "but what is written as a book"
+  },
+  {
+   "s": 1959.2,
+   "e": 1962.5,
+   "ar": "فهو الكلام وهو كلام الله",
+   "en": "is speech, and it is the speech of Allah"
+  },
+  {
+   "s": 1962.5,
+   "e": 1964.0,
+   "ar": "لأن الله قال",
+   "en": "because Allah said"
+  },
+  {
+   "s": 1964.0,
+   "e": 1967.5,
+   "ar": "لا مبدل لكلماته",
+   "en": "\"there is no changer of His words.\""
+  },
+  {
+   "s": 1967.5,
+   "e": 1968.3,
+   "ar": "نعم",
+   "en": "Yes."
+  },
+  {
+   "s": 1968.3,
+   "e": 1970.9,
+   "ar": "وقوله تعالى",
+   "en": "\"And His saying, the Exalted:"
+  },
+  {
+   "s": 1970.9,
+   "e": 1974.7,
+   "ar": "إن هذا القرآن يقص على بني إسرائيل أكثر",
+   "en": "'Indeed this Quran relates to the Children of Israel most"
+  },
+  {
+   "s": 1974.7,
+   "e": 1976.5,
+   "ar": "الذي هم فيه يختلفون",
+   "en": "of that over which they differ.'\" (27:76)"
+  },
+  {
+   "s": 1976.5,
+   "e": 1977.1,
+   "ar": "نعم",
+   "en": "Yes,"
+  },
+  {
+   "s": 1977.1,
+   "e": 1988.0,
+   "ar": "إن هذا القرآن الذي أنزله الله عز وجل على نبيه صلى الله عليه وسلم",
+   "en": "indeed this Quran which Allah, the Mighty and Majestic, sent down upon His Prophet, peace and blessings be upon him,"
+  },
+  {
+   "s": 1988.0,
+   "e": 1995.4,
+   "ar": "يقص على بني إسرائيل أكثر الذي يختلفون فيه",
+   "en": "relates to the Children of Israel most of that over which they differ"
+  },
+  {
+   "s": 1995.4,
+   "e": 2000.3,
+   "ar": "وتضطرب أخبارهم عنه",
+   "en": "and about which their reports are confused,"
+  },
+  {
+   "s": 2000.3,
+   "e": 2005.7,
+   "ar": "أو يختلقون خلاف الحق فيه",
+   "en": "or about which they fabricate contrary to the truth,"
+  },
+  {
+   "s": 2005.7,
+   "e": 2011.9,
+   "ar": "فإن القرآن يكشف الحق فيه",
+   "en": "for the Quran reveals the truth about it"
+  },
+  {
+   "s": 2011.9,
+   "e": 2016.3,
+   "ar": "ويخبر عن الحق فيه",
+   "en": "and informs of the truth about it,"
+  },
+  {
+   "s": 2016.3,
+   "e": 2021.9,
+   "ar": "فدلت هذه الآية على أن القرآن كلام الله",
+   "en": "so this verse indicates that the Quran is the speech of Allah,"
+  },
+  {
+   "s": 2021.9,
+   "e": 2026.5,
+   "ar": "تكلم به عندما شاء",
+   "en": "He spoke it when He willed,"
+  },
+  {
+   "s": 2026.5,
+   "e": 2038.9,
+   "ar": "فإن القرآن يقص والقصص باتفاق العقلاء",
+   "en": "for the Quran narrates, and narration, by the agreement of the rational,"
+  },
+  {
+   "s": 2038.9,
+   "e": 2040.9,
+   "ar": "إنما تكون بالكلام",
+   "en": "is only by speech,"
+  },
+  {
+   "s": 2040.9,
+   "e": 2044.9,
+   "ar": "إنما تكون",
+   "en": "it is only"
+  },
+  {
+   "s": 2044.9,
+   "e": 2046.9,
+   "ar": "بالكلام",
+   "en": "by speech,"
+  },
+  {
+   "s": 2046.9,
+   "e": 2050.9,
+   "ar": "والذي يقص في القرآن",
+   "en": "and the One who narrates in the Quran"
+  },
+  {
+   "s": 2050.9,
+   "e": 2051.7,
+   "ar": "هو الله",
+   "en": "is Allah,"
+  },
+  {
+   "s": 2051.7,
+   "e": 2054.4,
+   "ar": "سبحانه وتعالى",
+   "en": "glorified and exalted is He,"
+  },
+  {
+   "s": 2054.4,
+   "e": 2055.6,
+   "ar": "إذن",
+   "en": "so"
+  },
+  {
+   "s": 2055.6,
+   "e": 2059.3,
+   "ar": "الله تكلم بالقرآن",
+   "en": "Allah spoke the Quran,"
+  },
+  {
+   "s": 2059.3,
+   "e": 2063.3,
+   "ar": "فهو سبحانه وتعالى",
+   "en": "for He, glorified and exalted is He,"
+  },
+  {
+   "s": 2063.3,
+   "e": 2064.6,
+   "ar": "يقص",
+   "en": "narrates;"
+  },
+  {
+   "s": 2064.6,
+   "e": 2067.6,
+   "ar": "قال الله عز وجل",
+   "en": "Allah, the Mighty and Majestic, said:"
+  },
+  {
+   "s": 2067.6,
+   "e": 2069.9,
+   "ar": "نحن نقص عليك",
+   "en": "\"We relate to you"
+  },
+  {
+   "s": 2069.9,
+   "e": 2071.7,
+   "ar": "أحسن القصص",
+   "en": "the best of stories"
+  },
+  {
+   "s": 2071.7,
+   "e": 2075.7,
+   "ar": "بما أوحينا",
+   "en": "in what We have revealed"
+  },
+  {
+   "s": 2075.7,
+   "e": 2078.2,
+   "ar": "إليك هذا القرآن",
+   "en": "to you of this Quran.\" (12:3)"
+  },
+  {
+   "s": 2078.2,
+   "e": 2079.7,
+   "ar": "إذن الله",
+   "en": "So Allah,"
+  },
+  {
+   "s": 2079.7,
+   "e": 2081.0,
+   "ar": "عز وجل",
+   "en": "the Mighty and Majestic,"
+  },
+  {
+   "s": 2081.0,
+   "e": 2084.1,
+   "ar": "يقص على النبي صلى الله عليه وسلم",
+   "en": "narrates to the Prophet, peace and blessings be upon him,"
+  },
+  {
+   "s": 2084.1,
+   "e": 2085.3,
+   "ar": "أحسن القصص",
+   "en": "the best of stories"
+  },
+  {
+   "s": 2085.3,
+   "e": 2086.2,
+   "ar": "في القرآن",
+   "en": "in the Quran,"
+  },
+  {
+   "s": 2086.2,
+   "e": 2089.4,
+   "ar": "وكما قلنا القصص",
+   "en": "and as we said, narration"
+  },
+  {
+   "s": 2089.4,
+   "e": 2091.4,
+   "ar": "لا تكون إلا",
+   "en": "is only"
+  },
+  {
+   "s": 2091.4,
+   "e": 2092.8,
+   "ar": "بالكلام",
+   "en": "by speech,"
+  },
+  {
+   "s": 2092.8,
+   "e": 2095.6,
+   "ar": "إذن ربنا سبحانه",
+   "en": "so our Lord, glorified"
+  },
+  {
+   "s": 2095.6,
+   "e": 2096.5,
+   "ar": "وتعالى",
+   "en": "and exalted is He,"
+  },
+  {
+   "s": 2096.5,
+   "e": 2098.8,
+   "ar": "تكلم بالقرآن",
+   "en": "spoke the Quran,"
+  },
+  {
+   "s": 2098.8,
+   "e": 2106.9,
+   "ar": "والقرآن كلام الله سبحانه وتعالى",
+   "en": "and the Quran is the speech of Allah, glorified and exalted is He."
+  },
+  {
+   "s": 2106.9,
+   "e": 2112.1,
+   "ar": "وقوله تعالى وهذا كتاب أنزلناه مبارك",
+   "en": "\"And His saying, the Exalted: 'And this is a Book which We have sent down, blessed.'\" (6:92)"
+  },
+  {
+   "s": 2112.1,
+   "e": 2117.7,
+   "ar": "نعم وهذا واسم الإشارة يكون للموجود",
+   "en": "Yes, \"and this\": the demonstrative is for what exists,"
+  },
+  {
+   "s": 2117.7,
+   "e": 2128.3,
+   "ar": "هذا الذي أنزل إليك كتاب وهو القرآن بالاتفاق",
+   "en": "\"this which was sent down to you is a Book,\" and it is the Quran by agreement,"
+  },
+  {
+   "s": 2128.3,
+   "e": 2131.4,
+   "ar": "وكما قلت قبل قليل",
+   "en": "and as I said a little while ago,"
+  },
+  {
+   "s": 2131.4,
+   "e": 2133.4,
+   "ar": "الذي يكتب هو الكلام",
+   "en": "what is written is speech,"
+  },
+  {
+   "s": 2133.4,
+   "e": 2137.6,
+   "ar": "إذن القرآن",
+   "en": "so the Quran"
+  },
+  {
+   "s": 2137.6,
+   "e": 2139.4,
+   "ar": "كلام",
+   "en": "is speech,"
+  },
+  {
+   "s": 2139.4,
+   "e": 2142.3,
+   "ar": "وهو كلام من",
+   "en": "and whose speech is it?"
+  },
+  {
+   "s": 2142.3,
+   "e": 2144.2,
+   "ar": "كلام من أنزله",
+   "en": "The speech of the One who sent it down:"
+  },
+  {
+   "s": 2144.2,
+   "e": 2147.1,
+   "ar": "الله",
+   "en": "Allah,"
+  },
+  {
+   "s": 2147.1,
+   "e": 2149.3,
+   "ar": "سبحانه وتعالى",
+   "en": "glorified and exalted is He,"
+  },
+  {
+   "s": 2149.3,
+   "e": 2150.4,
+   "ar": "لأن الله قال",
+   "en": "because Allah said"
+  },
+  {
+   "s": 2150.4,
+   "e": 2152.7,
+   "ar": "أنزلناه",
+   "en": "\"We have sent it down,\""
+  },
+  {
+   "s": 2152.7,
+   "e": 2155.6,
+   "ar": "فالذي أنزله هو الله",
+   "en": "so the One who sent it down is Allah,"
+  },
+  {
+   "s": 2155.6,
+   "e": 2157.8,
+   "ar": "سبحانه",
+   "en": "glorified"
+  },
+  {
+   "s": 2157.8,
+   "e": 2159.7,
+   "ar": "وتعالى",
+   "en": "and exalted is He."
+  },
+  {
+   "s": 2159.7,
+   "e": 2161.6,
+   "ar": "مبارك",
+   "en": "\"Blessed\":"
+  },
+  {
+   "s": 2161.6,
+   "e": 2164.8,
+   "ar": "فالقرآن كله بركة",
+   "en": "the whole Quran is blessing,"
+  },
+  {
+   "s": 2164.8,
+   "e": 2168.8,
+   "ar": "والقرآن سبب البركة",
+   "en": "and the Quran is a cause of blessing,"
+  },
+  {
+   "s": 2168.8,
+   "e": 2174.3,
+   "ar": "والله من أراد البركة من الله",
+   "en": "and by Allah, whoever wants blessing from Allah"
+  },
+  {
+   "s": 2174.3,
+   "e": 2176.4,
+   "ar": "فعليه بكلام الله",
+   "en": "must hold to the speech of Allah."
+  },
+  {
+   "s": 2176.4,
+   "e": 2180.3,
+   "ar": "إن أردت البركة في وقتك",
+   "en": "If you want blessing in your time,"
+  },
+  {
+   "s": 2180.3,
+   "e": 2182.5,
+   "ar": "فاعتني بالقرآن",
+   "en": "then attend to the Quran,"
+  },
+  {
+   "s": 2182.5,
+   "e": 2185.8,
+   "ar": "تجد من البركة",
+   "en": "you will find of blessing"
+  },
+  {
+   "s": 2185.8,
+   "e": 2190.3,
+   "ar": "ما لا يجده الفئام من الناس",
+   "en": "what multitudes of people do not find,"
+  },
+  {
+   "s": 2190.3,
+   "e": 2201.6,
+   "ar": "ولذلك كان بعض السلف يحرص على أن يبدأ يومه بقراءة القرآن",
+   "en": "and therefore some of the Salaf were keen to begin their day with reciting the Quran,"
+  },
+  {
+   "s": 2201.6,
+   "e": 2204.3,
+   "ar": "إما قبل الفجر وإما بعد الفجر",
+   "en": "either before Fajr or after Fajr,"
+  },
+  {
+   "s": 2204.3,
+   "e": 2211.1,
+   "ar": "وفي ذلك بركة في الوقت",
+   "en": "and in that is blessing in time,"
+  },
+  {
+   "s": 2211.1,
+   "e": 2214.6,
+   "ar": "عظيمة جدا",
+   "en": "very great,"
+  },
+  {
+   "s": 2214.6,
+   "e": 2218.9,
+   "ar": "وكلما أكثرت من قراءة القرآن",
+   "en": "and the more you recite the Quran,"
+  },
+  {
+   "s": 2218.9,
+   "e": 2222.3,
+   "ar": "كلما بارك الله لك في الوقت",
+   "en": "the more Allah blesses you in time,"
+  },
+  {
+   "s": 2222.3,
+   "e": 2228.4,
+   "ar": "فعجب قول بعض إخواننا",
+   "en": "so the saying of some of our brothers is amazing:"
+  },
+  {
+   "s": 2228.4,
+   "e": 2233.4,
+   "ar": "إذا قلت له لما لا تكثر من قراءة القرآن",
+   "en": "if you say to him \"why do you not recite the Quran a lot?\""
+  },
+  {
+   "s": 2233.4,
+   "e": 2234.4,
+   "ar": "قال ما عندي وقت",
+   "en": "he says \"I have no time.\""
+  },
+  {
+   "s": 2234.4,
+   "e": 2240.6,
+   "ar": "عدم قراءتك للقرآن سبب لضيق الوقت",
+   "en": "Your not reciting the Quran is a cause of the narrowness of time,"
+  },
+  {
+   "s": 2240.6,
+   "e": 2247.0,
+   "ar": "وقراءتك للقرآن سبب للبركة في الوقت",
+   "en": "and your reciting the Quran is a cause of blessing in time,"
+  },
+  {
+   "s": 2247.0,
+   "e": 2250.3,
+   "ar": "مع أنها دعوة كاذبة",
+   "en": "although it is a false claim,"
+  },
+  {
+   "s": 2250.3,
+   "e": 2253.8,
+   "ar": "فكم نضيع من أوقاتنا",
+   "en": "for how much of our time we waste,"
+  },
+  {
+   "s": 2253.8,
+   "e": 2256.5,
+   "ar": "الكثير والكثير",
+   "en": "very much,"
+  },
+  {
+   "s": 2256.5,
+   "e": 2257.9,
+   "ar": "وأنا قلت مرارا",
+   "en": "and I have said repeatedly"
+  },
+  {
+   "s": 2257.9,
+   "e": 2259.5,
+   "ar": "في حالنا اليوم",
+   "en": "about our state today:"
+  },
+  {
+   "s": 2259.5,
+   "e": 2260.9,
+   "ar": "والله",
+   "en": "by Allah,"
+  },
+  {
+   "s": 2260.9,
+   "e": 2263.7,
+   "ar": "لو جعلنا للقرآن",
+   "en": "if we gave the Quran"
+  },
+  {
+   "s": 2263.7,
+   "e": 2266.9,
+   "ar": "نصف ما نجعله للجوال",
+   "en": "half of what we give the mobile,"
+  },
+  {
+   "s": 2266.9,
+   "e": 2268.6,
+   "ar": "للهاتف هذا",
+   "en": "this phone"
+  },
+  {
+   "s": 2268.6,
+   "e": 2270.4,
+   "ar": "الذي في أيدينا",
+   "en": "which is in our hands,"
+  },
+  {
+   "s": 2270.4,
+   "e": 2271.5,
+   "ar": "أو ربعه",
+   "en": "or a quarter of it"
+  },
+  {
+   "s": 2271.5,
+   "e": 2272.9,
+   "ar": "أو خمسه",
+   "en": "or a fifth,"
+  },
+  {
+   "s": 2272.9,
+   "e": 2276.5,
+   "ar": "لختمنا في أيام يسيرة",
+   "en": "we would complete it in a few days."
+  },
+  {
+   "s": 2276.5,
+   "e": 2280.3,
+   "ar": "هذه الدعوة",
+   "en": "This claim,"
+  },
+  {
+   "s": 2280.3,
+   "e": 2283.7,
+   "ar": "مع كونها كاذبة في ذاتها",
+   "en": "despite being false in itself"
+  },
+  {
+   "s": 2283.7,
+   "e": 2287.8,
+   "ar": "ما عندي وقت هذه ليست صحيحة",
+   "en": "(\"I have no time\" is not true),"
+  },
+  {
+   "s": 2287.8,
+   "e": 2289.1,
+   "ar": "ومع ذلك",
+   "en": "and despite that,"
+  },
+  {
+   "s": 2289.1,
+   "e": 2295.2,
+   "ar": "فإن نقول إن عدم قراءة القرآن سبب لضيق الوقت",
+   "en": "we say that not reciting the Quran is a cause of narrowness of time"
+  },
+  {
+   "s": 2295.2,
+   "e": 2301.7,
+   "ar": "وإن قراءة القرآن سبب للبركة في الوقت",
+   "en": "and reciting the Quran is a cause of blessing in time."
+  },
+  {
+   "s": 2301.7,
+   "e": 2310.1,
+   "ar": "إن أردت البركة في بيتك فاقرأ القرآن فيه",
+   "en": "If you want blessing in your house, recite the Quran in it,"
+  },
+  {
+   "s": 2312.2,
+   "e": 2314.8,
+   "ar": "وعلم زوجتك أن تقرأ القرآن",
+   "en": "and teach your wife to recite the Quran"
+  },
+  {
+   "s": 2314.8,
+   "e": 2318.3,
+   "ar": "وأبنائك أن يقرأوا القرآن",
+   "en": "and your children to recite the Quran;"
+  },
+  {
+   "s": 2318.3,
+   "e": 2320.5,
+   "ar": "سيبارك البيت",
+   "en": "the house will be blessed,"
+  },
+  {
+   "s": 2320.5,
+   "e": 2322.9,
+   "ar": "وتطرد الشياطين",
+   "en": "devils expelled,"
+  },
+  {
+   "s": 2322.9,
+   "e": 2325.5,
+   "ar": "وتحل الرحمة",
+   "en": "mercy will settle,"
+  },
+  {
+   "s": 2325.5,
+   "e": 2328.9,
+   "ar": "وتأتي السكينة",
+   "en": "tranquility will come"
+  },
+  {
+   "s": 2328.9,
+   "e": 2332.7,
+   "ar": "وتخرج المشاكل",
+   "en": "and problems will leave,"
+  },
+  {
+   "s": 2332.7,
+   "e": 2335.0,
+   "ar": "إلا ما كان من طبيعة الناس",
+   "en": "except what is of the nature of people."
+  },
+  {
+   "s": 2335.0,
+   "e": 2341.4,
+   "ar": "هكذا إذا أردت البركة",
+   "en": "So it is: if you want blessing,"
+  },
+  {
+   "s": 2341.4,
+   "e": 2344.8,
+   "ar": "فعليك بالقرآن",
+   "en": "hold to the Quran."
+  },
+  {
+   "s": 2344.8,
+   "e": 2346.9,
+   "ar": "إذا أردت البركة في العلم",
+   "en": "If you want blessing in knowledge,"
+  },
+  {
+   "s": 2346.9,
+   "e": 2348.3,
+   "ar": "فعليك بالقرآن",
+   "en": "hold to the Quran."
+  },
+  {
+   "s": 2348.3,
+   "e": 2351.0,
+   "ar": "إني لأعجب",
+   "en": "I am amazed"
+  },
+  {
+   "s": 2351.0,
+   "e": 2355.3,
+   "ar": "من طالب علم يجتهد في طلب العلم",
+   "en": "at a student of knowledge who exerts himself in seeking knowledge"
+  },
+  {
+   "s": 2355.3,
+   "e": 2357.3,
+   "ar": "لا يعتني بالقرآن",
+   "en": "and does not attend to the Quran."
+  },
+  {
+   "s": 2357.3,
+   "e": 2364.1,
+   "ar": "إذا أردت أن يبارك الله لك في علمك",
+   "en": "If you want Allah to bless you in your knowledge,"
+  },
+  {
+   "s": 2364.1,
+   "e": 2366.7,
+   "ar": "ويصفو علمك",
+   "en": "your knowledge to be pure,"
+  },
+  {
+   "s": 2366.7,
+   "e": 2368.9,
+   "ar": "ويزكو علمك",
+   "en": "your knowledge to grow"
+  },
+  {
+   "s": 2368.9,
+   "e": 2371.3,
+   "ar": "وتتهذب بعلمك",
+   "en": "and you to be refined by your knowledge,"
+  },
+  {
+   "s": 2371.3,
+   "e": 2373.0,
+   "ar": "فعليك بالقرآن",
+   "en": "hold to the Quran,"
+  },
+  {
+   "s": 2373.0,
+   "e": 2376.3,
+   "ar": "اعتني بكتاب الله",
+   "en": "attend to the Book of Allah,"
+  },
+  {
+   "s": 2376.3,
+   "e": 2378.5,
+   "ar": "سبحانه وتعالى",
+   "en": "glorified and exalted is He,"
+  },
+  {
+   "s": 2378.5,
+   "e": 2381.4,
+   "ar": "فكتاب الله مبارك",
+   "en": "for the Book of Allah is blessed"
+  },
+  {
+   "s": 2381.4,
+   "e": 2388.1,
+   "ar": "وهو سبب لليل البركة من الله",
+   "en": "and it is a cause of attaining blessing from Allah,"
+  },
+  {
+   "s": 2388.1,
+   "e": 2390.4,
+   "ar": "سبحانه وتعالى",
+   "en": "glorified and exalted is He."
+  },
+  {
+   "s": 2390.4,
+   "e": 2397.4,
+   "ar": "الشاهد أن هذه الآية تدل على أن القرآن كلام الله",
+   "en": "The point is that this verse indicates that the Quran is the speech of Allah,"
+  },
+  {
+   "s": 2397.4,
+   "e": 2402.4,
+   "ar": "لأن الذي يكتب هو الكلام",
+   "en": "because what is written is speech,"
+  },
+  {
+   "s": 2402.4,
+   "e": 2409.6,
+   "ar": "والمتكلم بالقرآن هو الذي أنزل القرآن",
+   "en": "and the speaker of the Quran is the One who sent down the Quran,"
+  },
+  {
+   "s": 2409.6,
+   "e": 2414.2,
+   "ar": "وهو الله سبحانه وتعالى",
+   "en": "and He is Allah, glorified and exalted is He."
+  },
+  {
+   "s": 2414.2,
+   "e": 2417.2,
+   "ar": "وقوله تعالى",
+   "en": "\"And His saying, the Exalted:"
+  },
+  {
+   "s": 2417.2,
+   "e": 2423.3,
+   "ar": "لو أنزلنا هذا القرآن على جبل لرأيته خاشعا متصدعا من خشية الله",
+   "en": "'If We had sent down this Quran upon a mountain, you would have seen it humbled and splitting apart from fear of Allah.'\" (59:21)"
+  },
+  {
+   "s": 2423.3,
+   "e": 2429.4,
+   "ar": "نعم القرآن أعظم أسباب الخشية",
+   "en": "Yes, the Quran is the greatest of the causes of fear of Allah:"
+  },
+  {
+   "s": 2429.4,
+   "e": 2434.2,
+   "ar": "من قراءه وهو يعلم أنه كلام الله",
+   "en": "whoever recites it knowing it is the speech of Allah"
+  },
+  {
+   "s": 2434.2,
+   "e": 2438.8,
+   "ar": "وتدبر ما فيه من الوعد والوعيد",
+   "en": "and ponders what is in it of promise and threat,"
+  },
+  {
+   "s": 2438.8,
+   "e": 2441.9,
+   "ar": "والقصص والأخبار",
+   "en": "stories and reports,"
+  },
+  {
+   "s": 2441.9,
+   "e": 2448.3,
+   "ar": "عظمت خشيته لله عز وجل",
+   "en": "his fear of Allah, the Mighty and Majestic, becomes great,"
+  },
+  {
+   "s": 2448.3,
+   "e": 2453.4,
+   "ar": "ومراقبته لله عز وجل",
+   "en": "and his mindfulness of Allah, the Mighty and Majestic,"
+  },
+  {
+   "s": 2453.4,
+   "e": 2456.4,
+   "ar": "ورق قلبه",
+   "en": "and his heart softens"
+  },
+  {
+   "s": 2456.4,
+   "e": 2458.3,
+   "ar": "ولانا",
+   "en": "and becomes gentle,"
+  },
+  {
+   "s": 2458.3,
+   "e": 2465.8,
+   "ar": "وكان ذلك عونا له على الطاعة",
+   "en": "and that is an aid for him upon obedience"
+  },
+  {
+   "s": 2465.8,
+   "e": 2470.3,
+   "ar": "وزاجرا له عن المعصية",
+   "en": "and a deterrent for him from disobedience."
+  },
+  {
+   "s": 2470.3,
+   "e": 2481.0,
+   "ar": "الإشكال أن نحن نقرأ القرآن ولا نتدبر",
+   "en": "The problem is that we recite the Quran and do not ponder,"
+  },
+  {
+   "s": 2481.0,
+   "e": 2485.1,
+   "ar": "بل لا نستشعر الكلام",
+   "en": "indeed we do not feel the speech,"
+  },
+  {
+   "s": 2485.1,
+   "e": 2490.8,
+   "ar": "فقل أثر القرآن في نفوسنا",
+   "en": "so the effect of the Quran on our souls has become little,"
+  },
+  {
+   "s": 2490.8,
+   "e": 2494.8,
+   "ar": "لا من جهة القرآن",
+   "en": "not on the part of the Quran,"
+  },
+  {
+   "s": 2494.8,
+   "e": 2498.5,
+   "ar": "وإنما من جهة تقصيرنا",
+   "en": "but on the part of our shortcoming,"
+  },
+  {
+   "s": 2498.5,
+   "e": 2504.7,
+   "ar": "فهذه الآية تدلك يا عبد الله",
+   "en": "so this verse shows you, O servant of Allah,"
+  },
+  {
+   "s": 2504.7,
+   "e": 2508.0,
+   "ar": "على أن أعظم",
+   "en": "that the greatest thing"
+  },
+  {
+   "s": 2508.0,
+   "e": 2512.8,
+   "ar": "ما تستجلب به الخشية من الله",
+   "en": "by which fear of Allah is brought about"
+  },
+  {
+   "s": 2512.8,
+   "e": 2516.9,
+   "ar": "أن تقرأ القرآن بتدبر",
+   "en": "is that you recite the Quran with pondering,"
+  },
+  {
+   "s": 2516.9,
+   "e": 2523.4,
+   "ar": "فهذا القرآن لو أنزل على جبل",
+   "en": "for if this Quran were sent down upon a mountain,"
+  },
+  {
+   "s": 2523.4,
+   "e": 2526.6,
+   "ar": "وهو القاسي",
+   "en": "hard as it is,"
+  },
+  {
+   "s": 2528.7,
+   "e": 2531.1,
+   "ar": "لرأيته خاشعا",
+   "en": "you would have seen it humbled,"
+  },
+  {
+   "s": 2531.1,
+   "e": 2533.0,
+   "ar": "متذللا",
+   "en": "submissive,"
+  },
+  {
+   "s": 2533.0,
+   "e": 2535.3,
+   "ar": "متصدعا",
+   "en": "splitting apart"
+  },
+  {
+   "s": 2535.3,
+   "e": 2537.4,
+   "ar": "من خشية الله",
+   "en": "from fear of Allah,"
+  },
+  {
+   "s": 2537.4,
+   "e": 2540.1,
+   "ar": "سبحانه وتعالى",
+   "en": "glorified and exalted is He,"
+  },
+  {
+   "s": 2540.1,
+   "e": 2547.3,
+   "ar": "فكيف بهذا القلب الذي هو قطعة من لحم",
+   "en": "so how about this heart, which is a piece of flesh,"
+  },
+  {
+   "s": 2547.3,
+   "e": 2552.3,
+   "ar": "يسمع كلام الله ولا يليل",
+   "en": "hearing the speech of Allah and not softening?"
+  },
+  {
+   "s": 2552.3,
+   "e": 2556.0,
+   "ar": "يكون الواحد منا مقيما على معصية",
+   "en": "One of us persists in a sin,"
+  },
+  {
+   "s": 2556.0,
+   "e": 2558.9,
+   "ar": "يقرأ القرآن",
+   "en": "recites the Quran,"
+  },
+  {
+   "s": 2558.9,
+   "e": 2561.6,
+   "ar": "يصلي مع الإمام",
+   "en": "prays with the imam,"
+  },
+  {
+   "s": 2561.6,
+   "e": 2564.3,
+   "ar": "يسمع آيات الوعيد",
+   "en": "hears the verses of threat,"
+  },
+  {
+   "s": 2564.3,
+   "e": 2566.9,
+   "ar": "ثم يخرج إلى معصيته",
+   "en": "then goes out to his sin."
+  },
+  {
+   "s": 2566.9,
+   "e": 2569.7,
+   "ar": "ربما أن بعضنا",
+   "en": "Perhaps some of us,"
+  },
+  {
+   "s": 2569.7,
+   "e": 2572.6,
+   "ar": "هدانا الله وغفر لنا",
+   "en": "may Allah guide us and forgive us,"
+  },
+  {
+   "s": 2572.6,
+   "e": 2578.3,
+   "ar": "لا يكادون يخرجون من باب المسجد",
+   "en": "hardly leave the door of the mosque"
+  },
+  {
+   "s": 2578.3,
+   "e": 2581.5,
+   "ar": "إلا وهم يغتابون",
+   "en": "but that they are backbiting."
+  },
+  {
+   "s": 2581.5,
+   "e": 2584.0,
+   "ar": "إلا وهم يكذبون",
+   "en": "but that they are lying,"
+  },
+  {
+   "s": 2584.0,
+   "e": 2586.2,
+   "ar": "إلا وهم يلمزون",
+   "en": "but that they are mocking;"
+  },
+  {
+   "s": 2586.2,
+   "e": 2589.6,
+   "ar": "لا نقرأ القرآن بتدبر",
+   "en": "we do not recite the Quran with pondering,"
+  },
+  {
+   "s": 2589.6,
+   "e": 2594.5,
+   "ar": "فلا تتأثر قلوبنا",
+   "en": "so our hearts are not affected."
+  },
+  {
+   "s": 2594.5,
+   "e": 2602.4,
+   "ar": "ربما والعياذ بالله يذهب أحدنا بسيارته",
+   "en": "Perhaps, Allah forbid, one of us goes in his car"
+  },
+  {
+   "s": 2602.4,
+   "e": 2603.5,
+   "ar": "إلى معصية",
+   "en": "to a sin"
+  },
+  {
+   "s": 2603.5,
+   "e": 2609.9,
+   "ar": "والقرآن يتلى في السيارة",
+   "en": "while the Quran is being recited in the car,"
+  },
+  {
+   "s": 2609.9,
+   "e": 2613.5,
+   "ar": "ما يزره هذا عن معصيته",
+   "en": "and this does not restrain him from his sin."
+  },
+  {
+   "s": 2613.5,
+   "e": 2618.8,
+   "ar": "الخلل فينا وليس في القرآن",
+   "en": "The defect is in us and not in the Quran:"
+  },
+  {
+   "s": 2618.8,
+   "e": 2622.5,
+   "ar": "ما تدبرنا",
+   "en": "we did not ponder,"
+  },
+  {
+   "s": 2622.5,
+   "e": 2624.8,
+   "ar": "ما أصغينا",
+   "en": "we did not listen,"
+  },
+  {
+   "s": 2624.8,
+   "e": 2632.5,
+   "ar": "ولو أن قرأنا القرآن",
+   "en": "and had we recited the Quran"
+  },
+  {
+   "s": 2632.5,
+   "e": 2635.2,
+   "ar": "وتدبرنا القرآن",
+   "en": "and pondered the Quran,"
+  },
+  {
+   "s": 2635.2,
+   "e": 2637.6,
+   "ar": "لكنا من عباد الله الصالحين",
+   "en": "we would have been of the righteous servants of Allah"
+  },
+  {
+   "s": 2637.6,
+   "e": 2641.4,
+   "ar": "وكنا من أهل الخشية",
+   "en": "and of the people of fear."
+  },
+  {
+   "s": 2641.4,
+   "e": 2648.1,
+   "ar": "أيضا تدل هذه الآية من دلالاتها التي نص عليها بعض أهل العلم",
+   "en": "Also this verse indicates, among its indications which some of the people of knowledge stated,"
+  },
+  {
+   "s": 2648.1,
+   "e": 2654.8,
+   "ar": "على أن القرآن سبب العلم الأكبر",
+   "en": "that the Quran is the greatest cause of knowledge,"
+  },
+  {
+   "s": 2654.8,
+   "e": 2665.4,
+   "ar": "لأن أخشى الناس لله هم العلماء",
+   "en": "because the most fearful of Allah among people are the scholars:"
+  },
+  {
+   "s": 2665.4,
+   "e": 2670.3,
+   "ar": "إنما يخشى الله من عباده العلماء",
+   "en": "\"Only those of His servants who have knowledge fear Allah,\" (35:28)"
+  },
+  {
+   "s": 2670.3,
+   "e": 2675.3,
+   "ar": "ولذلك يا إخوة",
+   "en": "and therefore, brothers,"
+  },
+  {
+   "s": 2675.3,
+   "e": 2685.8,
+   "ar": "لما قيل لأحد السلف عالم أو فقيه قال ويحك هل رأيت عالما قط أو فقيها قط",
+   "en": "when it was said to one of the Salaf \"a scholar, a jurist,\" he said \"Woe to you, have you ever seen a scholar or a jurist?\""
+  },
+  {
+   "s": 2685.8,
+   "e": 2693.8,
+   "ar": "يقصد أن الفقيه العالم هو الذي يعلم ويخشى",
+   "en": "meaning that the scholarly jurist is the one who knows and fears,"
+  },
+  {
+   "s": 2693.8,
+   "e": 2705.9,
+   "ar": "فدلت هذه الآية على أن القرآن أعظم طريق للعلم",
+   "en": "so this verse indicates that the Quran is the greatest path to"
+  },
+  {
+   "s": 2705.9,
+   "e": 2708.1,
+   "ar": "النافع",
+   "en": "beneficial"
+  },
+  {
+   "s": 2708.1,
+   "e": 2710.7,
+   "ar": "الذي تكون به",
+   "en": "knowledge"
+  },
+  {
+   "s": 2710.7,
+   "e": 2714.7,
+   "ar": "خشية الله سبحانه وتعالى",
+   "en": "by which comes"
+  },
+  {
+   "s": 2714.7,
+   "e": 2717.8,
+   "ar": "والدلالة على المقصود هنا",
+   "en": "the fear of Allah, glorified and exalted is He,"
+  },
+  {
+   "s": 2717.8,
+   "e": 2721.1,
+   "ar": "في الآية في قول الله عز وجل",
+   "en": "and the indication of the intended point here"
+  },
+  {
+   "s": 2721.1,
+   "e": 2723.6,
+   "ar": "لو أنزلنا",
+   "en": "in the verse is in the saying of Allah, the Mighty and Majestic,"
+  },
+  {
+   "s": 2723.6,
+   "e": 2729.3,
+   "ar": "فالذي أنزل القرآن هو الله",
+   "en": "\"If We had sent down\":"
+  },
+  {
+   "s": 2729.3,
+   "e": 2730.8,
+   "ar": "سبحانه وتعالى",
+   "en": "so the One who sent down the Quran is Allah,"
+  },
+  {
+   "s": 2730.8,
+   "e": 2733.1,
+   "ar": "ليس جبريل عليه السلام",
+   "en": "glorified and exalted is He,"
+  },
+  {
+   "s": 2733.1,
+   "e": 2735.4,
+   "ar": "وإنما جبريل نزل بالقرآن",
+   "en": "not Jibril, peace be upon him,"
+  },
+  {
+   "s": 2735.4,
+   "e": 2739.9,
+   "ar": "والذي أنزل القرآن هو الله",
+   "en": "but Jibril came down with the Quran,"
+  },
+  {
+   "s": 2739.9,
+   "e": 2742.7,
+   "ar": "سبحانه وتعالى",
+   "en": "and the One who sent down the Quran is Allah,"
+  },
+  {
+   "s": 2742.7,
+   "e": 2745.1,
+   "ar": "فدل ذلك على أن القرآن",
+   "en": "glorified and exalted is He,"
+  },
+  {
+   "s": 2745.1,
+   "e": 2748.6,
+   "ar": "كلام الله سبحانه وتعالى",
+   "en": "so that indicates that the Quran"
+  },
+  {
+   "s": 2748.6,
+   "e": 2751.7,
+   "ar": "فإن الله لم يخبر",
+   "en": "is the speech of Allah, glorified and exalted is He,"
+  },
+  {
+   "s": 2751.7,
+   "e": 2756.9,
+   "ar": "أن منزلا منه",
+   "en": "for Allah did not inform"
+  },
+  {
+   "s": 2756.9,
+   "e": 2758.5,
+   "ar": "إلا كلامه",
+   "en": "that anything is sent down from Him"
+  },
+  {
+   "s": 2758.5,
+   "e": 2763.3,
+   "ar": "ينزل من السماء",
+   "en": "except His speech"
+  },
+  {
+   "s": 2763.3,
+   "e": 2764.6,
+   "ar": "ينزل من السماء",
+   "en": "which descends from the heaven,"
+  },
+  {
+   "s": 2764.6,
+   "e": 2766.0,
+   "ar": "أما من الله",
+   "en": "descends from the heaven;"
+  },
+  {
+   "s": 2766.0,
+   "e": 2769.2,
+   "ar": "فإن الله لم يخبر",
+   "en": "as for from Allah,"
+  },
+  {
+   "s": 2769.2,
+   "e": 2771.5,
+   "ar": "أن منزلا منه",
+   "en": "Allah did not inform"
+  },
+  {
+   "s": 2771.5,
+   "e": 2775.4,
+   "ar": "إلا كلامه سبحانه وتعالى",
+   "en": "that anything is sent down from Him"
+  },
+  {
+   "s": 2775.4,
+   "e": 2780.4,
+   "ar": "فدل ذلك على أن القرآن كلام الله",
+   "en": "except His speech, glorified and exalted is He,"
+  },
+  {
+   "s": 2780.4,
+   "e": 2780.9,
+   "ar": "نعم",
+   "en": "so that indicates that the Quran is the speech of Allah."
+  },
+  {
+   "s": 2780.9,
+   "e": 2786.3,
+   "ar": "وقوله تعالى وإذا بدلنا آية مكان آية",
+   "en": "Yes."
+  },
+  {
+   "s": 2786.3,
+   "e": 2791.8,
+   "ar": "والله أعلم بما ينزل قالوا إنما أنت مفترم بل أكثرهم لا يعلمون",
+   "en": "\"And His saying, the Exalted: 'And when We substitute a verse in place of a verse,"
+  },
+  {
+   "s": 2791.8,
+   "e": 2798.7,
+   "ar": "قل نزله روح القدس من ربك بالحق ليثبت الذين آمنوا وهدى وبشرى للمسلمين",
+   "en": "and Allah is most knowing of what He sends down, they say: You are but a fabricator. Rather, most of them do not know."
+  },
+  {
+   "s": 2798.7,
+   "e": 2808.2,
+   "ar": "ولقد نعلم أنهم يقولون إنما يعلمه بشر لسان الذي يلحدون إليه أعجمي وهذا لسان عربي مبين",
+   "en": "Say: The Holy Spirit has brought it down from your Lord in truth to make firm those who believe and as guidance and glad tidings to the Muslims."
+  },
+  {
+   "s": 2808.2,
+   "e": 2830.5,
+   "ar": "نعم الله عز وجل يقول وإذا بدلنا آية مكان آية هذا النسخ والنسخ قد يكون بنسخ اللفظ والحكم",
+   "en": "And We certainly know that they say: It is only a human who teaches him. The tongue of the one they refer to is foreign, while this is a clear Arabic tongue.'\" (16:101-103)"
+  },
+  {
+   "s": 2830.5,
+   "e": 2834.9,
+   "ar": "وإذا بدلنا",
+   "en": "Yes, Allah, the Mighty and Majestic, says \"and when We substitute a verse in place of a verse\": this is abrogation, and abrogation may be by abrogating the wording and the ruling,"
+  },
+  {
+   "s": 2834.9,
+   "e": 2838.7,
+   "ar": "فالمبدل هو الله",
+   "en": "\"and when We substitute\":"
+  },
+  {
+   "s": 2838.7,
+   "e": 2841.3,
+   "ar": "سبحانه وتعالى",
+   "en": "so the One who substitutes is Allah,"
+  },
+  {
+   "s": 2841.3,
+   "e": 2842.7,
+   "ar": "ليس جبريل عليه السلام",
+   "en": "glorified and exalted is He,"
+  },
+  {
+   "s": 2842.7,
+   "e": 2844.7,
+   "ar": "وليس محمد صلى الله عليه وسلم",
+   "en": "not Jibril, peace be upon him,"
+  },
+  {
+   "s": 2844.7,
+   "e": 2847.8,
+   "ar": "فدل ذلك على أن القرآن كلام الله",
+   "en": "and not Muhammad, peace and blessings be upon him,"
+  },
+  {
+   "s": 2847.8,
+   "e": 2850.6,
+   "ar": "سبحانه وتعالى",
+   "en": "so that indicates that the Quran is the speech of Allah,"
+  },
+  {
+   "s": 2850.6,
+   "e": 2854.9,
+   "ar": "وإذا بدلنا آية مكان آية",
+   "en": "glorified and exalted is He,"
+  },
+  {
+   "s": 2854.9,
+   "e": 2858.7,
+   "ar": "والله أعلم بما ينزل",
+   "en": "\"and when We substitute a verse in place of a verse,"
+  },
+  {
+   "s": 2858.7,
+   "e": 2864.7,
+   "ar": "فهذا التبديل عن علم بما يصلح الناس",
+   "en": "and Allah is most knowing of what He sends down\":"
+  },
+  {
+   "s": 2864.7,
+   "e": 2868.5,
+   "ar": "ومن حكمة النسخ كما تقدم معنا",
+   "en": "so this substitution is from knowledge of what benefits people,"
+  },
+  {
+   "s": 2868.5,
+   "e": 2872.1,
+   "ar": "أو من حكم النسخ كما تقدم معنا في الأصول",
+   "en": "and part of the wisdom of abrogation, as preceded with us,"
+  },
+  {
+   "s": 2872.1,
+   "e": 2876.8,
+   "ar": "مراعاة مصالح الناس",
+   "en": "or of the wisdoms of abrogation, as preceded with us in usul,"
+  },
+  {
+   "s": 2876.8,
+   "e": 2880.3,
+   "ar": "فقد يكون الأمر مصلحة للناس في زمن",
+   "en": "is considering the interests of people,"
+  },
+  {
+   "s": 2880.3,
+   "e": 2884.2,
+   "ar": "ثم تصبح المصلحة في غيره",
+   "en": "for a matter may be an interest for people at one time,"
+  },
+  {
+   "s": 2884.2,
+   "e": 2890.7,
+   "ar": "والله أعلم بما ينزل",
+   "en": "then the interest comes to be in another,"
+  },
+  {
+   "s": 2890.7,
+   "e": 2897.4,
+   "ar": "فهذا التبديل بعلم وحكمة",
+   "en": "\"and Allah is most knowing of what He sends down,\""
+  },
+  {
+   "s": 2897.4,
+   "e": 2902.2,
+   "ar": "ليس عبثا وليس لمطلق المشيئة",
+   "en": "so this substitution is with knowledge and wisdom,"
+  },
+  {
+   "s": 2903.6,
+   "e": 2907.2,
+   "ar": "وإنما بعلم وحكمة",
+   "en": "not in vain and not for mere will,"
+  },
+  {
+   "s": 2908.1,
+   "e": 2910.1,
+   "ar": "وقول الله عز وجل",
+   "en": "but with knowledge and wisdom,"
+  },
+  {
+   "s": 2910.1,
+   "e": 2915.2,
+   "ar": "والله أعلم بما ينزل دليل على أن القرآن كلام الله",
+   "en": "and the saying of Allah, the Mighty and Majestic,"
+  },
+  {
+   "s": 2915.2,
+   "e": 2920.8,
+   "ar": "لما ذكرناه قبل قليل",
+   "en": "\"and Allah is most knowing of what He sends down\" is evidence that the Quran is the speech of Allah,"
+  },
+  {
+   "s": 2920.8,
+   "e": 2937.4,
+   "ar": "قالوا إنما أنت مفتر فهؤلاء لجهلهم يظنون أن التبديل من رسول الله صلى الله عليه وسلم",
+   "en": "for what we mentioned a little while ago."
+  },
+  {
+   "s": 2937.4,
+   "e": 2948.9,
+   "ar": "فيقول إنما أنت مفتر فدل ذلك يقينا على أن القرآن ليس من محمد صلى الله عليه وسلم",
+   "en": "\"They said: You are but a fabricator\": these, out of their ignorance, think that the substitution is from the Messenger of Allah, peace and blessings be upon him,"
+  },
+  {
+   "s": 2948.9,
+   "e": 2969.9,
+   "ar": "وليس من جبريل عليه السلام وأن اعتقاد هذا أعني أن القرآن من كلام محمد صلى الله عليه وسلم من جنس كلام الكفرة الجهلة ولهذا قال الله بل أكثرهم لا يعلمون",
+   "en": "so he says \"you are but a fabricator,\" so that indicates with certainty that the Quran is not from Muhammad, peace and blessings be upon him,"
+  },
+  {
+   "s": 2969.9,
+   "e": 2996.2,
+   "ar": "قل نزله روح القدس جبريل عليه السلام من ربك فالمنزل هو الله وجبريل عليه السلام نزل به بأمر الله سبحانه وتعالى بالحق",
+   "en": "and not from Jibril, peace be upon him, and that believing this (I mean that the Quran is of the speech of Muhammad, peace and blessings be upon him) is of the kind of speech of the ignorant disbelievers, and therefore Allah said \"rather, most of them do not know,\""
+  },
+  {
+   "s": 2996.2,
+   "e": 3002.3,
+   "ar": "فنزول جبريل عليه السلام به حق",
+   "en": "\"say: The Holy Spirit,\" Jibril, peace be upon him, \"has brought it down from your Lord,\" so the One who sends down is Allah, and Jibril, peace be upon him, came down with it by the command of Allah, glorified and exalted is He, \"in truth,\""
+  },
+  {
+   "s": 3002.3,
+   "e": 3006.5,
+   "ar": "فوالله ما غير ولا بدل",
+   "en": "so Jibril's, peace be upon him, coming down with it is truth,"
+  },
+  {
+   "s": 3006.5,
+   "e": 3011.7,
+   "ar": "والذي نزل به جبريل عليه السلام",
+   "en": "for by Allah, he did not change and did not alter,"
+  },
+  {
+   "s": 3011.7,
+   "e": 3012.8,
+   "ar": "الذي هو القرآن",
+   "en": "and that which Jibril, peace be upon him, came down with,"
+  },
+  {
+   "s": 3012.8,
+   "e": 3014.6,
+   "ar": "هو الحق المبين",
+   "en": "which is the Quran,"
+  },
+  {
+   "s": 3014.6,
+   "e": 3020.0,
+   "ar": "وهذا القرآن فيه التثبيت للمؤمنين",
+   "en": "is the clear truth,"
+  },
+  {
+   "s": 3020.0,
+   "e": 3023.6,
+   "ar": "والبشرى للمؤمنين",
+   "en": "and in this Quran is making firm the believers,"
+  },
+  {
+   "s": 3023.6,
+   "e": 3028.0,
+   "ar": "والهداية للمؤمنين",
+   "en": "glad tidings to the believers"
+  },
+  {
+   "s": 3028.0,
+   "e": 3035.9,
+   "ar": "ففيه البشارات العاجلة والآجلة للمؤمنين",
+   "en": "and guidance for the believers,"
+  },
+  {
+   "s": 3035.9,
+   "e": 3040.1,
+   "ar": "وفيه الهدايات للمؤمنين",
+   "en": "so in it are immediate and deferred glad tidings for the believers,"
+  },
+  {
+   "s": 3040.1,
+   "e": 3043.9,
+   "ar": "وفيه التثبيت للمؤمنين",
+   "en": "in it are guidances for the believers"
+  },
+  {
+   "s": 3043.9,
+   "e": 3048.4,
+   "ar": "فمن أراد الهداية فليلزم القرآن",
+   "en": "and in it is making firm for the believers,"
+  },
+  {
+   "s": 3048.4,
+   "e": 3052.6,
+   "ar": "وليجعل القرآن أنيسه وجليسه",
+   "en": "so whoever wants guidance, let him adhere to the Quran,"
+  },
+  {
+   "s": 3052.6,
+   "e": 3059.1,
+   "ar": "ومن أراد البشارة وانشراح الصدر",
+   "en": "let him make the Quran his companion and sitting partner,"
+  },
+  {
+   "s": 3059.1,
+   "e": 3062.4,
+   "ar": "لأن انشراح الصدر يا إخوة أثر البشارة",
+   "en": "and whoever wants glad tidings and expansion of the chest"
+  },
+  {
+   "s": 3062.4,
+   "e": 3065.8,
+   "ar": "من بشر إن شرح صدره",
+   "en": "(because expansion of the chest, brothers, is the effect of glad tidings:"
+  },
+  {
+   "s": 3065.8,
+   "e": 3071.8,
+   "ar": "فمن أراد البشارة وأراد انشراح الصدر",
+   "en": "whoever is given glad tidings, his chest expands),"
+  },
+  {
+   "s": 3071.8,
+   "e": 3076.0,
+   "ar": "وذهاب الهموم والغموم فليلزم القرآن",
+   "en": "so whoever wants glad tidings, wants expansion of the chest"
+  },
+  {
+   "s": 3076.0,
+   "e": 3086.0,
+   "ar": "ومن أراد الثبات والسلامة من الفتن والمزلزلات",
+   "en": "and the removal of worries and griefs, let him adhere to the Quran,"
+  },
+  {
+   "s": 3086.0,
+   "e": 3090.5,
+   "ar": "فعليه بالقرآن",
+   "en": "and whoever wants firmness and safety from trials and shakings"
+  },
+  {
+   "s": 3090.5,
+   "e": 3095.6,
+   "ar": "ولقد نعلم أنهم يقولون",
+   "en": "must hold to the Quran."
+  },
+  {
+   "s": 3095.6,
+   "e": 3098.9,
+   "ar": "إنما يعلمه بشر",
+   "en": "\"And We certainly know that they say:"
+  },
+  {
+   "s": 3098.9,
+   "e": 3101.9,
+   "ar": "يعني هذا القرآن من كلام البشر",
+   "en": "It is only a human who teaches him,\""
+  },
+  {
+   "s": 3101.9,
+   "e": 3106.6,
+   "ar": "لسان الذي يلحدون إليه أعجمي",
+   "en": "meaning this Quran is of the speech of humans,"
+  },
+  {
+   "s": 3106.6,
+   "e": 3110.3,
+   "ar": "لسان الذي يميلون إليه",
+   "en": "\"the tongue of the one they refer to is foreign\":"
+  },
+  {
+   "s": 3110.3,
+   "e": 3115.4,
+   "ar": "وينسبون القرآن إليه أعجمي",
+   "en": "the tongue of the one they incline to"
+  },
+  {
+   "s": 3115.4,
+   "e": 3118.2,
+   "ar": "لأنهم علموا يقينا",
+   "en": "and attribute the Quran to is non-Arab,"
+  },
+  {
+   "s": 3118.2,
+   "e": 3121.9,
+   "ar": "أن العرب لا تستطيع أن تأتي بمثل هذا القرآن",
+   "en": "because they knew with certainty"
+  },
+  {
+   "s": 3121.9,
+   "e": 3125.9,
+   "ar": "مع أن القرآن بلغتهم",
+   "en": "that the Arabs cannot bring the like of this Quran,"
+  },
+  {
+   "s": 3125.9,
+   "e": 3129.5,
+   "ar": "ومع أن العرب فصحاء",
+   "en": "although the Quran is in their language,"
+  },
+  {
+   "s": 3129.5,
+   "e": 3133.4,
+   "ar": "ومع أن فيهم شعاراء",
+   "en": "although the Arabs are eloquent,"
+  },
+  {
+   "s": 3133.4,
+   "e": 3137.3,
+   "ar": "مجيدين",
+   "en": "and although among them are poets"
+  },
+  {
+   "s": 3137.3,
+   "e": 3145.4,
+   "ar": "لكن لا يمكن لعربي أن يأتي بمثل هذا القرآن",
+   "en": "who excel,"
+  },
+  {
+   "s": 3145.4,
+   "e": 3149.9,
+   "ar": "فلو قالوا جاء به فلان أو فلان لكذبهم الناس",
+   "en": "yet it is not possible for an Arab to bring the like of this Quran,"
+  },
+  {
+   "s": 3149.9,
+   "e": 3154.5,
+   "ar": "فمالوا إلى رجل من أهل الكتاب",
+   "en": "so if they had said so-and-so or so-and-so brought it, people would have belied them,"
+  },
+  {
+   "s": 3154.5,
+   "e": 3159.2,
+   "ar": "لسانه أعجمي وليس عربية",
+   "en": "so they turned to a man of the People of the Book"
+  },
+  {
+   "s": 3159.2,
+   "e": 3163.8,
+   "ar": "وهذا لسان عربي مبين",
+   "en": "whose tongue is foreign and not Arabic,"
+  },
+  {
+   "s": 3163.8,
+   "e": 3168.1,
+   "ar": "فدل هذا على أن القرآن كلام الله",
+   "en": "\"while this is a clear Arabic tongue,\""
+  },
+  {
+   "s": 3168.1,
+   "e": 3170.9,
+   "ar": "سبحانه وتعالى",
+   "en": "so this indicates that the Quran is the speech of Allah,"
+  },
+  {
+   "s": 3170.9,
+   "e": 3181.9,
+   "ar": "ففي هذه الآية دلالات على أن القرآن كلام الله سبحانه وتعالى",
+   "en": "glorified and exalted is He,"
+  },
+  {
+   "s": 3182.6,
+   "e": 3190.8,
+   "ar": "ومن لزم القرآن في جميع أموره كان من المهتدين",
+   "en": "so in this verse are indications that the Quran is the speech of Allah, glorified and exalted is He,"
+  },
+  {
+   "s": 3190.8,
+   "e": 3199.7,
+   "ar": "ومن أولى وأعظم بل أولى ما يلزم فيه القرآن العقيدة",
+   "en": "and whoever adheres to the Quran in all his affairs is of the guided,"
+  },
+  {
+   "s": 3199.7,
+   "e": 3204.7,
+   "ar": "فإياك أن تخالف القرآن",
+   "en": "and among the most fitting and greatest, indeed the most fitting thing in which the Quran is adhered to, is creed,"
+  },
+  {
+   "s": 3204.7,
+   "e": 3209.8,
+   "ar": "في وصف الرحمن لقول أحد من الناس",
+   "en": "so beware of contradicting the Quran"
+  },
+  {
+   "s": 3209.8,
+   "e": 3215.2,
+   "ar": "إياك أن يقول ربك الرحمن على العرش استوى",
+   "en": "in describing al-Rahman because of the saying of any person;"
+  },
+  {
+   "s": 3215.2,
+   "e": 3219.4,
+   "ar": "وأنت تقول لا الله في كل مكان",
+   "en": "beware that your Lord says \"al-Rahman rose over the Throne\""
+  },
+  {
+   "s": 3219.4,
+   "e": 3220.8,
+   "ar": "لأنه لا ننقال",
+   "en": "and you say \"no, Allah is in every place\""
+  },
+  {
+   "s": 3220.8,
+   "e": 3225.9,
+   "ar": "سبحان الله من أعلم بالله من الله",
+   "en": "because he... we do not say."
+  },
+  {
+   "s": 3225.9,
+   "e": 3232.9,
+   "ar": "الله أخبرك أنه متكلم فاعتقد أنه متكلم",
+   "en": "Glory be to Allah, who is more knowledgeable of Allah than Allah?"
+  },
+  {
+   "s": 3232.9,
+   "e": 3239.0,
+   "ar": "وفوق ذلك اعتقد أن هذه صفات كمال",
+   "en": "Allah informed you that He speaks, so believe that He speaks,"
+  },
+  {
+   "s": 3239.0,
+   "e": 3250.1,
+   "ar": "لا تحريف ولا تكييف ولا تعطيل ولا تشبيه",
+   "en": "and above that believe that these are attributes of perfection,"
+  },
+  {
+   "s": 3252.9,
+   "e": 3259.2,
+   "ar": "كما فهم ذلك صحابة رسول الله صلى الله عليه وسلم",
+   "en": "with no distortion, no describing how, no negation and no likening,"
+  },
+  {
+   "s": 3259.2,
+   "e": 3266.8,
+   "ar": "وبهذا نكون ختمنا الكلام عن صفة كلام الله عز وجل عموما",
+   "en": "as the Companions of the Messenger of Allah, peace and blessings be upon him, understood that,"
+  },
+  {
+   "s": 3266.8,
+   "e": 3272.9,
+   "ar": "وعن كون القرآن كلام الله سبحانه وتعالى",
+   "en": "and with this we have concluded speaking about the attribute of the speech of Allah, the Mighty and Majestic, in general"
+  },
+  {
+   "s": 3272.9,
+   "e": 3287.2,
+   "ar": "وبقي معنا من القسم الأول الذي فيه الدلال على مطابقة عقيدة أهل السنة والجماعة للقرآن لفظا ومعنى",
+   "en": "and about the Quran's being the speech of Allah, glorified and exalted is He,"
+  },
+  {
+   "s": 3287.2,
+   "e": 3295.4,
+   "ar": "وبالتالي مخالفة من خالف أهل السنة والجماعة في العقيدة للقرآن لفظا",
+   "en": "and there remains with us of the first section, in which is the indication of the agreement of the creed of Ahl al-Sunnah wa'l-Jama'ah with the Quran in wording and meaning"
+  },
+  {
+   "s": 3295.4,
+   "e": 3302.4,
+   "ar": "ومعنى بقي معنا مسألة واحدة وهي مسألة رؤية الله عز وجل",
+   "en": "and thereby the contradiction with the Quran, in wording and meaning, of whoever opposed Ahl al-Sunnah wa'l-Jama'ah in creed,"
+  },
+  {
+   "s": 3302.4,
+   "e": 3307.1,
+   "ar": "وسترد إن شاء الله في الدرس القادم",
+   "en": "one issue, which is the issue of seeing Allah, the Mighty and Majestic,"
+  },
+  {
+   "s": 3307.1,
+   "e": 3311.4,
+   "ar": "بارك الله في الجميع وتقبل الله من الجميع",
+   "en": "and it will come, if Allah wills, in the next lesson."
+  },
+  {
+   "s": 3311.4,
+   "e": 3313.6,
+   "ar": "وكتب أجر الجميع",
+   "en": "May Allah bless everyone, accept from everyone,"
+  },
+  {
+   "s": 3313.6,
+   "e": 3319.3,
+   "ar": "وجعلنا ممن يستمعون القول فيتبعون أحسنه",
+   "en": "write the reward of everyone,"
+  },
+  {
+   "s": 3319.3,
+   "e": 3322.3,
+   "ar": "وجعلنا الله من أهل القرآن",
+   "en": "make us among those who listen to speech and follow the best of it,"
+  },
+  {
+   "s": 3322.3,
+   "e": 3324.9,
+   "ar": "وبارك لنا في القرآن",
+   "en": "make us among the people of the Quran,"
+  },
+  {
+   "s": 3324.9,
+   "e": 3327.7,
+   "ar": "وبارك لنا بالقرآن",
+   "en": "bless us in the Quran,"
+  },
+  {
+   "s": 3327.7,
+   "e": 3334.7,
+   "ar": "وهدانا وأعاننا على تربية أهلينا وأولادنا",
+   "en": "bless us by the Quran,"
+  },
+  {
+   "s": 3334.7,
+   "e": 3337.2,
+   "ar": "على القرآن",
+   "en": "guide us and help us in raising our families and children"
+  },
+  {
+   "s": 3337.2,
+   "e": 3342.1,
+   "ar": "وإذا كان فيه أسئلة نجيب على شيء من الأسئلة",
+   "en": "upon the Quran,"
+  },
+  {
+   "s": 3342.1,
+   "e": 3343.8,
+   "ar": "والله أعلم",
+   "en": "and if there are questions we will answer some of the questions,"
+  },
+  {
+   "s": 3343.8,
+   "e": 3345.9,
+   "ar": "جزاكم الله خير",
+   "en": "and Allah knows best."
+  },
+  {
+   "s": 3345.9,
+   "e": 3346.9,
+   "ar": "ونبارك الله فيكم",
+   "en": "May Allah reward you with good,"
+  },
+  {
+   "s": 3346.9,
+   "e": 3348.2,
+   "ar": "نفع الله بما سمعنا",
+   "en": "and we ask Allah to bless you;"
+  },
+  {
+   "s": 3348.2,
+   "e": 3350.1,
+   "ar": "هذا يقول",
+   "en": "may Allah benefit through what we heard. This one says:"
+  },
+  {
+   "s": 3350.1,
+   "e": 3352.5,
+   "ar": "كيف يكون تدبر القرآن",
+   "en": "how is pondering the Quran done?"
+  },
+  {
+   "s": 3352.5,
+   "e": 3357.4,
+   "ar": "يكون تدبر القرآن أولا",
+   "en": "Pondering the Quran is, first,"
+  },
+  {
+   "s": 3357.4,
+   "e": 3360.7,
+   "ar": "بأن تحضر قلبك",
+   "en": "by bringing your heart present"
+  },
+  {
+   "s": 3360.7,
+   "e": 3362.8,
+   "ar": "عند قراءة القرآن",
+   "en": "when reciting the Quran"
+  },
+  {
+   "s": 3362.8,
+   "e": 3366.7,
+   "ar": "وأن تقبل على القرآن",
+   "en": "and turning to the Quran"
+  },
+  {
+   "s": 3366.7,
+   "e": 3369.1,
+   "ar": "وأنت تتلوه",
+   "en": "while you recite it,"
+  },
+  {
+   "s": 3369.1,
+   "e": 3374.1,
+   "ar": "فلابد من قلب",
+   "en": "for there must be a heart,"
+  },
+  {
+   "s": 3374.1,
+   "e": 3380.2,
+   "ar": "ولابد من إحضاره",
+   "en": "it must be brought present"
+  },
+  {
+   "s": 3380.2,
+   "e": 3384.1,
+   "ar": "ولابد من أن تتلو",
+   "en": "and you must recite"
+  },
+  {
+   "s": 3384.1,
+   "e": 3386.7,
+   "ar": "وأن تشاهد لا شارد",
+   "en": "and witness, not be distracted,"
+  },
+  {
+   "s": 3386.7,
+   "e": 3390.8,
+   "ar": "وأن تسمع وأن تشاهد لا شارد",
+   "en": "and hear and witness, not be distracted:"
+  },
+  {
+   "s": 3390.8,
+   "e": 3394.2,
+   "ar": "إن في ذلك لذكرى لمن كان له قلب",
+   "en": "\"Indeed in that is a reminder for whoever has a heart"
+  },
+  {
+   "s": 3394.2,
+   "e": 3397.8,
+   "ar": "أو ألقى السمع وهو شهيد",
+   "en": "or who listens while he is present.\" (50:37)"
+  },
+  {
+   "s": 3397.8,
+   "e": 3400.1,
+   "ar": "آفتنا",
+   "en": "Our affliction"
+  },
+  {
+   "s": 3400.1,
+   "e": 3403.6,
+   "ar": "أن قلوبنا لا تحضر",
+   "en": "is that our hearts are not present:"
+  },
+  {
+   "s": 3403.6,
+   "e": 3407.3,
+   "ar": "تحضر أجسادنا",
+   "en": "our bodies are present"
+  },
+  {
+   "s": 3407.3,
+   "e": 3409.6,
+   "ar": "وتغيب قلوبنا",
+   "en": "and our hearts are absent."
+  },
+  {
+   "s": 3409.6,
+   "e": 3411.9,
+   "ar": "إذا صلينا",
+   "en": "When we pray"
+  },
+  {
+   "s": 3411.9,
+   "e": 3416.0,
+   "ar": "فكبرنا تكبيرة الإحرام",
+   "en": "and say the opening takbir,"
+  },
+  {
+   "s": 3416.0,
+   "e": 3419.1,
+   "ar": "بدون تدبر لتكبيرة الإحرام",
+   "en": "without pondering the opening takbir;"
+  },
+  {
+   "s": 3419.1,
+   "e": 3422.7,
+   "ar": "لو تدبرنا ما نقول",
+   "en": "if we pondered what we say"
+  },
+  {
+   "s": 3422.7,
+   "e": 3424.8,
+   "ar": "لأقبلنا على ما نفعل",
+   "en": "we would turn attentively to what we do:"
+  },
+  {
+   "s": 3424.8,
+   "e": 3426.0,
+   "ar": "الله أكبر",
+   "en": "Allahu Akbar,"
+  },
+  {
+   "s": 3426.0,
+   "e": 3429.4,
+   "ar": "الله أكبر",
+   "en": "Allahu Akbar,"
+  },
+  {
+   "s": 3429.4,
+   "e": 3430.8,
+   "ar": "وإذا كان الله أكبر",
+   "en": "and if Allah is the Greatest,"
+  },
+  {
+   "s": 3430.8,
+   "e": 3432.8,
+   "ar": "كيف أقبل على غير الله",
+   "en": "how can I turn to other than Allah?"
+  },
+  {
+   "s": 3432.8,
+   "e": 3436.1,
+   "ar": "والله ينصب وجهه",
+   "en": "And Allah sets His face"
+  },
+  {
+   "s": 3436.1,
+   "e": 3441.2,
+   "ar": "لمن يصلي ما لم يلتفت",
+   "en": "toward the one who prays as long as he does not turn away."
+  },
+  {
+   "s": 3441.2,
+   "e": 3445.3,
+   "ar": "قال العلماء يلتفت جسدا أو قلبا",
+   "en": "The scholars said: turn away with body or heart."
+  },
+  {
+   "s": 3445.3,
+   "e": 3458.4,
+   "ar": "إذا قلنا الله أكبر ما نتدبر معنا هذه الجملة العظيمة",
+   "en": "When we say Allahu Akbar we do not ponder this great phrase,"
+  },
+  {
+   "s": 3458.4,
+   "e": 3461.2,
+   "ar": "فيغيب القلب",
+   "en": "so the heart is absent;"
+  },
+  {
+   "s": 3461.2,
+   "e": 3465.9,
+   "ar": "إذا قال الإمام ولا الضالين",
+   "en": "when the imam says \"nor of those who go astray\""
+  },
+  {
+   "s": 3465.9,
+   "e": 3468.6,
+   "ar": "نكون كمن يصح من النوم",
+   "en": "we are like one who wakes from sleep,"
+  },
+  {
+   "s": 3468.6,
+   "e": 3470.8,
+   "ar": "نقول مع الناس آمين",
+   "en": "we say \"amin\" with the people,"
+  },
+  {
+   "s": 3470.8,
+   "e": 3475.7,
+   "ar": "ثم يتلو الإمام الآيات ربما ما ندري ما قرأ",
+   "en": "then the imam recites the verses and perhaps we do not know what he recited"
+  },
+  {
+   "s": 3475.7,
+   "e": 3476.6,
+   "ar": "أصلا",
+   "en": "at all;"
+  },
+  {
+   "s": 3476.6,
+   "e": 3480.2,
+   "ar": "ربما لو سألت أحدنا",
+   "en": "perhaps if you asked one of us"
+  },
+  {
+   "s": 3480.2,
+   "e": 3482.2,
+   "ar": "ماذا قرأ الإمام اليوم",
+   "en": "\"What did the imam recite today"
+  },
+  {
+   "s": 3482.2,
+   "e": 3484.4,
+   "ar": "في صلاة الفجر",
+   "en": "in the Fajr prayer?\""
+  },
+  {
+   "s": 3484.4,
+   "e": 3488.2,
+   "ar": "قال ها",
+   "en": "he would say \"Ha?"
+  },
+  {
+   "s": 3488.2,
+   "e": 3491.2,
+   "ar": "من تبهت",
+   "en": "Who knows,"
+  },
+  {
+   "s": 3491.2,
+   "e": 3496.2,
+   "ar": "ما نسمع",
+   "en": "we did not hear.\""
+  },
+  {
+   "s": 3496.2,
+   "e": 3499.5,
+   "ar": "قلوبنا لا تشهد حتى في الدروس",
+   "en": "Our hearts are not present even in lessons:"
+  },
+  {
+   "s": 3499.5,
+   "e": 3501.8,
+   "ar": "بعضنا",
+   "en": "some of us"
+  },
+  {
+   "s": 3501.8,
+   "e": 3503.8,
+   "ar": "يحضرون الأجساد",
+   "en": "bring their bodies"
+  },
+  {
+   "s": 3503.8,
+   "e": 3505.8,
+   "ar": "ويغيبون",
+   "en": "and are absent"
+  },
+  {
+   "s": 3505.8,
+   "e": 3506.4,
+   "ar": "بالقلوب",
+   "en": "with their hearts,"
+  },
+  {
+   "s": 3506.4,
+   "e": 3509.2,
+   "ar": "فيقل الانتفاع",
+   "en": "so the benefit becomes little,"
+  },
+  {
+   "s": 3509.2,
+   "e": 3513.0,
+   "ar": "إذن لابد يا إخوة",
+   "en": "so, brothers, one must"
+  },
+  {
+   "s": 3513.0,
+   "e": 3515.8,
+   "ar": "من إحضار القلب",
+   "en": "bring the heart present"
+  },
+  {
+   "s": 3515.8,
+   "e": 3518.3,
+   "ar": "ومجاهدة النفس في هذا",
+   "en": "and strive against the self in this,"
+  },
+  {
+   "s": 3518.3,
+   "e": 3524.5,
+   "ar": "وأن يكون الإنسان عند قراءة القرآن شاهدا لا شاردا",
+   "en": "and a person when reciting the Quran should be present, not distracted,"
+  },
+  {
+   "s": 3524.5,
+   "e": 3530.2,
+   "ar": "ثم التدبر في المعاني",
+   "en": "then pondering the meanings,"
+  },
+  {
+   "s": 3530.2,
+   "e": 3534.3,
+   "ar": "والتدبر في المعاني له طريقان",
+   "en": "and pondering the meanings has two ways:"
+  },
+  {
+   "s": 3534.3,
+   "e": 3538.9,
+   "ar": "طريق يحصل به الفهم العام",
+   "en": "a way by which general understanding is attained,"
+  },
+  {
+   "s": 3538.9,
+   "e": 3542.3,
+   "ar": "وهذا يحصل لكل من يعرف العربية",
+   "en": "and this is attained by everyone who knows Arabic,"
+  },
+  {
+   "s": 3542.3,
+   "e": 3547.8,
+   "ar": "ما يحتاج إلى كتاب ولا إلى مفسر",
+   "en": "needing no book and no exegete,"
+  },
+  {
+   "s": 3547.8,
+   "e": 3551.3,
+   "ar": "وتدبر",
+   "en": "and pondering"
+  },
+  {
+   "s": 3551.3,
+   "e": 3555.8,
+   "ar": "للمعاني الدقيقة",
+   "en": "the fine meanings"
+  },
+  {
+   "s": 3555.8,
+   "e": 3560.0,
+   "ar": "وللكلمات التي قد تصبح اليوم عندنا غريبة",
+   "en": "and the words which may today have become strange to us,"
+  },
+  {
+   "s": 3560.0,
+   "e": 3566.6,
+   "ar": "وهذا يحتاج إلى أن يستصحب الإنسان معه",
+   "en": "and this needs a person to take with him"
+  },
+  {
+   "s": 3566.6,
+   "e": 3570.8,
+   "ar": "كتابا في التفسير",
+   "en": "a book of tafsir,"
+  },
+  {
+   "s": 3570.8,
+   "e": 3578.4,
+   "ar": "وقد أحسن مجمع الملك فهد لطباعة المصحف الشريف",
+   "en": "and the King Fahd Complex for Printing the Noble Quran has done well"
+  },
+  {
+   "s": 3578.4,
+   "e": 3585.4,
+   "ar": "حيث أخرج كتيبا في كلمات القرآن من تفسير السعدي",
+   "en": "in publishing a booklet on the words of the Quran from the tafsir of al-Sa'di:"
+  },
+  {
+   "s": 3585.4,
+   "e": 3591.4,
+   "ar": "تستصحب هذا الكتيب معك",
+   "en": "take this booklet with you;"
+  },
+  {
+   "s": 3591.4,
+   "e": 3597.5,
+   "ar": "إذا قرأت الآيات قرأت عشر آيات مثلا كما كان الصحابة يفعلون",
+   "en": "when you recite the verses, recite ten verses for example as the Companions used to do,"
+  },
+  {
+   "s": 3597.5,
+   "e": 3600.7,
+   "ar": "قرأت عشر آيات تتدبر هذه العشرة",
+   "en": "you recite ten verses and ponder these ten:"
+  },
+  {
+   "s": 3600.7,
+   "e": 3604.4,
+   "ar": "أولا أن تقرأ وتتأمل في المعاني",
+   "en": "first recite and reflect on the meanings,"
+  },
+  {
+   "s": 3605.0,
+   "e": 3609.5,
+   "ar": "ثم تفتح هذا الكتيب هذه الكلمة ما معناها هذه الكلمة ما معناها",
+   "en": "then open this booklet: what is the meaning of this word, what is the meaning of this word,"
+  },
+  {
+   "s": 3609.5,
+   "e": 3611.5,
+   "ar": "أو تحضر تفسير السعدي معك",
+   "en": "or bring Tafsir al-Sa'di with you"
+  },
+  {
+   "s": 3611.5,
+   "e": 3616.9,
+   "ar": "وتقرأ معنى هذه الآيات العشر",
+   "en": "and read the meaning of these ten verses,"
+  },
+  {
+   "s": 3616.9,
+   "e": 3620.1,
+   "ar": "ثم تنتقل",
+   "en": "then move on,"
+  },
+  {
+   "s": 3620.1,
+   "e": 3622.6,
+   "ar": "وهذه قراءة التدبر",
+   "en": "and this is the reading of pondering,"
+  },
+  {
+   "s": 3622.6,
+   "e": 3629.5,
+   "ar": "وحسن أن يكون لك وردان في اليوم",
+   "en": "and it is good that you have two daily portions:"
+  },
+  {
+   "s": 3629.5,
+   "e": 3632.4,
+   "ar": "ورد في التلاوة",
+   "en": "a portion for recitation,"
+  },
+  {
+   "s": 3632.4,
+   "e": 3635.0,
+   "ar": "فتتلو وتقرأ",
+   "en": "so you recite and read,"
+  },
+  {
+   "s": 3635.0,
+   "e": 3637.8,
+   "ar": "وورد في التدبر",
+   "en": "and a portion for pondering;"
+  },
+  {
+   "s": 3637.8,
+   "e": 3643.9,
+   "ar": "ممكن أن تختم في ورد التلاوة في سبعة أيام",
+   "en": "you could complete the Quran in the recitation portion in seven days,"
+  },
+  {
+   "s": 3643.9,
+   "e": 3645.3,
+   "ar": "كل أسبوع تختم",
+   "en": "each week you complete it,"
+  },
+  {
+   "s": 3645.3,
+   "e": 3649.8,
+   "ar": "ورد التدبر تختم في الشهر مرة مثلا",
+   "en": "and in the pondering portion you complete it once a month, for example,"
+  },
+  {
+   "s": 3649.8,
+   "e": 3658.6,
+   "ar": "فهذا من استعمله",
+   "en": "so whoever uses this"
+  },
+  {
+   "s": 3658.6,
+   "e": 3662.4,
+   "ar": "فإنه يتدبر القرآن",
+   "en": "ponders the Quran"
+  },
+  {
+   "s": 3662.4,
+   "e": 3665.2,
+   "ar": "ويتأثر بالقرآن",
+   "en": "and is affected by the Quran,"
+  },
+  {
+   "s": 3665.2,
+   "e": 3668.0,
+   "ar": "بإذن الله عز وجل",
+   "en": "by the permission of Allah, the Mighty and Majestic,"
+  },
+  {
+   "s": 3668.0,
+   "e": 3670.7,
+   "ar": "مع ما أوصي به دائما",
+   "en": "along with what I always advise"
+  },
+  {
+   "s": 3670.7,
+   "e": 3673.6,
+   "ar": "في كل أمر يهمك وتريده",
+   "en": "in every matter that concerns you and that you want:"
+  },
+  {
+   "s": 3673.6,
+   "e": 3676.4,
+   "ar": "أن تدعو الله",
+   "en": "that you call upon Allah"
+  },
+  {
+   "s": 3676.4,
+   "e": 3679.5,
+   "ar": "وأن تكثر من الدعاء",
+   "en": "and supplicate abundantly,"
+  },
+  {
+   "s": 3679.5,
+   "e": 3682.2,
+   "ar": "في سجودك",
+   "en": "in your prostration,"
+  },
+  {
+   "s": 3682.2,
+   "e": 3684.4,
+   "ar": "في آخر الليل",
+   "en": "at the end of the night,"
+  },
+  {
+   "s": 3684.4,
+   "e": 3687.6,
+   "ar": "وأنت في سيارتك",
+   "en": "while you are in your car:"
+  },
+  {
+   "s": 3687.6,
+   "e": 3690.0,
+   "ar": "اللهم يسر لي حفظ القرآن",
+   "en": "\"O Allah, make it easy for me to memorize the Quran,"
+  },
+  {
+   "s": 3690.0,
+   "e": 3692.0,
+   "ar": "اللهم يسر لي فهم القرآن",
+   "en": "O Allah, make it easy for me to understand the Quran,"
+  },
+  {
+   "s": 3692.0,
+   "e": 3694.5,
+   "ar": "اللهم أعني على تدبر القرآن",
+   "en": "O Allah, help me ponder the Quran,\""
+  },
+  {
+   "s": 3694.5,
+   "e": 3696.5,
+   "ar": "تكثر من الدعاء",
+   "en": "you supplicate abundantly,"
+  },
+  {
+   "s": 3696.5,
+   "e": 3699.0,
+   "ar": "وما ألح أحد على الله",
+   "en": "and no one persists with Allah"
+  },
+  {
+   "s": 3699.0,
+   "e": 3700.8,
+   "ar": "في دعائه بصدق",
+   "en": "in his supplication truthfully"
+  },
+  {
+   "s": 3700.8,
+   "e": 3702.5,
+   "ar": "إلا أجيب",
+   "en": "but that he is answered,"
+  },
+  {
+   "s": 3702.5,
+   "e": 3706.0,
+   "ar": "والله أعلم",
+   "en": "and Allah knows best"
+  },
+  {
+   "s": 3706.0,
+   "e": 3707.4,
+   "ar": "كيف يجيب",
+   "en": "how He answers,"
+  },
+  {
+   "s": 3707.4,
+   "e": 3712.0,
+   "ar": "وإني لأعجب من حالنا",
+   "en": "and I am amazed at our state,"
+  },
+  {
+   "s": 3712.0,
+   "e": 3713.7,
+   "ar": "كيف نمل من الدعاء",
+   "en": "how we grow weary of supplication"
+  },
+  {
+   "s": 3713.7,
+   "e": 3715.5,
+   "ar": "والدعاء عبادة",
+   "en": "while supplication is worship."
+  },
+  {
+   "s": 3715.5,
+   "e": 3717.7,
+   "ar": "سبحان الله",
+   "en": "Glory be to Allah,"
+  },
+  {
+   "s": 3717.7,
+   "e": 3719.0,
+   "ar": "انظروا كرم الله",
+   "en": "look at the generosity of Allah:"
+  },
+  {
+   "s": 3719.0,
+   "e": 3720.7,
+   "ar": "نسأل الله",
+   "en": "we ask Allah"
+  },
+  {
+   "s": 3720.7,
+   "e": 3723.6,
+   "ar": "ويجعل سؤالنا عبادة",
+   "en": "and He makes our asking worship"
+  },
+  {
+   "s": 3723.6,
+   "e": 3724.9,
+   "ar": "نثاب عليها",
+   "en": "for which we are rewarded."
+  },
+  {
+   "s": 3724.9,
+   "e": 3727.7,
+   "ar": "عندما تقول اللهم",
+   "en": "When you say \"O Allah,"
+  },
+  {
+   "s": 3727.7,
+   "e": 3728.7,
+   "ar": "اغفر لي",
+   "en": "forgive me,\""
+  },
+  {
+   "s": 3728.7,
+   "e": 3731.0,
+   "ar": "فأنت تسأل الكريم",
+   "en": "you are asking the Generous"
+  },
+  {
+   "s": 3731.0,
+   "e": 3737.3,
+   "ar": "وتعبد الكريم",
+   "en": "and worshipping the Generous,"
+  },
+  {
+   "s": 3737.3,
+   "e": 3738.9,
+   "ar": "فإن كنت صادقا",
+   "en": "so if you are truthful"
+  },
+  {
+   "s": 3738.9,
+   "e": 3740.3,
+   "ar": "أعطاك الله",
+   "en": "Allah gives you"
+  },
+  {
+   "s": 3740.3,
+   "e": 3742.1,
+   "ar": "وأثابك الله",
+   "en": "and Allah rewards you."
+  },
+  {
+   "s": 3742.1,
+   "e": 3752.4,
+   "ar": "أحصى رأيكم يقول هل يجوز دخول الحمام",
+   "en": "May Allah bless your view. He says: is it permissible to enter the bathroom"
+  },
+  {
+   "s": 3752.4,
+   "e": 3754.3,
+   "ar": "مع الجوال وفيه المصحف الالكتروني",
+   "en": "with a mobile containing the electronic mushaf?"
+  },
+  {
+   "s": 3754.3,
+   "e": 3758.1,
+   "ar": "الجوال في كل شيء",
+   "en": "The mobile has everything in it"
+  },
+  {
+   "s": 3758.9,
+   "e": 3760.1,
+   "ar": "وهو ليس بمصحف",
+   "en": "and it is not a mushaf,"
+  },
+  {
+   "s": 3760.1,
+   "e": 3762.4,
+   "ar": "هو هاتف",
+   "en": "it is a phone"
+  },
+  {
+   "s": 3762.4,
+   "e": 3764.1,
+   "ar": "فيه أشياء",
+   "en": "with things in it,"
+  },
+  {
+   "s": 3764.7,
+   "e": 3768.7,
+   "ar": "ويدخل الإنسان",
+   "en": "and a person enters"
+  },
+  {
+   "s": 3768.7,
+   "e": 3770.3,
+   "ar": "به أيمكة",
+   "en": "with it... is it possible,"
+  },
+  {
+   "s": 3772.8,
+   "e": 3774.2,
+   "ar": "والذي فيه في داخله",
+   "en": "and what is inside it"
+  },
+  {
+   "s": 3774.2,
+   "e": 3774.7,
+   "ar": "مغلق",
+   "en": "is closed,"
+  },
+  {
+   "s": 3774.7,
+   "e": 3777.2,
+   "ar": "فهذا",
+   "en": "so this"
+  },
+  {
+   "s": 3777.2,
+   "e": 3779.3,
+   "ar": "لا يضر",
+   "en": "does no harm."
+  },
+  {
+   "s": 3779.3,
+   "e": 3780.0,
+   "ar": "نعم",
+   "en": "Yes."
+  },
+  {
+   "s": 3780.0,
+   "e": 3783.7,
+   "ar": "أحصل لكم يقول أنه دخل المسجد لصلاة الفجر",
+   "en": "May Allah be good to you. He says that he entered the mosque for the Fajr prayer"
+  },
+  {
+   "s": 3783.7,
+   "e": 3786.2,
+   "ar": "وصلى تحية المسجد وقيمة الصلاة",
+   "en": "and prayed the greeting of the mosque and stood for the prayer,"
+  },
+  {
+   "s": 3786.2,
+   "e": 3787.8,
+   "ar": "وهو لم يصلي ركعته الفجر",
+   "en": "and he had not prayed the two rak'ahs of Fajr,"
+  },
+  {
+   "s": 3787.8,
+   "e": 3788.9,
+   "ar": "فماذا يفعل",
+   "en": "so what should he do?"
+  },
+  {
+   "s": 3788.9,
+   "e": 3793.4,
+   "ar": "الذي يدخل المسجد بعد الأذان",
+   "en": "Whoever enters the mosque after the adhan"
+  },
+  {
+   "s": 3793.4,
+   "e": 3797.6,
+   "ar": "لا يحتاج إلى تحية المسجد",
+   "en": "does not need the greeting of the mosque;"
+  },
+  {
+   "s": 3797.6,
+   "e": 3802.0,
+   "ar": "وإنما يصلي السنة",
+   "en": "he simply prays the sunnah"
+  },
+  {
+   "s": 3802.0,
+   "e": 3805.8,
+   "ar": "وينوي السنة",
+   "en": "and intends the sunnah,"
+  },
+  {
+   "s": 3805.8,
+   "e": 3808.8,
+   "ar": "فإذا نوى السنة",
+   "en": "and if he intends the sunnah,"
+  },
+  {
+   "s": 3808.8,
+   "e": 3811.2,
+   "ar": "حصلت له تحية المسجد",
+   "en": "the greeting of the mosque is achieved for him,"
+  },
+  {
+   "s": 3811.2,
+   "e": 3818.1,
+   "ar": "لأن المقصود من تحية المسجد أن لا يجلس حتى يصلي",
+   "en": "because the purpose of the greeting of the mosque is that he not sit until he prays,"
+  },
+  {
+   "s": 3818.1,
+   "e": 3824.8,
+   "ar": "فإذا صل السنة فقد حصلت تحية المسجد",
+   "en": "so if he prayed the sunnah, the greeting of the mosque is achieved,"
+  },
+  {
+   "s": 3824.8,
+   "e": 3832.5,
+   "ar": "فإن تحية المسجد والسنة صح هذا",
+   "en": "for the greeting of the mosque and the sunnah, this is valid,"
+  },
+  {
+   "s": 3832.5,
+   "e": 3840.1,
+   "ar": "ويثاب عند جماعة من أهل العلم على تحية المسجد وعلى السنة",
+   "en": "and he is rewarded, according to a group of the people of knowledge, for the greeting of the mosque and for the sunnah,"
+  },
+  {
+   "s": 3840.1,
+   "e": 3841.5,
+   "ar": "ويصلى ركعتين فقط",
+   "en": "and prays only two rak'ahs,"
+  },
+  {
+   "s": 3841.5,
+   "e": 3846.2,
+   "ar": "لكن بنية السنة وتحية المسجد",
+   "en": "but with the intention of the sunnah and the greeting of the mosque,"
+  },
+  {
+   "s": 3846.2,
+   "e": 3848.5,
+   "ar": "لعموم قول النبي صلى الله عليه وسلم",
+   "en": "due to the generality of the saying of the Prophet, peace and blessings be upon him:"
+  },
+  {
+   "s": 3848.5,
+   "e": 3850.2,
+   "ar": "إنما الأعمال بالنيات",
+   "en": "\"Actions are only by intentions,"
+  },
+  {
+   "s": 3850.2,
+   "e": 3852.9,
+   "ar": "وإنما لكل امرئ ما نواء",
+   "en": "and each person has only what he intended,\""
+  },
+  {
+   "s": 3852.9,
+   "e": 3857.1,
+   "ar": "وهاتان الصلاتان تتداخلان",
+   "en": "and these two prayers merge into one another,"
+  },
+  {
+   "s": 3857.1,
+   "e": 3860.4,
+   "ar": "لأن المقصود من تحية المسجد",
+   "en": "because the purpose of the greeting of the mosque"
+  },
+  {
+   "s": 3860.4,
+   "e": 3862.2,
+   "ar": "يحصل بالسنة",
+   "en": "is achieved by the sunnah,"
+  },
+  {
+   "s": 3862.2,
+   "e": 3866.0,
+   "ar": "وإن كنت سمعت من بعض مشايخنا",
+   "en": "though I have heard from some of our shaykhs"
+  },
+  {
+   "s": 3866.0,
+   "e": 3869.0,
+   "ar": "أنه يكر أن ينوي السنة",
+   "en": "that he should intend the sunnah,"
+  },
+  {
+   "s": 3869.0,
+   "e": 3872.0,
+   "ar": "ولم يرد ما يدل على أنه ينوي تحية المسجد",
+   "en": "and nothing has come indicating that he should intend the greeting of the mosque,"
+  },
+  {
+   "s": 3872.0,
+   "e": 3874.5,
+   "ar": "لكن الأمر واسع",
+   "en": "but the matter is broad,"
+  },
+  {
+   "s": 3874.5,
+   "e": 3879.1,
+   "ar": "إذن يا أخي إذا دخلت المسجد بعد الأذان",
+   "en": "so, my brother, if you enter the mosque after the adhan,"
+  },
+  {
+   "s": 3879.1,
+   "e": 3881.4,
+   "ar": "فانوي السنة",
+   "en": "intend the sunnah,"
+  },
+  {
+   "s": 3881.4,
+   "e": 3887.4,
+   "ar": "ولنعلم أنه بين كل أذانين صلاة نافلة",
+   "en": "and let us know that between every two calls (adhan and iqamah) there is a voluntary prayer"
+  },
+  {
+   "s": 3887.4,
+   "e": 3889.9,
+   "ar": "في جميع الصلوات",
+   "en": "in all the prayers,"
+  },
+  {
+   "s": 3889.9,
+   "e": 3894.8,
+   "ar": "لكن بعضها راتبة وبعضها نافلة",
+   "en": "but some of them are regular sunnahs and some are voluntary,"
+  },
+  {
+   "s": 3894.8,
+   "e": 3897.5,
+   "ar": "وكلها نفل",
+   "en": "and all of them are supererogatory,"
+  },
+  {
+   "s": 3897.5,
+   "e": 3902.1,
+   "ar": "والراتب آكد من النافلة",
+   "en": "and the regular sunnah is more emphasized than the voluntary,"
+  },
+  {
+   "s": 3902.1,
+   "e": 3906.0,
+   "ar": "فتنوي السنة",
+   "en": "so intend the sunnah,"
+  },
+  {
+   "s": 3906.0,
+   "e": 3910.9,
+   "ar": "وإن نويت معها تحية المسجد فلا حرج",
+   "en": "and if you intend the greeting of the mosque with it, there is no harm,"
+  },
+  {
+   "s": 3910.9,
+   "e": 3916.7,
+   "ar": "أما إذا نويت تحية المسجد فقط",
+   "en": "but if you intend only the greeting of the mosque,"
+  },
+  {
+   "s": 3916.7,
+   "e": 3920.7,
+   "ar": "فإن الذي يحصل لك هو تحية المسجد",
+   "en": "then what you attain is the greeting of the mosque,"
+  },
+  {
+   "s": 3920.7,
+   "e": 3926.2,
+   "ar": "لعموم قول النبي صلى الله عليه وسلم",
+   "en": "due to the generality of the saying of the Prophet, peace and blessings be upon him:"
+  },
+  {
+   "s": 3926.2,
+   "e": 3929.4,
+   "ar": "وإنما لكل امرئ ما نوى",
+   "en": "\"and each person has only what he intended,\""
+  },
+  {
+   "s": 3929.4,
+   "e": 3933.5,
+   "ar": "وعليه يا أخي أنت لم تصل السنة الراتبة",
+   "en": "and accordingly, my brother, you have not prayed the regular sunnah,"
+  },
+  {
+   "s": 3933.5,
+   "e": 3938.7,
+   "ar": "فتصليها ومن",
+   "en": "so pray it, and whoever"
+  },
+  {
+   "s": 3938.7,
+   "e": 3942.5,
+   "ar": "فاتته السنة الراتبة للفجر",
+   "en": "misses the regular sunnah of Fajr"
+  },
+  {
+   "s": 3942.5,
+   "e": 3944.7,
+   "ar": "فهو مخير",
+   "en": "has a choice:"
+  },
+  {
+   "s": 3944.7,
+   "e": 3950.5,
+   "ar": "إن شاء صلاها بعد الجماعة مباشرة",
+   "en": "if he wishes he prays it directly after the congregation,"
+  },
+  {
+   "s": 3950.5,
+   "e": 3952.4,
+   "ar": "في وقت النهي",
+   "en": "in the time of prohibition,"
+  },
+  {
+   "s": 3952.4,
+   "e": 3956.6,
+   "ar": "وقد وقع هذا في زمن النبي صلى الله عليه وسلم",
+   "en": "and this occurred in the time of the Prophet, peace and blessings be upon him,"
+  },
+  {
+   "s": 3956.6,
+   "e": 3958.3,
+   "ar": "ولم ينكر على صاحبه",
+   "en": "and he did not object to the one who did it,"
+  },
+  {
+   "s": 3958.3,
+   "e": 3963.7,
+   "ar": "وإن شئت تصليها بعد ارتفاع الشمس",
+   "en": "and if you wish, pray it after the sun rises"
+  },
+  {
+   "s": 3963.7,
+   "e": 3965.6,
+   "ar": "قيد رمح أو قيد رمح",
+   "en": "the length of a spear,"
+  },
+  {
+   "s": 3965.6,
+   "e": 3971.7,
+   "ar": "فتصليها قضاءنا",
+   "en": "praying it as a make-up."
+  },
+  {
+   "s": 3971.7,
+   "e": 3973.4,
+   "ar": "يكفي هذا",
+   "en": "This is enough,"
+  },
+  {
+   "s": 3973.4,
+   "e": 3976.1,
+   "ar": "وأسأل الله عز وجل أن يوفق الجميع",
+   "en": "and I ask Allah, the Mighty and Majestic, to grant success to all,"
+  },
+  {
+   "s": 3976.1,
+   "e": 3977.6,
+   "ar": "ودرسنا إن شاء الله بعد العصر",
+   "en": "and our lesson, if Allah wills, is after 'asr"
+  },
+  {
+   "s": 3977.6,
+   "e": 3979.6,
+   "ar": "في دليل الطالب في مكاننا المعتاد",
+   "en": "in Dalil al-Talib in our usual place,"
+  },
+  {
+   "s": 3979.6,
+   "e": 3981.7,
+   "ar": "والله أعلم وصلى الله على نبينا وسلم",
+   "en": "and Allah knows best; may Allah send blessings and peace upon our Prophet."
+  }
+ ]
+}

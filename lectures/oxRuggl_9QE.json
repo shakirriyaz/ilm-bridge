@@ -1,0 +1,4452 @@
+{
+ "id": "oxRuggl_9QE",
+ "title": "Al-Aqidah al-Wasitiyyah – Lesson 51 – Sh. Sulayman al-Ruhayli",
+ "segments": [
+  {
+   "s": 2.0,
+   "e": 23.0,
+   "ar": "السلام عليكم ورحمة الله وبركاته. الحمد لله رب العالمين. والصلاة والسلام الأتمان الأكملان على المبعوث رحمة للعالمين. وعلى آله وصحبه أجمعين. أما بعد.",
+   "en": "Peace be upon you, and the mercy of Allah and His blessings. Praise be to Allah, Lord of the worlds, and the most perfect and complete blessings and peace upon the one sent as a mercy to the worlds, and upon his family and all his companions. To proceed."
+  },
+  {
+   "s": 23.0,
+   "e": 28.9,
+   "ar": "فنواصل شرحنا لكتاب العقيدة الواسطية",
+   "en": "We continue our explanation of the book al-Aqidah al-Wasitiyyah"
+  },
+  {
+   "s": 28.9,
+   "e": 34.0,
+   "ar": "لشيخ الإسلام ابن تيمية رحمه الله عز وجل",
+   "en": "by Shaykh al-Islam Ibn Taymiyyah, may Allah, Mighty and Majestic, have mercy on him,"
+  },
+  {
+   "s": 34.0,
+   "e": 38.8,
+   "ar": "هذا الكتاب الصغير في حجمه",
+   "en": "this book, small in size,"
+  },
+  {
+   "s": 38.8,
+   "e": 47.0,
+   "ar": "العظيم الغزير في علمه",
+   "en": "great and abundant in its knowledge,"
+  },
+  {
+   "s": 47.0,
+   "e": 53.5,
+   "ar": "الذي حوى علما غزيرا كثيرا نافع",
+   "en": "which contains abundant, plentiful, beneficial knowledge."
+  },
+  {
+   "s": 53.5,
+   "e": 64.3,
+   "ar": "ولازلنا مع عقيدة أهل السنة والجماعة في صحابة رسول الله صلى الله عليه وسلم",
+   "en": "And we are still with the creed of Ahl al-Sunnah wa'l-Jama'ah regarding the Companions of the Messenger of Allah, peace and blessings be upon him."
+  },
+  {
+   "s": 64.3,
+   "e": 72.0,
+   "ar": "وقد تقدم الكلام عن هذا",
+   "en": "This has already been discussed,"
+  },
+  {
+   "s": 72.0,
+   "e": 82.2,
+   "ar": "وعرفنا أن الصحابي من لقي النبي صلى الله عليه وسلم مؤمنا ولو لحظة",
+   "en": "and we learned that the Companion is whoever met the Prophet, peace and blessings be upon him, as a believer, even for a moment,"
+  },
+  {
+   "s": 82.2,
+   "e": 85.4,
+   "ar": "ومات على ذلك",
+   "en": "and died upon that."
+  },
+  {
+   "s": 85.4,
+   "e": 94.0,
+   "ar": "فمن جمع الله له بين شرف لقاء النبي صلى الله عليه وسلم",
+   "en": "So whoever Allah gave both the honor of meeting the Prophet, peace and blessings be upon him,"
+  },
+  {
+   "s": 94.0,
+   "e": 100.5,
+   "ar": "والإيمان في زمن النبي صلى الله عليه وسلم",
+   "en": "and faith in the time of the Prophet, peace and blessings be upon him,"
+  },
+  {
+   "s": 100.5,
+   "e": 104.5,
+   "ar": "ومات على ذلك فهو صحابي",
+   "en": "and died upon that, is a Companion."
+  },
+  {
+   "s": 104.5,
+   "e": 111.2,
+   "ar": "فمن آمن في زمن النبي صلى الله عليه وسلم لكنه لم يلقه",
+   "en": "Whoever believed in the time of the Prophet, peace and blessings be upon him, but did not meet him,"
+  },
+  {
+   "s": 111.2,
+   "e": 113.9,
+   "ar": "صلى الله عليه وسلم",
+   "en": "peace and blessings be upon him,"
+  },
+  {
+   "s": 113.9,
+   "e": 115.4,
+   "ar": "فليس صحابيا",
+   "en": "is not a Companion."
+  },
+  {
+   "s": 115.4,
+   "e": 119.7,
+   "ar": "ومن لقي النبي صلى الله عليه وسلم",
+   "en": "And whoever met the Prophet, peace and blessings be upon him,"
+  },
+  {
+   "s": 119.7,
+   "e": 123.2,
+   "ar": "لكنه آمن بعدما مات النبي",
+   "en": "but believed after the Prophet died,"
+  },
+  {
+   "s": 123.2,
+   "e": 125.9,
+   "ar": "صلى الله عليه وسلم",
+   "en": "peace and blessings be upon him,"
+  },
+  {
+   "s": 125.9,
+   "e": 127.7,
+   "ar": "فليس صحابيا",
+   "en": "is not a Companion."
+  },
+  {
+   "s": 127.7,
+   "e": 131.3,
+   "ar": "وعقيدة أهل السنة والجماعة",
+   "en": "And the creed of Ahl al-Sunnah wa'l-Jama'ah"
+  },
+  {
+   "s": 131.3,
+   "e": 134.9,
+   "ar": "في صحابة رسول الله صلى الله عليه وسلم",
+   "en": "regarding the Companions of the Messenger of Allah, peace and blessings be upon him,"
+  },
+  {
+   "s": 134.9,
+   "e": 135.8,
+   "ar": "أجمعين",
+   "en": "all of them,"
+  },
+  {
+   "s": 135.8,
+   "e": 138.4,
+   "ar": "أنهم يحبونهم",
+   "en": "is that they love them"
+  },
+  {
+   "s": 138.4,
+   "e": 140.8,
+   "ar": "ويعتقدون",
+   "en": "and believe"
+  },
+  {
+   "s": 140.8,
+   "e": 141.9,
+   "ar": "فضلهم",
+   "en": "in their virtue,"
+  },
+  {
+   "s": 141.9,
+   "e": 145.0,
+   "ar": "وأنهم يتفاوتون",
+   "en": "and that they differ"
+  },
+  {
+   "s": 145.0,
+   "e": 147.5,
+   "ar": "في الفضل",
+   "en": "in virtue."
+  },
+  {
+   "s": 147.5,
+   "e": 149.7,
+   "ar": "وقد تقدم",
+   "en": "This has already been"
+  },
+  {
+   "s": 149.7,
+   "e": 151.9,
+   "ar": "الكلام عن هذا",
+   "en": "discussed"
+  },
+  {
+   "s": 151.9,
+   "e": 153.5,
+   "ar": "وتفصيل هذا",
+   "en": "with its detail,"
+  },
+  {
+   "s": 153.5,
+   "e": 156.5,
+   "ar": "ونواصل قراءة",
+   "en": "and we continue reading"
+  },
+  {
+   "s": 156.5,
+   "e": 158.2,
+   "ar": "ما سطره الإمام",
+   "en": "what Imam"
+  },
+  {
+   "s": 158.2,
+   "e": 159.9,
+   "ar": "ابن تيمية رحمه الله",
+   "en": "Ibn Taymiyyah, may Allah have mercy on him, wrote"
+  },
+  {
+   "s": 159.9,
+   "e": 162.2,
+   "ar": "والتعليق",
+   "en": "and commenting"
+  },
+  {
+   "s": 162.2,
+   "e": 163.0,
+   "ar": "على ذلك",
+   "en": "on it."
+  },
+  {
+   "s": 163.0,
+   "e": 165.4,
+   "ar": "فيتفضل الابن",
+   "en": "So our son"
+  },
+  {
+   "s": 165.4,
+   "e": 167.2,
+   "ar": "نور الدين",
+   "en": "Nur al-Din will kindly,"
+  },
+  {
+   "s": 167.2,
+   "e": 169.9,
+   "ar": "وفقه الله والسامعين",
+   "en": "may Allah grant success to him and to the listeners,"
+  },
+  {
+   "s": 169.9,
+   "e": 173.0,
+   "ar": "يقرأ لنا من حيث وقفنا",
+   "en": "read to us from where we stopped."
+  },
+  {
+   "s": 173.0,
+   "e": 177.1,
+   "ar": "الحمد لله رب العالمين",
+   "en": "Praise be to Allah, Lord of the worlds,"
+  },
+  {
+   "s": 177.1,
+   "e": 182.0,
+   "ar": "والصلاة والسلام على نبينا محمد وعلى آله وصحبه أجمعين",
+   "en": "and blessings and peace upon our Prophet Muhammad and upon his family and all his companions."
+  },
+  {
+   "s": 182.0,
+   "e": 182.8,
+   "ar": "أما بعد",
+   "en": "To proceed,"
+  },
+  {
+   "s": 182.8,
+   "e": 185.7,
+   "ar": "اللهم اغفر لنا ولشيخنا والسامعين",
+   "en": "O Allah, forgive us, our Shaykh, and the listeners."
+  },
+  {
+   "s": 185.7,
+   "e": 191.4,
+   "ar": "قال شيخ الإسلام بن تيمية رحمه الله تعالى في العقيدة الواسطية",
+   "en": "Shaykh al-Islam Ibn Taymiyyah, may Allah the Most High have mercy on him, said in al-Aqidah al-Wasitiyyah:"
+  },
+  {
+   "s": 191.4,
+   "e": 195.6,
+   "ar": "وبأنه لا يدخل النار أحد بايع تحت الشجرة",
+   "en": "\"And that none will enter the Fire of those who pledged under the tree,"
+  },
+  {
+   "s": 195.6,
+   "e": 198.8,
+   "ar": "كما أخبر به النبي صلى الله عليه وسلم",
+   "en": "as the Prophet, peace and blessings be upon him, informed,"
+  },
+  {
+   "s": 198.8,
+   "e": 204.1,
+   "ar": "بل قد رضي عنهم ورضوا عنه وكانوا أكثر من ألف وأربعمائة",
+   "en": "rather He was pleased with them and they were pleased with Him, and they were more than one thousand four hundred.\""
+  },
+  {
+   "s": 204.1,
+   "e": 216.4,
+   "ar": "نعم من صحابة رسول الله صلى الله عليه وسلم أهل الحديبية أهل بيعة الرضوان",
+   "en": "Yes, the Companions of the Messenger of Allah, peace and blessings be upon him, the people of Hudaybiyyah, the people of the Pledge of Ridwan,"
+  },
+  {
+   "s": 216.4,
+   "e": 224.0,
+   "ar": "وكان عددهم ألف وأربعمائة",
+   "en": "their number was one thousand four hundred,"
+  },
+  {
+   "s": 224.0,
+   "e": 233.1,
+   "ar": "كما روى البخاري رحمه الله عن البراء رضي الله عنه وأرضاه أنه قال",
+   "en": "as al-Bukhari, may Allah have mercy on him, narrated from al-Bara', may Allah be pleased with him and make him pleased, that he said:"
+  },
+  {
+   "s": 233.1,
+   "e": 240.9,
+   "ar": "نحن نعد الفتح بيعة الرضوان يوم الحديبية",
+   "en": "\"We count the Conquest as the Pledge of Ridwan on the day of Hudaybiyyah."
+  },
+  {
+   "s": 240.9,
+   "e": 249.8,
+   "ar": "كنا مع رسول الله صلى الله عليه وسلم أربع عشرة مئة",
+   "en": "We were with the Messenger of Allah, peace and blessings be upon him, fourteen hundred,"
+  },
+  {
+   "s": 249.8,
+   "e": 252.4,
+   "ar": "أربع عشرة مئة",
+   "en": "fourteen hundred,\""
+  },
+  {
+   "s": 252.4,
+   "e": 256.4,
+   "ar": "يعني ألف وأربعمئة",
+   "en": "that is, one thousand four hundred."
+  },
+  {
+   "s": 256.4,
+   "e": 260.4,
+   "ar": "وكلهم من أهل الجنة",
+   "en": "And all of them are people of Paradise,"
+  },
+  {
+   "s": 260.4,
+   "e": 263.2,
+   "ar": "لا يدخلون النار",
+   "en": "they do not enter the Fire,"
+  },
+  {
+   "s": 263.2,
+   "e": 264.8,
+   "ar": "رضي الله عنهم",
+   "en": "may Allah be pleased with them"
+  },
+  {
+   "s": 264.8,
+   "e": 267.0,
+   "ar": "وأرضاهم",
+   "en": "and make them pleased,"
+  },
+  {
+   "s": 267.0,
+   "e": 270.5,
+   "ar": "لقول النبي صلى الله عليه وسلم",
+   "en": "because of the saying of the Prophet, peace and blessings be upon him:"
+  },
+  {
+   "s": 270.5,
+   "e": 274.1,
+   "ar": "لا يدخل النار أحد بايع",
+   "en": "\"None who pledged"
+  },
+  {
+   "s": 274.1,
+   "e": 276.2,
+   "ar": "تحت الشجرة",
+   "en": "under the tree will enter the Fire,\""
+  },
+  {
+   "s": 276.2,
+   "e": 279.1,
+   "ar": "كما تقدم بيانه",
+   "en": "as explained before."
+  },
+  {
+   "s": 279.1,
+   "e": 291.0,
+   "ar": "وهم قد أخبر الله عز وجل أنه قد رضي عنهم وأنهم قد رضوا عن ربهم",
+   "en": "And Allah, Mighty and Majestic, informed that He was pleased with them and that they were pleased with their Lord."
+  },
+  {
+   "s": 291.0,
+   "e": 299.5,
+   "ar": "قال الله عز وجل لقد رضي الله عن المؤمنين إذ يبايعونك تحت الشجرة",
+   "en": "Allah, Mighty and Majestic, said: \"Certainly was Allah pleased with the believers when they pledged to you under the tree.\""
+  },
+  {
+   "s": 299.5,
+   "e": 309.2,
+   "ar": "قال رحمه الله ويشهدون بالجنة لمن شهد له رسول الله صلى الله عليه وسلم كالعشرة",
+   "en": "He, may Allah have mercy on him, said: \"And they testify to Paradise for whomever the Messenger of Allah, peace and blessings be upon him, testified for, like the ten,"
+  },
+  {
+   "s": 309.2,
+   "e": 313.8,
+   "ar": "وكثابت بن قيس بن شماس وغيرهم من الصحابة",
+   "en": "and like Thabit ibn Qays ibn Shammas, and others of the Companions.\""
+  },
+  {
+   "s": 313.8,
+   "e": 319.8,
+   "ar": "نعم أن يشهدون بالجنة على وجه التعيين والتسمية",
+   "en": "Yes, they testify to Paradise specifically and by name."
+  },
+  {
+   "s": 319.8,
+   "e": 327.4,
+   "ar": "وإلا فتقدم معنا قبل قليل أنهم يشهدون بالجنة لأهل بيعة الرضوان",
+   "en": "Otherwise, it preceded with us a moment ago that they testify to Paradise for the people of the Pledge of Ridwan,"
+  },
+  {
+   "s": 327.4,
+   "e": 333.2,
+   "ar": "وهم 1400 من صحابة رسول الله صلى الله عليه وسلم",
+   "en": "and they are 1,400 of the Companions of the Messenger of Allah, peace and blessings be upon him,"
+  },
+  {
+   "s": 333.2,
+   "e": 335.7,
+   "ar": "لكن هذه شهادة بالوصف",
+   "en": "but this is a testimony by description,"
+  },
+  {
+   "s": 335.7,
+   "e": 338.9,
+   "ar": "شهادة بالوصف",
+   "en": "testimony by description:"
+  },
+  {
+   "s": 338.9,
+   "e": 357.1,
+   "ar": "من حضر بيعة الرضوان من كان من أهل بيعة الرضوان ومنهم عثمان رضي الله عنه لا يدخلون النار وكلهم من أهل الجنة ويشهدون لهم بالجنة لكن على سبيل الوصفية",
+   "en": "whoever attended the Pledge of Ridwan, whoever was among the people of the Pledge of Ridwan, among them Uthman, may Allah be pleased with him, will not enter the Fire, and all of them are people of Paradise, and they testify for them to Paradise, but by way of description."
+  },
+  {
+   "s": 357.1,
+   "e": 367.0,
+   "ar": "ويقصد الشيخ هنا أن أهل السنة يشهدون بالجنة على وجه التعيين والتسمية",
+   "en": "And the Shaykh means here that Ahl al-Sunnah testify to Paradise specifically and by name"
+  },
+  {
+   "s": 367.0,
+   "e": 379.8,
+   "ar": "لمن شهد لهم الصادق المصدوق صلى الله عليه وسلم بأعيانهم أنهم في الجنة",
+   "en": "for those whom the Truthful and Believed, peace and blessings be upon him, testified for, individually, that they are in Paradise."
+  },
+  {
+   "s": 379.8,
+   "e": 386.7,
+   "ar": "فيشهدون للعشرة بأسمائهم أنهم في الجنة",
+   "en": "So they testify for the ten, by their names, that they are in Paradise."
+  },
+  {
+   "s": 386.7,
+   "e": 392.3,
+   "ar": "والعشر جاءوا في حديث سعيد بن زيد",
+   "en": "And the ten came in the hadith of Sa'id ibn Zayd,"
+  },
+  {
+   "s": 392.3,
+   "e": 394.4,
+   "ar": "رضي الله عنه",
+   "en": "may Allah be pleased with him,"
+  },
+  {
+   "s": 394.4,
+   "e": 398.6,
+   "ar": "أن رسول الله صلى الله عليه وسلم قال",
+   "en": "that the Messenger of Allah, peace and blessings be upon him, said:"
+  },
+  {
+   "s": 398.6,
+   "e": 401.1,
+   "ar": "عشرة في الجنة",
+   "en": "\"Ten are in Paradise:"
+  },
+  {
+   "s": 401.1,
+   "e": 403.7,
+   "ar": "أبو بكر في الجنة",
+   "en": "Abu Bakr is in Paradise,"
+  },
+  {
+   "s": 404.5,
+   "e": 406.6,
+   "ar": "وعمر في الجنة",
+   "en": "Umar is in Paradise,"
+  },
+  {
+   "s": 406.6,
+   "e": 409.8,
+   "ar": "وعلي وعثمان",
+   "en": "Ali and Uthman,"
+  },
+  {
+   "s": 409.8,
+   "e": 413.0,
+   "ar": "والزبير وطلحة",
+   "en": "al-Zubayr and Talhah,"
+  },
+  {
+   "s": 413.0,
+   "e": 414.8,
+   "ar": "وعبد الرحمن",
+   "en": "Abd al-Rahman,"
+  },
+  {
+   "s": 414.8,
+   "e": 419.9,
+   "ar": "وأبو عبيدة وسعد من أبي وقاص",
+   "en": "Abu Ubaydah and Sa'd ibn Abi Waqqas.\""
+  },
+  {
+   "s": 419.9,
+   "e": 424.1,
+   "ar": "فعد هؤلاء التسعة وسكت",
+   "en": "He counted these nine and was silent,"
+  },
+  {
+   "s": 424.1,
+   "e": 427.2,
+   "ar": "رضي الله عنه وأرضاه",
+   "en": "may Allah be pleased with him and make him pleased."
+  },
+  {
+   "s": 427.2,
+   "e": 434.1,
+   "ar": "فقال القوم ننشدك الله يا أبو الأعور من العاشر",
+   "en": "The people said, \"We ask you by Allah, Abu al-A'war, who is the tenth?\""
+  },
+  {
+   "s": 434.1,
+   "e": 437.6,
+   "ar": "قال نشتموني بالله",
+   "en": "He said, \"You ask me by Allah!"
+  },
+  {
+   "s": 437.6,
+   "e": 441.7,
+   "ar": "أبو الأعور في الجنة",
+   "en": "Abu al-A'war is in Paradise,"
+  },
+  {
+   "s": 441.7,
+   "e": 443.5,
+   "ar": "أبو الأعور في الجنة",
+   "en": "Abu al-A'war is in Paradise.\""
+  },
+  {
+   "s": 443.5,
+   "e": 445.8,
+   "ar": "وأبو الأعور هو سعيد بن زيد",
+   "en": "And Abu al-A'war is Sa'id ibn Zayd,"
+  },
+  {
+   "s": 445.8,
+   "e": 448.5,
+   "ar": "الراوي للحديث",
+   "en": "the narrator of the hadith,"
+  },
+  {
+   "s": 448.5,
+   "e": 450.1,
+   "ar": "سعيد بن زيد بن عمر",
+   "en": "Sa'id ibn Zayd ibn Amr"
+  },
+  {
+   "s": 450.1,
+   "e": 453.1,
+   "ar": "ابن نفيل رضي الله عنه",
+   "en": "ibn Nufayl, may Allah be pleased with him."
+  },
+  {
+   "s": 453.1,
+   "e": 455.4,
+   "ar": "والحديث رواه أحمد والترمذي",
+   "en": "The hadith was narrated by Ahmad and al-Tirmidhi"
+  },
+  {
+   "s": 455.4,
+   "e": 456.3,
+   "ar": "وأبو داود",
+   "en": "and Abu Dawud,"
+  },
+  {
+   "s": 456.3,
+   "e": 458.8,
+   "ar": "وصحاحه الألباني",
+   "en": "and al-Albani graded it sound."
+  },
+  {
+   "s": 458.8,
+   "e": 462.6,
+   "ar": "ويشهدون أيضا لثابت",
+   "en": "And they also testify for Thabit"
+  },
+  {
+   "s": 462.6,
+   "e": 465.2,
+   "ar": "ابن قيس بن شماس",
+   "en": "ibn Qays ibn Shammas"
+  },
+  {
+   "s": 465.2,
+   "e": 468.3,
+   "ar": "أنه في الجنة",
+   "en": "that he is in Paradise,"
+  },
+  {
+   "s": 468.3,
+   "e": 470.4,
+   "ar": "لأن النبي صلى الله عليه وسلم",
+   "en": "because the Prophet, peace and blessings be upon him,"
+  },
+  {
+   "s": 470.4,
+   "e": 471.1,
+   "ar": "شهد له",
+   "en": "testified for him"
+  },
+  {
+   "s": 471.1,
+   "e": 473.3,
+   "ar": "بأنه في الجنة",
+   "en": "that he is in Paradise"
+  },
+  {
+   "s": 473.3,
+   "e": 476.4,
+   "ar": "لما نزل قول الله عز وجل",
+   "en": "when the saying of Allah, Mighty and Majestic, was revealed:"
+  },
+  {
+   "s": 476.4,
+   "e": 481.4,
+   "ar": "يا أيها الذين آمنوا لا ترفعوا أصواتكم فوق صوت النبي",
+   "en": "\"O you who have believed, do not raise your voices above the voice of the Prophet,\""
+  },
+  {
+   "s": 481.4,
+   "e": 485.6,
+   "ar": "فظن ثابت أنه المقصود بها",
+   "en": "and Thabit thought that he was the one meant,"
+  },
+  {
+   "s": 485.6,
+   "e": 490.2,
+   "ar": "لأنه رضي الله عنه كان جهوري الصوت",
+   "en": "because he, may Allah be pleased with him, had a loud voice"
+  },
+  {
+   "s": 490.2,
+   "e": 493.4,
+   "ar": "وكان صوته قويا",
+   "en": "and his voice was strong,"
+  },
+  {
+   "s": 493.4,
+   "e": 496.5,
+   "ar": "فاحتبس في بيته",
+   "en": "so he kept himself in his house"
+  },
+  {
+   "s": 496.5,
+   "e": 498.5,
+   "ar": "وأخذ وجلس يبكي",
+   "en": "and sat weeping,"
+  },
+  {
+   "s": 498.5,
+   "e": 503.1,
+   "ar": "رضي الله عنه وأرضاه وحزن لذلك حزنا عظيما",
+   "en": "may Allah be pleased with him and make him pleased, and grieved greatly over that."
+  },
+  {
+   "s": 503.1,
+   "e": 508.9,
+   "ar": "فقال النبي صلى الله عليه وسلم بل هو من أهل الجنة",
+   "en": "So the Prophet, peace and blessings be upon him, said, \"Rather, he is of the people of Paradise.\""
+  },
+  {
+   "s": 508.9,
+   "e": 513.3,
+   "ar": "بل هو من أهل الجنة متفق عليه",
+   "en": "\"Rather, he is of the people of Paradise.\" Agreed upon."
+  },
+  {
+   "s": 513.3,
+   "e": 520.1,
+   "ar": "ويشهدون مثلا أيضا لعبد الله ابن سلام رضي الله عنه",
+   "en": "And they also testify, for example, for Abdullah ibn Salam, may Allah be pleased with him,"
+  },
+  {
+   "s": 520.1,
+   "e": 521.9,
+   "ar": "أنه في الجنة",
+   "en": "that he is in Paradise."
+  },
+  {
+   "s": 521.9,
+   "e": 525.9,
+   "ar": "فعن سعد بن أبي وقاص رضي الله عنه قال",
+   "en": "From Sa'd ibn Abi Waqqas, may Allah be pleased with him, who said:"
+  },
+  {
+   "s": 525.9,
+   "e": 530.0,
+   "ar": "ما سمعت رسول الله صلى الله عليه وسلم",
+   "en": "\"I did not hear the Messenger of Allah, peace and blessings be upon him,"
+  },
+  {
+   "s": 530.0,
+   "e": 534.0,
+   "ar": "يقول لأحد يمشي على الأرض",
+   "en": "say of anyone walking on the earth"
+  },
+  {
+   "s": 534.0,
+   "e": 537.8,
+   "ar": "إنه من أهل الجنة",
+   "en": "that he is of the people of Paradise"
+  },
+  {
+   "s": 537.8,
+   "e": 539.9,
+   "ar": "إلا لعبد الله بن سلام",
+   "en": "except Abdullah ibn Salam.\""
+  },
+  {
+   "s": 539.9,
+   "e": 543.4,
+   "ar": "رواه البخاري في الصحيح",
+   "en": "Narrated by al-Bukhari in the Sahih."
+  },
+  {
+   "s": 543.4,
+   "e": 547.1,
+   "ar": "ويشهدون كذلك مثلا",
+   "en": "And they also testify, for example,"
+  },
+  {
+   "s": 547.1,
+   "e": 550.7,
+   "ar": "لزوجات النبي صلى الله عليه وسلم",
+   "en": "for the wives of the Prophet, peace and blessings be upon him,"
+  },
+  {
+   "s": 550.7,
+   "e": 552.1,
+   "ar": "أنهن في الجنة",
+   "en": "that they are in Paradise."
+  },
+  {
+   "s": 552.1,
+   "e": 557.9,
+   "ar": "بل يشهدون لزوجات النبي صلى الله عليه وسلم",
+   "en": "Indeed they testify for the wives of the Prophet, peace and blessings be upon him,"
+  },
+  {
+   "s": 557.9,
+   "e": 560.8,
+   "ar": "أنهن في الفردوس الأعلى",
+   "en": "that they are in the highest Firdaws,"
+  },
+  {
+   "s": 560.8,
+   "e": 566.7,
+   "ar": "لأنهن مع النبي صلى الله عليه وسلم",
+   "en": "because they are with the Prophet, peace and blessings be upon him."
+  },
+  {
+   "s": 566.7,
+   "e": 571.9,
+   "ar": "وكذلك يشهدون لفاطمة رضي الله عنها",
+   "en": "And likewise they testify for Fatimah, may Allah be pleased with her"
+  },
+  {
+   "s": 571.9,
+   "e": 576.4,
+   "ar": "وأرضاها بأنها من أهل الجنة",
+   "en": "and make her pleased, that she is of the people of Paradise,"
+  },
+  {
+   "s": 576.4,
+   "e": 581.5,
+   "ar": "بل سيدة نساء أهل الجنة رضي الله عنها وأرضاها",
+   "en": "indeed the leader of the women of Paradise, may Allah be pleased with her and make her pleased."
+  },
+  {
+   "s": 581.5,
+   "e": 584.6,
+   "ar": "ويشهدون للحسن والحسين",
+   "en": "And they testify for al-Hasan and al-Husayn,"
+  },
+  {
+   "s": 584.6,
+   "e": 586.8,
+   "ar": "رضي الله عنهما",
+   "en": "may Allah be pleased with them both,"
+  },
+  {
+   "s": 586.8,
+   "e": 589.9,
+   "ar": "أنهما في الجنة",
+   "en": "that they are in Paradise,"
+  },
+  {
+   "s": 589.9,
+   "e": 593.9,
+   "ar": "فهما سيد شباب أهل الجنة",
+   "en": "for they are the two leaders of the youth of Paradise."
+  },
+  {
+   "s": 593.9,
+   "e": 597.9,
+   "ar": "ويشهدون لعكاشة بن محصن",
+   "en": "And they testify for Ukkashah ibn Mihsan,"
+  },
+  {
+   "s": 597.9,
+   "e": 601.5,
+   "ar": "رضي الله عنه أنه في الجنة",
+   "en": "may Allah be pleased with him, that he is in Paradise."
+  },
+  {
+   "s": 601.5,
+   "e": 604.3,
+   "ar": "وقد تتبع بعض أهل العلم",
+   "en": "And some of the people of knowledge have traced"
+  },
+  {
+   "s": 604.3,
+   "e": 611.2,
+   "ar": "من شهد لهم النبي صلى الله عليه وسلم",
+   "en": "those for whom the Prophet, peace and blessings be upon him,"
+  },
+  {
+   "s": 611.2,
+   "e": 613.2,
+   "ar": "بالجنة بأعيانهم",
+   "en": "testified to Paradise by name,"
+  },
+  {
+   "s": 613.2,
+   "e": 615.4,
+   "ar": "فزادوا",
+   "en": "and they exceeded"
+  },
+  {
+   "s": 615.4,
+   "e": 617.1,
+   "ar": "على أربعين نفسا",
+   "en": "forty persons"
+  },
+  {
+   "s": 617.1,
+   "e": 619.6,
+   "ar": "من صحابة رسول الله",
+   "en": "of the Companions of the Messenger of Allah,"
+  },
+  {
+   "s": 619.6,
+   "e": 621.2,
+   "ar": "صلى الله عليه وسلم",
+   "en": "peace and blessings be upon him."
+  },
+  {
+   "s": 621.2,
+   "e": 622.4,
+   "ar": "إذن أعود فأقول",
+   "en": "So I return and say"
+  },
+  {
+   "s": 622.4,
+   "e": 625.7,
+   "ar": "إن أهل السنة والجماعة",
+   "en": "that Ahl al-Sunnah wa'l-Jama'ah"
+  },
+  {
+   "s": 625.7,
+   "e": 627.5,
+   "ar": "يشهدون",
+   "en": "testify"
+  },
+  {
+   "s": 627.5,
+   "e": 629.6,
+   "ar": "لعدد",
+   "en": "for a large"
+  },
+  {
+   "s": 629.6,
+   "e": 631.8,
+   "ar": "كبير من الصحابة",
+   "en": "number of the Companions"
+  },
+  {
+   "s": 631.8,
+   "e": 633.8,
+   "ar": "بأنهم من أهل",
+   "en": "that they are people"
+  },
+  {
+   "s": 633.8,
+   "e": 635.2,
+   "ar": "الجنة ابتداء",
+   "en": "of Paradise from the outset"
+  },
+  {
+   "s": 635.2,
+   "e": 638.2,
+   "ar": "بوصفهم",
+   "en": "by description,"
+  },
+  {
+   "s": 638.2,
+   "e": 639.9,
+   "ar": "كأهل",
+   "en": "like the people"
+  },
+  {
+   "s": 639.9,
+   "e": 641.0,
+   "ar": "بيعة الرضوان",
+   "en": "of the Pledge of Ridwan,"
+  },
+  {
+   "s": 641.0,
+   "e": 648.3,
+   "ar": "ويشهدون لعدد من الصحابة بأعيانهم وأسمائهم",
+   "en": "and they testify for a number of the Companions by name and individually"
+  },
+  {
+   "s": 648.3,
+   "e": 652.9,
+   "ar": "بأنهم من أهل الجنة",
+   "en": "that they are people of Paradise."
+  },
+  {
+   "s": 652.9,
+   "e": 659.7,
+   "ar": "جعلني الله وإياكم ووالدينا ومن نحب من أهل الجنة",
+   "en": "May Allah make me and you, our parents and those we love, among the people of Paradise."
+  },
+  {
+   "s": 659.7,
+   "e": 666.0,
+   "ar": "قال رحمة الله عليه ويقرون بما تواتر به النقل",
+   "en": "He, may Allah have mercy on him, said: \"And they affirm what was reported in mass transmission"
+  },
+  {
+   "s": 666.0,
+   "e": 670.7,
+   "ar": "عن أمير المؤمنين علي بن أبي طالب رضي الله عنه وغيره",
+   "en": "from the Commander of the Believers, Ali ibn Abi Talib, may Allah be pleased with him, and others,"
+  },
+  {
+   "s": 670.7,
+   "e": 676.1,
+   "ar": "من أن خير هذه الأمة بعد نبيها أبو بكر ثم عمر",
+   "en": "that the best of this Ummah after its Prophet is Abu Bakr, then Umar.\""
+  },
+  {
+   "s": 676.1,
+   "e": 682.5,
+   "ar": "نعم أجمع أهل السنة قديما وحديثا",
+   "en": "Yes, Ahl al-Sunnah agreed, past and present,"
+  },
+  {
+   "s": 682.5,
+   "e": 690.6,
+   "ar": "على تقديم أبي بكر وعمر في الفضل والخلافة",
+   "en": "on giving precedence to Abu Bakr and Umar in virtue and in the caliphate."
+  },
+  {
+   "s": 690.6,
+   "e": 696.9,
+   "ar": "أجمع أهل السنة والجماعة بلا نزاع بينهم",
+   "en": "Ahl al-Sunnah wa'l-Jama'ah agreed, with no dispute among them,"
+  },
+  {
+   "s": 696.9,
+   "e": 702.3,
+   "ar": "على تقديم أبي بكر وعمر رضي الله عنهما",
+   "en": "on giving precedence to Abu Bakr and Umar, may Allah be pleased with them both,"
+  },
+  {
+   "s": 702.3,
+   "e": 706.2,
+   "ar": "في الفضل والخلافة",
+   "en": "in virtue and in the caliphate,"
+  },
+  {
+   "s": 706.2,
+   "e": 711.0,
+   "ar": "والنقل بالنص في هذا عن أئمة الإسلام",
+   "en": "and the textual transmission of this from the imams of Islam"
+  },
+  {
+   "s": 711.0,
+   "e": 713.9,
+   "ar": "أكثر من أن يحصر",
+   "en": "is more than can be counted."
+  },
+  {
+   "s": 713.9,
+   "e": 719.4,
+   "ar": "وقد استفاض نقل تفضيل الشيخين",
+   "en": "And the transmission of the preference of the two Shaykhs has been widespread"
+  },
+  {
+   "s": 719.4,
+   "e": 721.8,
+   "ar": "عن أمير المؤمنين",
+   "en": "from the Commander of the Believers"
+  },
+  {
+   "s": 721.8,
+   "e": 724.1,
+   "ar": "وحبيب المؤمنين",
+   "en": "and beloved of the believers,"
+  },
+  {
+   "s": 724.1,
+   "e": 729.1,
+   "ar": "علي بن أبي طالب رضي الله عنه",
+   "en": "Ali ibn Abi Talib, may Allah be pleased with him."
+  },
+  {
+   "s": 729.1,
+   "e": 733.9,
+   "ar": "قال شيخ الإسلام ابن تيمية رحمه الله",
+   "en": "Shaykh al-Islam Ibn Taymiyyah, may Allah have mercy on him, said:"
+  },
+  {
+   "s": 733.9,
+   "e": 738.5,
+   "ar": "يروى هذا عن أمير المؤمنين",
+   "en": "\"This is narrated from the Commander of the Believers,"
+  },
+  {
+   "s": 738.5,
+   "e": 745.1,
+   "ar": "علي رضي الله عنه من نحو ثمانين وجها",
+   "en": "Ali, may Allah be pleased with him, through about eighty routes,"
+  },
+  {
+   "s": 745.1,
+   "e": 750.5,
+   "ar": "وأنه كان يقوله على منبر الكوفة",
+   "en": "and that he used to say it on the pulpit of Kufa.\""
+  },
+  {
+   "s": 750.5,
+   "e": 757.5,
+   "ar": "وأنه كان يقوله على منبر الكوفة فانظر إلى قوة التواتر",
+   "en": "\"And that he used to say it on the pulpit of Kufa.\" So look at the strength of the mass transmission:"
+  },
+  {
+   "s": 757.5,
+   "e": 763.1,
+   "ar": "فقد روي عنه رضي الله عنه من أكثر من ثمانين وجها",
+   "en": "it was narrated from him, may Allah be pleased with him, through more than eighty routes,"
+  },
+  {
+   "s": 763.1,
+   "e": 771.6,
+   "ar": "ثم هو رضي الله عنه قاله على منبر الكوفة بمحضر الناس",
+   "en": "then he, may Allah be pleased with him, said it on the pulpit of Kufa in the presence of the people."
+  },
+  {
+   "s": 771.6,
+   "e": 778.5,
+   "ar": "ولذلك قال الإمام الذهبي هذا والله العظيم",
+   "en": "And for that reason Imam al-Dhahabi said, \"This, by Allah the Almighty,"
+  },
+  {
+   "s": 778.5,
+   "e": 781.8,
+   "ar": "قاله علي رضي الله عنه",
+   "en": "Ali, may Allah be pleased with him, said,"
+  },
+  {
+   "s": 781.8,
+   "e": 785.1,
+   "ar": "وهو متواتر عنه",
+   "en": "and it is mass-transmitted from him,"
+  },
+  {
+   "s": 785.1,
+   "e": 789.9,
+   "ar": "لأنه قاله على منبر الكوفة",
+   "en": "because he said it on the pulpit of Kufa.\""
+  },
+  {
+   "s": 789.9,
+   "e": 791.8,
+   "ar": "هذا كلام الذهب",
+   "en": "These are the words of al-Dhahabi;"
+  },
+  {
+   "s": 791.8,
+   "e": 794.7,
+   "ar": "يقسم الذهب الإمام الحافظ",
+   "en": "al-Dhahabi, the imam and hafiz,"
+  },
+  {
+   "s": 794.7,
+   "e": 796.5,
+   "ar": "رحمه الله",
+   "en": "may Allah have mercy on him,"
+  },
+  {
+   "s": 796.5,
+   "e": 798.0,
+   "ar": "على هذا يقول",
+   "en": "swears about this, saying:"
+  },
+  {
+   "s": 798.0,
+   "e": 802.5,
+   "ar": "هذا والله العظيم",
+   "en": "\"This, by Allah the Almighty,"
+  },
+  {
+   "s": 802.5,
+   "e": 805.4,
+   "ar": "قاله علي رضي الله عنه",
+   "en": "Ali, may Allah be pleased with him, said,"
+  },
+  {
+   "s": 805.4,
+   "e": 808.7,
+   "ar": "لأنه قاله على منبر الكوفة",
+   "en": "because he said it on the pulpit of Kufa.\""
+  },
+  {
+   "s": 808.7,
+   "e": 810.3,
+   "ar": "وهذا الأثر",
+   "en": "And this report"
+  },
+  {
+   "s": 810.3,
+   "e": 812.8,
+   "ar": "رواه الإمام أحمد",
+   "en": "was narrated by Imam Ahmad,"
+  },
+  {
+   "s": 812.8,
+   "e": 816.6,
+   "ar": "أن علي رضي الله عنه قال",
+   "en": "that Ali, may Allah be pleased with him, said:"
+  },
+  {
+   "s": 816.6,
+   "e": 820.6,
+   "ar": "ألا أخبركم بخير هذه الأمة",
+   "en": "\"Shall I not inform you of the best of this Ummah"
+  },
+  {
+   "s": 820.6,
+   "e": 825.1,
+   "ar": "بعد نبيها صلى الله عليه وسلم",
+   "en": "after its Prophet, peace and blessings be upon him?"
+  },
+  {
+   "s": 825.1,
+   "e": 826.4,
+   "ar": "أبو بكر",
+   "en": "Abu Bakr.\""
+  },
+  {
+   "s": 826.4,
+   "e": 828.8,
+   "ar": "ثم قال",
+   "en": "Then he said:"
+  },
+  {
+   "s": 828.8,
+   "e": 832.7,
+   "ar": "ألا أخبركم بخير هذه الأمة",
+   "en": "\"Shall I not inform you of the best of this Ummah"
+  },
+  {
+   "s": 832.7,
+   "e": 834.8,
+   "ar": "بعد أبي بكر",
+   "en": "after Abu Bakr?"
+  },
+  {
+   "s": 834.8,
+   "e": 835.8,
+   "ar": "عمر",
+   "en": "Umar.\""
+  },
+  {
+   "s": 835.8,
+   "e": 839.5,
+   "ar": "ورواه الإمام أحمد",
+   "en": "And Imam Ahmad narrated it,"
+  },
+  {
+   "s": 839.5,
+   "e": 840.8,
+   "ar": "الأول في المسند",
+   "en": "the first in the Musnad,"
+  },
+  {
+   "s": 840.8,
+   "e": 844.0,
+   "ar": "ورواه الإمام أحمد في فضائل",
+   "en": "and Imam Ahmad narrated it in Fada'il"
+  },
+  {
+   "s": 844.0,
+   "e": 845.0,
+   "ar": "الصحابة",
+   "en": "al-Sahabah"
+  },
+  {
+   "s": 845.0,
+   "e": 847.1,
+   "ar": "عن عمر بن حريث",
+   "en": "from Umar ibn Huraith,"
+  },
+  {
+   "s": 847.1,
+   "e": 850.0,
+   "ar": "رحمه الله أنه",
+   "en": "may Allah have mercy on him, that he"
+  },
+  {
+   "s": 850.0,
+   "e": 851.8,
+   "ar": "قال سمعت",
+   "en": "said, \"I heard"
+  },
+  {
+   "s": 851.8,
+   "e": 854.0,
+   "ar": "علي وهو يخطب",
+   "en": "Ali while he was giving a sermon"
+  },
+  {
+   "s": 854.0,
+   "e": 854.9,
+   "ar": "على المنبر",
+   "en": "on the pulpit"
+  },
+  {
+   "s": 854.9,
+   "e": 857.0,
+   "ar": "وهو يقول",
+   "en": "saying:"
+  },
+  {
+   "s": 857.0,
+   "e": 859.2,
+   "ar": "ألا أخبركم",
+   "en": "'Shall I not inform you"
+  },
+  {
+   "s": 859.2,
+   "e": 861.2,
+   "ar": "بخير هذه الأمة",
+   "en": "of the best of this Ummah"
+  },
+  {
+   "s": 861.2,
+   "e": 862.5,
+   "ar": "بعد نبيها",
+   "en": "after its Prophet,"
+  },
+  {
+   "s": 862.5,
+   "e": 865.2,
+   "ar": "صلى الله عليه وسلم",
+   "en": "peace and blessings be upon him?"
+  },
+  {
+   "s": 865.2,
+   "e": 866.2,
+   "ar": "أبو بكر",
+   "en": "Abu Bakr."
+  },
+  {
+   "s": 866.2,
+   "e": 869.2,
+   "ar": "ألا أخبركم بالثاني",
+   "en": "Shall I not inform you of the second?"
+  },
+  {
+   "s": 870.4,
+   "e": 872.7,
+   "ar": "الثاني عمر",
+   "en": "The second is Umar.'\""
+  },
+  {
+   "s": 872.7,
+   "e": 875.5,
+   "ar": "وهذا كما قلنا",
+   "en": "And this, as we said,"
+  },
+  {
+   "s": 875.5,
+   "e": 877.2,
+   "ar": "متواتر عن أمير المؤمنين",
+   "en": "is mass-transmitted from the Commander of the Believers"
+  },
+  {
+   "s": 877.8,
+   "e": 878.2,
+   "ar": "علي",
+   "en": "Ali,"
+  },
+  {
+   "s": 878.2,
+   "e": 880.6,
+   "ar": "رضي الله عنه",
+   "en": "may Allah be pleased with him."
+  },
+  {
+   "s": 880.6,
+   "e": 883.2,
+   "ar": "وفي صحيح البخاري",
+   "en": "And in Sahih al-Bukhari,"
+  },
+  {
+   "s": 883.2,
+   "e": 885.5,
+   "ar": "عن محمد بن الحنفية",
+   "en": "from Muhammad ibn al-Hanafiyyah,"
+  },
+  {
+   "s": 885.5,
+   "e": 887.2,
+   "ar": "أنه رضي الله عنه",
+   "en": "that he, may Allah be pleased with him,"
+  },
+  {
+   "s": 888.2,
+   "e": 889.0,
+   "ar": "أنه قال",
+   "en": "said"
+  },
+  {
+   "s": 889.0,
+   "e": 891.2,
+   "ar": "لأبيه علي رضي الله عنه",
+   "en": "to his father Ali, may Allah be pleased with him,"
+  },
+  {
+   "s": 891.2,
+   "e": 893.0,
+   "ar": "يا أبتي",
+   "en": "\"O my father,"
+  },
+  {
+   "s": 893.0,
+   "e": 897.9,
+   "ar": "من خير الناس بعد الرسول صلى الله عليه وسلم",
+   "en": "who is the best of people after the Messenger, peace and blessings be upon him?\""
+  },
+  {
+   "s": 897.9,
+   "e": 901.6,
+   "ar": "قال يا بني أو ما تعرف",
+   "en": "He said, \"O my son, do you not know?\""
+  },
+  {
+   "s": 901.6,
+   "e": 905.8,
+   "ar": "لأن الأمر مستفيد ومعروف",
+   "en": "because the matter is widespread and known."
+  },
+  {
+   "s": 905.8,
+   "e": 909.5,
+   "ar": "قال قلت لا",
+   "en": "He said, \"I said, no.\""
+  },
+  {
+   "s": 909.5,
+   "e": 912.3,
+   "ar": "قال أبو بكر",
+   "en": "He said, \"Abu Bakr.\""
+  },
+  {
+   "s": 912.3,
+   "e": 915.5,
+   "ar": "قال قلت ثم من",
+   "en": "He said, \"I said, then who?\""
+  },
+  {
+   "s": 915.5,
+   "e": 918.3,
+   "ar": "قال عمر",
+   "en": "He said, \"Umar.\""
+  },
+  {
+   "s": 918.3,
+   "e": 922.1,
+   "ar": "وهذا في صحيحي البخاري",
+   "en": "And this is in Sahih al-Bukhari,"
+  },
+  {
+   "s": 922.1,
+   "e": 928.3,
+   "ar": "وهذا معلوم لا يشك فيه",
+   "en": "and this is known and not doubted."
+  },
+  {
+   "s": 928.3,
+   "e": 934.4,
+   "ar": "وللشيخين أعني أبا بكر وعمر رضي الله عنهما",
+   "en": "And the two Shaykhs, I mean Abu Bakr and Umar, may Allah be pleased with them both,"
+  },
+  {
+   "s": 934.4,
+   "e": 943.0,
+   "ar": "من الفضائل ما لا يشاركهما فيه غيرهما",
+   "en": "have virtues that no one else shares with them."
+  },
+  {
+   "s": 943.0,
+   "e": 950.0,
+   "ar": "فقد كان قاريني رسول الله صلى الله عليه وسلم",
+   "en": "They were the two companions of the Messenger of Allah, peace and blessings be upon him,"
+  },
+  {
+   "s": 950.0,
+   "e": 953.7,
+   "ar": "يدخلان معه ويخرجان معه",
+   "en": "entering with him and leaving with him,"
+  },
+  {
+   "s": 953.7,
+   "e": 959.8,
+   "ar": "وما جاء في فضلهما في السنة كثير",
+   "en": "and what came in the Sunnah in their virtue is abundant."
+  },
+  {
+   "s": 959.8,
+   "e": 962.8,
+   "ar": "وقد قال النبي صلى الله عليه وسلم",
+   "en": "And the Prophet, peace and blessings be upon him, said:"
+  },
+  {
+   "s": 962.8,
+   "e": 965.3,
+   "ar": "اقتدوا بالذين من بعدي",
+   "en": "\"Follow those after me,"
+  },
+  {
+   "s": 965.3,
+   "e": 968.5,
+   "ar": "أبي بكر وعمر",
+   "en": "Abu Bakr and Umar.\""
+  },
+  {
+   "s": 968.5,
+   "e": 972.2,
+   "ar": "رواه أحمد والترمذي وابن ماجة",
+   "en": "Narrated by Ahmad, al-Tirmidhi and Ibn Majah,"
+  },
+  {
+   "s": 972.2,
+   "e": 974.0,
+   "ar": "وصحاحه الألباني",
+   "en": "and al-Albani graded it sound."
+  },
+  {
+   "s": 974.7,
+   "e": 977.0,
+   "ar": "وهذه شهادة لهما في دينهما",
+   "en": "And this is a testimony for them in their religion,"
+  },
+  {
+   "s": 977.0,
+   "e": 980.0,
+   "ar": "شهادة عظيمة",
+   "en": "a great testimony,"
+  },
+  {
+   "s": 980.6,
+   "e": 985.0,
+   "ar": "حتى أمر النبي صلى الله عليه وسلم بالاقتداء بهما",
+   "en": "so that the Prophet, peace and blessings be upon him, ordered following them,"
+  },
+  {
+   "s": 985.6,
+   "e": 987.0,
+   "ar": "رضي الله عنهما",
+   "en": "may Allah be pleased with them both"
+  },
+  {
+   "s": 987.7,
+   "e": 990.0,
+   "ar": "وأرضاهما",
+   "en": "and make them pleased."
+  },
+  {
+   "s": 990.0,
+   "e": 997.7,
+   "ar": "قال رحمه الله ويثلثون بعثمان ويربعون بعلي رضي الله عنهم",
+   "en": "He, may Allah have mercy on him, said: \"And they place Uthman third and Ali fourth, may Allah be pleased with them,"
+  },
+  {
+   "s": 997.7,
+   "e": 999.0,
+   "ar": "كما ذلت عليه الآثار",
+   "en": "as the reports indicate"
+  },
+  {
+   "s": 999.5,
+   "e": 1002.1,
+   "ar": "وكما أجمعت الصحابة",
+   "en": "and as the Companions agreed,"
+  },
+  {
+   "s": 1002.1,
+   "e": 1007.5,
+   "ar": "وكما أجمعت الصحابة على تقديم عثمان في البيعة",
+   "en": "and as the Companions agreed on giving precedence to Uthman in the pledge,"
+  },
+  {
+   "s": 1007.5,
+   "e": 1014.3,
+   "ar": "مع أن بعض أهل السنة كانوا قد اختلفوا في عثمان وعلي رضي الله عنهما",
+   "en": "although some of Ahl al-Sunnah had differed about Uthman and Ali, may Allah be pleased with them both,"
+  },
+  {
+   "s": 1014.3,
+   "e": 1019.6,
+   "ar": "بعد اتفاقهم على تقديم أبي بكر وعمر أيهما أفضل",
+   "en": "after agreeing on the precedence of Abu Bakr and Umar, as to which of them is better.\""
+  },
+  {
+   "s": 1019.6,
+   "e": 1024.1,
+   "ar": "نعم أيها الإخوة عندنا مسألتان",
+   "en": "Yes, brothers, we have two issues."
+  },
+  {
+   "s": 1024.1,
+   "e": 1028.8,
+   "ar": "الأولى التقديم في الخلافة",
+   "en": "The first is precedence in the caliphate."
+  },
+  {
+   "s": 1028.8,
+   "e": 1031.3,
+   "ar": "عندنا مسألتان",
+   "en": "We have two issues."
+  },
+  {
+   "s": 1031.3,
+   "e": 1035.9,
+   "ar": "الأولى التقديم في الخلافة",
+   "en": "The first is precedence in the caliphate,"
+  },
+  {
+   "s": 1035.9,
+   "e": 1039.0,
+   "ar": "وقد أجمع أهل السنة",
+   "en": "and Ahl al-Sunnah agreed,"
+  },
+  {
+   "s": 1039.0,
+   "e": 1041.1,
+   "ar": "بلا نزاع",
+   "en": "with no dispute,"
+  },
+  {
+   "s": 1041.1,
+   "e": 1047.3,
+   "ar": "على ترتيب الأربعة رضي الله عنهم كما وقع",
+   "en": "on the order of the four, may Allah be pleased with them, as it occurred:"
+  },
+  {
+   "s": 1047.3,
+   "e": 1050.2,
+   "ar": "أولهم أبو بكر",
+   "en": "the first of them Abu Bakr,"
+  },
+  {
+   "s": 1050.2,
+   "e": 1054.2,
+   "ar": "وثانيهم عمر",
+   "en": "the second of them Umar,"
+  },
+  {
+   "s": 1054.2,
+   "e": 1058.6,
+   "ar": "وثالثهم عثمان",
+   "en": "the third of them Uthman,"
+  },
+  {
+   "s": 1058.6,
+   "e": 1065.3,
+   "ar": "ورابعهم علي رضي الله عنهم أجمعين",
+   "en": "and the fourth of them Ali, may Allah be pleased with them all."
+  },
+  {
+   "s": 1065.3,
+   "e": 1068.4,
+   "ar": "والمقصود أيها الإخوة",
+   "en": "And what is meant, brothers,"
+  },
+  {
+   "s": 1068.4,
+   "e": 1075.2,
+   "ar": "أنهم مستحقون للخلافة على هذا الترتيب",
+   "en": "is that they deserved the caliphate in this order,"
+  },
+  {
+   "s": 1075.2,
+   "e": 1079.0,
+   "ar": "على هذا الترتيب",
+   "en": "in this order,"
+  },
+  {
+   "s": 1079.0,
+   "e": 1083.5,
+   "ar": "ولا يخالف في هذا إلا مبتدع",
+   "en": "and none opposes this except an innovator"
+  },
+  {
+   "s": 1083.5,
+   "e": 1085.2,
+   "ar": "ظال",
+   "en": "who is misguided,"
+  },
+  {
+   "s": 1085.2,
+   "e": 1092.5,
+   "ar": "طاعن في صحابة رسول الله صلى الله عليه وسلم أجمعين",
+   "en": "slandering all the Companions of the Messenger of Allah, peace and blessings be upon him."
+  },
+  {
+   "s": 1092.5,
+   "e": 1097.2,
+   "ar": "وذلك أن الصحابة رضوان الله عليهم",
+   "en": "That is because the Companions, may the pleasure of Allah be upon them,"
+  },
+  {
+   "s": 1097.2,
+   "e": 1100.9,
+   "ar": "قد اتفقوا على بيعة أبي بكر",
+   "en": "agreed upon the pledge to Abu Bakr,"
+  },
+  {
+   "s": 1100.9,
+   "e": 1103.0,
+   "ar": "رضي الله عنه",
+   "en": "may Allah be pleased with him,"
+  },
+  {
+   "s": 1103.0,
+   "e": 1106.4,
+   "ar": "ثم اتفقوا على بيعة عمر",
+   "en": "then agreed upon the pledge to Umar,"
+  },
+  {
+   "s": 1106.4,
+   "e": 1109.4,
+   "ar": "رضي الله عنه",
+   "en": "may Allah be pleased with him,"
+  },
+  {
+   "s": 1109.4,
+   "e": 1113.9,
+   "ar": "ثم اتفقوا على بيعة عثمان",
+   "en": "then agreed upon the pledge to Uthman,"
+  },
+  {
+   "s": 1113.9,
+   "e": 1117.0,
+   "ar": "رضي الله عنه",
+   "en": "may Allah be pleased with him,"
+  },
+  {
+   "s": 1117.0,
+   "e": 1119.3,
+   "ar": "كما ثبت بالنقل الصحيح",
+   "en": "as established by the sound transmission"
+  },
+  {
+   "s": 1119.3,
+   "e": 1123.2,
+   "ar": "أن أمير المؤمنين عمر بن الخطاب",
+   "en": "that the Commander of the Believers, Umar ibn al-Khattab,"
+  },
+  {
+   "s": 1123.2,
+   "e": 1125.1,
+   "ar": "رضي الله عنه",
+   "en": "may Allah be pleased with him,"
+  },
+  {
+   "s": 1125.1,
+   "e": 1130.3,
+   "ar": "لما نال الشهادة في مسجد رسول الله",
+   "en": "when he attained martyrdom in the mosque of the Messenger of Allah,"
+  },
+  {
+   "s": 1130.3,
+   "e": 1132.6,
+   "ar": "صلى الله عليه وسلم",
+   "en": "peace and blessings be upon him,"
+  },
+  {
+   "s": 1132.6,
+   "e": 1133.9,
+   "ar": "فطوعنا",
+   "en": "and so we obeyed"
+  },
+  {
+   "s": 1133.9,
+   "e": 1137.8,
+   "ar": "قبل أن يموت",
+   "en": "before he died,"
+  },
+  {
+   "s": 1137.8,
+   "e": 1140.5,
+   "ar": "جعل الخلافة شورا",
+   "en": "he made the caliphate a consultation"
+  },
+  {
+   "s": 1140.5,
+   "e": 1142.5,
+   "ar": "في ستة أنفس",
+   "en": "among six persons:"
+  },
+  {
+   "s": 1142.5,
+   "e": 1150.9,
+   "ar": "عثمان وعلي وطلحة والزبير وسعد وعبد الرحمن بن عوف",
+   "en": "Uthman, Ali, Talhah, al-Zubayr, Sa'd and Abd al-Rahman ibn Awf."
+  },
+  {
+   "s": 1150.9,
+   "e": 1157.5,
+   "ar": "وقال عن ابنه عبد الله",
+   "en": "And he said about his son Abdullah:"
+  },
+  {
+   "s": 1157.5,
+   "e": 1159.6,
+   "ar": "يحضركم عبد الله",
+   "en": "\"Abdullah will attend with you"
+  },
+  {
+   "s": 1159.6,
+   "e": 1163.4,
+   "ar": "وليس له في الأمر شيء",
+   "en": "but has no share in the matter.\""
+  },
+  {
+   "s": 1164.6,
+   "e": 1172.7,
+   "ar": "ووصى أن يصلي بالناس سهيب بعد موته حتى يختار الخليفة",
+   "en": "And he instructed that Suhayb lead the people in prayer after his death until the caliph is chosen,"
+  },
+  {
+   "s": 1172.7,
+   "e": 1176.8,
+   "ar": "حتى يختار الخليفة",
+   "en": "until the caliph is chosen."
+  },
+  {
+   "s": 1176.8,
+   "e": 1179.6,
+   "ar": "فلما توفي عمر رضي الله عنه",
+   "en": "When Umar, may Allah be pleased with him, died"
+  },
+  {
+   "s": 1179.6,
+   "e": 1182.4,
+   "ar": "واجتمعوا عند المنبر",
+   "en": "and they gathered at the pulpit,"
+  },
+  {
+   "s": 1182.4,
+   "e": 1185.6,
+   "ar": "قال طلحة رضي الله عنه",
+   "en": "Talhah, may Allah be pleased with him, said:"
+  },
+  {
+   "s": 1185.6,
+   "e": 1189.3,
+   "ar": "ما كان لي من هذا الأمر فهو لعثمان",
+   "en": "\"Whatever share I have in this matter is for Uthman,\""
+  },
+  {
+   "s": 1189.3,
+   "e": 1191.0,
+   "ar": "يعني تنازل",
+   "en": "meaning he stepped aside."
+  },
+  {
+   "s": 1191.0,
+   "e": 1194.2,
+   "ar": "وقال الزبير رضي الله عنه",
+   "en": "And al-Zubayr, may Allah be pleased with him, said:"
+  },
+  {
+   "s": 1194.2,
+   "e": 1197.7,
+   "ar": "ما كان لي من هذا الأمر فهو لعلي",
+   "en": "\"Whatever share I have in this matter is for Ali.\""
+  },
+  {
+   "s": 1197.7,
+   "e": 1205.1,
+   "ar": "وقال سعد ما كان لي من هذا الأمر فهو لعبد الرحمن بن عوف",
+   "en": "And Sa'd said, \"Whatever share I have in this matter is for Abd al-Rahman ibn Awf.\""
+  },
+  {
+   "s": 1205.1,
+   "e": 1211.0,
+   "ar": "فخرج ثلاثة وبقي ثلاثة فاجتمعوا",
+   "en": "So three withdrew and three remained, and they gathered."
+  },
+  {
+   "s": 1211.0,
+   "e": 1215.6,
+   "ar": "فقال عبد الرحمن بن عوف رضي الله عنه",
+   "en": "Abd al-Rahman ibn Awf, may Allah be pleased with him, said:"
+  },
+  {
+   "s": 1215.6,
+   "e": 1220.9,
+   "ar": "يخرج منا واحد ويولي واحدا",
+   "en": "\"One of us will withdraw and appoint one.\""
+  },
+  {
+   "s": 1220.9,
+   "e": 1227.5,
+   "ar": "يعني يخرج واحد يخرج نفسه ويفوضه الاثنان",
+   "en": "That is, one withdraws himself and the other two authorize him"
+  },
+  {
+   "s": 1227.5,
+   "e": 1230.5,
+   "ar": "بأن يولي واحدا منهما",
+   "en": "to appoint one of them,"
+  },
+  {
+   "s": 1230.5,
+   "e": 1233.3,
+   "ar": "وهذا في غاية الحكمة",
+   "en": "and this was in the utmost wisdom."
+  },
+  {
+   "s": 1233.3,
+   "e": 1237.3,
+   "ar": "فسكت عثمان وعلي رضي الله عنهما",
+   "en": "Uthman and Ali, may Allah be pleased with them both, were silent."
+  },
+  {
+   "s": 1237.3,
+   "e": 1239.8,
+   "ar": "فقال عبد الرحمن بن عوف",
+   "en": "So Abd al-Rahman ibn Awf said:"
+  },
+  {
+   "s": 1239.8,
+   "e": 1241.0,
+   "ar": "أنا أخرج",
+   "en": "\"I will withdraw,\""
+  },
+  {
+   "s": 1241.0,
+   "e": 1246.4,
+   "ar": "وأخذ على نفسه أن يولي أفضلهما",
+   "en": "and took upon himself to appoint the better of them."
+  },
+  {
+   "s": 1246.4,
+   "e": 1249.0,
+   "ar": "ثم أخذ عبد الرحمن",
+   "en": "Then Abd al-Rahman"
+  },
+  {
+   "s": 1249.0,
+   "e": 1253.7,
+   "ar": "يشاور المهاجرين والأنصار ثلاثة أيام",
+   "en": "consulted the Muhajirun and the Ansar for three days"
+  },
+  {
+   "s": 1253.7,
+   "e": 1255.8,
+   "ar": "في أيهما أفضل",
+   "en": "about which of them was better."
+  },
+  {
+   "s": 1255.8,
+   "e": 1277.5,
+   "ar": "فلما كان اليوم الثالث قال لعثمان رضي الله عنه عليك عهد الله وميثاقه إن وليتك لتعدلن ولئن وليت عليا لتسمعن وتطيعن قال نعم",
+   "en": "On the third day he said to Uthman, may Allah be pleased with him, \"Upon you is the covenant and pledge of Allah, that if I appoint you, you will be just, and if I appoint Ali, you will listen and obey.\" He said, \"Yes.\""
+  },
+  {
+   "s": 1277.5,
+   "e": 1283.4,
+   "ar": "وقال لعلي رضي الله عنه عليك عهد الله وميثاقه",
+   "en": "And he said to Ali, may Allah be pleased with him, \"Upon you is the covenant and pledge of Allah,"
+  },
+  {
+   "s": 1283.4,
+   "e": 1285.9,
+   "ar": "إن وليتك لتعدلن",
+   "en": "that if I appoint you, you will be just,"
+  },
+  {
+   "s": 1285.9,
+   "e": 1291.6,
+   "ar": "وإن وليت عثمان لتسمعن وتطيعن",
+   "en": "and if I appoint Uthman, you will listen and obey.\""
+  },
+  {
+   "s": 1291.6,
+   "e": 1297.3,
+   "ar": "قال نعم فقال رضي الله عنه مقولة عظيمة",
+   "en": "He said, \"Yes.\" Then he, may Allah be pleased with him, made a great statement."
+  },
+  {
+   "s": 1297.3,
+   "e": 1302.3,
+   "ar": "قال إني رأيت الناس لا يعدلون بعثمان",
+   "en": "He said, \"I have seen that the people do not hold anyone equal to Uthman.\""
+  },
+  {
+   "s": 1302.3,
+   "e": 1310.8,
+   "ar": "فقد اتفق الصحابة رضوان الله عليهم على أن عثمان أو لا",
+   "en": "So the Companions, may the pleasure of Allah be upon them, agreed that Uthman was the first"
+  },
+  {
+   "s": 1310.8,
+   "e": 1312.7,
+   "ar": "بالخلافة",
+   "en": "to have the caliphate,"
+  },
+  {
+   "s": 1312.7,
+   "e": 1315.8,
+   "ar": "فبايعه عبد الرحمن",
+   "en": "so Abd al-Rahman pledged to him,"
+  },
+  {
+   "s": 1315.8,
+   "e": 1319.3,
+   "ar": "وبايعه علي رضي الله عنهما",
+   "en": "and Ali, may Allah be pleased with them both, pledged to him,"
+  },
+  {
+   "s": 1319.3,
+   "e": 1321.9,
+   "ar": "وبايعه بقية الصحابة",
+   "en": "and the rest of the Companions"
+  },
+  {
+   "s": 1321.9,
+   "e": 1326.2,
+   "ar": "الذين كانوا موجودين في زمنه",
+   "en": "who were present in his time pledged to him."
+  },
+  {
+   "s": 1326.2,
+   "e": 1333.3,
+   "ar": "هذه المسألة الأولى",
+   "en": "This is the first issue."
+  },
+  {
+   "s": 1333.3,
+   "e": 1335.6,
+   "ar": "وأما المسألة الثانية",
+   "en": "As for the second issue,"
+  },
+  {
+   "s": 1335.6,
+   "e": 1339.0,
+   "ar": "فهي الترتيب في الفضل",
+   "en": "it is the order in virtue,"
+  },
+  {
+   "s": 1339.0,
+   "e": 1343.0,
+   "ar": "الترتيب في الفضل",
+   "en": "the order in virtue."
+  },
+  {
+   "s": 1343.0,
+   "e": 1352.7,
+   "ar": "فأهل السنة والجماعة متفقون على تقديم أبي بكر وعمر رضي الله عنهما في الفضل كما تقدم",
+   "en": "Ahl al-Sunnah wa'l-Jama'ah agree on giving precedence to Abu Bakr and Umar, may Allah be pleased with them both, in virtue as already covered."
+  },
+  {
+   "s": 1352.7,
+   "e": 1363.2,
+   "ar": "ثم اختلفوا في عثمان وعلي رضي الله عنهما أيهما يقدم",
+   "en": "Then they differed about Uthman and Ali, may Allah be pleased with them both, as to which comes first."
+  },
+  {
+   "s": 1363.2,
+   "e": 1364.0,
+   "ar": "انتبهوا",
+   "en": "Pay attention:"
+  },
+  {
+   "s": 1364.0,
+   "e": 1370.4,
+   "ar": "يعني أن أهل السنة والجماعة",
+   "en": "that is, Ahl al-Sunnah wa'l-Jama'ah"
+  },
+  {
+   "s": 1370.4,
+   "e": 1375.2,
+   "ar": "يعترفون بالفضل لعثمان رضي الله عنه",
+   "en": "acknowledge the virtue of Uthman, may Allah be pleased with him,"
+  },
+  {
+   "s": 1375.2,
+   "e": 1377.8,
+   "ar": "ولعلي رضي الله عنه",
+   "en": "and of Ali, may Allah be pleased with him,"
+  },
+  {
+   "s": 1377.8,
+   "e": 1383.0,
+   "ar": "لكنه مختلف أيهما يقدم",
+   "en": "but it is disputed which comes first."
+  },
+  {
+   "s": 1383.0,
+   "e": 1388.9,
+   "ar": "فالذي عليه الجمهور من المتقدمين من السلف",
+   "en": "What the majority of the early generations of the Salaf held"
+  },
+  {
+   "s": 1388.9,
+   "e": 1394.0,
+   "ar": "أن عثمان رضي الله عنه",
+   "en": "is that Uthman, may Allah be pleased with him,"
+  },
+  {
+   "s": 1394.0,
+   "e": 1399.9,
+   "ar": "مقدم على علي رضي الله عنه",
+   "en": "comes before Ali, may Allah be pleased with him,"
+  },
+  {
+   "s": 1399.9,
+   "e": 1408.0,
+   "ar": "واعتمد ذلك المتأخرون من أهل السنة",
+   "en": "and the later scholars of Ahl al-Sunnah adopted that,"
+  },
+  {
+   "s": 1408.0,
+   "e": 1411.3,
+   "ar": "واستقر الأمر على ذلك",
+   "en": "and the matter settled on that."
+  },
+  {
+   "s": 1411.3,
+   "e": 1413.7,
+   "ar": "وهذا معنى قول بن حجر وغيره",
+   "en": "And this is the meaning of the saying of Ibn Hajar and others:"
+  },
+  {
+   "s": 1413.7,
+   "e": 1419.6,
+   "ar": "الخلاف قديم ثم ارتفع",
+   "en": "\"The disagreement was old, then it was lifted.\""
+  },
+  {
+   "s": 1419.6,
+   "e": 1426.1,
+   "ar": "يعني الخلاف في التقديم بين عثمان رضي الله عنه وعلي قديم",
+   "en": "That is, the disagreement about precedence between Uthman, may Allah be pleased with him, and Ali was old,"
+  },
+  {
+   "s": 1426.1,
+   "e": 1432.9,
+   "ar": "والجمهور من المتقدمين على تقديم عثمان رضي الله عنه",
+   "en": "and the majority of the early scholars held the precedence of Uthman, may Allah be pleased with him."
+  },
+  {
+   "s": 1432.9,
+   "e": 1442.1,
+   "ar": "بل صحابة رسول الله صلى الله عليه وسلم على تقديم عثمان رضي الله عنه",
+   "en": "Indeed, the Companions of the Messenger of Allah, peace and blessings be upon him, held the precedence of Uthman, may Allah be pleased with him,"
+  },
+  {
+   "s": 1442.1,
+   "e": 1448.0,
+   "ar": "وجمهور السلف من المتقدمين على تقديم عثمان رضي الله عنه",
+   "en": "and the majority of the early Salaf held the precedence of Uthman, may Allah be pleased with him."
+  },
+  {
+   "s": 1448.0,
+   "e": 1453.8,
+   "ar": "يدلك على أن الصحابة رضوان الله عليهم كانوا يقدمون عثمان",
+   "en": "What shows you that the Companions, may the pleasure of Allah be upon them, gave precedence to Uthman"
+  },
+  {
+   "s": 1453.8,
+   "e": 1457.1,
+   "ar": "ما جاء عن ابن عمر رضي الله عنهما قال",
+   "en": "is what came from Ibn Umar, may Allah be pleased with them both, who said:"
+  },
+  {
+   "s": 1457.1,
+   "e": 1464.8,
+   "ar": "كنا نخير بين الناس في زمن النبي صلى الله عليه وسلم",
+   "en": "\"We used to rank people in the time of the Prophet, peace and blessings be upon him,"
+  },
+  {
+   "s": 1464.8,
+   "e": 1472.9,
+   "ar": "فنخير أبا بكر ثم عمر ابن الخطاب",
+   "en": "so we ranked Abu Bakr, then Umar ibn al-Khattab,"
+  },
+  {
+   "s": 1472.9,
+   "e": 1477.8,
+   "ar": "ثم عثمان رضي الله عنهم",
+   "en": "then Uthman, may Allah be pleased with them.\""
+  },
+  {
+   "s": 1477.8,
+   "e": 1479.8,
+   "ar": "رواه البخاري في الصحيح",
+   "en": "Narrated by al-Bukhari in the Sahih."
+  },
+  {
+   "s": 1479.8,
+   "e": 1487.8,
+   "ar": "فكان الصحابة رضوان الله عليهم في عهد النبي صلى الله عليه وسلم",
+   "en": "So the Companions, may the pleasure of Allah be upon them, in the time of the Prophet, peace and blessings be upon him,"
+  },
+  {
+   "s": 1487.8,
+   "e": 1491.3,
+   "ar": "يخيرون بين الصحابة",
+   "en": "used to rank among the Companions"
+  },
+  {
+   "s": 1491.3,
+   "e": 1495.5,
+   "ar": "ويرون أن خيرهم أبو بكر",
+   "en": "and hold that the best of them was Abu Bakr,"
+  },
+  {
+   "s": 1495.5,
+   "e": 1499.8,
+   "ar": "ثم عمر ثم عثمار رضي الله عنهم أجمعين",
+   "en": "then Umar, then Uthman, may Allah be pleased with them all."
+  },
+  {
+   "s": 1499.8,
+   "e": 1504.4,
+   "ar": "وإذا قال الصحابة في زمن النبي صلى الله عليه وسلم",
+   "en": "And when the Companions said this in the time of the Prophet, peace and blessings be upon him,"
+  },
+  {
+   "s": 1504.4,
+   "e": 1508.8,
+   "ar": "فمعنى ذلك أن النبي صلى الله عليه وسلم علم بذلك",
+   "en": "that means the Prophet, peace and blessings be upon him, knew of it,"
+  },
+  {
+   "s": 1508.8,
+   "e": 1511.1,
+   "ar": "وقد جاء في بعض الروايات",
+   "en": "and it came in some narrations"
+  },
+  {
+   "s": 1511.1,
+   "e": 1513.3,
+   "ar": "أن ذلك بلغ النبي",
+   "en": "that this reached the Prophet,"
+  },
+  {
+   "s": 1513.3,
+   "e": 1516.4,
+   "ar": "كان يبلغ النبي صلى الله عليه وسلم",
+   "en": "it used to reach the Prophet, peace and blessings be upon him,"
+  },
+  {
+   "s": 1516.4,
+   "e": 1517.1,
+   "ar": "فيسكت",
+   "en": "and he would be silent,"
+  },
+  {
+   "s": 1517.1,
+   "e": 1519.1,
+   "ar": "يعني لا ينكر عليهم بل يقرهم",
+   "en": "that is, he did not object to them but approved them."
+  },
+  {
+   "s": 1519.1,
+   "e": 1522.2,
+   "ar": "وذلك بعضها العلم يقول",
+   "en": "And some of the people of knowledge say"
+  },
+  {
+   "s": 1522.2,
+   "e": 1524.1,
+   "ar": "التفضيل",
+   "en": "that the ranking,"
+  },
+  {
+   "s": 1524.1,
+   "e": 1527.4,
+   "ar": "تفضيل الثلاثة ثابت بالسنة",
+   "en": "the ranking of the three, is established by the Sunnah,"
+  },
+  {
+   "s": 1527.4,
+   "e": 1530.6,
+   "ar": "ثابت بالسنة",
+   "en": "established by the Sunnah,"
+  },
+  {
+   "s": 1530.6,
+   "e": 1532.8,
+   "ar": "لأن النبي صلى الله عليه وسلم",
+   "en": "because the Prophet, peace and blessings be upon him,"
+  },
+  {
+   "s": 1532.8,
+   "e": 1535.1,
+   "ar": "كان يقر الصحابة على هذا التفضيل",
+   "en": "approved the Companions in this ranking,"
+  },
+  {
+   "s": 1535.1,
+   "e": 1538.1,
+   "ar": "وكما تعرفون الإقرار",
+   "en": "and as you know, approval"
+  },
+  {
+   "s": 1538.1,
+   "e": 1539.2,
+   "ar": "من السنة",
+   "en": "is part of the Sunnah."
+  },
+  {
+   "s": 1539.2,
+   "e": 1542.5,
+   "ar": "والصحابة كانوا",
+   "en": "And the Companions used to"
+  },
+  {
+   "s": 1542.5,
+   "e": 1545.0,
+   "ar": "يخيرون هكذا",
+   "en": "rank in this way,"
+  },
+  {
+   "s": 1545.0,
+   "e": 1547.5,
+   "ar": "ومن بعدهم",
+   "en": "and those after them,"
+  },
+  {
+   "s": 1547.5,
+   "e": 1549.2,
+   "ar": "الجمهور منهم",
+   "en": "the majority of them,"
+  },
+  {
+   "s": 1549.2,
+   "e": 1550.9,
+   "ar": "من المتقدمين",
+   "en": "of the early scholars"
+  },
+  {
+   "s": 1550.9,
+   "e": 1554.0,
+   "ar": "على تقديم عثمان رضي الله عنه",
+   "en": "held giving precedence to Uthman, may Allah be pleased with him,"
+  },
+  {
+   "s": 1554.0,
+   "e": 1556.4,
+   "ar": "على علي",
+   "en": "over Ali,"
+  },
+  {
+   "s": 1556.4,
+   "e": 1561.2,
+   "ar": "ثم المتأخرون من أهل السنة",
+   "en": "then the later scholars of Ahl al-Sunnah"
+  },
+  {
+   "s": 1561.2,
+   "e": 1562.6,
+   "ar": "أجمعوا",
+   "en": "agreed"
+  },
+  {
+   "s": 1562.6,
+   "e": 1567.7,
+   "ar": "على تقديم عثمان رضي الله عنه",
+   "en": "on giving precedence to Uthman, may Allah be pleased with him,"
+  },
+  {
+   "s": 1567.7,
+   "e": 1568.8,
+   "ar": "على علي في الفضل",
+   "en": "over Ali in virtue."
+  },
+  {
+   "s": 1568.8,
+   "e": 1578.9,
+   "ar": "وقال بعض المتقدمين من السلف يقدم علي ثم عثمان",
+   "en": "And some of the early Salaf said Ali is given precedence, then Uthman,"
+  },
+  {
+   "s": 1578.9,
+   "e": 1581.7,
+   "ar": "وهذا شهر في الكوفة",
+   "en": "and this was well known in Kufa,"
+  },
+  {
+   "s": 1581.7,
+   "e": 1586.0,
+   "ar": "تقديم علي رضي الله عنه على عثمان",
+   "en": "giving Ali, may Allah be pleased with him, precedence over Uthman."
+  },
+  {
+   "s": 1586.0,
+   "e": 1591.8,
+   "ar": "وهذا القول ترك عند أهل السنة والجماعة",
+   "en": "And this view was abandoned by Ahl al-Sunnah wa'l-Jama'ah,"
+  },
+  {
+   "s": 1591.8,
+   "e": 1597.7,
+   "ar": "ترك إلى ماذا إلى القول الأول",
+   "en": "abandoned for what? For the first view,"
+  },
+  {
+   "s": 1597.7,
+   "e": 1602.9,
+   "ar": "حتى قال الإمام أحمد هذا الآن شديد",
+   "en": "so that Imam Ahmad said, \"This now is serious,\""
+  },
+  {
+   "s": 1602.9,
+   "e": 1608.1,
+   "ar": "يعني القول بهذا الآن شديد لأن أهل السنة تركوه",
+   "en": "meaning that holding this now is serious because Ahl al-Sunnah abandoned it."
+  },
+  {
+   "s": 1608.1,
+   "e": 1613.0,
+   "ar": "وقال بعض الأئمة يبدع من قال به",
+   "en": "And some imams said whoever holds it is to be declared an innovator,"
+  },
+  {
+   "s": 1613.0,
+   "e": 1619.2,
+   "ar": "بعد استقرار الأمر على القول الأول",
+   "en": "after the matter settled on the first view,"
+  },
+  {
+   "s": 1619.2,
+   "e": 1622.0,
+   "ar": "لأن ما يعرف أحد من أهل السنة يقول به",
+   "en": "because no one of Ahl al-Sunnah is known to hold it"
+  },
+  {
+   "s": 1622.0,
+   "e": 1624.7,
+   "ar": "بعد استقرار الأمر",
+   "en": "after the matter settled."
+  },
+  {
+   "s": 1624.7,
+   "e": 1628.6,
+   "ar": "لاحظوا عندما يقولون يبدع من قال به",
+   "en": "Notice that when they say \"he is declared an innovator for holding it,\""
+  },
+  {
+   "s": 1628.6,
+   "e": 1631.4,
+   "ar": "لا يقصدون من تقدم من السلف",
+   "en": "they do not mean those among the Salaf who came before,"
+  },
+  {
+   "s": 1631.4,
+   "e": 1639.0,
+   "ar": "وإنما يقصدون بعد استقرار الأمر وإجماع أهل السنة",
+   "en": "they mean after the matter settled and Ahl al-Sunnah agreed."
+  },
+  {
+   "s": 1639.0,
+   "e": 1645.8,
+   "ar": "وقال الأكثرون يخطأوا ولا يبدع",
+   "en": "And most said he is declared mistaken and not an innovator."
+  },
+  {
+   "s": 1645.8,
+   "e": 1653.6,
+   "ar": "يعني في تبديعه قولان لأهل السنة مع الاتفاق على أنه يخطأوا",
+   "en": "That is, on declaring him an innovator there are two views among Ahl al-Sunnah, with agreement that he is mistaken."
+  },
+  {
+   "s": 1653.6,
+   "e": 1692.7,
+   "ar": "وقال بعض المتقدمين يقدم في الفضل أبو بكر ثم عمر ثم عثمان ثم يسكت لا يثبت ولا ينفى مع اعتقاد فضل الصحابة رضوان الله عليهم وهذا أيضا ترك وقال بعض المتقدمين من السلف يقدم أبو بكر وعمر",
+   "en": "And some of the early scholars said Abu Bakr is given precedence in virtue, then Umar, then Uthman, then he is silent, neither affirming nor negating, while believing in the virtue of the Companions, may the pleasure of Allah be upon them. And this was also abandoned. And some of the early Salaf said Abu Bakr and Umar are given precedence,"
+  },
+  {
+   "s": 1692.7,
+   "e": 1694.6,
+   "ar": "ثم يتوقف",
+   "en": "then he withholds judgment,"
+  },
+  {
+   "s": 1694.6,
+   "e": 1699.3,
+   "ar": "وهذا نقل عن الإمام مالك كما في المدونة",
+   "en": "and this was reported from Imam Malik as in al-Mudawwanah,"
+  },
+  {
+   "s": 1699.3,
+   "e": 1703.7,
+   "ar": "لكن ثبت عنه أنه رجع عنه",
+   "en": "but it is established from him that he retracted it,"
+  },
+  {
+   "s": 1703.7,
+   "e": 1706.5,
+   "ar": "ثبت عنه أنه رجع عنه",
+   "en": "it is established from him that he retracted it."
+  },
+  {
+   "s": 1706.5,
+   "e": 1714.8,
+   "ar": "وخلاصة الأمر أن الاتفاق بين أهل السنة والجماعة قد استقر",
+   "en": "And the summary of the matter is that the agreement among Ahl al-Sunnah wa'l-Jama'ah has settled"
+  },
+  {
+   "s": 1714.8,
+   "e": 1718.8,
+   "ar": "على أنه يفضل أبو بكر",
+   "en": "that Abu Bakr is preferred,"
+  },
+  {
+   "s": 1718.8,
+   "e": 1720.8,
+   "ar": "ثم عمر",
+   "en": "then Umar,"
+  },
+  {
+   "s": 1720.8,
+   "e": 1726.9,
+   "ar": "ثم عثمان ثم علي رضي الله عنهم",
+   "en": "then Uthman, then Ali, may Allah be pleased with them,"
+  },
+  {
+   "s": 1726.9,
+   "e": 1732.9,
+   "ar": "ولا يقول أحد من أهل السنة اليوم بغير هذا",
+   "en": "and no one of Ahl al-Sunnah today says otherwise,"
+  },
+  {
+   "s": 1732.9,
+   "e": 1738.7,
+   "ar": "لا يقول أحد من أهل السنة اليوم بغير هذا",
+   "en": "no one of Ahl al-Sunnah today says otherwise."
+  },
+  {
+   "s": 1738.7,
+   "e": 1743.1,
+   "ar": "هذا الذي ذكره الشيخ رحمه الله عز وجل",
+   "en": "This is what the Shaykh, may Allah, Mighty and Majestic, have mercy on him, mentioned."
+  },
+  {
+   "s": 1743.1,
+   "e": 1750.1,
+   "ar": "قال رحمه الله مع أن بعض أهل السنة كانوا قد اختلفوا في عثمان وعلي",
+   "en": "He, may Allah have mercy on him, said: \"although some of Ahl al-Sunnah had differed about Uthman and Ali,"
+  },
+  {
+   "s": 1750.1,
+   "e": 1751.4,
+   "ar": "رضي الله عنهما",
+   "en": "may Allah be pleased with them both,"
+  },
+  {
+   "s": 1751.4,
+   "e": 1754.6,
+   "ar": "بعد اتفاقهم على تقديم أبي بكر وعمر",
+   "en": "after agreeing on the precedence of Abu Bakr and Umar.\""
+  },
+  {
+   "s": 1754.6,
+   "e": 1756.1,
+   "ar": "في ماذا يا إخوة",
+   "en": "About what, brothers?"
+  },
+  {
+   "s": 1756.1,
+   "e": 1758.9,
+   "ar": "في التفضيل",
+   "en": "About ranking,"
+  },
+  {
+   "s": 1758.9,
+   "e": 1760.9,
+   "ar": "في الفضل لا في التقديم",
+   "en": "about virtue, not about precedence."
+  },
+  {
+   "s": 1760.9,
+   "e": 1762.5,
+   "ar": "التقديم",
+   "en": "Precedence"
+  },
+  {
+   "s": 1762.5,
+   "e": 1763.7,
+   "ar": "يقصدون به الخلافة",
+   "en": "they mean the caliphate,"
+  },
+  {
+   "s": 1763.7,
+   "e": 1766.6,
+   "ar": "والتفضيل يقصدون به الفضل",
+   "en": "and ranking they mean virtue."
+  },
+  {
+   "s": 1766.6,
+   "e": 1768.4,
+   "ar": "في الخلافة ما في نزاع",
+   "en": "On the caliphate there is no dispute,"
+  },
+  {
+   "s": 1768.4,
+   "e": 1772.7,
+   "ar": "وأن كل واحد منهم",
+   "en": "and that each of them"
+  },
+  {
+   "s": 1772.7,
+   "e": 1775.2,
+   "ar": "مستحق",
+   "en": "deserved"
+  },
+  {
+   "s": 1775.2,
+   "e": 1777.7,
+   "ar": "للخلافة",
+   "en": "the caliphate"
+  },
+  {
+   "s": 1777.7,
+   "e": 1778.9,
+   "ar": "كما وقع",
+   "en": "as it occurred."
+  },
+  {
+   "s": 1778.9,
+   "e": 1781.7,
+   "ar": "ليس المقصود بمسألة الخلافة",
+   "en": "What is meant by the issue of the caliphate"
+  },
+  {
+   "s": 1781.7,
+   "e": 1783.2,
+   "ar": "أنه وقع هكذا",
+   "en": "is not that it happened this way,"
+  },
+  {
+   "s": 1783.2,
+   "e": 1786.9,
+   "ar": "لا المقصود أن كل واحد",
+   "en": "no, what is meant is that each one"
+  },
+  {
+   "s": 1786.9,
+   "e": 1789.7,
+   "ar": "مستحق للخلافة",
+   "en": "deserved the caliphate"
+  },
+  {
+   "s": 1789.7,
+   "e": 1791.6,
+   "ar": "كما وقع",
+   "en": "as it occurred."
+  },
+  {
+   "s": 1791.6,
+   "e": 1793.3,
+   "ar": "أما في التفضيل",
+   "en": "As for ranking,"
+  },
+  {
+   "s": 1793.3,
+   "e": 1795.0,
+   "ar": "ففي هذا الذي حكى الشيخ",
+   "en": "in this the Shaykh reported,"
+  },
+  {
+   "s": 1795.0,
+   "e": 1796.7,
+   "ar": "وقد ذكرته لكم",
+   "en": "and I mentioned it to you,"
+  },
+  {
+   "s": 1796.7,
+   "e": 1799.0,
+   "ar": "قال رحمه الله",
+   "en": "he, may Allah have mercy on him, said:"
+  },
+  {
+   "s": 1799.0,
+   "e": 1801.2,
+   "ar": "فقدم قوم عثمان وسكتوا",
+   "en": "\"Some gave precedence to Uthman and were silent,"
+  },
+  {
+   "s": 1801.2,
+   "e": 1802.4,
+   "ar": "أو ربعوا بعلي",
+   "en": "or put Ali fourth,"
+  },
+  {
+   "s": 1802.4,
+   "e": 1805.3,
+   "ar": "وقدم قوم عليا وقوم توقفوا",
+   "en": "and some gave precedence to Ali, and some withheld."
+  },
+  {
+   "s": 1805.3,
+   "e": 1808.2,
+   "ar": "لكن استقر أمر أهل السنة",
+   "en": "But the matter of Ahl al-Sunnah settled"
+  },
+  {
+   "s": 1808.2,
+   "e": 1810.3,
+   "ar": "على تقديم عثمان ثم علي",
+   "en": "on giving precedence to Uthman, then Ali.\""
+  },
+  {
+   "s": 1810.3,
+   "e": 1813.6,
+   "ar": "قال وإن كانت هذه المسألة",
+   "en": "He said, \"Although this issue,"
+  },
+  {
+   "s": 1813.6,
+   "e": 1815.1,
+   "ar": "مسألة عثمان وعلي",
+   "en": "the issue of Uthman and Ali,"
+  },
+  {
+   "s": 1815.1,
+   "e": 1818.5,
+   "ar": "ليست من الأصول التي يضلل المخالف فيها",
+   "en": "is not among the principles for which the opponent is declared misguided"
+  },
+  {
+   "s": 1818.5,
+   "e": 1820.2,
+   "ar": "عند جمهور أهل السنة",
+   "en": "according to the majority of Ahl al-Sunnah.\""
+  },
+  {
+   "s": 1820.2,
+   "e": 1822.2,
+   "ar": "معنى يضلل يعني يبدع",
+   "en": "\"Declared misguided\" means declared an innovator."
+  },
+  {
+   "s": 1822.2,
+   "e": 1827.1,
+   "ar": "عند الجمهور الأكثر",
+   "en": "According to the majority, most"
+  },
+  {
+   "s": 1827.1,
+   "e": 1828.7,
+   "ar": "على أنه يخطأ",
+   "en": "hold that he is mistaken."
+  },
+  {
+   "s": 1828.7,
+   "e": 1830.8,
+   "ar": "قلت لكم اتفق أهل السنة",
+   "en": "I told you Ahl al-Sunnah agreed"
+  },
+  {
+   "s": 1830.8,
+   "e": 1832.8,
+   "ar": "على أنه يخطأ",
+   "en": "that he is mistaken,"
+  },
+  {
+   "s": 1832.8,
+   "e": 1835.3,
+   "ar": "وأكثرهم جمهورهم",
+   "en": "and most of them, their majority,"
+  },
+  {
+   "s": 1835.3,
+   "e": 1836.9,
+   "ar": "يقولون فقط يخطأ",
+   "en": "say only that he is mistaken,"
+  },
+  {
+   "s": 1838.3,
+   "e": 1840.3,
+   "ar": "وبعض أهل السنة يقولون",
+   "en": "and some of Ahl al-Sunnah say"
+  },
+  {
+   "s": 1840.3,
+   "e": 1841.8,
+   "ar": "يبدع إذا قال",
+   "en": "he is declared an innovator if he says"
+  },
+  {
+   "s": 1841.8,
+   "e": 1844.3,
+   "ar": "بغير ما استقر عليه الأمر",
+   "en": "other than what the matter settled on"
+  },
+  {
+   "s": 1844.3,
+   "e": 1845.5,
+   "ar": "عند أهل السنة",
+   "en": "among Ahl al-Sunnah"
+  },
+  {
+   "s": 1845.5,
+   "e": 1847.3,
+   "ar": "والجماعة",
+   "en": "wa'l-Jama'ah."
+  },
+  {
+   "s": 1847.3,
+   "e": 1849.7,
+   "ar": "قال رحمه الله",
+   "en": "He, may Allah have mercy on him, said:"
+  },
+  {
+   "s": 1849.7,
+   "e": 1852.3,
+   "ar": "لكن المسألة التي يضلل المخالف",
+   "en": "\"But the issue for which the opponent is declared misguided"
+  },
+  {
+   "s": 1852.3,
+   "e": 1854.1,
+   "ar": "فيها مسألة الخلافة",
+   "en": "is the issue of the caliphate.\""
+  },
+  {
+   "s": 1854.1,
+   "e": 1856.1,
+   "ar": "نعم فمن خالف",
+   "en": "Yes, whoever opposes"
+  },
+  {
+   "s": 1856.1,
+   "e": 1858.1,
+   "ar": "فيها فهو مبتدع",
+   "en": "in it is an innovator"
+  },
+  {
+   "s": 1858.1,
+   "e": 1859.9,
+   "ar": "مخالف",
+   "en": "opposing"
+  },
+  {
+   "s": 1859.9,
+   "e": 1861.1,
+   "ar": "لأهل السنة",
+   "en": "Ahl al-Sunnah."
+  },
+  {
+   "s": 1861.1,
+   "e": 1863.4,
+   "ar": "قال رحمه الله",
+   "en": "He, may Allah have mercy on him, said:"
+  },
+  {
+   "s": 1863.4,
+   "e": 1865.9,
+   "ar": "وذلك أنهم يؤمنون أن الخليفة",
+   "en": "\"That is because they believe that the caliph"
+  },
+  {
+   "s": 1865.9,
+   "e": 1868.7,
+   "ar": "بعد رسول الله صلى الله عليه وسلم",
+   "en": "after the Messenger of Allah, peace and blessings be upon him,"
+  },
+  {
+   "s": 1868.7,
+   "e": 1869.5,
+   "ar": "أبو بكر",
+   "en": "was Abu Bakr,"
+  },
+  {
+   "s": 1869.5,
+   "e": 1874.8,
+   "ar": "ثم عمر ثم عثمان ثم علي رضي الله عنهم أجمعين",
+   "en": "then Umar, then Uthman, then Ali, may Allah be pleased with them all."
+  },
+  {
+   "s": 1874.8,
+   "e": 1878.7,
+   "ar": "ومن طعن في خلافة أحد من هؤلاء الأئمة",
+   "en": "And whoever slanders the caliphate of any of these imams"
+  },
+  {
+   "s": 1878.7,
+   "e": 1880.9,
+   "ar": "فهو أضل من حمار أهله",
+   "en": "is more misguided than the donkey of his family.\""
+  },
+  {
+   "s": 1880.9,
+   "e": 1883.8,
+   "ar": "نعم وهو طاعن في صحابة رسول الله",
+   "en": "Yes, and he is slandering the Companions of the Messenger of Allah,"
+  },
+  {
+   "s": 1883.8,
+   "e": 1888.1,
+   "ar": "صلى الله عليه وسلم",
+   "en": "peace and blessings be upon him."
+  },
+  {
+   "s": 1888.1,
+   "e": 1889.1,
+   "ar": "نعم",
+   "en": "Yes."
+  },
+  {
+   "s": 1889.1,
+   "e": 1891.6,
+   "ar": "قال رحمه الله تعالى",
+   "en": "He, may Allah the Most High have mercy on him, said:"
+  },
+  {
+   "s": 1891.6,
+   "e": 1895.9,
+   "ar": "ويحبون أهل بيت رسول الله صلى الله عليه وسلم",
+   "en": "\"And they love the family of the Messenger of Allah, peace and blessings be upon him,"
+  },
+  {
+   "s": 1895.9,
+   "e": 1897.2,
+   "ar": "ويتولونهم",
+   "en": "and take them as allies.\""
+  },
+  {
+   "s": 1897.2,
+   "e": 1897.7,
+   "ar": "نعم",
+   "en": "Yes,"
+  },
+  {
+   "s": 1897.7,
+   "e": 1903.0,
+   "ar": "أهل البيت أو آل البيت لفضان مترادفان",
+   "en": "\"Ahl al-Bayt\" and \"Al al-Bayt\" are two synonymous terms"
+  },
+  {
+   "s": 1903.0,
+   "e": 1911.2,
+   "ar": "وردات النصوص",
+   "en": "that appear in the texts,"
+  },
+  {
+   "s": 1911.2,
+   "e": 1915.4,
+   "ar": "وهم قوم نصطفاهم الله",
+   "en": "and they are a people whom Allah chose."
+  },
+  {
+   "s": 1915.4,
+   "e": 1922.1,
+   "ar": "فقد اصطفى الله قريشا",
+   "en": "Allah chose Quraysh,"
+  },
+  {
+   "s": 1922.1,
+   "e": 1931.5,
+   "ar": "واصطفى الله عز وجل أهل بيت رسول الله صلى الله عليه وسلم",
+   "en": "and Allah, Mighty and Majestic, chose the family of the Messenger of Allah, peace and blessings be upon him,"
+  },
+  {
+   "s": 1931.5,
+   "e": 1932.5,
+   "ar": "كما سيأتي",
+   "en": "as will come,"
+  },
+  {
+   "s": 1932.5,
+   "e": 1935.6,
+   "ar": "وهم على الراجح",
+   "en": "and they are, on the preponderant view,"
+  },
+  {
+   "s": 1935.6,
+   "e": 1939.8,
+   "ar": "أزواج النبي صلى الله عليه وسلم",
+   "en": "the wives of the Prophet, peace and blessings be upon him,"
+  },
+  {
+   "s": 1939.8,
+   "e": 1941.9,
+   "ar": "وذريته",
+   "en": "his descendants,"
+  },
+  {
+   "s": 1941.9,
+   "e": 1944.5,
+   "ar": "وبن هاشم",
+   "en": "Banu Hashim,"
+  },
+  {
+   "s": 1944.5,
+   "e": 1946.1,
+   "ar": "وبن المطلب",
+   "en": "and Banu al-Muttalib."
+  },
+  {
+   "s": 1946.1,
+   "e": 1952.9,
+   "ar": "أزواج النبي صلى الله عليه وسلم",
+   "en": "The wives of the Prophet, peace and blessings be upon him,"
+  },
+  {
+   "s": 1952.9,
+   "e": 1955.1,
+   "ar": "وذريته",
+   "en": "his descendants,"
+  },
+  {
+   "s": 1955.1,
+   "e": 1957.5,
+   "ar": "وبن هاشم",
+   "en": "Banu Hashim,"
+  },
+  {
+   "s": 1957.5,
+   "e": 1960.3,
+   "ar": "وبن المطلب",
+   "en": "and Banu al-Muttalib."
+  },
+  {
+   "s": 1960.3,
+   "e": 1963.2,
+   "ar": "هؤلاء هم آل",
+   "en": "These are the family"
+  },
+  {
+   "s": 1963.2,
+   "e": 1967.9,
+   "ar": "رسول الله صلى الله عليه وسلم",
+   "en": "of the Messenger of Allah, peace and blessings be upon him."
+  },
+  {
+   "s": 1967.9,
+   "e": 1970.1,
+   "ar": "أما أزواجه",
+   "en": "As for his wives,"
+  },
+  {
+   "s": 1970.1,
+   "e": 1974.9,
+   "ar": "فإنه يدل لكونهن جميعا",
+   "en": "what shows that all of them"
+  },
+  {
+   "s": 1974.9,
+   "e": 1977.0,
+   "ar": "من آل البيت",
+   "en": "are of the family"
+  },
+  {
+   "s": 1977.0,
+   "e": 1979.9,
+   "ar": "أنه قد ثبت في الصحيحين",
+   "en": "is what is established in the two Sahihs,"
+  },
+  {
+   "s": 1979.9,
+   "e": 1981.5,
+   "ar": "عند البخاري ومسلم",
+   "en": "in al-Bukhari and Muslim,"
+  },
+  {
+   "s": 1981.5,
+   "e": 1984.9,
+   "ar": "عن النبي صلى الله عليه وسلم",
+   "en": "from the Prophet, peace and blessings be upon him,"
+  },
+  {
+   "s": 1984.9,
+   "e": 1989.1,
+   "ar": "أنه علم الصحابة الصلاة عليه",
+   "en": "that he taught the Companions how to send blessings upon him,"
+  },
+  {
+   "s": 1989.1,
+   "e": 2004.0,
+   "ar": "فقال قولوا اللهم صل على محمد وأزواجه وذريته كما صليت على آل إبراهيم",
+   "en": "and said, \"Say: O Allah, send blessings upon Muhammad, his wives and his descendants, as You sent blessings upon the family of Ibrahim,"
+  },
+  {
+   "s": 2004.0,
+   "e": 2013.6,
+   "ar": "وبارك على محمد وأزواجه وذريته كما باركت على آل إبراهيم",
+   "en": "and bless Muhammad, his wives and his descendants, as You blessed the family of Ibrahim,"
+  },
+  {
+   "s": 2013.6,
+   "e": 2016.1,
+   "ar": "إنك حميد مجيد",
+   "en": "You are Praiseworthy and Glorious.\""
+  },
+  {
+   "s": 2016.1,
+   "e": 2016.7,
+   "ar": "مجيد",
+   "en": "Glorious."
+  },
+  {
+   "s": 2016.7,
+   "e": 2018.1,
+   "ar": "الحظوا يا إخوة",
+   "en": "Notice, brothers,"
+  },
+  {
+   "s": 2018.1,
+   "e": 2019.8,
+   "ar": "ملحظا عظيما",
+   "en": "a great point:"
+  },
+  {
+   "s": 2019.8,
+   "e": 2023.2,
+   "ar": "أن النبي صلى الله عليه وسلم قال",
+   "en": "the Prophet, peace and blessings be upon him, said,"
+  },
+  {
+   "s": 2023.2,
+   "e": 2026.3,
+   "ar": "قولوا اللهم صل على محمد",
+   "en": "\"Say: O Allah, send blessings upon Muhammad,"
+  },
+  {
+   "s": 2026.3,
+   "e": 2029.8,
+   "ar": "وأزواجه وذريته",
+   "en": "his wives and his descendants,\""
+  },
+  {
+   "s": 2029.8,
+   "e": 2033.1,
+   "ar": "وجعل هذا يقابل آل إبراهيم",
+   "en": "and he made this correspond to the family of Ibrahim,"
+  },
+  {
+   "s": 2034.4,
+   "e": 2039.1,
+   "ar": "إذن هم آل محمد صلى الله عليه وسلم",
+   "en": "so they are the family of Muhammad, peace and blessings be upon him."
+  },
+  {
+   "s": 2039.6,
+   "e": 2043.1,
+   "ar": "وأيضا أنه جاء في الروايات الأخرى",
+   "en": "Also it came in other narrations:"
+  },
+  {
+   "s": 2043.1,
+   "e": 2054.3,
+   "ar": "اللهم صل على محمد وعلى آل محمد مكان وعلى آل محمد وعلى أزواجه وذريته",
+   "en": "\"O Allah, send blessings upon Muhammad and upon the family of Muhammad,\" in place of \"and upon the family of Muhammad, and upon his wives and descendants.\""
+  },
+  {
+   "s": 2054.3,
+   "e": 2065.1,
+   "ar": "إذن هذا نص في كون الذرية والزوجات من آله صلى الله عليه وسلم",
+   "en": "So this is a text that the descendants and wives are of his family, peace and blessings be upon him."
+  },
+  {
+   "s": 2065.1,
+   "e": 2071.3,
+   "ar": "ولأن امرأة إبراهيم عليه السلام من آله",
+   "en": "And because the wife of Ibrahim, peace be upon him, is of his family"
+  },
+  {
+   "s": 2071.3,
+   "e": 2077.0,
+   "ar": "وامرأة لوط من آله بدلالة القرآن",
+   "en": "and the wife of Lut is of his family, according to the Quran,"
+  },
+  {
+   "s": 2077.0,
+   "e": 2085.3,
+   "ar": "فكيف لا يكون أزواج محمد صلى الله عليه وسلم من آله",
+   "en": "how could the wives of Muhammad, peace and blessings be upon him, not be of his family?"
+  },
+  {
+   "s": 2085.3,
+   "e": 2089.5,
+   "ar": "وأيضا لما قال الله عز وجل",
+   "en": "And also when Allah, Mighty and Majestic, said:"
+  },
+  {
+   "s": 2089.5,
+   "e": 2095.9,
+   "ar": "وقرن في بيوتكن ولا تبرجن تبرج الجاهلية الأولى",
+   "en": "\"And abide in your houses and do not display yourselves as in the former times of ignorance,"
+  },
+  {
+   "s": 2095.9,
+   "e": 2101.9,
+   "ar": "وأقمنا الصلاة وآتينا الزكاة وأطعنا الله ورسوله",
+   "en": "and establish prayer and give zakah and obey Allah and His Messenger."
+  },
+  {
+   "s": 2101.9,
+   "e": 2110.9,
+   "ar": "إنما يريد الله ليذهب عنكم الرجس أهل البيت ويطهركم تطهيرا",
+   "en": "Allah only intends to remove from you the impurity, O people of the household, and to purify you with a thorough purification.\""
+  },
+  {
+   "s": 2110.9,
+   "e": 2116.3,
+   "ar": "أول الآية خطاب لأزواج النبي صلى الله عليه وسلم",
+   "en": "The beginning of the verse is an address to the wives of the Prophet, peace and blessings be upon him,"
+  },
+  {
+   "s": 2116.3,
+   "e": 2122.6,
+   "ar": "فدل ذلك على أن زوجات النبي صلى الله عليه وسلم من آله",
+   "en": "so this shows that the wives of the Prophet, peace and blessings be upon him, are of his family."
+  },
+  {
+   "s": 2122.6,
+   "e": 2133.0,
+   "ar": "وأما ذريته فذريته بلا نزاع بين أهل العلم من آله",
+   "en": "And as for his descendants, his descendants are, without dispute among the people of knowledge, of his family,"
+  },
+  {
+   "s": 2133.0,
+   "e": 2138.1,
+   "ar": "ويدل لذلك الحديث الذي قدمناه في الصحيحين",
+   "en": "and what shows that is the hadith we mentioned in the two Sahihs:"
+  },
+  {
+   "s": 2138.1,
+   "e": 2143.1,
+   "ar": "اللهم صل على محمد وعلى أزواجه وذريته",
+   "en": "\"O Allah, send blessings upon Muhammad and upon his wives and descendants.\""
+  },
+  {
+   "s": 2143.1,
+   "e": 2152.5,
+   "ar": "أيضا ما رواه مسلم عن عائشة رضي الله عنها أنها قالت",
+   "en": "Also what Muslim narrated from Aisha, may Allah be pleased with her, who said:"
+  },
+  {
+   "s": 2152.5,
+   "e": 2156.9,
+   "ar": "خرج رسول الله صلى الله عليه وسلم غداة",
+   "en": "\"The Messenger of Allah, peace and blessings be upon him, went out one morning,\""
+  },
+  {
+   "s": 2156.9,
+   "e": 2159.2,
+   "ar": "أي في أول النهار",
+   "en": "that is, early in the day,"
+  },
+  {
+   "s": 2159.2,
+   "e": 2163.0,
+   "ar": "وعليه مرط مرحل",
+   "en": "\"wearing a striped woolen cloak,\""
+  },
+  {
+   "s": 2163.0,
+   "e": 2165.1,
+   "ar": "مرط كساء",
+   "en": "a mirt, a garment,"
+  },
+  {
+   "s": 2165.1,
+   "e": 2169.1,
+   "ar": "مثل العباءة مثل البشت",
+   "en": "like an abaya, like a bisht,"
+  },
+  {
+   "s": 2169.1,
+   "e": 2170.6,
+   "ar": "مرحل",
+   "en": "\"marhal,\""
+  },
+  {
+   "s": 2170.6,
+   "e": 2174.1,
+   "ar": "قيل مقلم مخطط",
+   "en": "it was said striped, lined,"
+  },
+  {
+   "s": 2174.1,
+   "e": 2177.8,
+   "ar": "وقيل مرسوم عليه",
+   "en": "and it was said it had a design"
+  },
+  {
+   "s": 2177.8,
+   "e": 2179.9,
+   "ar": "مثل رحل البعير",
+   "en": "like the saddle"
+  },
+  {
+   "s": 2179.9,
+   "e": 2181.8,
+   "ar": "مثل رحل",
+   "en": "of a camel"
+  },
+  {
+   "s": 2181.8,
+   "e": 2187.4,
+   "ar": "البعير من شعر أسود",
+   "en": "of black hair."
+  },
+  {
+   "s": 2187.4,
+   "e": 2192.6,
+   "ar": "فجاء الحسن بن علي رضي الله عنه فأدخله",
+   "en": "\"Then al-Hasan ibn Ali, may Allah be pleased with him, came and he took him in."
+  },
+  {
+   "s": 2192.6,
+   "e": 2198.2,
+   "ar": "ثم جاء الحسين رضي الله عنه فأدخله معه",
+   "en": "Then al-Husayn, may Allah be pleased with him, came and he took him in with him."
+  },
+  {
+   "s": 2198.2,
+   "e": 2204.2,
+   "ar": "ثم جاءت فاطمة رضي الله عنها فأدخلها معه",
+   "en": "Then Fatimah, may Allah be pleased with her, came and he took her in with him."
+  },
+  {
+   "s": 2204.2,
+   "e": 2208.8,
+   "ar": "ثم جاء علي رضي الله عنه فأدخله",
+   "en": "Then Ali, may Allah be pleased with him, came and he took him in."
+  },
+  {
+   "s": 2208.8,
+   "e": 2218.5,
+   "ar": "ثم قال إنما يريد الله ليذهب عنكم الرجس أهل البيت ويطهركم تطهيرا",
+   "en": "Then he said, 'Allah only intends to remove from you the impurity, O people of the household, and to purify you with a thorough purification.'\""
+  },
+  {
+   "s": 2218.5,
+   "e": 2229.6,
+   "ar": "فهذا نص في أن الحسن والحسين وفاطمة رضي الله عنهم من أهله",
+   "en": "So this is a text that al-Hasan, al-Husayn and Fatimah, may Allah be pleased with them, are of his family."
+  },
+  {
+   "s": 2230.4,
+   "e": 2236.7,
+   "ar": "وأيضا قال النبي صلى الله عليه وسلم لعلي وفاطمة وحسن والحسين",
+   "en": "And also the Prophet, peace and blessings be upon him, said to Ali, Fatimah, Hasan and Husayn:"
+  },
+  {
+   "s": 2236.7,
+   "e": 2241.2,
+   "ar": "اللهم إن هؤلاء أهل بيتي",
+   "en": "\"O Allah, these are the people of my household,"
+  },
+  {
+   "s": 2241.2,
+   "e": 2243.7,
+   "ar": "فأذهب عنهم الرجسة",
+   "en": "so remove impurity from them"
+  },
+  {
+   "s": 2244.3,
+   "e": 2247.7,
+   "ar": "وطهرهم كطهيرا",
+   "en": "and purify them thoroughly.\""
+  },
+  {
+   "s": 2248.2,
+   "e": 2250.7,
+   "ar": "رواه أحمد والترمذي",
+   "en": "Narrated by Ahmad and al-Tirmidhi,"
+  },
+  {
+   "s": 2251.5,
+   "e": 2254.7,
+   "ar": "وصحاحه الألباني",
+   "en": "and al-Albani graded it sound."
+  },
+  {
+   "s": 2255.2,
+   "e": 2258.4,
+   "ar": "فهذا ما يدل على أن",
+   "en": "So this shows that"
+  },
+  {
+   "s": 2258.4,
+   "e": 2264.1,
+   "ar": "زوجات النبي صلى الله عليه وسلم",
+   "en": "the wives of the Prophet, peace and blessings be upon him,"
+  },
+  {
+   "s": 2264.1,
+   "e": 2265.2,
+   "ar": "من آله",
+   "en": "are of his family"
+  },
+  {
+   "s": 2265.2,
+   "e": 2271.6,
+   "ar": "وأن ذريته من آله",
+   "en": "and that his descendants are of his family."
+  },
+  {
+   "s": 2271.6,
+   "e": 2277.8,
+   "ar": "وقال النبي صلى الله عليه وسلم أيضا لفاطمة",
+   "en": "And the Prophet, peace and blessings be upon him, also said to Fatimah:"
+  },
+  {
+   "s": 2277.8,
+   "e": 2283.4,
+   "ar": "إنك أول أهل بيتي لحاقا بي",
+   "en": "\"You are the first of my family to join me.\""
+  },
+  {
+   "s": 2283.4,
+   "e": 2285.3,
+   "ar": "رواه البخاري في الصحيح",
+   "en": "Narrated by al-Bukhari in the Sahih."
+  },
+  {
+   "s": 2285.3,
+   "e": 2291.3,
+   "ar": "وهذا مستمر في ذريته صلى الله عليه وسلم",
+   "en": "And this continues in his descendants, peace and blessings be upon him,"
+  },
+  {
+   "s": 2291.3,
+   "e": 2297.7,
+   "ar": "يعني ليس مقصورا على زمنه صلى الله عليه وسلم",
+   "en": "that is, it is not restricted to his time, peace and blessings be upon him,"
+  },
+  {
+   "s": 2297.7,
+   "e": 2301.3,
+   "ar": "بل ما تناسل من ذريته",
+   "en": "rather whoever descended from his descendants,"
+  },
+  {
+   "s": 2301.3,
+   "e": 2310.5,
+   "ar": "وكل من كان من ذريته اليوم هو من نسل علي رضي الله عنه وفاطمة",
+   "en": "and everyone who is of his descendants today is of the offspring of Ali, may Allah be pleased with him, and Fatimah,"
+  },
+  {
+   "s": 2310.5,
+   "e": 2314.4,
+   "ar": "رضي الله عنهما",
+   "en": "may Allah be pleased with them both."
+  },
+  {
+   "s": 2314.4,
+   "e": 2319.2,
+   "ar": "ويدل لذلك قول النبي صلى الله عليه وسلم",
+   "en": "And what shows that is the saying of the Prophet, peace and blessings be upon him:"
+  },
+  {
+   "s": 2319.2,
+   "e": 2326.5,
+   "ar": "لا تقوم الساعة حتى يملك رجل من أهل بيتي",
+   "en": "\"The Hour will not be established until a man of my family rules.\""
+  },
+  {
+   "s": 2326.5,
+   "e": 2329.3,
+   "ar": "رواه ابن حبان",
+   "en": "Narrated by Ibn Hibban,"
+  },
+  {
+   "s": 2329.3,
+   "e": 2331.7,
+   "ar": "وقال الألباني حسن صحيح",
+   "en": "and al-Albani said hasan sahih."
+  },
+  {
+   "s": 2331.7,
+   "e": 2338.6,
+   "ar": "وقال صلى الله عليه وسلم المهدي من عترة من ولد فاطمة",
+   "en": "And he, peace and blessings be upon him, said: \"The Mahdi is of the kin, of the descendants of Fatimah.\""
+  },
+  {
+   "s": 2338.6,
+   "e": 2342.4,
+   "ar": "رواه أبو داود وابن ماجة",
+   "en": "Narrated by Abu Dawud and Ibn Majah,"
+  },
+  {
+   "s": 2342.4,
+   "e": 2346.4,
+   "ar": "وصححه الألباني",
+   "en": "and al-Albani graded it sound."
+  },
+  {
+   "s": 2346.4,
+   "e": 2352.1,
+   "ar": "فهذه الأدلة على هذا",
+   "en": "So these are the evidences for this."
+  },
+  {
+   "s": 2352.1,
+   "e": 2357.7,
+   "ar": "وأما بالنسبة لبني هاشم",
+   "en": "As for Banu Hashim,"
+  },
+  {
+   "s": 2357.7,
+   "e": 2361.0,
+   "ar": "فإنه يدل على ذلك",
+   "en": "what shows that"
+  },
+  {
+   "s": 2361.0,
+   "e": 2364.0,
+   "ar": "أن النبي صلى الله عليه وسلم قال",
+   "en": "is that the Prophet, peace and blessings be upon him, said:"
+  },
+  {
+   "s": 2364.0,
+   "e": 2368.8,
+   "ar": "إن الله اصطفى كنانة من ولد إسماعيل",
+   "en": "\"Indeed, Allah chose Kinanah from the descendants of Isma'il,"
+  },
+  {
+   "s": 2368.8,
+   "e": 2372.2,
+   "ar": "واصطفى قريشا من كنانة",
+   "en": "and chose Quraysh from Kinanah,"
+  },
+  {
+   "s": 2372.2,
+   "e": 2376.5,
+   "ar": "واصطفى من قريش بني هاشم",
+   "en": "and chose Banu Hashim from Quraysh,"
+  },
+  {
+   "s": 2376.5,
+   "e": 2380.5,
+   "ar": "واصطفاني من بني هاشم",
+   "en": "and chose me from Banu Hashim.\""
+  },
+  {
+   "s": 2380.5,
+   "e": 2382.9,
+   "ar": "رواه مسلم في الصحيح",
+   "en": "Narrated by Muslim in the Sahih."
+  },
+  {
+   "s": 2382.9,
+   "e": 2386.2,
+   "ar": "فالنبي صلى الله عليه وسلم من بني هاشم",
+   "en": "The Prophet, peace and blessings be upon him, is from Banu Hashim,"
+  },
+  {
+   "s": 2386.2,
+   "e": 2388.8,
+   "ar": "فبن هاشم أهله",
+   "en": "so Banu Hashim are his family,"
+  },
+  {
+   "s": 2388.8,
+   "e": 2392.4,
+   "ar": "بن هاشم أهله",
+   "en": "Banu Hashim are his family."
+  },
+  {
+   "s": 2392.4,
+   "e": 2396.3,
+   "ar": "ولما قيل لزيد بن أرقم رضي الله عنه",
+   "en": "And when Zayd ibn Arqam, may Allah be pleased with him, was asked,"
+  },
+  {
+   "s": 2396.3,
+   "e": 2400.8,
+   "ar": "من أهل بيته صلى الله عليه وسلم",
+   "en": "\"Who are the family of his household, peace and blessings be upon him?\""
+  },
+  {
+   "s": 2400.8,
+   "e": 2405.0,
+   "ar": "قال أهل بيته من حرم الصدقة",
+   "en": "he said, \"His household are those for whom charity is forbidden:"
+  },
+  {
+   "s": 2405.0,
+   "e": 2414.9,
+   "ar": "آل العباس وآل علي وآل جعفر وآل عقيل",
+   "en": "the family of al-Abbas, the family of Ali, the family of Ja'far and the family of Aqil.\""
+  },
+  {
+   "s": 2414.9,
+   "e": 2418.8,
+   "ar": "رواه مسلم في الصحيح",
+   "en": "Narrated by Muslim in the Sahih."
+  },
+  {
+   "s": 2418.8,
+   "e": 2421.1,
+   "ar": "وأما بن المطلب",
+   "en": "And as for Banu al-Muttalib,"
+  },
+  {
+   "s": 2421.1,
+   "e": 2424.8,
+   "ar": "فلقول النبي صلى الله عليه وسلم",
+   "en": "it is because of the saying of the Prophet, peace and blessings be upon him:"
+  },
+  {
+   "s": 2424.8,
+   "e": 2429.1,
+   "ar": "إنما بن المطلب وبن هاشم",
+   "en": "\"Banu al-Muttalib and Banu Hashim"
+  },
+  {
+   "s": 2429.1,
+   "e": 2431.4,
+   "ar": "شيء واحد",
+   "en": "are one thing.\""
+  },
+  {
+   "s": 2431.4,
+   "e": 2437.0,
+   "ar": "إنما بن المطالب وبن هاشم شيء واحد",
+   "en": "\"Banu al-Muttalib and Banu Hashim are one thing.\""
+  },
+  {
+   "s": 2437.0,
+   "e": 2439.1,
+   "ar": "وحق أهل البيت",
+   "en": "And the right of the family of the household"
+  },
+  {
+   "s": 2439.1,
+   "e": 2441.1,
+   "ar": "حبهم",
+   "en": "is to love them,"
+  },
+  {
+   "s": 2441.1,
+   "e": 2445.4,
+   "ar": "محبة تزيد عن غيرهم",
+   "en": "a love greater than the love of others"
+  },
+  {
+   "s": 2445.4,
+   "e": 2448.8,
+   "ar": "ممن لم يفضل عليهم",
+   "en": "who are not preferred over them."
+  },
+  {
+   "s": 2448.8,
+   "e": 2451.6,
+   "ar": "حبهم",
+   "en": "Loving them"
+  },
+  {
+   "s": 2451.6,
+   "e": 2456.5,
+   "ar": "محبة تزيد عن محبة غيرهم",
+   "en": "is a love greater than the love of others"
+  },
+  {
+   "s": 2456.5,
+   "e": 2460.7,
+   "ar": "ممن لم يفضل عليهم",
+   "en": "who are not preferred over them."
+  },
+  {
+   "s": 2460.7,
+   "e": 2465.8,
+   "ar": "يعني لا يحبون أكثر من حب أبي بكر الصديق",
+   "en": "That is, they do not love them more than the love of Abu Bakr al-Siddiq,"
+  },
+  {
+   "s": 2465.8,
+   "e": 2467.7,
+   "ar": "رضي الله عنه",
+   "en": "may Allah be pleased with him,"
+  },
+  {
+   "s": 2467.7,
+   "e": 2470.7,
+   "ar": "لكنهم يحبون وجوبا",
+   "en": "but they love them, as an obligation,"
+  },
+  {
+   "s": 2470.7,
+   "e": 2475.9,
+   "ar": "محبة تزيد على محبة غيرهم",
+   "en": "with a love greater than the love of others"
+  },
+  {
+   "s": 2475.9,
+   "e": 2478.6,
+   "ar": "ممن لم يفضل عليهم",
+   "en": "who are not preferred over them."
+  },
+  {
+   "s": 2478.6,
+   "e": 2483.4,
+   "ar": "وكذلك من حقهم الدعاء لهم",
+   "en": "And likewise among their rights is supplication for them,"
+  },
+  {
+   "s": 2483.4,
+   "e": 2484.8,
+   "ar": "حتى في الصلاة",
+   "en": "even in the prayer,"
+  },
+  {
+   "s": 2484.8,
+   "e": 2488.5,
+   "ar": "كما في الصلاة الإبراهيمية",
+   "en": "as in the Ibrahimi prayer."
+  },
+  {
+   "s": 2488.5,
+   "e": 2491.4,
+   "ar": "وأهل البيت يا إخوة قسمان",
+   "en": "And the family of the household, brothers, are two categories."
+  },
+  {
+   "s": 2491.4,
+   "e": 2500.3,
+   "ar": "منهم من كان في زمن النبي صلى الله عليه وسلم مؤمنا",
+   "en": "Among them are those who were believers in the time of the Prophet, peace and blessings be upon him,"
+  },
+  {
+   "s": 2500.3,
+   "e": 2505.9,
+   "ar": "وهؤلاء لهم ثلاث مزايا",
+   "en": "and these have three distinctions:"
+  },
+  {
+   "s": 2505.9,
+   "e": 2512.3,
+   "ar": "الإسلام والصحبة والقرابة",
+   "en": "Islam, companionship and kinship."
+  },
+  {
+   "s": 2512.3,
+   "e": 2518.6,
+   "ar": "فيحبون لإسلامهم وصحبتهم وقرابتهم",
+   "en": "So they are loved for their Islam, companionship and kinship."
+  },
+  {
+   "s": 2518.6,
+   "e": 2527.4,
+   "ar": "وقسم ما كان في زمن النبي صلى الله عليه وسلم",
+   "en": "And the other category did not live in the time of the Prophet, peace and blessings be upon him,"
+  },
+  {
+   "s": 2527.4,
+   "e": 2534.7,
+   "ar": "وهؤلاء يحبون لإسلامهم وقرابتهم",
+   "en": "and these are loved for their Islam and kinship,"
+  },
+  {
+   "s": 2534.7,
+   "e": 2539.3,
+   "ar": "مع استصحاب القاعدة النبوية",
+   "en": "keeping in mind the prophetic principle:"
+  },
+  {
+   "s": 2539.3,
+   "e": 2548.8,
+   "ar": "من بطأ به عمله لم يسرع به نسبه",
+   "en": "\"Whoever is slowed by his deeds will not be sped by his lineage.\""
+  },
+  {
+   "s": 2548.8,
+   "e": 2555.5,
+   "ar": "فمن كان مثلا مبتدعا من آل البيت",
+   "en": "So whoever, for example, is an innovator among the family of the household,"
+  },
+  {
+   "s": 2555.5,
+   "e": 2557.7,
+   "ar": "فأنه يعامل معاملة أهل البدع",
+   "en": "is treated as the people of innovation are treated."
+  },
+  {
+   "s": 2557.7,
+   "e": 2561.0,
+   "ar": "إذن من كان من آل البيت",
+   "en": "So whoever is of the family of the household,"
+  },
+  {
+   "s": 2561.9,
+   "e": 2564.7,
+   "ar": "يعني من ذريته صلى الله عليه وسلم",
+   "en": "that is, of his descendants, peace and blessings be upon him,"
+  },
+  {
+   "s": 2564.7,
+   "e": 2568.8,
+   "ar": "ولم يدرك النبي صلى الله عليه وسلم",
+   "en": "and did not meet the Prophet, peace and blessings be upon him,"
+  },
+  {
+   "s": 2568.8,
+   "e": 2571.7,
+   "ar": "فإن لهم مزيتين",
+   "en": "has two distinctions:"
+  },
+  {
+   "s": 2571.7,
+   "e": 2574.1,
+   "ar": "الإسلام والقرابة",
+   "en": "Islam and kinship."
+  },
+  {
+   "s": 2574.1,
+   "e": 2578.4,
+   "ar": "فهم يزيدون على غيرهم",
+   "en": "They exceed others"
+  },
+  {
+   "s": 2578.4,
+   "e": 2583.2,
+   "ar": "ممن جاء بعد النبي صلى الله عليه وسلم",
+   "en": "who came after the Prophet, peace and blessings be upon him,"
+  },
+  {
+   "s": 2583.2,
+   "e": 2587.2,
+   "ar": "بمزية القرابة للنبي صلى الله عليه وسلم",
+   "en": "with the distinction of kinship to the Prophet, peace and blessings be upon him,"
+  },
+  {
+   "s": 2587.2,
+   "e": 2592.0,
+   "ar": "فيحبون محبة زائدة لهذا",
+   "en": "so they are loved with an extra love for this,"
+  },
+  {
+   "s": 2592.0,
+   "e": 2594.8,
+   "ar": "مع استصحاب القاعدة",
+   "en": "keeping in mind the principle:"
+  },
+  {
+   "s": 2594.8,
+   "e": 2598.4,
+   "ar": "من بطأ به عمله",
+   "en": "\"Whoever is slowed by his deeds"
+  },
+  {
+   "s": 2598.4,
+   "e": 2600.6,
+   "ar": "لم يسرع به",
+   "en": "will not be sped"
+  },
+  {
+   "s": 2600.6,
+   "e": 2602.0,
+   "ar": "نسبوه",
+   "en": "by his lineage.\""
+  },
+  {
+   "s": 2602.0,
+   "e": 2620.4,
+   "ar": "قال رحمه الله ويحبون أهل بيت رسول الله صلى الله عليه وسلم ويتولونهم ويحفظون فيهم مصية رسول الله صلى الله عليه وسلم حيث قال يوم غذير خم أذكركم الله في أهل بيته",
+   "en": "He, may Allah have mercy on him, said: \"And they love the family of the Messenger of Allah, peace and blessings be upon him, and take them as allies, and keep in them the counsel of the Messenger of Allah, peace and blessings be upon him, where he said on the day of Ghadir Khumm, 'I remind you of Allah regarding my family.'\""
+  },
+  {
+   "s": 2620.4,
+   "e": 2628.4,
+   "ar": "نعم غذير خم يا إخوة ماء بين مكة والمدينة قرب الجحفة",
+   "en": "Yes, Ghadir Khumm, brothers, is a water between Makkah and Madinah near al-Juhfah."
+  },
+  {
+   "s": 2628.4,
+   "e": 2646.4,
+   "ar": "قال زيد بن أرقم رضي الله عنه قام رسول الله صلى الله عليه وسلم يوما فينا خطيبا بماء يدعى خما بين مكة والمدينة",
+   "en": "Zayd ibn Arqam, may Allah be pleased with him, said: \"The Messenger of Allah, peace and blessings be upon him, stood among us one day giving a sermon at a water called Khumm between Makkah and Madinah."
+  },
+  {
+   "s": 2646.4,
+   "e": 2670.3,
+   "ar": "فحمد الله وأثنى عليه ووعظ وذكر ثم قال أما بعد ألا أيها الناس إنما أنا بشر يوشق أن يأتي رسول ربي فأجيب",
+   "en": "He praised Allah, extolled Him, exhorted and reminded, then said, 'To proceed: O people, I am only a human being, and it is about to happen that the messenger of my Lord comes and I respond,'\""
+  },
+  {
+   "s": 2670.3,
+   "e": 2671.3,
+   "ar": "يعني ملك الموت",
+   "en": "meaning the angel of death,"
+  },
+  {
+   "s": 2671.3,
+   "e": 2677.1,
+   "ar": "وأنا تاركم فيكم ثقلين",
+   "en": "\"'and I am leaving among you two weighty things,'\""
+  },
+  {
+   "s": 2677.1,
+   "e": 2678.8,
+   "ar": "أمانة",
+   "en": "a trust"
+  },
+  {
+   "s": 2678.8,
+   "e": 2680.2,
+   "ar": "تحفظ",
+   "en": "to be guarded."
+  },
+  {
+   "s": 2680.2,
+   "e": 2685.0,
+   "ar": "أولهما كتاب الله",
+   "en": "\"'The first of them is the Book of Allah,"
+  },
+  {
+   "s": 2685.0,
+   "e": 2688.6,
+   "ar": "فيه الهدى والنور",
+   "en": "in which is guidance and light,"
+  },
+  {
+   "s": 2688.6,
+   "e": 2695.8,
+   "ar": "فخذوا بكتاب الله",
+   "en": "so take the Book of Allah"
+  },
+  {
+   "s": 2695.8,
+   "e": 2698.7,
+   "ar": "واستمسكوا به",
+   "en": "and hold fast to it.'\""
+  },
+  {
+   "s": 2698.7,
+   "e": 2703.0,
+   "ar": "فحث على كتاب الله ورغب فيه",
+   "en": "So he urged the Book of Allah and encouraged it,"
+  },
+  {
+   "s": 2703.0,
+   "e": 2705.8,
+   "ar": "وكتاب الله أمر بالأخذ",
+   "en": "and the Book of Allah commands taking"
+  },
+  {
+   "s": 2705.8,
+   "e": 2707.6,
+   "ar": "بالسنة",
+   "en": "the Sunnah."
+  },
+  {
+   "s": 2707.6,
+   "e": 2710.4,
+   "ar": "ثم قال",
+   "en": "Then he said:"
+  },
+  {
+   "s": 2710.4,
+   "e": 2713.3,
+   "ar": "وأهل بيتي",
+   "en": "\"'And my family.'\""
+  },
+  {
+   "s": 2713.3,
+   "e": 2717.2,
+   "ar": "ما قال فيهم الهدى والنور",
+   "en": "He did not say of them \"guidance and light,\""
+  },
+  {
+   "s": 2717.2,
+   "e": 2719.4,
+   "ar": "خذوا بأهل بيتي",
+   "en": "he did not say \"take my family,\""
+  },
+  {
+   "s": 2719.4,
+   "e": 2720.9,
+   "ar": "وإنما قال",
+   "en": "rather he said"
+  },
+  {
+   "s": 2720.9,
+   "e": 2722.9,
+   "ar": "وأهل بيتي",
+   "en": "\"'and my family,"
+  },
+  {
+   "s": 2722.9,
+   "e": 2727.0,
+   "ar": "أذكركم الله في أهل بيتي",
+   "en": "I remind you of Allah regarding my family,"
+  },
+  {
+   "s": 2727.0,
+   "e": 2730.7,
+   "ar": "أذكركم الله في أهل بيتي",
+   "en": "I remind you of Allah regarding my family,"
+  },
+  {
+   "s": 2730.7,
+   "e": 2734.6,
+   "ar": "أذكركم الله في أهل بيتي",
+   "en": "I remind you of Allah regarding my family.'\""
+  },
+  {
+   "s": 2734.6,
+   "e": 2736.3,
+   "ar": "رواه مسلم",
+   "en": "Narrated by Muslim."
+  },
+  {
+   "s": 2736.3,
+   "e": 2741.5,
+   "ar": "فوص النبي صلى الله عليه وسلم الأمة",
+   "en": "So the Prophet, peace and blessings be upon him, entrusted the Ummah"
+  },
+  {
+   "s": 2741.5,
+   "e": 2743.9,
+   "ar": "بأهل بيته",
+   "en": "with his family,"
+  },
+  {
+   "s": 2743.9,
+   "e": 2749.1,
+   "ar": "وهذا الذي ثبت في الحديث",
+   "en": "and this is what is established in the hadith,"
+  },
+  {
+   "s": 2749.1,
+   "e": 2752.3,
+   "ar": "الوصية بأهل البيت",
+   "en": "the exhortation regarding the family of the household,"
+  },
+  {
+   "s": 2752.3,
+   "e": 2756.3,
+   "ar": "وقد حفظها أهل السنة",
+   "en": "and Ahl al-Sunnah have kept it."
+  },
+  {
+   "s": 2756.3,
+   "e": 2759.1,
+   "ar": "أما المبتدعة",
+   "en": "As for the innovators,"
+  },
+  {
+   "s": 2759.1,
+   "e": 2764.3,
+   "ar": "فيفسرون الحديث بغير معناه",
+   "en": "they interpret the hadith with other than its meaning"
+  },
+  {
+   "s": 2764.3,
+   "e": 2769.1,
+   "ar": "ويزيدون فيه أكاذيب",
+   "en": "and add lies to it"
+  },
+  {
+   "s": 2769.1,
+   "e": 2772.6,
+   "ar": "حتى صار قصة طويلة",
+   "en": "until it became a long story,"
+  },
+  {
+   "s": 2772.6,
+   "e": 2774.9,
+   "ar": "كلها كذب",
+   "en": "all of it a lie,"
+  },
+  {
+   "s": 2774.9,
+   "e": 2776.2,
+   "ar": "ودجل",
+   "en": "fraud"
+  },
+  {
+   "s": 2776.2,
+   "e": 2780.7,
+   "ar": "وافتراء",
+   "en": "and fabrication."
+  },
+  {
+   "s": 2780.7,
+   "e": 2782.8,
+   "ar": "فيتنبه لهذا",
+   "en": "So be alert to this."
+  },
+  {
+   "s": 2782.8,
+   "e": 2783.3,
+   "ar": "نعم",
+   "en": "Yes."
+  },
+  {
+   "s": 2783.3,
+   "e": 2788.3,
+   "ar": "قال رحمه الله وقد قال أيضا للعباس عمه",
+   "en": "He, may Allah have mercy on him, said: \"And he also said to al-Abbas, his uncle,"
+  },
+  {
+   "s": 2788.3,
+   "e": 2791.8,
+   "ar": "وقد شكى إليه أن بعض قريش يجفو بني هاشم",
+   "en": "when he complained to him that some of Quraysh treated Banu Hashim harshly,"
+  },
+  {
+   "s": 2791.8,
+   "e": 2794.6,
+   "ar": "فقال عليه الصلاة والسلام",
+   "en": "he, peace and blessings be upon him, said:"
+  },
+  {
+   "s": 2794.6,
+   "e": 2799.8,
+   "ar": "والذي نفسي بيده لا يؤمنون حتى يحبوكم لله ولقرابتي",
+   "en": "'By the One in whose hand is my soul, they will not believe until they love you for Allah's sake and for my kinship.'\""
+  },
+  {
+   "s": 2799.8,
+   "e": 2805.0,
+   "ar": "هذا رواه الإمام أحمد في فضائل الصحابة بلافظ",
+   "en": "This was narrated by Imam Ahmad in Fada'il al-Sahabah with the wording:"
+  },
+  {
+   "s": 2805.0,
+   "e": 2813.5,
+   "ar": "لن ينالوا خيرا حتى يحبوكم لله ولقرابتي",
+   "en": "\"They will not attain good until they love you for Allah's sake and for my kinship,\""
+  },
+  {
+   "s": 2813.5,
+   "e": 2821.0,
+   "ar": "لن ينالوا خيرا حتى يحبوكم لله ولقرابتي",
+   "en": "\"They will not attain good until they love you for Allah's sake and for my kinship.\""
+  },
+  {
+   "s": 2821.0,
+   "e": 2823.4,
+   "ar": "وهو مرسل",
+   "en": "It is mursal,"
+  },
+  {
+   "s": 2823.4,
+   "e": 2827.1,
+   "ar": "ووصله ابن أبي شبه",
+   "en": "and Ibn Abi Shaybah connected it"
+  },
+  {
+   "s": 2827.1,
+   "e": 2829.5,
+   "ar": "في تاريخ المدينة",
+   "en": "in Tarikh al-Madinah,"
+  },
+  {
+   "s": 2829.5,
+   "e": 2832.7,
+   "ar": "والطبراني في الكبير",
+   "en": "and al-Tabarani in al-Kabir,"
+  },
+  {
+   "s": 2832.7,
+   "e": 2835.7,
+   "ar": "والبيهقي في البعثي",
+   "en": "and al-Bayhaqi in al-Ba'th"
+  },
+  {
+   "s": 2835.7,
+   "e": 2837.0,
+   "ar": "والنشور",
+   "en": "wa'l-Nushur."
+  },
+  {
+   "s": 2837.0,
+   "e": 2845.7,
+   "ar": "حتى يحبوكم لله",
+   "en": "\"Until they love you for Allah's sake,\""
+  },
+  {
+   "s": 2845.7,
+   "e": 2848.0,
+   "ar": "لإسلامهم والصحبة",
+   "en": "for their Islam and companionship,"
+  },
+  {
+   "s": 2848.0,
+   "e": 2851.4,
+   "ar": "ولقرابتي لقرابتهم",
+   "en": "\"and for my kinship,\" for their kinship."
+  },
+  {
+   "s": 2851.4,
+   "e": 2853.8,
+   "ar": "هذه الثلاثة أمور بالنسبة لمن كان",
+   "en": "These are three matters for whoever was"
+  },
+  {
+   "s": 2853.8,
+   "e": 2856.9,
+   "ar": "في زمن النبي صلى الله عليه وسلم",
+   "en": "in the time of the Prophet, peace and blessings be upon him,"
+  },
+  {
+   "s": 2856.9,
+   "e": 2861.6,
+   "ar": "ومن كان بعد النبي صلى الله عليه وسلم لله لإسلامهم",
+   "en": "and for whoever came after the Prophet, peace and blessings be upon him, for Allah's sake, for their Islam"
+  },
+  {
+   "s": 2861.6,
+   "e": 2869.9,
+   "ar": "ولقرابتهم من النبي صلى الله عليه وسلم",
+   "en": "and for their kinship to the Prophet, peace and blessings be upon him."
+  },
+  {
+   "s": 2869.9,
+   "e": 2874.7,
+   "ar": "قال رحمه الله وقال صلى الله عليه وسلم",
+   "en": "He, may Allah have mercy on him, said: \"And he, peace and blessings be upon him, said:"
+  },
+  {
+   "s": 2874.7,
+   "e": 2876.4,
+   "ar": "إن الله اصطفى إسماعيل",
+   "en": "'Indeed, Allah chose Isma'il,"
+  },
+  {
+   "s": 2876.4,
+   "e": 2879.1,
+   "ar": "واصطفى من بني إسماعيل كنانة",
+   "en": "chose Kinanah from the descendants of Isma'il,"
+  },
+  {
+   "s": 2879.1,
+   "e": 2881.6,
+   "ar": "واصطفى من كنانة قريشا",
+   "en": "chose Quraysh from Kinanah,"
+  },
+  {
+   "s": 2881.6,
+   "e": 2884.1,
+   "ar": "واصطفى من قريش بني هاشم",
+   "en": "chose Banu Hashim from Quraysh,"
+  },
+  {
+   "s": 2884.1,
+   "e": 2886.3,
+   "ar": "واصطفاني من بني هاشم",
+   "en": "and chose me from Banu Hashim.'\""
+  },
+  {
+   "s": 2886.3,
+   "e": 2891.4,
+   "ar": "أما جملة إن الله اصطفى إسماعيل فغير ثابتة",
+   "en": "As for the sentence \"Indeed, Allah chose Isma'il,\" it is not established."
+  },
+  {
+   "s": 2891.4,
+   "e": 2898.0,
+   "ar": "جملة إن الله اصطفى إسماعيل غير ثابتة",
+   "en": "The sentence \"Indeed, Allah chose Isma'il\" is not established."
+  },
+  {
+   "s": 2898.0,
+   "e": 2903.4,
+   "ar": "بعض الروايات إن الله اصطفى إسماعيل من ولد إبراهيم",
+   "en": "In some narrations, \"Indeed, Allah chose Isma'il from the descendants of Ibrahim.\""
+  },
+  {
+   "s": 2903.4,
+   "e": 2905.1,
+   "ar": "هذه الجملة غير ثابتة",
+   "en": "This sentence is not established."
+  },
+  {
+   "s": 2905.1,
+   "e": 2907.5,
+   "ar": "وإنما الثابت من قوله",
+   "en": "What is established of his saying"
+  },
+  {
+   "s": 2907.5,
+   "e": 2912.8,
+   "ar": "إن الله اصطفى من بني إسماعيل كنانة",
+   "en": "is \"Indeed, Allah chose Kinanah from the descendants of Isma'il.\""
+  },
+  {
+   "s": 2912.8,
+   "e": 2915.4,
+   "ar": "هذا في صحيح مسلم من هنا",
+   "en": "This is in Sahih Muslim, from here."
+  },
+  {
+   "s": 2915.4,
+   "e": 2920.0,
+   "ar": "أما الجملة الأولى فغير ثابتة",
+   "en": "As for the first sentence, it is not established."
+  },
+  {
+   "s": 2920.0,
+   "e": 2925.9,
+   "ar": "وأظن إن ما وهمت أن الشيخ الألباني رحمه الله قال إنها ليست صحيحة",
+   "en": "And I think, unless I am mistaken, that Shaykh al-Albani, may Allah have mercy on him, said it is not sound,"
+  },
+  {
+   "s": 2925.9,
+   "e": 2930.5,
+   "ar": "لكن لا شك أنها ليست ثابتة في الحديث",
+   "en": "but there is no doubt that it is not established in the hadith."
+  },
+  {
+   "s": 2930.5,
+   "e": 2939.5,
+   "ar": "وإنما الثابت في الحديث إن الله اصطفى من بني إسماعيل كنانا إلى آخر الحديث",
+   "en": "What is established in the hadith is \"Indeed, Allah chose Kinanah from the descendants of Isma'il,\" to the end of the hadith."
+  },
+  {
+   "s": 2939.5,
+   "e": 2943.5,
+   "ar": "لعلنا نقف عند هذه النقطة",
+   "en": "Perhaps we will stop at this point,"
+  },
+  {
+   "s": 2944.3,
+   "e": 2948.0,
+   "ar": "وسنجلس إن شاء الله عصرا",
+   "en": "and Allah willing we will sit in the afternoon"
+  },
+  {
+   "s": 2948.0,
+   "e": 2951.3,
+   "ar": "في الكرسي المعتاد",
+   "en": "in the usual seat,"
+  },
+  {
+   "s": 2951.3,
+   "e": 2955.5,
+   "ar": "وسيكون الدرس أيضا في شرح العقيدة الواسطية",
+   "en": "and the lesson will also be on the explanation of al-Aqidah al-Wasitiyyah,"
+  },
+  {
+   "s": 2956.1,
+   "e": 2959.5,
+   "ar": "يعني بقية الدروس إلى رمضان",
+   "en": "that is, the remaining lessons until Ramadan."
+  },
+  {
+   "s": 2959.5,
+   "e": 2964.2,
+   "ar": "سنغير في المادة والوقت كما هو",
+   "en": "We will change the subject, and the time as it is,"
+  },
+  {
+   "s": 2964.2,
+   "e": 2972.5,
+   "ar": "لأن دليل الطالب فيه كتاب الفرائض",
+   "en": "because Dalil al-Talib contains the Book of Inheritance"
+  },
+  {
+   "s": 2972.5,
+   "e": 2977.4,
+   "ar": "ولا نستطيع أن نفصله",
+   "en": "and we cannot separate it."
+  },
+  {
+   "s": 2977.4,
+   "e": 2983.6,
+   "ar": "أيضا نريد أن نختم الواسطية إن شاء الله",
+   "en": "Also we want to finish al-Wasitiyyah, Allah willing."
+  },
+  {
+   "s": 2983.6,
+   "e": 2988.8,
+   "ar": "فبإذن الله عز وجل اليوم العصر سيكون الدرس في الواسطية",
+   "en": "So by the permission of Allah, Mighty and Majestic, this afternoon the lesson will be on al-Wasitiyyah,"
+  },
+  {
+   "s": 2988.8,
+   "e": 2993.5,
+   "ar": "ثم يوم الثلاثة سيكون الدرس في قباف الأربعين النووية",
+   "en": "then on Tuesday the lesson will be on the Forty Hadith of al-Nawawi,"
+  },
+  {
+   "s": 2993.5,
+   "e": 2996.7,
+   "ar": "وسنختم إن شاء الله الكتاب قبل رمضان",
+   "en": "and Allah willing we will finish the book before Ramadan."
+  },
+  {
+   "s": 2996.7,
+   "e": 3001.8,
+   "ar": "ويوم الأربعاء والخميس",
+   "en": "And on Wednesday and Thursday"
+  },
+  {
+   "s": 3001.8,
+   "e": 3007.2,
+   "ar": "سيكون الدرس في شرح صحيح الترغيب والترهيب كتاب الصيام",
+   "en": "the lesson will be on the explanation of Sahih al-Targhib wa'l-Tarhib, the Book of Fasting,"
+  },
+  {
+   "s": 3007.2,
+   "e": 3010.1,
+   "ar": "سنشرع في شرح كتاب الصيام",
+   "en": "we will begin the explanation of the Book of Fasting."
+  },
+  {
+   "s": 3010.1,
+   "e": 3012.8,
+   "ar": "ثم إن شاء الله في رمضان",
+   "en": "Then, Allah willing, in Ramadan"
+  },
+  {
+   "s": 3012.8,
+   "e": 3017.9,
+   "ar": "سيكون الدرس يوميا بعد العصر",
+   "en": "the lesson will be daily after Asr,"
+  },
+  {
+   "s": 3017.9,
+   "e": 3019.8,
+   "ar": "إلا يوم الجمعة والثلاثة",
+   "en": "except Friday and Tuesday,"
+  },
+  {
+   "s": 3019.8,
+   "e": 3027.5,
+   "ar": "وسيكون في شرح كتاب الصيام من صحيح الترغيب والترهيب إن شاء الله عز وجل",
+   "en": "and it will be on the explanation of the Book of Fasting from Sahih al-Targhib wa'l-Tarhib, Allah willing, Mighty and Majestic,"
+  },
+  {
+   "s": 3027.5,
+   "e": 3033.2,
+   "ar": "لنجمع بين فائدتين أن نقطع جزءا في شرح كتاب صحيح الترغيب والترهيب",
+   "en": "so that we combine two benefits: to cover a portion of Sahih al-Targhib wa'l-Tarhib,"
+  },
+  {
+   "s": 3033.2,
+   "e": 3037.8,
+   "ar": "وأن نشرح شيئا جديدا في كتاب في الصيام",
+   "en": "and to explain something new in the book on fasting."
+  },
+  {
+   "s": 3037.8,
+   "e": 3046.1,
+   "ar": "وأما يوم الجمعة عصر الجمعة وفجر السبت وعصر السبت",
+   "en": "As for Friday, Friday afternoon, Saturday Fajr and Saturday afternoon,"
+  },
+  {
+   "s": 3046.1,
+   "e": 3049.9,
+   "ar": "فسيكون في شرح العقيدة الواسطية إن شاء الله",
+   "en": "it will be on the explanation of al-Aqidah al-Wasitiyyah, Allah willing."
+  },
+  {
+   "s": 3049.9,
+   "e": 3051.5,
+   "ar": "أسأل الله عز وجل",
+   "en": "I ask Allah, Mighty and Majestic,"
+  },
+  {
+   "s": 3051.5,
+   "e": 3053.7,
+   "ar": "أن يتقبل",
+   "en": "to accept"
+  },
+  {
+   "s": 3053.7,
+   "e": 3056.2,
+   "ar": "من الجميع",
+   "en": "from everyone,"
+  },
+  {
+   "s": 3056.2,
+   "e": 3058.0,
+   "ar": "وتكون الأسئلة إن شاء الله",
+   "en": "and the questions will be, Allah willing,"
+  },
+  {
+   "s": 3058.0,
+   "e": 3060.1,
+   "ar": "بعد درس العصر",
+   "en": "after the afternoon lesson."
+  },
+  {
+   "s": 3060.1,
+   "e": 3061.5,
+   "ar": "وفق الله الجميع",
+   "en": "May Allah grant everyone success."
+  },
+  {
+   "s": 3061.5,
+   "e": 3062.9,
+   "ar": "والله تعالى أعلى وأعلم",
+   "en": "And Allah the Most High knows best."
+  },
+  {
+   "s": 3062.9,
+   "e": 3064.7,
+   "ar": "صلى الله على نبينا وسلم",
+   "en": "May Allah send blessings and peace upon our Prophet."
+  }
+ ]
+}

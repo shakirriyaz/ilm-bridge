@@ -1,0 +1,4332 @@
+{
+ "id": "533d4vgZeSw",
+ "title": "Al-Aqidah al-Wasitiyyah – Lesson 46 – Sh. Sulayman al-Ruhayli",
+ "segments": [
+  {
+   "s": 8.1,
+   "e": 37.9,
+   "ar": "السلام عليكم ورحمة الله وبركاته. الحمد لله رب العالمين. والصلاة والسلام الأتمان الأكملان على المبعوث رحمة للعالمين. وعلى آله وصحبه أجمعين. أما بعد فمرحبا بطلاب العلم في مجلس علم في مسجد رسولنا صلى الله",
+   "en": "Peace be upon you and the mercy of Allah and His blessings. Praise be to Allah, Lord of the worlds, and the most perfect blessings and peace upon the one sent as a mercy to the worlds, and upon his family and all his Companions. To proceed: welcome to the students of knowledge in a gathering of knowledge in the mosque of our Messenger, peace and blessings be upon"
+  },
+  {
+   "s": 37.9,
+   "e": 39.1,
+   "ar": "عليه وسلم",
+   "en": "him."
+  },
+  {
+   "s": 39.1,
+   "e": 42.2,
+   "ar": "نسأل الله",
+   "en": "We ask Allah"
+  },
+  {
+   "s": 42.2,
+   "e": 44.6,
+   "ar": "بره ونوره",
+   "en": "for its goodness and light,"
+  },
+  {
+   "s": 44.6,
+   "e": 47.1,
+   "ar": "وخيره وبركته",
+   "en": "its good and blessing"
+  },
+  {
+   "s": 47.1,
+   "e": 49.2,
+   "ar": "في الدنيا",
+   "en": "in this world"
+  },
+  {
+   "s": 49.2,
+   "e": 50.6,
+   "ar": "والآخرة",
+   "en": "and the Hereafter."
+  },
+  {
+   "s": 50.6,
+   "e": 53.6,
+   "ar": "درسنا كما تعلمون",
+   "en": "Our lesson, as you know,"
+  },
+  {
+   "s": 53.6,
+   "e": 55.8,
+   "ar": "في فجر السبت",
+   "en": "at the Saturday dawn"
+  },
+  {
+   "s": 55.8,
+   "e": 59.2,
+   "ar": "في شرح العقيدة الواسطية",
+   "en": "is in the explanation of al-'Aqidah al-Wasitiyyah"
+  },
+  {
+   "s": 59.2,
+   "e": 61.9,
+   "ar": "لشيخ الإسلام",
+   "en": "of Shaykh al-Islam"
+  },
+  {
+   "s": 61.9,
+   "e": 63.3,
+   "ar": "ابن تيمية",
+   "en": "Ibn Taymiyyah,"
+  },
+  {
+   "s": 63.3,
+   "e": 65.1,
+   "ar": "رحمه الله عز وجل",
+   "en": "may Allah the Mighty and Majestic have mercy on him,"
+  },
+  {
+   "s": 65.1,
+   "e": 67.5,
+   "ar": "ولازلنا",
+   "en": "and we are still"
+  },
+  {
+   "s": 67.5,
+   "e": 71.4,
+   "ar": "مع منهج أهل السنة والجماعة",
+   "en": "with the methodology of Ahl al-Sunnah wa'l-Jama'ah"
+  },
+  {
+   "s": 71.4,
+   "e": 74.8,
+   "ar": "في الإيمان بالقدر",
+   "en": "in faith in the divine decree."
+  },
+  {
+   "s": 74.8,
+   "e": 77.5,
+   "ar": "وقد تقدم معنا",
+   "en": "And it has preceded with us"
+  },
+  {
+   "s": 77.5,
+   "e": 80.9,
+   "ar": "أن أهل السنة والجماعة",
+   "en": "that Ahl al-Sunnah wa'l-Jama'ah"
+  },
+  {
+   "s": 80.9,
+   "e": 84.7,
+   "ar": "يؤمنون بالقدر على مراد الله",
+   "en": "believe in the divine decree as Allah intended,"
+  },
+  {
+   "s": 84.7,
+   "e": 89.1,
+   "ar": "فيؤمنون بما في كتاب الله",
+   "en": "so they believe in what is in the Book of Allah"
+  },
+  {
+   "s": 89.1,
+   "e": 92.6,
+   "ar": "وبما في سنة رسول الله",
+   "en": "and what is in the Sunnah of the Messenger of Allah,"
+  },
+  {
+   "s": 92.6,
+   "e": 95.4,
+   "ar": "صلى الله عليه وسلم",
+   "en": "peace and blessings be upon him,"
+  },
+  {
+   "s": 95.4,
+   "e": 99.9,
+   "ar": "من غير غلو ولا جفاء",
+   "en": "without exaggeration or neglect."
+  },
+  {
+   "s": 99.9,
+   "e": 107.6,
+   "ar": "وقد علمنا أن القدر على أربع مراتب",
+   "en": "And we learned that the divine decree has four levels:"
+  },
+  {
+   "s": 107.6,
+   "e": 114.4,
+   "ar": "المرتبة الأولى علم الله الأزلي المحيط",
+   "en": "the first level is Allah's eternal, all-encompassing knowledge,"
+  },
+  {
+   "s": 114.4,
+   "e": 120.8,
+   "ar": "فربنا سبحانه وتعالى وسع كل شيء علما",
+   "en": "for our Lord, glorified and exalted is He, encompasses all things in knowledge;"
+  },
+  {
+   "s": 120.8,
+   "e": 129.7,
+   "ar": "علم ما كان وما يكون وما لم يكن لو كان كيف يكون",
+   "en": "He knew what was and what will be and what did not happen, if it had, how it would be;"
+  },
+  {
+   "s": 129.7,
+   "e": 135.5,
+   "ar": "والمرتبة الثانية الكتابة",
+   "en": "and the second level is writing,"
+  },
+  {
+   "s": 135.5,
+   "e": 144.1,
+   "ar": "وذلك أن الله أمر القلم فكتب ذلك في اللوح المحفوظ",
+   "en": "and that is that Allah commanded the Pen and it wrote that in the Preserved Tablet;"
+  },
+  {
+   "s": 144.1,
+   "e": 149.9,
+   "ar": "والمرتبة الثالثة",
+   "en": "and the third level"
+  },
+  {
+   "s": 149.9,
+   "e": 152.9,
+   "ar": "مشيئة الله الشاملة",
+   "en": "is Allah's comprehensive will"
+  },
+  {
+   "s": 152.9,
+   "e": 157.6,
+   "ar": "التي لا يخرج عنها شيء",
+   "en": "from which nothing escapes,"
+  },
+  {
+   "s": 157.6,
+   "e": 160.8,
+   "ar": "فتشمل ما أحبه ورضيه",
+   "en": "so it includes what He loves and is pleased with"
+  },
+  {
+   "s": 160.8,
+   "e": 163.7,
+   "ar": "وما أبغضه وصخطه",
+   "en": "and what He hates and is angry at,"
+  },
+  {
+   "s": 163.7,
+   "e": 166.1,
+   "ar": "سبحانه وتعالى",
+   "en": "glorified and exalted is He;"
+  },
+  {
+   "s": 166.1,
+   "e": 169.6,
+   "ar": "والمرتبة الرابعة",
+   "en": "and the fourth level"
+  },
+  {
+   "s": 169.6,
+   "e": 173.0,
+   "ar": "خلقه سبحانه وتعالى",
+   "en": "is His creation, glorified and exalted is He."
+  },
+  {
+   "s": 173.0,
+   "e": 176.7,
+   "ar": "فهذه مراتب القدر",
+   "en": "So these are the levels of the divine decree."
+  },
+  {
+   "s": 176.7,
+   "e": 180.0,
+   "ar": "فربنا سبحانه وتعالى",
+   "en": "Our Lord, glorified and exalted is He,"
+  },
+  {
+   "s": 180.0,
+   "e": 182.2,
+   "ar": "علم في الأزل",
+   "en": "knew in eternity"
+  },
+  {
+   "s": 182.2,
+   "e": 186.0,
+   "ar": "أننا سنجتمع في هذا المجلس",
+   "en": "that we would gather in this gathering,"
+  },
+  {
+   "s": 186.0,
+   "e": 188.8,
+   "ar": "يأتي المصري من مصر",
+   "en": "the Egyptian comes from Egypt"
+  },
+  {
+   "s": 188.8,
+   "e": 191.5,
+   "ar": "والمغربي من المغرب",
+   "en": "and the Moroccan from Morocco"
+  },
+  {
+   "s": 191.5,
+   "e": 194.0,
+   "ar": "واليمني من اليمن",
+   "en": "and the Yemeni from Yemen"
+  },
+  {
+   "s": 194.0,
+   "e": 197.3,
+   "ar": "والاندونيسي من اندونيسيا",
+   "en": "and the Indonesian from Indonesia,"
+  },
+  {
+   "s": 197.3,
+   "e": 200.3,
+   "ar": "ونجتمع في هذا المجلس",
+   "en": "and we gather in this gathering;"
+  },
+  {
+   "s": 200.3,
+   "e": 202.3,
+   "ar": "على هذا العلم",
+   "en": "upon this knowledge"
+  },
+  {
+   "s": 202.3,
+   "e": 205.5,
+   "ar": "فكتب ذلك في اللوح المحفوظ",
+   "en": "He wrote that in the Preserved Tablet"
+  },
+  {
+   "s": 205.5,
+   "e": 210.6,
+   "ar": "وشاءه سبحانه وتعالى فخلق",
+   "en": "and willed it, glorified and exalted is He, and created."
+  },
+  {
+   "s": 210.6,
+   "e": 216.0,
+   "ar": "فالله سبحانه وتعالى خلق جلوسنا",
+   "en": "So Allah, glorified and exalted is He, created our sitting,"
+  },
+  {
+   "s": 216.0,
+   "e": 220.6,
+   "ar": "ونحن جالسون بإرادتنا",
+   "en": "and we sit by our own will;"
+  },
+  {
+   "s": 220.6,
+   "e": 226.2,
+   "ar": "فالله خالقنا وخالق أفعالنا",
+   "en": "so Allah is our Creator and the Creator of our actions,"
+  },
+  {
+   "s": 226.2,
+   "e": 230.6,
+   "ar": "ونحن فاعلون بإرادتنا",
+   "en": "and we are the doers by our own will."
+  },
+  {
+   "s": 230.6,
+   "e": 238.3,
+   "ar": "وقد شرحنا بعض كلام المصنف رحمه الله عز وجل",
+   "en": "And we have explained some of the words of the author, may Allah the Mighty and Majestic have mercy on him,"
+  },
+  {
+   "s": 238.3,
+   "e": 241.4,
+   "ar": "في هذه المسألة",
+   "en": "on this issue,"
+  },
+  {
+   "s": 241.4,
+   "e": 245.1,
+   "ar": "ونكمل في هذا المجلس إن شاء الله",
+   "en": "and we complete in this gathering, if Allah wills,"
+  },
+  {
+   "s": 245.1,
+   "e": 248.7,
+   "ar": "شرح ما يتعلق بالقدر",
+   "en": "the explanation of what relates to the divine decree."
+  },
+  {
+   "s": 248.7,
+   "e": 253.0,
+   "ar": "فيتفضل الإبن نور الدين",
+   "en": "So let our son Nur al-Din,"
+  },
+  {
+   "s": 253.0,
+   "e": 255.8,
+   "ar": "وفقه الله والسامعين",
+   "en": "may Allah grant success to him and to the listeners,"
+  },
+  {
+   "s": 255.8,
+   "e": 259.4,
+   "ar": "يقرأ لنا من حيث وقفنا",
+   "en": "read to us from where we stopped."
+  },
+  {
+   "s": 259.4,
+   "e": 262.1,
+   "ar": "الحمد لله رب العالمين",
+   "en": "Praise be to Allah, Lord of the worlds,"
+  },
+  {
+   "s": 262.1,
+   "e": 266.7,
+   "ar": "الصلاة والسلام على نبينا محمد وعلى آله وصحبه أجمعين",
+   "en": "blessings and peace upon our Prophet Muhammad and upon his family and all his Companions."
+  },
+  {
+   "s": 266.7,
+   "e": 270.7,
+   "ar": "أما بعد فاللهم اغفر لنا ولشيخنا والسامعين",
+   "en": "To proceed: O Allah, forgive us, our shaykh and the listeners."
+  },
+  {
+   "s": 270.7,
+   "e": 276.4,
+   "ar": "قال شيخ الإسلام بن تيمية رحمه الله تعالى في العقيدة الواسطية",
+   "en": "Shaykh al-Islam Ibn Taymiyyah, may Allah the Exalted have mercy on him, said in al-'Aqidah al-Wasitiyyah:"
+  },
+  {
+   "s": 276.4,
+   "e": 281.3,
+   "ar": "والعباد فاعلون حقيقة والله خالق أفعالهم",
+   "en": "\"And the servants are truly doers, and Allah is the Creator of their actions;"
+  },
+  {
+   "s": 281.3,
+   "e": 288.6,
+   "ar": "والعبد هو المؤمن والكافر والبر والفاجر والمصل والصائم",
+   "en": "and the servant is the believer and the disbeliever, the righteous and the wicked, the one who prays and the one who fasts.\""
+  },
+  {
+   "s": 288.6,
+   "e": 298.0,
+   "ar": "نعم تقدم معنا أن الله سبحانه وتعالى خلق العباد وأعمالهم",
+   "en": "Yes, it has preceded with us that Allah, glorified and exalted is He, created the servants and their deeds,"
+  },
+  {
+   "s": 298.0,
+   "e": 306.0,
+   "ar": "كما قال ربنا سبحانه وتعالى الله خالق كل شيء",
+   "en": "as our Lord, glorified and exalted is He, said: \"Allah is the Creator of all things.\""
+  },
+  {
+   "s": 306.0,
+   "e": 313.5,
+   "ar": "فالله سبحانه وتعالى خلقنا وخلق أعمالنا",
+   "en": "So Allah, glorified and exalted is He, created us and created our deeds,"
+  },
+  {
+   "s": 313.5,
+   "e": 318.9,
+   "ar": "وقال سبحانه والله خلقكم وما تعملون",
+   "en": "and He, glorified is He, said: \"While Allah created you and what you do.\""
+  },
+  {
+   "s": 318.9,
+   "e": 326.5,
+   "ar": "وقد ذكر العلماء نحوا من ألف وجه من الكتاب والسنة",
+   "en": "And the scholars mentioned about a thousand proofs from the Book and the Sunnah"
+  },
+  {
+   "s": 327.3,
+   "e": 329.5,
+   "ar": "يدل على ذلك",
+   "en": "that indicate this,"
+  },
+  {
+   "s": 330.0,
+   "e": 335.8,
+   "ar": "ومع ذلك فأفعال العباد كسب لهم",
+   "en": "and despite that the actions of the servants are an earning (kasb) for them;"
+  },
+  {
+   "s": 335.8,
+   "e": 341.9,
+   "ar": "فهم فاعلون لها حقيقة تسند إليهم",
+   "en": "so they are truly doers of them, attributed to them"
+  },
+  {
+   "s": 341.9,
+   "e": 344.6,
+   "ar": "ويوصفون بها",
+   "en": "and they are described by them,"
+  },
+  {
+   "s": 344.6,
+   "e": 346.6,
+   "ar": "بلا شك",
+   "en": "without doubt"
+  },
+  {
+   "s": 346.6,
+   "e": 348.6,
+   "ar": "عند العقلاء",
+   "en": "in the view of the sensible."
+  },
+  {
+   "s": 348.6,
+   "e": 352.6,
+   "ar": "فالمؤذن قبل قليل",
+   "en": "So the mu'adhdhin a little while ago"
+  },
+  {
+   "s": 352.6,
+   "e": 354.6,
+   "ar": "أذن للفجر",
+   "en": "gave the call to Fajr,"
+  },
+  {
+   "s": 354.6,
+   "e": 358.1,
+   "ar": "وكلنا نقول",
+   "en": "and all of us say,"
+  },
+  {
+   "s": 358.1,
+   "e": 360.5,
+   "ar": "أذن المؤذن",
+   "en": "\"The mu'adhdhin gave the call,\""
+  },
+  {
+   "s": 360.5,
+   "e": 362.6,
+   "ar": "وهو",
+   "en": "and he is"
+  },
+  {
+   "s": 362.6,
+   "e": 364.0,
+   "ar": "مؤذن",
+   "en": "a mu'adhdhin,"
+  },
+  {
+   "s": 364.0,
+   "e": 366.2,
+   "ar": "وهو يقول",
+   "en": "and he says,"
+  },
+  {
+   "s": 366.2,
+   "e": 367.0,
+   "ar": "أذنت",
+   "en": "\"I gave the call\";"
+  },
+  {
+   "s": 367.0,
+   "e": 370.5,
+   "ar": "ونحن قبل قليل",
+   "en": "and we a little while ago"
+  },
+  {
+   "s": 370.5,
+   "e": 398.6,
+   "ar": "صلينا الفجر ونحن نقول فلان مصل وكل واحد منا يقول صليت والكذاب يكذب ويعلم أنه يكذب ويصف نفسه في نفسه بأنه كذاب",
+   "en": "prayed Fajr and we say so-and-so is one who prays, and each of us says \"I prayed\"; and the liar lies and knows that he is lying and describes himself within himself as a liar,"
+  },
+  {
+   "s": 398.6,
+   "e": 405.4,
+   "ar": "ويدرك أنه لو شاء لصدق",
+   "en": "and realizes that had he willed he could have told the truth."
+  },
+  {
+   "s": 405.4,
+   "e": 414.2,
+   "ar": "وهذا أمر وجودي لا يمكن لعاقل أن يدفعه عن نفسه",
+   "en": "And this is an existential matter that no sensible person can deny from himself."
+  },
+  {
+   "s": 414.2,
+   "e": 421.5,
+   "ar": "هذا من حيث الوجود ومن حيث الناس",
+   "en": "This is in terms of existence and in terms of people;"
+  },
+  {
+   "s": 421.5,
+   "e": 424.4,
+   "ar": "وأما من حيث الشرع",
+   "en": "and as for in terms of the Shari'ah,"
+  },
+  {
+   "s": 424.4,
+   "e": 428.6,
+   "ar": "فالله وصف العبادة بأنهم يعملون",
+   "en": "Allah described the servants as doing,"
+  },
+  {
+   "s": 428.6,
+   "e": 436.7,
+   "ar": "ووصفهم بأعمالهم وأمرهم بأعمال طيبة",
+   "en": "described them by their deeds and commanded them with good deeds"
+  },
+  {
+   "s": 436.7,
+   "e": 445.9,
+   "ar": "ونهاهم عن أعمال ورسوله صلى الله عليه وسلم كذلك",
+   "en": "and forbade them from deeds, and His Messenger, peace and blessings be upon him, likewise,"
+  },
+  {
+   "s": 445.9,
+   "e": 451.6,
+   "ar": "وهذا لا يحصى في القرآن والسنة",
+   "en": "and this is uncountable in the Qur'an and the Sunnah:"
+  },
+  {
+   "s": 451.6,
+   "e": 465.9,
+   "ar": "فالله وصف الناس بأنهم يعملون وأنهم يتفكرون وأنهم يتدبرون وأنهم يعقلون إلى غير ذلك",
+   "en": "Allah described people as doing, thinking, pondering, using reason, and so on."
+  },
+  {
+   "s": 465.9,
+   "e": 476.6,
+   "ar": "وربنا سبحانه وتعالى سيسأل الناس عن أعمالهم ولتسألن عما كنتم تعملون",
+   "en": "And our Lord, glorified and exalted is He, will question people about their deeds: \"And you will surely be questioned about what you used to do.\""
+  },
+  {
+   "s": 476.6,
+   "e": 488.2,
+   "ar": "فالله خلق فعلي والفعل وقع مني",
+   "en": "So Allah created my act and the act occurred from me;"
+  },
+  {
+   "s": 488.2,
+   "e": 496.2,
+   "ar": "فحمل الكتاب الآن شاءه ربي فخلقه",
+   "en": "my carrying the book now, my Lord willed it and created it"
+  },
+  {
+   "s": 497.1,
+   "e": 500.4,
+   "ar": "ووقع بواسطتي",
+   "en": "and it occurred through me,"
+  },
+  {
+   "s": 500.4,
+   "e": 507.2,
+   "ar": "فربي خالقه وأنا فاعله",
+   "en": "so my Lord is its Creator and I am its doer."
+  },
+  {
+   "s": 507.2,
+   "e": 532.2,
+   "ar": "ربي شاء أن أحمل الكتاب وخلق ذلك ففعلت فربي خالق لفعلي وأنا فاعل لفعلي ولو لم يشأه ربي سبحانه وتعالى لما وجدنا",
+   "en": "My Lord willed that I carry the book and created that, so I did it; so my Lord is the Creator of my act and I am the doer of my act, and had my Lord, glorified and exalted is He, not willed it, we would not have found it."
+  },
+  {
+   "s": 532.2,
+   "e": 543.5,
+   "ar": "قال رحمه الله وللعباد قدرة على أعمالهم ولهم إرادة والله خالقهم وخالق قدرتهم وإرادتهم",
+   "en": "He, may Allah have mercy on him, said: \"And the servants have power over their deeds and have will, and Allah is their Creator and the Creator of their power and will.\""
+  },
+  {
+   "s": 543.5,
+   "e": 551.0,
+   "ar": "نعم العباد لهم قدرة تامة على أفعالهم",
+   "en": "Yes, the servants have complete power over their actions"
+  },
+  {
+   "s": 551.0,
+   "e": 555.4,
+   "ar": "وقوة عليها واستطاعة",
+   "en": "and strength over them and ability,"
+  },
+  {
+   "s": 555.4,
+   "e": 562.1,
+   "ar": "وهذه القدرة مؤثرة في أفعالهم",
+   "en": "and this power is effective in their actions"
+  },
+  {
+   "s": 562.1,
+   "e": 566.0,
+   "ar": "لكنها غير مستقلة",
+   "en": "but not independent,"
+  },
+  {
+   "s": 566.0,
+   "e": 571.2,
+   "ar": "بل تحت مشيئة الله عز وجل الشاملة",
+   "en": "rather under the comprehensive will of Allah the Mighty and Majestic"
+  },
+  {
+   "s": 571.2,
+   "e": 596.1,
+   "ar": "والله خالقها أنا وأنت لنا قدرة على الفعل ولنا قوة ولنا استطاعة وهذه القدرة والقوة والاستطاعة مؤثرة",
+   "en": "and Allah created it. You and I have power to act and have strength and have ability, and this power, strength and ability are effective;"
+  },
+  {
+   "s": 596.1,
+   "e": 601.7,
+   "ar": "فما قوينا عليه فعلناه",
+   "en": "so what we are strong enough for we do"
+  },
+  {
+   "s": 601.7,
+   "e": 605.5,
+   "ar": "وما ضعفنا عنه تركناه",
+   "en": "and what we are too weak for we leave,"
+  },
+  {
+   "s": 606.3,
+   "e": 619.9,
+   "ar": "ولكن هذه القوة والقدرة والاستطاعة تحت مشيئة الله",
+   "en": "but this strength, power and ability are under the will of Allah"
+  },
+  {
+   "s": 619.9,
+   "e": 623.8,
+   "ar": "والله سبحانه وتعالى خلقها",
+   "en": "and Allah, glorified and exalted is He, created them."
+  },
+  {
+   "s": 623.8,
+   "e": 626.2,
+   "ar": "قال تعالى",
+   "en": "The Exalted said:"
+  },
+  {
+   "s": 626.2,
+   "e": 632.6,
+   "ar": "أولم يسيروا في الأرض فينظروا كيف كان عاقبة الذين من قبلهم",
+   "en": "\"Have they not traveled through the earth and seen how was the end of those before them?"
+  },
+  {
+   "s": 632.6,
+   "e": 637.1,
+   "ar": "كانوا أشد منهم قوة",
+   "en": "They were greater than them in strength,\""
+  },
+  {
+   "s": 637.1,
+   "e": 644.8,
+   "ar": "فأثبت الله للعباد قوة يتفاوتون فيها",
+   "en": "so Allah affirmed for the servants a strength in which they differ,"
+  },
+  {
+   "s": 644.8,
+   "e": 651.7,
+   "ar": "فهذا ذو قوة شديدة وهذا دونه",
+   "en": "so this one has great strength and this one less than him."
+  },
+  {
+   "s": 651.7,
+   "e": 661.0,
+   "ar": "وقال تعالى أولم يروا أن الله الذي خلقهم هو أشد منهم قوة",
+   "en": "And the Exalted said: \"Do they not see that Allah, who created them, was greater than them in strength?\""
+  },
+  {
+   "s": 661.0,
+   "e": 670.4,
+   "ar": "فأثبت للعباد قوة وقوة الله غالبة للعباد وقوتهم",
+   "en": "So He affirmed strength for the servants, and the strength of Allah overcomes the servants and their strength."
+  },
+  {
+   "s": 670.4,
+   "e": 677.9,
+   "ar": "وقال تعالى ويزدكم قوة إلى قوتكم",
+   "en": "And the Exalted said: \"And He will add strength to your strength.\""
+  },
+  {
+   "s": 677.9,
+   "e": 689.7,
+   "ar": "فللناس قوة وهذه القوة تزداد وهي من الله سبحانه وتعالى",
+   "en": "So people have strength and this strength increases and it is from Allah, glorified and exalted is He."
+  },
+  {
+   "s": 689.7,
+   "e": 695.5,
+   "ar": "وقال الله عز وجل فاتقوا الله ما استطعتم",
+   "en": "And Allah the Mighty and Majestic said: \"So fear Allah as much as you are able.\""
+  },
+  {
+   "s": 695.5,
+   "e": 704.6,
+   "ar": "وأيضا للعباد مشيئة واختيار تحت مشيئة ربهم",
+   "en": "And the servants also have will and choice under the will of their Lord,"
+  },
+  {
+   "s": 704.6,
+   "e": 708.8,
+   "ar": "والله خالقها",
+   "en": "and Allah created it."
+  },
+  {
+   "s": 708.8,
+   "e": 712.6,
+   "ar": "العبد له مشيئة",
+   "en": "The servant has a will:"
+  },
+  {
+   "s": 712.6,
+   "e": 714.5,
+   "ar": "يشاء الفعل",
+   "en": "he wills the act"
+  },
+  {
+   "s": 714.5,
+   "e": 717.3,
+   "ar": "ويشاء الترك",
+   "en": "and wills the leaving,"
+  },
+  {
+   "s": 717.3,
+   "e": 720.4,
+   "ar": "تقوى مشيئته",
+   "en": "his will"
+  },
+  {
+   "s": 720.4,
+   "e": 725.2,
+   "ar": "وإرادته وعزيمته أحيانا",
+   "en": "and intention and resolve are sometimes strong"
+  },
+  {
+   "s": 725.2,
+   "e": 728.4,
+   "ar": "وتضعف أحيانا",
+   "en": "and sometimes weak"
+  },
+  {
+   "s": 728.4,
+   "e": 733.4,
+   "ar": "وتنحمل أحيانا",
+   "en": "and sometimes dissolve."
+  },
+  {
+   "s": 733.4,
+   "e": 736.2,
+   "ar": "تجد هذا في نفسك",
+   "en": "You find this in yourself:"
+  },
+  {
+   "s": 736.2,
+   "e": 748.5,
+   "ar": "تجد أنك أحيانا تريد الذهاب إلى الدرس بقوة وعزيمة",
+   "en": "you find that sometimes you want to go to the lesson with strength and resolve"
+  },
+  {
+   "s": 748.5,
+   "e": 751.9,
+   "ar": "وأحيانا تضعف عزيمتك",
+   "en": "and sometimes your resolve weakens"
+  },
+  {
+   "s": 751.9,
+   "e": 754.5,
+   "ar": "وأحيانا تنحل",
+   "en": "and sometimes it dissolves,"
+  },
+  {
+   "s": 754.5,
+   "e": 757.4,
+   "ar": "فلا توجد",
+   "en": "so it is not there"
+  },
+  {
+   "s": 757.4,
+   "e": 759.4,
+   "ar": "فلا تذهب",
+   "en": "and you do not go;"
+  },
+  {
+   "s": 759.4,
+   "e": 761.8,
+   "ar": "يجزم العبد",
+   "en": "the servant is sometimes firm"
+  },
+  {
+   "s": 761.8,
+   "e": 766.2,
+   "ar": "ويتردد أحيانا",
+   "en": "and sometimes hesitates,"
+  },
+  {
+   "s": 766.2,
+   "e": 771.2,
+   "ar": "وهذا شيء وجودي يقيني",
+   "en": "and this is an existential, certain thing"
+  },
+  {
+   "s": 771.2,
+   "e": 775.7,
+   "ar": "يجده الإنسان في نفسه",
+   "en": "that a person finds in himself."
+  },
+  {
+   "s": 775.7,
+   "e": 781.9,
+   "ar": "فكل واحد منكم قام من نومه",
+   "en": "Each of you got up from his sleep"
+  },
+  {
+   "s": 781.9,
+   "e": 785.1,
+   "ar": "فتوضع بإرادته",
+   "en": "and made wudu by his will,"
+  },
+  {
+   "s": 785.1,
+   "e": 790.5,
+   "ar": "وجاء إلى المسجد النبوي بإرادته",
+   "en": "and came to the Prophet's Mosque by his will,"
+  },
+  {
+   "s": 790.5,
+   "e": 793.6,
+   "ar": "وصل الفجر بإرادته",
+   "en": "and prayed Fajr by his will,"
+  },
+  {
+   "s": 793.6,
+   "e": 799.2,
+   "ar": "وبقي من بقي في فراشه بإرادته",
+   "en": "and whoever stayed in his bed stayed by his will,"
+  },
+  {
+   "s": 799.2,
+   "e": 803.3,
+   "ar": "وبعد أن صليتم الفجر",
+   "en": "and after you prayed Fajr"
+  },
+  {
+   "s": 803.3,
+   "e": 808.8,
+   "ar": "أتيتم إلى الدرس بإرادتكم",
+   "en": "you came to the lesson by your will;"
+  },
+  {
+   "s": 808.8,
+   "e": 814.4,
+   "ar": "أردتم فقمتم فمشيتم فجلستم",
+   "en": "you willed, so you got up, walked and sat,"
+  },
+  {
+   "s": 814.4,
+   "e": 818.9,
+   "ar": "ومن لم يرد الدرس وهو في المسجد النبوي",
+   "en": "and whoever did not want the lesson while in the Prophet's Mosque"
+  },
+  {
+   "s": 818.9,
+   "e": 822.1,
+   "ar": "بقي في مكانه بإرادته",
+   "en": "stayed in his place by his will,"
+  },
+  {
+   "s": 822.1,
+   "e": 826.0,
+   "ar": "ومنهم من خرج من المسجد",
+   "en": "and some of them left the mosque"
+  },
+  {
+   "s": 826.0,
+   "e": 828.2,
+   "ar": "بإرادته",
+   "en": "by his will."
+  },
+  {
+   "s": 828.2,
+   "e": 835.0,
+   "ar": "هذا الأمر لا يشك فيه عاقل",
+   "en": "No sensible person doubts this matter,"
+  },
+  {
+   "s": 835.0,
+   "e": 841.2,
+   "ar": "والله خالقنا",
+   "en": "and Allah is our Creator,"
+  },
+  {
+   "s": 841.2,
+   "e": 844.1,
+   "ar": "تثبت لنا مشيئة",
+   "en": "a will is established for us."
+  },
+  {
+   "s": 844.1,
+   "e": 847.0,
+   "ar": "قال سبحانه وتعالى",
+   "en": "He, glorified and exalted is He, said:"
+  },
+  {
+   "s": 847.0,
+   "e": 853.0,
+   "ar": "كلا إنه تذكرة فمن شاء ذكره",
+   "en": "\"No! Indeed, it is a reminder, so whoever wills may remember it.\""
+  },
+  {
+   "s": 853.0,
+   "e": 856.0,
+   "ar": "فمن شاء ذكره",
+   "en": "\"So whoever wills may remember it,\""
+  },
+  {
+   "s": 856.6,
+   "e": 860.0,
+   "ar": "فأثبت للعبد مشيئة",
+   "en": "so He affirmed a will for the servant."
+  },
+  {
+   "s": 860.8,
+   "e": 865.4,
+   "ar": "وقال تعالى إن هذه تذكرة",
+   "en": "And the Exalted said: \"Indeed, this is a reminder,"
+  },
+  {
+   "s": 865.4,
+   "e": 869.9,
+   "ar": "فمن شاء اتخذ إلى ربه سبيلا",
+   "en": "so whoever wills may take to his Lord a way.\""
+  },
+  {
+   "s": 869.9,
+   "e": 875.0,
+   "ar": "فمن شاء اتخذ إلى ربه سبيلا",
+   "en": "\"So whoever wills may take to his Lord a way.\""
+  },
+  {
+   "s": 875.0,
+   "e": 885.0,
+   "ar": "وقال تعالى فأتوا حرثكم أن ناشئتم أي كيف أردتم",
+   "en": "And the Exalted said: \"So come to your cultivated land however you wish,\" meaning however you will."
+  },
+  {
+   "s": 885.6,
+   "e": 893.0,
+   "ar": "وقال تعالى لمن شاء منكم أن يستقيم",
+   "en": "And the Exalted said: \"For whoever wills among you to take a right course.\""
+  },
+  {
+   "s": 893.0,
+   "e": 902.0,
+   "ar": "وهذه الآية فيها إثبات أن للعبد مشيئة",
+   "en": "And in this verse is the affirmation that the servant has a will"
+  },
+  {
+   "s": 902.0,
+   "e": 908.9,
+   "ar": "وإثبات أن العبد فاعل لفعله",
+   "en": "and the affirmation that the servant is the doer of his act,"
+  },
+  {
+   "s": 908.9,
+   "e": 913.8,
+   "ar": "لأن الله عز وجل قال أن يستقيم",
+   "en": "because Allah the Mighty and Majestic said \"to take a right course,\""
+  },
+  {
+   "s": 913.8,
+   "e": 917.0,
+   "ar": "فالعبد هو الذي يستقيم",
+   "en": "so the servant is the one who takes the right course"
+  },
+  {
+   "s": 917.0,
+   "e": 919.4,
+   "ar": "إن شاء",
+   "en": "if he wills"
+  },
+  {
+   "s": 919.4,
+   "e": 923.5,
+   "ar": "وهو الذي ينحرف",
+   "en": "and he is the one who deviates"
+  },
+  {
+   "s": 923.5,
+   "e": 925.1,
+   "ar": "إن شاء",
+   "en": "if he wills,"
+  },
+  {
+   "s": 925.1,
+   "e": 931.0,
+   "ar": "وكل هذا تحت مشيئة الله عز وجل",
+   "en": "and all this is under the will of Allah the Mighty and Majestic;"
+  },
+  {
+   "s": 931.0,
+   "e": 934.9,
+   "ar": "لا يخرج عن مشيئة الله",
+   "en": "it does not depart from the will of Allah."
+  },
+  {
+   "s": 934.9,
+   "e": 939.0,
+   "ar": "فمشيئة الله شاملة غالبة",
+   "en": "So the will of Allah is comprehensive and prevailing,"
+  },
+  {
+   "s": 939.0,
+   "e": 945.5,
+   "ar": "كما قال الله عز وجل",
+   "en": "as Allah the Mighty and Majestic said:"
+  },
+  {
+   "s": 945.5,
+   "e": 948.1,
+   "ar": "كلا إنه تذكره",
+   "en": "\"No! Indeed, it is a reminder;"
+  },
+  {
+   "s": 948.1,
+   "e": 950.3,
+   "ar": "فمن شاء ذكره",
+   "en": "so whoever wills may remember it."
+  },
+  {
+   "s": 950.3,
+   "e": 954.2,
+   "ar": "وما يذكرون إلا أن يشاء الله",
+   "en": "And they will not remember except that Allah wills.\""
+  },
+  {
+   "s": 954.2,
+   "e": 956.7,
+   "ar": "فمن شاء ذكره",
+   "en": "\"So whoever wills may remember it,"
+  },
+  {
+   "s": 956.7,
+   "e": 960.6,
+   "ar": "وما يذكرون إلا أن يشاء الله",
+   "en": "and they will not remember except that Allah wills.\""
+  },
+  {
+   "s": 960.6,
+   "e": 971.2,
+   "ar": "وكما قال الله عز وجل وما تشاءون إلا أن يشاء الله إن الله كان عليما حكيما",
+   "en": "And as Allah the Mighty and Majestic said: \"And you do not will except that Allah wills. Indeed, Allah is ever Knowing and Wise.\""
+  },
+  {
+   "s": 971.2,
+   "e": 982.9,
+   "ar": "وكما قال الله لمن شاء منكم أن يستقيم وما تشاءون إلا أن يشاء الله رب العالمين",
+   "en": "And as Allah said: \"For whoever wills among you to take a right course. And you do not will except that Allah wills, the Lord of the worlds.\""
+  },
+  {
+   "s": 982.9,
+   "e": 995.3,
+   "ar": "هذا التوازن وهذه الوسطية للعبد مشيئة تحت مشيئة ربه سبحانه وتعالى",
+   "en": "This balance and this moderation: the servant has a will under the will of his Lord, glorified and exalted is He;"
+  },
+  {
+   "s": 995.3,
+   "e": 1003.5,
+   "ar": "هذا الذي دل عليه كتاب ربنا وسنة نبينا صلى الله عليه وسلم",
+   "en": "this is what the Book of our Lord and the Sunnah of our Prophet, peace and blessings be upon him, indicate,"
+  },
+  {
+   "s": 1003.5,
+   "e": 1007.7,
+   "ar": "وأجمع عليه أهل السنة والجماعة",
+   "en": "and Ahl al-Sunnah wa'l-Jama'ah are united upon it."
+  },
+  {
+   "s": 1007.7,
+   "e": 1014.7,
+   "ar": "إذن أفعال العباد لا بد فيها من ثلاثة أمور",
+   "en": "So the actions of the servants must have three things:"
+  },
+  {
+   "s": 1014.7,
+   "e": 1018.7,
+   "ar": "لا بد فيها من قدرة تامة",
+   "en": "they must have complete power"
+  },
+  {
+   "s": 1019.3,
+   "e": 1024.3,
+   "ar": "ولا بد فيها من إرادة جازمة",
+   "en": "and they must have a firm will"
+  },
+  {
+   "s": 1024.3,
+   "e": 1028.9,
+   "ar": "ولا بد فيها من انتفاع الموانع",
+   "en": "and they must have the absence of obstacles;"
+  },
+  {
+   "s": 1028.9,
+   "e": 1035.5,
+   "ar": "فإن وجدت القوة ووجدت الإرادة",
+   "en": "so if strength is found and will is found"
+  },
+  {
+   "s": 1035.5,
+   "e": 1039.2,
+   "ar": "وانتفت الموانع",
+   "en": "and obstacles are absent,"
+  },
+  {
+   "s": 1039.2,
+   "e": 1040.6,
+   "ar": "فعلى العبد",
+   "en": "then upon the servant..."
+  },
+  {
+   "s": 1040.6,
+   "e": 1044.9,
+   "ar": "إلا أن يشاء الله شيئا",
+   "en": "unless Allah wills something."
+  },
+  {
+   "s": 1044.9,
+   "e": 1048.6,
+   "ar": "العباد",
+   "en": "The servants"
+  },
+  {
+   "s": 1048.6,
+   "e": 1051.2,
+   "ar": "لهم قدرة تامة",
+   "en": "have complete power"
+  },
+  {
+   "s": 1051.2,
+   "e": 1052.4,
+   "ar": "على أفعالهم",
+   "en": "over their actions;"
+  },
+  {
+   "s": 1052.4,
+   "e": 1057.2,
+   "ar": "فما لهم قدرة تامة",
+   "en": "so what they have complete power"
+  },
+  {
+   "s": 1057.2,
+   "e": 1058.6,
+   "ar": "عليه يفعلونه",
+   "en": "over they do,"
+  },
+  {
+   "s": 1058.6,
+   "e": 1060.7,
+   "ar": "وما ليس لهم",
+   "en": "and what they have"
+  },
+  {
+   "s": 1060.7,
+   "e": 1061.7,
+   "ar": "عليه قدرة",
+   "en": "no power over"
+  },
+  {
+   "s": 1061.7,
+   "e": 1063.9,
+   "ar": "لا يفعلونه",
+   "en": "they do not do."
+  },
+  {
+   "s": 1063.9,
+   "e": 1067.0,
+   "ar": "فحمل الكتاب هذا",
+   "en": "So carrying this book,"
+  },
+  {
+   "s": 1067.0,
+   "e": 1069.1,
+   "ar": "لعليه",
+   "en": "I have"
+  },
+  {
+   "s": 1069.1,
+   "e": 1069.9,
+   "ar": "قدرة",
+   "en": "power over it,"
+  },
+  {
+   "s": 1069.9,
+   "e": 1072.3,
+   "ar": "فأنا أحمله",
+   "en": "so I carry it;"
+  },
+  {
+   "s": 1072.3,
+   "e": 1076.2,
+   "ar": "أما هذه السارية",
+   "en": "but this pillar"
+  },
+  {
+   "s": 1076.2,
+   "e": 1079.6,
+   "ar": "التي أمامي",
+   "en": "in front of me,"
+  },
+  {
+   "s": 1079.6,
+   "e": 1082.4,
+   "ar": "فلا قدرة لي على حملها",
+   "en": "I have no power to carry it,"
+  },
+  {
+   "s": 1082.4,
+   "e": 1085.9,
+   "ar": "فلا أفكر في حملها أصلا",
+   "en": "so I do not even think of carrying it,"
+  },
+  {
+   "s": 1085.9,
+   "e": 1088.8,
+   "ar": "ولو رأيتموني",
+   "en": "and if you saw me"
+  },
+  {
+   "s": 1088.8,
+   "e": 1091.2,
+   "ar": "قد جمعت ثيابي",
+   "en": "gather my garments"
+  },
+  {
+   "s": 1091.2,
+   "e": 1092.8,
+   "ar": "وقمت",
+   "en": "and stand up"
+  },
+  {
+   "s": 1092.8,
+   "e": 1097.0,
+   "ar": "وأنا أحاول أن أحمل السارية",
+   "en": "trying to carry the pillar,"
+  },
+  {
+   "s": 1097.0,
+   "e": 1099.3,
+   "ar": "لذهبتم بي إلى المستشفى",
+   "en": "you would take me to the hospital,"
+  },
+  {
+   "s": 1099.3,
+   "e": 1102.9,
+   "ar": "فإن هذا لا يصدر من عاقل",
+   "en": "for this does not come from a sensible person."
+  },
+  {
+   "s": 1104.4,
+   "e": 1110.5,
+   "ar": "إذن العباد ما كان لهم عليه قدرة تامة يفعلونه",
+   "en": "So the servants do what they have complete power over,"
+  },
+  {
+   "s": 1110.5,
+   "e": 1116.4,
+   "ar": "وما لم يكن لهم عليه قدرة فلا يفعلونه ولا يكلفونه",
+   "en": "and what they have no power over they do not do and are not charged with;"
+  },
+  {
+   "s": 1116.4,
+   "e": 1123.2,
+   "ar": "قال الله عز وجل لا يكلف الله نفسا إلا وسعها",
+   "en": "Allah the Mighty and Majestic said: \"Allah does not charge a soul except with its capacity.\""
+  },
+  {
+   "s": 1123.2,
+   "e": 1128.0,
+   "ar": "لا يكلف الله نفسا إلا وسعها",
+   "en": "\"Allah does not charge a soul except with its capacity.\""
+  },
+  {
+   "s": 1128.0,
+   "e": 1136.4,
+   "ar": "وهذه القدرة والقوة يعطيها الله بحكمة",
+   "en": "And this power and strength Allah gives with wisdom"
+  },
+  {
+   "s": 1136.4,
+   "e": 1140.0,
+   "ar": "ويسلبها بحكمة",
+   "en": "and takes away with wisdom."
+  },
+  {
+   "s": 1140.7,
+   "e": 1142.0,
+   "ar": "نعم والله",
+   "en": "Yes, by Allah,"
+  },
+  {
+   "s": 1142.0,
+   "e": 1145.7,
+   "ar": "الذي يعطيك القوة هو الله",
+   "en": "the One who gives you strength is Allah,"
+  },
+  {
+   "s": 1145.7,
+   "e": 1148.4,
+   "ar": "وإن شاء سلبها",
+   "en": "and if He wills He takes it away."
+  },
+  {
+   "s": 1148.4,
+   "e": 1149.5,
+   "ar": "ألا ترون",
+   "en": "Do you not see"
+  },
+  {
+   "s": 1149.5,
+   "e": 1152.6,
+   "ar": "أن الإنسان يولد",
+   "en": "that a person is born"
+  },
+  {
+   "s": 1152.6,
+   "e": 1156.7,
+   "ar": "وتكون عنده قدرة على المشي",
+   "en": "and has the ability to walk"
+  },
+  {
+   "s": 1156.7,
+   "e": 1161.1,
+   "ar": "ويمشي دهرا من عمره",
+   "en": "and walks for a period of his life,"
+  },
+  {
+   "s": 1161.1,
+   "e": 1167.5,
+   "ar": "ثم إذا شاء الله أن يسلبه تلك القدرة",
+   "en": "then when Allah wills to take that ability from him"
+  },
+  {
+   "s": 1167.5,
+   "e": 1170.2,
+   "ar": "صار عاجزا عن المشي",
+   "en": "he becomes unable to walk,"
+  },
+  {
+   "s": 1170.2,
+   "e": 1177.4,
+   "ar": "إما لكبر سن وإما لحادث أو نحو ذلك",
+   "en": "either from old age or from an accident or the like;"
+  },
+  {
+   "s": 1177.4,
+   "e": 1180.1,
+   "ar": "الذي أعطى هو الله",
+   "en": "the One who gave is Allah"
+  },
+  {
+   "s": 1180.1,
+   "e": 1185.4,
+   "ar": "والذي سلب هو الله سبحانه وتعالى",
+   "en": "and the One who took away is Allah, glorified and exalted is He."
+  },
+  {
+   "s": 1185.4,
+   "e": 1197.2,
+   "ar": "والعباد لهم مشيئة تنعقد وتنحل وهي تحت مشيئة له",
+   "en": "And the servants have a will that is firmed and dissolved, and it is under His will."
+  },
+  {
+   "s": 1197.2,
+   "e": 1203.4,
+   "ar": "ومما يدلك على ذلك أمر وجودي تجده في نفسك",
+   "en": "And among what indicates that to you is an existential matter you find in yourself:"
+  },
+  {
+   "s": 1204.0,
+   "e": 1214.9,
+   "ar": "ترى أنك عزمت على أمر ثم ينحل عزمك فجأة بلا سبب",
+   "en": "you see that you resolved on something then your resolve suddenly dissolves for no reason;"
+  },
+  {
+   "s": 1214.9,
+   "e": 1223.2,
+   "ar": "ربما عزمت على أن تذهب إلى الدرس",
+   "en": "perhaps you resolved to go to the lesson,"
+  },
+  {
+   "s": 1223.2,
+   "e": 1228.1,
+   "ar": "فقمت وتهيأت ولبست ثوبك",
+   "en": "so you got up, got ready and put on your garment,"
+  },
+  {
+   "s": 1228.1,
+   "e": 1231.6,
+   "ar": "ثم انحلت عزيمتك",
+   "en": "then your resolve dissolved"
+  },
+  {
+   "s": 1231.6,
+   "e": 1233.5,
+   "ar": "بلا سبب",
+   "en": "for no reason"
+  },
+  {
+   "s": 1233.5,
+   "e": 1237.6,
+   "ar": "لأن الله لم يشاء أن تذهب إلى الدرس",
+   "en": "because Allah did not will that you go to the lesson,"
+  },
+  {
+   "s": 1237.6,
+   "e": 1242.6,
+   "ar": "مع أن عزيمتك كانت موجودة",
+   "en": "though your resolve was present,"
+  },
+  {
+   "s": 1242.6,
+   "e": 1245.2,
+   "ar": "لكنها انحلت",
+   "en": "but it dissolved;"
+  },
+  {
+   "s": 1245.2,
+   "e": 1251.8,
+   "ar": "فمشيئتك تحت مشيئة الله عز وجل",
+   "en": "so your will is under the will of Allah the Mighty and Majestic,"
+  },
+  {
+   "s": 1251.8,
+   "e": 1255.4,
+   "ar": "والله خلق إرادتك",
+   "en": "and Allah created your will"
+  },
+  {
+   "s": 1255.4,
+   "e": 1258.1,
+   "ar": "كما خلقت",
+   "en": "as He created you."
+  },
+  {
+   "s": 1258.1,
+   "e": 1262.5,
+   "ar": "ولابد أيضا من عدم المانع",
+   "en": "And there must also be the absence of an obstacle:"
+  },
+  {
+   "s": 1262.5,
+   "e": 1270.1,
+   "ar": "فأنا أقدر أحمل هذا الكتاب",
+   "en": "I am able to carry this book"
+  },
+  {
+   "s": 1270.1,
+   "e": 1272.9,
+   "ar": "لو أردت أن أحمله وقد حملته",
+   "en": "if I want to carry it, and I have carried it,"
+  },
+  {
+   "s": 1272.9,
+   "e": 1277.3,
+   "ar": "لكن لو جاء شخص قوي طويل",
+   "en": "but if a strong, tall person came,"
+  },
+  {
+   "s": 1277.3,
+   "e": 1279.4,
+   "ar": "قوي طويل",
+   "en": "strong and tall,"
+  },
+  {
+   "s": 1279.4,
+   "e": 1282.3,
+   "ar": "وأخذ الكتاب رفعه عاليا",
+   "en": "and took the book and raised it high,"
+  },
+  {
+   "s": 1282.3,
+   "e": 1288.7,
+   "ar": "أنا من حيث الأصل عندي قوة على فمله",
+   "en": "I, in principle, have strength to carry it"
+  },
+  {
+   "s": 1288.7,
+   "e": 1291.8,
+   "ar": "وعندي إرادة أن أحمله",
+   "en": "and have the will to carry it"
+  },
+  {
+   "s": 1291.8,
+   "e": 1293.4,
+   "ar": "لكن وجد المانع",
+   "en": "but an obstacle is found,"
+  },
+  {
+   "s": 1293.4,
+   "e": 1297.3,
+   "ar": "فلا أستطيع أن أحمله",
+   "en": "so I cannot carry it."
+  },
+  {
+   "s": 1297.3,
+   "e": 1303.3,
+   "ar": "إذن أفعال العباد هي أفعال لهم حقيقة",
+   "en": "So the actions of the servants are truly their actions,"
+  },
+  {
+   "s": 1303.3,
+   "e": 1307.1,
+   "ar": "لا يرتب في ذالث عاقل",
+   "en": "no sensible person doubts that,"
+  },
+  {
+   "s": 1307.1,
+   "e": 1309.1,
+   "ar": "والله خلقها",
+   "en": "and Allah created them"
+  },
+  {
+   "s": 1309.1,
+   "e": 1314.9,
+   "ar": "وخلق مقدماتها",
+   "en": "and created their prerequisites,"
+  },
+  {
+   "s": 1314.9,
+   "e": 1322.2,
+   "ar": "التي هي القوة والإرادة وعدم المانع",
+   "en": "which are strength, will and absence of obstacle;"
+  },
+  {
+   "s": 1322.2,
+   "e": 1327.4,
+   "ar": "الله سبحانه وتعالى خلقها",
+   "en": "Allah, glorified and exalted is He, created them."
+  },
+  {
+   "s": 1327.4,
+   "e": 1336.4,
+   "ar": "فكما قلت الله خلق فعلي وأنا فاعل لفعلنا",
+   "en": "So as I said, Allah created my act and I am the doer of our act."
+  },
+  {
+   "s": 1336.4,
+   "e": 1339.8,
+   "ar": "قال رحمه الله كما قال تعالى",
+   "en": "He, may Allah have mercy on him, said: \"As the Exalted said:"
+  },
+  {
+   "s": 1339.8,
+   "e": 1341.9,
+   "ar": "لمن شاء منكم أن يستقيم",
+   "en": "'For whoever wills among you to take a right course."
+  },
+  {
+   "s": 1341.9,
+   "e": 1345.5,
+   "ar": "وما تشاءون إلا أن يشاء الله رب العالمين",
+   "en": "And you do not will except that Allah wills, the Lord of the worlds.'\""
+  },
+  {
+   "s": 1345.5,
+   "e": 1353.3,
+   "ar": "نعم كما ذكرنا هذه الآية فيها إثبات المشيئة للعبد",
+   "en": "Yes, as we mentioned, this verse has the affirmation of will for the servant"
+  },
+  {
+   "s": 1353.3,
+   "e": 1360.5,
+   "ar": "وفيها رد على الذين ينفون إرادة العبد واختياره",
+   "en": "and in it is a refutation of those who deny the servant's will and choice"
+  },
+  {
+   "s": 1360.5,
+   "e": 1363.7,
+   "ar": "ويقول لا مشيئة له",
+   "en": "and say he has no will;"
+  },
+  {
+   "s": 1363.7,
+   "e": 1371.4,
+   "ar": "وفيها أن مشيئة الله غالبة لمشيئة العبد",
+   "en": "and in it is that the will of Allah prevails over the will of the servant"
+  },
+  {
+   "s": 1371.4,
+   "e": 1375.4,
+   "ar": "وأن تحت مشيئة الله",
+   "en": "and that it is under the will of Allah,"
+  },
+  {
+   "s": 1375.4,
+   "e": 1381.8,
+   "ar": "وفي هذا رد على المنحرفين الذين يقولون",
+   "en": "and in this is a refutation of the deviants who say"
+  },
+  {
+   "s": 1381.8,
+   "e": 1388.5,
+   "ar": "إن الله عز وجل لا يشاء السيئة من فعل العبد",
+   "en": "that Allah the Mighty and Majestic does not will the evil act of the servant"
+  },
+  {
+   "s": 1388.5,
+   "e": 1395.8,
+   "ar": "وأن مشيئة العبد في السيئات غالبة لمشيئة ربه",
+   "en": "and that the servant's will in evil deeds prevails over the will of his Lord,"
+  },
+  {
+   "s": 1395.8,
+   "e": 1401.9,
+   "ar": "تعالى الله عما يقول الظالمون علوا كبيرا",
+   "en": "exalted is Allah far above what the wrongdoers say."
+  },
+  {
+   "s": 1401.9,
+   "e": 1402.9,
+   "ar": "نعم",
+   "en": "Yes."
+  },
+  {
+   "s": 1402.9,
+   "e": 1409.0,
+   "ar": "قال رحمه الله وهذه الدرجة من القدر يكذب بها عامة القدرية",
+   "en": "He, may Allah have mercy on him, said: \"And this degree of the divine decree is denied by the general Qadariyyah,"
+  },
+  {
+   "s": 1409.0,
+   "e": 1412.4,
+   "ar": "الذين سماهم السلف مجوس هذه الأمة",
+   "en": "whom the predecessors called the Magians of this Ummah.\""
+  },
+  {
+   "s": 1412.4,
+   "e": 1422.0,
+   "ar": "نعم تقدم يا إخوة أن مراتب القدر الأربع على درجتين",
+   "en": "Yes, it has preceded, brothers, that the four levels of the divine decree are in two degrees:"
+  },
+  {
+   "s": 1422.0,
+   "e": 1428.3,
+   "ar": "الدرجة الأولى تجمع العلم والكتابة",
+   "en": "the first degree combines knowledge and writing"
+  },
+  {
+   "s": 1428.3,
+   "e": 1433.9,
+   "ar": "والدرجة الثانية تجمع المشيئة والخلق",
+   "en": "and the second degree combines will and creation,"
+  },
+  {
+   "s": 1433.9,
+   "e": 1438.4,
+   "ar": "وأن القدرية قسمان",
+   "en": "and that the Qadariyyah are two groups:"
+  },
+  {
+   "s": 1438.4,
+   "e": 1444.7,
+   "ar": "غلات القدرية ومتقدموهم",
+   "en": "the extremist Qadariyyah and their forerunners"
+  },
+  {
+   "s": 1444.7,
+   "e": 1448.9,
+   "ar": "الذين ظهروا في آخر زمن الصحابة",
+   "en": "who appeared at the end of the time of the Companions"
+  },
+  {
+   "s": 1448.9,
+   "e": 1453.1,
+   "ar": "ولم يأخذوا من علم الصحابة شيئا",
+   "en": "and took nothing from the knowledge of the Companions,"
+  },
+  {
+   "s": 1453.1,
+   "e": 1458.3,
+   "ar": "كمعبد الجهني وغيلان القدري",
+   "en": "like Ma'bad al-Juhani and Ghaylan al-Qadari"
+  },
+  {
+   "s": 1458.3,
+   "e": 1461.7,
+   "ar": "الذين تبرأ منهم الصحابة",
+   "en": "whom the Companions disowned,"
+  },
+  {
+   "s": 1461.7,
+   "e": 1465.7,
+   "ar": "وهم كفار بلا ريك",
+   "en": "and they are disbelievers without doubt,"
+  },
+  {
+   "s": 1465.7,
+   "e": 1472.4,
+   "ar": "وهؤلاء الغلاه يكذبون بمراتب القدر كلها",
+   "en": "and these extremists deny all the levels of the divine decree"
+  },
+  {
+   "s": 1472.4,
+   "e": 1475.9,
+   "ar": "ويكذبون بالدرجتين",
+   "en": "and deny the two degrees;"
+  },
+  {
+   "s": 1475.9,
+   "e": 1485.0,
+   "ar": "والقسم الثاني وهم دون الغلاة",
+   "en": "and the second group, who are less than the extremists,"
+  },
+  {
+   "s": 1485.0,
+   "e": 1488.5,
+   "ar": "بعض أهل العلم يسميهم المقتصدين",
+   "en": "some of the people of knowledge call them the moderate ones,"
+  },
+  {
+   "s": 1488.5,
+   "e": 1494.3,
+   "ar": "وأنا أرى أن هذا الوصف لا يليق بهم",
+   "en": "and I see that this description is not fitting for them,"
+  },
+  {
+   "s": 1494.3,
+   "e": 1497.8,
+   "ar": "فهم أهل بدعة وانحراث",
+   "en": "for they are people of innovation and deviation,"
+  },
+  {
+   "s": 1497.8,
+   "e": 1502.0,
+   "ar": "وكلام العلماء في تكثيرهم في تفصيل",
+   "en": "and the scholars' words about them have details,"
+  },
+  {
+   "s": 1502.0,
+   "e": 1505.2,
+   "ar": "فنقولهم دون الغلاة",
+   "en": "so we say they are less than the extremists,"
+  },
+  {
+   "s": 1505.2,
+   "e": 1509.8,
+   "ar": "دون الغلاة من القدرية",
+   "en": "less than the extremists among the Qadariyyah;"
+  },
+  {
+   "s": 1509.8,
+   "e": 1514.6,
+   "ar": "فهؤلاء لا ينكرون الدرجة الأولى",
+   "en": "these do not deny the first degree"
+  },
+  {
+   "s": 1514.6,
+   "e": 1518.8,
+   "ar": "التي فيها علم الله والكتابة",
+   "en": "in which are Allah's knowledge and the writing"
+  },
+  {
+   "s": 1519.4,
+   "e": 1525.5,
+   "ar": "ولكنهم يكذبون بهذه الدرجة",
+   "en": "but they deny this degree"
+  },
+  {
+   "s": 1526.5,
+   "e": 1530.5,
+   "ar": "التي فيها مشيئة الله وخلقه",
+   "en": "in which are Allah's will and creation."
+  },
+  {
+   "s": 1531.1,
+   "e": 1532.5,
+   "ar": "فهم يقولون",
+   "en": "So they say"
+  },
+  {
+   "s": 1533.3,
+   "e": 1537.5,
+   "ar": "إن العباد خالقون لأفعالهم",
+   "en": "that the servants are creators of their actions,"
+  },
+  {
+   "s": 1538.3,
+   "e": 1540.5,
+   "ar": "الطاعات والمعاصي",
+   "en": "obedience and disobedience;"
+  },
+  {
+   "s": 1540.5,
+   "e": 1553.5,
+   "ar": "يقولون العبد إذا صلى فهو الذي خلق صلاته والعبد إذا زنى فهو الذي خلق زناه",
+   "en": "they say when the servant prays he is the one who created his prayer and when the servant commits adultery he is the one who created his adultery,"
+  },
+  {
+   "s": 1554.5,
+   "e": 1564.5,
+   "ar": "وأن الله سبحانه وتعالى ما شاء الشرك والشر من أفعال العباد",
+   "en": "and that Allah, glorified and exalted is He, did not will polytheism and evil from the actions of the servants"
+  },
+  {
+   "s": 1564.5,
+   "e": 1569.3,
+   "ar": "بل شاء ضده والعبد شاءه",
+   "en": "but willed their opposite and the servant willed it,"
+  },
+  {
+   "s": 1569.3,
+   "e": 1573.8,
+   "ar": "فغلبت مشيئته مشيئة ربه",
+   "en": "so his will prevailed over the will of his Lord,"
+  },
+  {
+   "s": 1573.8,
+   "e": 1575.9,
+   "ar": "تعالى الظالمون",
+   "en": "exalted above that are the wrongdoers;"
+  },
+  {
+   "s": 1575.9,
+   "e": 1581.0,
+   "ar": "تعالى الله عما يقول الظالمون علوا كبيرا",
+   "en": "exalted is Allah far above what the wrongdoers say."
+  },
+  {
+   "s": 1581.0,
+   "e": 1583.0,
+   "ar": "فهم يزعمون",
+   "en": "So they claim"
+  },
+  {
+   "s": 1583.0,
+   "e": 1588.3,
+   "ar": "أن الله لم يخلق أفعال عباده",
+   "en": "that Allah did not create the actions of His servants"
+  },
+  {
+   "s": 1588.3,
+   "e": 1592.7,
+   "ar": "وأن ما كان من السيئات",
+   "en": "and that what is of evil deeds"
+  },
+  {
+   "s": 1592.7,
+   "e": 1599.9,
+   "ar": "فهو واقع على ثلاف مشيئة الله وإرادته",
+   "en": "occurs contrary to Allah's will and intention."
+  },
+  {
+   "s": 1599.9,
+   "e": 1608.7,
+   "ar": "وهذا يعني أنهم يعتقدون أن الله ليس خالق كل شيء",
+   "en": "And this means they believe that Allah is not the Creator of all things"
+  },
+  {
+   "s": 1611.8,
+   "e": 1616.5,
+   "ar": "بل هناك ما لم يخلقه الله وإنما خلقه العباد",
+   "en": "but there is what Allah did not create and the servants created,"
+  },
+  {
+   "s": 1616.5,
+   "e": 1619.1,
+   "ar": "وهو أفعال العباد",
+   "en": "which is the actions of the servants,"
+  },
+  {
+   "s": 1619.1,
+   "e": 1626.3,
+   "ar": "وأن مشيئة الله ليست شاملة لكل شيء",
+   "en": "and that Allah's will is not comprehensive of everything,"
+  },
+  {
+   "s": 1626.3,
+   "e": 1631.6,
+   "ar": "بل الأمور السيئات الواقعات من العباد",
+   "en": "but the evil matters that occur from the servants"
+  },
+  {
+   "s": 1631.6,
+   "e": 1634.8,
+   "ar": "خارجة عن مشيئة الله",
+   "en": "are outside the will of Allah."
+  },
+  {
+   "s": 1634.8,
+   "e": 1643.0,
+   "ar": "ولذلك سمعنا الشيخ نور الدين قرى ماذا",
+   "en": "And for that we heard Shaykh Nur al-Din read what?"
+  },
+  {
+   "s": 1643.0,
+   "e": 1646.4,
+   "ar": "قال والذين سماهم",
+   "en": "He said \"and whom they named\""
+  },
+  {
+   "s": 1646.4,
+   "e": 1649.0,
+   "ar": "ماذا يا شيخ نور الدين",
+   "en": "what, Shaykh Nur al-Din?"
+  },
+  {
+   "s": 1649.0,
+   "e": 1650.5,
+   "ar": "السلف",
+   "en": "\"the predecessors,\""
+  },
+  {
+   "s": 1650.5,
+   "e": 1654.0,
+   "ar": "هكذا في بعض نسخ الواسطية",
+   "en": "so it is in some copies of al-Wasitiyyah,"
+  },
+  {
+   "s": 1654.0,
+   "e": 1656.8,
+   "ar": "وفي بعض نسخ الواسطية",
+   "en": "and in some copies of al-Wasitiyyah:"
+  },
+  {
+   "s": 1656.8,
+   "e": 1665.5,
+   "ar": "الذين سماهم النبي صلى الله عليه وسلم مجوسة هذه الأمة",
+   "en": "\"whom the Prophet, peace and blessings be upon him, called the Magians of this Ummah,\""
+  },
+  {
+   "s": 1665.5,
+   "e": 1671.5,
+   "ar": "وذلك فيما رواه جابر رضي الله عنه",
+   "en": "and that is in what Jabir, may Allah be pleased with him, narrated,"
+  },
+  {
+   "s": 1671.5,
+   "e": 1675.1,
+   "ar": "أن النبي صلى الله عليه وسلم قال",
+   "en": "that the Prophet, peace and blessings be upon him, said:"
+  },
+  {
+   "s": 1675.1,
+   "e": 1684.4,
+   "ar": "إن مجوس هذه الأمة المكذبون بأقدار الله تعالى",
+   "en": "\"The Magians of this Ummah are those who deny the decrees of Allah the Exalted;"
+  },
+  {
+   "s": 1684.4,
+   "e": 1691.9,
+   "ar": "إن مرضوا فلا تعودوهم وإن ماتوا فلا تشهدوهم",
+   "en": "if they fall ill do not visit them and if they die do not attend them,\""
+  },
+  {
+   "s": 1691.9,
+   "e": 1699.4,
+   "ar": "رواه أحمد وأبو داود وابن ماجة والحاكم",
+   "en": "narrated by Ahmad, Abu Dawud, Ibn Majah and al-Hakim,"
+  },
+  {
+   "s": 1699.4,
+   "e": 1703.1,
+   "ar": "واختلف في إسناده",
+   "en": "and there is disagreement about its chain:"
+  },
+  {
+   "s": 1703.1,
+   "e": 1706.5,
+   "ar": "فضعفه كثير من العلماء",
+   "en": "many scholars weakened it"
+  },
+  {
+   "s": 1706.5,
+   "e": 1711.7,
+   "ar": "وحسنه جماعة من العلماء منهم الألباني",
+   "en": "and a group of scholars declared it good, among them al-Albani,"
+  },
+  {
+   "s": 1711.7,
+   "e": 1713.5,
+   "ar": "رحمه الله",
+   "en": "may Allah have mercy on him,"
+  },
+  {
+   "s": 1713.5,
+   "e": 1717.7,
+   "ar": "وقال جماعة من العلماء",
+   "en": "and a group of scholars said"
+  },
+  {
+   "s": 1717.7,
+   "e": 1720.6,
+   "ar": "هذا من كلام الصحابة والسلف",
+   "en": "this is from the words of the Companions and the predecessors,"
+  },
+  {
+   "s": 1720.6,
+   "e": 1725.3,
+   "ar": "هذا من كلام الصحابة والسلف",
+   "en": "this is from the words of the Companions and the predecessors."
+  },
+  {
+   "s": 1725.3,
+   "e": 1728.5,
+   "ar": "ففي بعض نسخ الواسطية",
+   "en": "So in some copies of al-Wasitiyyah"
+  },
+  {
+   "s": 1728.5,
+   "e": 1732.9,
+   "ar": "الذين سماهم النبي صلى الله عليه وسلم",
+   "en": "\"whom the Prophet, peace and blessings be upon him,"
+  },
+  {
+   "s": 1732.9,
+   "e": 1735.5,
+   "ar": "مجوس هذه الأمة من هذا الحديث",
+   "en": "called the Magians of this Ummah,\" from this hadith,"
+  },
+  {
+   "s": 1735.5,
+   "e": 1739.8,
+   "ar": "وبعض نسخيها الذين سماهم السلف",
+   "en": "and in some of its copies \"whom the predecessors called,\""
+  },
+  {
+   "s": 1739.8,
+   "e": 1743.1,
+   "ar": "لأن الحديث في إسناده ضعف بلا شك",
+   "en": "because the hadith has weakness in its chain without doubt,"
+  },
+  {
+   "s": 1743.1,
+   "e": 1750.3,
+   "ar": "لكن هل يتقوى هذا الذي وقع فيه النظر بين العلماء",
+   "en": "but does it become strengthened? That is where the scholars' consideration differed;"
+  },
+  {
+   "s": 1750.3,
+   "e": 1755.8,
+   "ar": "وأما كونهم مجوس هذه الأمة عن القدرية على لسان السلف",
+   "en": "and as for their being the Magians of this Ummah, the Qadariyyah, on the tongue of the predecessors,"
+  },
+  {
+   "s": 1755.8,
+   "e": 1757.0,
+   "ar": "فهذا كثير",
+   "en": "this is much"
+  },
+  {
+   "s": 1757.0,
+   "e": 1761.5,
+   "ar": "عن الصحابة رضوان الله عليهم وعن التابعين",
+   "en": "from the Companions, may Allah be pleased with them, and from the Followers."
+  },
+  {
+   "s": 1761.5,
+   "e": 1770.2,
+   "ar": "وعامة القدرية",
+   "en": "And the general Qadariyyah,"
+  },
+  {
+   "s": 1770.2,
+   "e": 1772.1,
+   "ar": "يعني كل القدرية",
+   "en": "meaning all the Qadariyyah"
+  },
+  {
+   "s": 1772.1,
+   "e": 1773.9,
+   "ar": "الذين يكذبون بالقدر",
+   "en": "who deny the divine decree,"
+  },
+  {
+   "s": 1773.9,
+   "e": 1776.5,
+   "ar": "يدخلون في هذا الحديث",
+   "en": "enter into this hadith"
+  },
+  {
+   "s": 1776.5,
+   "e": 1778.8,
+   "ar": "أو يدخلون في هذا الوص",
+   "en": "or enter into this description,"
+  },
+  {
+   "s": 1778.8,
+   "e": 1780.7,
+   "ar": "أنهم مجوس",
+   "en": "that they are the Magians"
+  },
+  {
+   "s": 1780.7,
+   "e": 1782.4,
+   "ar": "هذه الأمة",
+   "en": "of this Ummah"
+  },
+  {
+   "s": 1782.4,
+   "e": 1784.1,
+   "ar": "لما",
+   "en": "because"
+  },
+  {
+   "s": 1784.1,
+   "e": 1786.6,
+   "ar": "لأن المجوس",
+   "en": "the Magians"
+  },
+  {
+   "s": 1786.6,
+   "e": 1789.5,
+   "ar": "يثبتون خالقين",
+   "en": "affirm two creators:"
+  },
+  {
+   "s": 1789.5,
+   "e": 1792.8,
+   "ar": "خالق للخير",
+   "en": "a creator of good"
+  },
+  {
+   "s": 1792.8,
+   "e": 1795.5,
+   "ar": "هو النور",
+   "en": "which is light"
+  },
+  {
+   "s": 1795.5,
+   "e": 1799.2,
+   "ar": "وخالق للشر",
+   "en": "and a creator of evil"
+  },
+  {
+   "s": 1799.2,
+   "e": 1801.8,
+   "ar": "هو الظلمة",
+   "en": "which is darkness,"
+  },
+  {
+   "s": 1801.8,
+   "e": 1805.5,
+   "ar": "وهؤلاء في الجملة",
+   "en": "and these, in general,"
+  },
+  {
+   "s": 1805.5,
+   "e": 1807.6,
+   "ar": "يثبتون خالقين",
+   "en": "affirm two creators:"
+  },
+  {
+   "s": 1807.6,
+   "e": 1811.5,
+   "ar": "الله سبحانه وتعالى",
+   "en": "Allah, glorified and exalted is He,"
+  },
+  {
+   "s": 1811.5,
+   "e": 1814.5,
+   "ar": "خالق غير أفعال العباد",
+   "en": "creator other than the actions of the servants,"
+  },
+  {
+   "s": 1814.5,
+   "e": 1818.1,
+   "ar": "الله خلق السماوات والأرض والجبال",
+   "en": "Allah created the heavens, the earth and the mountains"
+  },
+  {
+   "s": 1818.1,
+   "e": 1822.5,
+   "ar": "والعباد",
+   "en": "and the servants,"
+  },
+  {
+   "s": 1822.5,
+   "e": 1824.5,
+   "ar": "هذا الخالق الثاني",
+   "en": "this second creator,"
+  },
+  {
+   "s": 1825.2,
+   "e": 1827.5,
+   "ar": "قد خلقوا أفعالهم",
+   "en": "created their actions;"
+  },
+  {
+   "s": 1828.0,
+   "e": 1831.6,
+   "ar": "فأثبتوا في الجملة خالقين",
+   "en": "so they affirmed, in general, two creators,"
+  },
+  {
+   "s": 1831.6,
+   "e": 1837.9,
+   "ar": "وفي الحقيقة أثبتوا خالقين كثر",
+   "en": "and in reality they affirmed many creators"
+  },
+  {
+   "s": 1837.9,
+   "e": 1840.8,
+   "ar": "بعدد البشر",
+   "en": "as many as humans,"
+  },
+  {
+   "s": 1840.8,
+   "e": 1846.3,
+   "ar": "بل بعدد الفاعلين من غير البشر أيضا",
+   "en": "indeed as many as the doers other than humans too,"
+  },
+  {
+   "s": 1846.3,
+   "e": 1847.5,
+   "ar": "كالملائكة",
+   "en": "like the angels;"
+  },
+  {
+   "s": 1847.5,
+   "e": 1858.5,
+   "ar": "فهم في حقيقة الأمر",
+   "en": "so in the reality of the matter"
+  },
+  {
+   "s": 1858.5,
+   "e": 1861.9,
+   "ar": "ما آمنوا",
+   "en": "they did not believe"
+  },
+  {
+   "s": 1861.9,
+   "e": 1864.3,
+   "ar": "بعموم ربوبية الله",
+   "en": "in the generality of the lordship of Allah"
+  },
+  {
+   "s": 1864.3,
+   "e": 1871.6,
+   "ar": "بل أخرجوا من خلق الله",
+   "en": "but took out of the creation of Allah"
+  },
+  {
+   "s": 1871.6,
+   "e": 1874.9,
+   "ar": "أفعال العباد",
+   "en": "the actions of the servants,"
+  },
+  {
+   "s": 1874.9,
+   "e": 1876.9,
+   "ar": "فإنهم يزعمون",
+   "en": "for they claim"
+  },
+  {
+   "s": 1876.9,
+   "e": 1878.8,
+   "ar": "أن الله",
+   "en": "that Allah"
+  },
+  {
+   "s": 1878.8,
+   "e": 1881.5,
+   "ar": "لم يخلق أفعال",
+   "en": "did not create the actions"
+  },
+  {
+   "s": 1881.5,
+   "e": 1883.4,
+   "ar": "العباد",
+   "en": "of the servants."
+  },
+  {
+   "s": 1883.4,
+   "e": 1885.9,
+   "ar": "فهؤلاء القوم",
+   "en": "So these people"
+  },
+  {
+   "s": 1885.9,
+   "e": 1888.6,
+   "ar": "هم القدرية",
+   "en": "are the Qadariyyah;"
+  },
+  {
+   "s": 1888.6,
+   "e": 1893.5,
+   "ar": "كذبوا بمراتب القدر",
+   "en": "they denied the levels of the divine decree"
+  },
+  {
+   "s": 1893.5,
+   "e": 1896.0,
+   "ar": "أو ببعضها",
+   "en": "or some of them,"
+  },
+  {
+   "s": 1896.0,
+   "e": 1899.7,
+   "ar": "وهم انحرفوا في القدر",
+   "en": "and they deviated in the divine decree"
+  },
+  {
+   "s": 1899.7,
+   "e": 1902.6,
+   "ar": "في جانب النفي والتكذيب",
+   "en": "on the side of negation and denial,"
+  },
+  {
+   "s": 1902.6,
+   "e": 1905.4,
+   "ar": "انحرفوا في القدر",
+   "en": "they deviated in the divine decree"
+  },
+  {
+   "s": 1905.4,
+   "e": 1908.7,
+   "ar": "في جانب النفي والتكذيب",
+   "en": "on the side of negation and denial;"
+  },
+  {
+   "s": 1908.7,
+   "e": 1909.8,
+   "ar": "بعضها علم يقول",
+   "en": "some of the people of knowledge say"
+  },
+  {
+   "s": 1909.8,
+   "e": 1911.2,
+   "ar": "في باب الجفاء",
+   "en": "in the chapter of neglect (jafa'),"
+  },
+  {
+   "s": 1911.2,
+   "e": 1916.2,
+   "ar": "فهم جفات في باب القدر",
+   "en": "so they are neglecters in the chapter of the divine decree,"
+  },
+  {
+   "s": 1916.2,
+   "e": 1920.7,
+   "ar": "جفات في باب القدر",
+   "en": "neglecters in the chapter of the divine decree."
+  },
+  {
+   "s": 1920.7,
+   "e": 1923.4,
+   "ar": "قال رحمه الله",
+   "en": "He, may Allah have mercy on him, said:"
+  },
+  {
+   "s": 1923.4,
+   "e": 1926.0,
+   "ar": "ويغلو فيها قوم من أهل الإثبات",
+   "en": "\"And a people of the people of affirmation go to extremes in it,"
+  },
+  {
+   "s": 1926.0,
+   "e": 1929.3,
+   "ar": "حتى يسه العبد قدرته واختياره",
+   "en": "until they strip the servant of his power and choice,"
+  },
+  {
+   "s": 1929.3,
+   "e": 1934.3,
+   "ar": "ويخرجون عن أفعال الله وأحكامه حكمها ومصالحها",
+   "en": "and take out of the actions of Allah and His rulings their wisdom and benefits.\""
+  },
+  {
+   "s": 1934.3,
+   "e": 1942.5,
+   "ar": "نعم قابل القدرية المكذبين بالقدر",
+   "en": "Yes, opposite the Qadariyyah who deny the divine decree,"
+  },
+  {
+   "s": 1942.5,
+   "e": 1947.0,
+   "ar": "المكذبين بمراتب القدر أو ببعض مراتب القدر",
+   "en": "who deny the levels of the divine decree or some of them,"
+  },
+  {
+   "s": 1947.0,
+   "e": 1948.9,
+   "ar": "الجبرية",
+   "en": "are the Jabriyyah,"
+  },
+  {
+   "s": 1948.9,
+   "e": 1950.8,
+   "ar": "الجبرية",
+   "en": "the Jabriyyah,"
+  },
+  {
+   "s": 1950.8,
+   "e": 1953.8,
+   "ar": "نسبة إلى الجبر",
+   "en": "attributed to jabr (compulsion),"
+  },
+  {
+   "s": 1953.8,
+   "e": 1958.8,
+   "ar": "وبعضها العلم يقول الجبرية بفتح الباء",
+   "en": "and some of the people of knowledge say \"al-Jabariyyah\" with a fatha on the ba',"
+  },
+  {
+   "s": 1958.8,
+   "e": 1962.1,
+   "ar": "من باب المقابلة",
+   "en": "by way of correspondence."
+  },
+  {
+   "s": 1962.1,
+   "e": 1964.9,
+   "ar": "كيف من باب المقابلة؟",
+   "en": "How by way of correspondence?"
+  },
+  {
+   "s": 1964.9,
+   "e": 1966.3,
+   "ar": "القدرية",
+   "en": "\"al-Qadariyyah\""
+  },
+  {
+   "s": 1966.3,
+   "e": 1969.2,
+   "ar": "فيقابلهم في الوزن",
+   "en": "and it matches them in weight,"
+  },
+  {
+   "s": 1969.2,
+   "e": 1971.3,
+   "ar": "الجبرية",
+   "en": "\"al-Jabariyyah,\""
+  },
+  {
+   "s": 1971.3,
+   "e": 1974.5,
+   "ar": "الجبرية",
+   "en": "\"al-Jabariyyah.\""
+  },
+  {
+   "s": 1974.5,
+   "e": 1976.4,
+   "ar": "يقولون",
+   "en": "They say"
+  },
+  {
+   "s": 1976.4,
+   "e": 1980.1,
+   "ar": "إن العبد مجبور على فعله",
+   "en": "that the servant is compelled in his action,"
+  },
+  {
+   "s": 1980.1,
+   "e": 1984.1,
+   "ar": "لا إرادة له ولا اختيار",
+   "en": "has no will and no choice,"
+  },
+  {
+   "s": 1984.1,
+   "e": 1993.0,
+   "ar": "ووقعت الأفعال بمشيئة الله ولا مشيئة للعبد",
+   "en": "and the actions occur by the will of Allah and there is no will for the servant,"
+  },
+  {
+   "s": 1993.0,
+   "e": 1997.5,
+   "ar": "والفاعل على الحقيقة هو الله",
+   "en": "and the doer in reality is Allah,"
+  },
+  {
+   "s": 1997.5,
+   "e": 2000.6,
+   "ar": "فعله في العبد",
+   "en": "He does His act in the servant,"
+  },
+  {
+   "s": 2000.6,
+   "e": 2007.1,
+   "ar": "فالفعل لله حقيقة لا للعبد",
+   "en": "so the act is Allah's in reality, not the servant's;"
+  },
+  {
+   "s": 2007.1,
+   "e": 2012.8,
+   "ar": "فإن آمن العبد فهو مجبور",
+   "en": "so if the servant believes he is compelled,"
+  },
+  {
+   "s": 2012.8,
+   "e": 2021.1,
+   "ar": "وبزعمهم المؤمن هو الله",
+   "en": "and by their claim the believer is Allah,"
+  },
+  {
+   "s": 2021.1,
+   "e": 2025.7,
+   "ar": "فعلى الإيمان في العبد",
+   "en": "He does the faith in the servant,"
+  },
+  {
+   "s": 2025.7,
+   "e": 2030.5,
+   "ar": "وإن كفر العبد فهو مجبور",
+   "en": "and if the servant disbelieves he is compelled,"
+  },
+  {
+   "s": 2030.5,
+   "e": 2035.3,
+   "ar": "والفاعل بزعمهم هو الله",
+   "en": "and the doer by their claim is Allah,"
+  },
+  {
+   "s": 2035.3,
+   "e": 2037.0,
+   "ar": "نعوذ بالله",
+   "en": "we seek refuge in Allah,"
+  },
+  {
+   "s": 2037.0,
+   "e": 2049.3,
+   "ar": "ما استثنوا من ذلك فعلا",
+   "en": "they did not except any act from that;"
+  },
+  {
+   "s": 2049.3,
+   "e": 2055.3,
+   "ar": "الفاعل هو الله",
+   "en": "the doer is Allah,"
+  },
+  {
+   "s": 2055.3,
+   "e": 2060.0,
+   "ar": "فعله في العبد",
+   "en": "He does His act in the servant,"
+  },
+  {
+   "s": 2060.0,
+   "e": 2064.4,
+   "ar": "فالفعل ينسب إلى الله حقيقة",
+   "en": "so the act is attributed to Allah in reality"
+  },
+  {
+   "s": 2064.4,
+   "e": 2068.8,
+   "ar": "وينسب للعبد من باب المجاز كما يقولون",
+   "en": "and attributed to the servant figuratively, as they say;"
+  },
+  {
+   "s": 2068.8,
+   "e": 2075.5,
+   "ar": "فالعبد في فعله عندهم كالريشة في الهواء",
+   "en": "so the servant in his action, according to them, is like a feather in the wind,"
+  },
+  {
+   "s": 2075.5,
+   "e": 2079.9,
+   "ar": "تحرك ولا تتحرك",
+   "en": "it is moved and does not move itself;"
+  },
+  {
+   "s": 2079.9,
+   "e": 2085.4,
+   "ar": "فيقولون العبد مفعول فيه",
+   "en": "so they say the servant is acted upon"
+  },
+  {
+   "s": 2085.4,
+   "e": 2089.7,
+   "ar": "وليس فاعلا",
+   "en": "and not a doer."
+  },
+  {
+   "s": 2089.7,
+   "e": 2096.3,
+   "ar": "فآمنوا ببعض الكتاب من جهة القدر",
+   "en": "So they believed in part of the Book from the side of the divine decree,"
+  },
+  {
+   "s": 2096.3,
+   "e": 2101.4,
+   "ar": "على غلو فيه وغلط في فهمه",
+   "en": "with exaggeration in it and error in understanding it,"
+  },
+  {
+   "s": 2101.4,
+   "e": 2105.4,
+   "ar": "وكفروا ببعض الكتاب",
+   "en": "and disbelieved in part of the Book"
+  },
+  {
+   "s": 2105.4,
+   "e": 2110.2,
+   "ar": "الذي يدل على شرع الله",
+   "en": "which indicates the Shari'ah of Allah"
+  },
+  {
+   "s": 2110.2,
+   "e": 2116.6,
+   "ar": "وأن أفعال العباد أفعال للعباد",
+   "en": "and that the actions of the servants are actions of the servants"
+  },
+  {
+   "s": 2116.6,
+   "e": 2122.3,
+   "ar": "وخالقها هو الله سبحانه وتعالى",
+   "en": "and their Creator is Allah, glorified and exalted is He."
+  },
+  {
+   "s": 2122.3,
+   "e": 2126.8,
+   "ar": "قال هؤلاء هم الجهمية الجبرية",
+   "en": "He said these are the Jahmiyyah Jabriyyah,"
+  },
+  {
+   "s": 2126.8,
+   "e": 2130.3,
+   "ar": "وهؤلاء كما هو ظاهر",
+   "en": "and these, as is clear,"
+  },
+  {
+   "s": 2130.3,
+   "e": 2132.3,
+   "ar": "مخالفون للشرع",
+   "en": "oppose the Shari'ah"
+  },
+  {
+   "s": 2132.8,
+   "e": 2137.3,
+   "ar": "كما دل عليه الأدلة التي ذكرناها",
+   "en": "as the evidences we mentioned indicate,"
+  },
+  {
+   "s": 2137.9,
+   "e": 2142.6,
+   "ar": "ومخالفون للعقل",
+   "en": "and oppose reason,"
+  },
+  {
+   "s": 2142.6,
+   "e": 2152.3,
+   "ar": "فكل عاقل يدرك أن له إرادة في أفعاله الإختيارية",
+   "en": "for every sensible person realizes he has a will in his voluntary actions"
+  },
+  {
+   "s": 2152.3,
+   "e": 2161.5,
+   "ar": "وأن هناك فرقا بين حركة قلبه وحركة لسانه",
+   "en": "and that there is a difference between the movement of his heart and the movement of his tongue;"
+  },
+  {
+   "s": 2161.5,
+   "e": 2163.5,
+   "ar": "كل عاقل يدرك هذا",
+   "en": "every sensible person realizes this:"
+  },
+  {
+   "s": 2163.5,
+   "e": 2170.2,
+   "ar": "يدرك أن حركة قلبه لا سلطان له عليها",
+   "en": "he realizes that the movement of his heart he has no authority over,"
+  },
+  {
+   "s": 2170.2,
+   "e": 2176.4,
+   "ar": "فهذا فعل ليس اختياريا",
+   "en": "so this is an act that is not voluntary,"
+  },
+  {
+   "s": 2176.4,
+   "e": 2180.1,
+   "ar": "أما لسانه",
+   "en": "but as for his tongue,"
+  },
+  {
+   "s": 2180.1,
+   "e": 2185.4,
+   "ar": "فهو يدرك أنه متى شاء أن يتكلم",
+   "en": "he realizes that whenever he wills to speak"
+  },
+  {
+   "s": 2185.4,
+   "e": 2186.9,
+   "ar": "تكلم",
+   "en": "he speaks"
+  },
+  {
+   "s": 2186.9,
+   "e": 2190.2,
+   "ar": "ومتى شاء أن يسكت",
+   "en": "and whenever he wills to be silent"
+  },
+  {
+   "s": 2190.2,
+   "e": 2191.7,
+   "ar": "سكت",
+   "en": "he is silent,"
+  },
+  {
+   "s": 2191.7,
+   "e": 2193.9,
+   "ar": "ويعلم أنه",
+   "en": "and he knows that"
+  },
+  {
+   "s": 2193.9,
+   "e": 2195.8,
+   "ar": "إذا أراد شيئا",
+   "en": "if he wants something"
+  },
+  {
+   "s": 2195.8,
+   "e": 2198.1,
+   "ar": "في قلبه",
+   "en": "in his heart"
+  },
+  {
+   "s": 2198.1,
+   "e": 2200.2,
+   "ar": "قال بلسانه",
+   "en": "he says it with his tongue"
+  },
+  {
+   "s": 2200.2,
+   "e": 2203.5,
+   "ar": "وأن له",
+   "en": "and that he has"
+  },
+  {
+   "s": 2203.5,
+   "e": 2204.3,
+   "ar": "في ذلك",
+   "en": "in that"
+  },
+  {
+   "s": 2204.3,
+   "e": 2206.4,
+   "ar": "إرادة",
+   "en": "a will;"
+  },
+  {
+   "s": 2206.4,
+   "e": 2209.5,
+   "ar": "وكل عاقل",
+   "en": "and every sensible person"
+  },
+  {
+   "s": 2209.5,
+   "e": 2213.4,
+   "ar": "لا يعذر من ظلم",
+   "en": "does not excuse the wrongdoer."
+  },
+  {
+   "s": 2213.4,
+   "e": 2218.3,
+   "ar": "يعني يا إخوة",
+   "en": "Meaning, brothers,"
+  },
+  {
+   "s": 2218.3,
+   "e": 2220.0,
+   "ar": "لو أن واحدا من هؤلاء",
+   "en": "if one of these people"
+  },
+  {
+   "s": 2220.0,
+   "e": 2223.8,
+   "ar": "جاء شخص فبسق في وجهه",
+   "en": "someone came and spat in his face"
+  },
+  {
+   "s": 2223.8,
+   "e": 2227.1,
+   "ar": "أو ضربه على خده",
+   "en": "or hit him on his cheek"
+  },
+  {
+   "s": 2227.1,
+   "e": 2231.3,
+   "ar": "أو جاء بسكين",
+   "en": "or came with a knife"
+  },
+  {
+   "s": 2231.3,
+   "e": 2233.8,
+   "ar": "وأراد أن يطعنه",
+   "en": "and wanted to stab him,"
+  },
+  {
+   "s": 2233.8,
+   "e": 2237.4,
+   "ar": "ما يقول له أنت معذور",
+   "en": "he would not say to him, \"You are excused,"
+  },
+  {
+   "s": 2237.4,
+   "e": 2238.7,
+   "ar": "أنت مجبور",
+   "en": "you are compelled,"
+  },
+  {
+   "s": 2238.7,
+   "e": 2240.8,
+   "ar": "معذور",
+   "en": "excused\";"
+  },
+  {
+   "s": 2240.8,
+   "e": 2249.7,
+   "ar": "كل عاقل لا يعذر من اعتدى على عرضه",
+   "en": "every sensible person does not excuse the one who attacked his honor."
+  },
+  {
+   "s": 2249.7,
+   "e": 2255.5,
+   "ar": "أعوذ بالله",
+   "en": "I seek refuge in Allah;"
+  },
+  {
+   "s": 2255.5,
+   "e": 2256.8,
+   "ar": "نعوذ بالله من سوء الحال",
+   "en": "we seek refuge in Allah from a bad state:"
+  },
+  {
+   "s": 2256.8,
+   "e": 2258.1,
+   "ar": "لو أن رجلا دخل",
+   "en": "if a man entered"
+  },
+  {
+   "s": 2258.1,
+   "e": 2261.3,
+   "ar": "وجد رجلا على امرأته",
+   "en": "and found a man with his wife,"
+  },
+  {
+   "s": 2261.3,
+   "e": 2266.3,
+   "ar": "ما في عاقل يغطيهما باللحاف",
+   "en": "there is no sensible person who would cover them with a blanket"
+  },
+  {
+   "s": 2266.3,
+   "e": 2267.8,
+   "ar": "يقول معذورون مساكين",
+   "en": "and say, \"Excused, poor things,"
+  },
+  {
+   "s": 2267.8,
+   "e": 2268.6,
+   "ar": "مجبورون",
+   "en": "compelled.\""
+  },
+  {
+   "s": 2268.6,
+   "e": 2277.7,
+   "ar": "لا يوجد عاقل يفعل هذا",
+   "en": "There is no sensible person who does this;"
+  },
+  {
+   "s": 2277.7,
+   "e": 2278.7,
+   "ar": "بل يدفعه",
+   "en": "rather he repels him,"
+  },
+  {
+   "s": 2278.7,
+   "e": 2281.8,
+   "ar": "بل يطالب بعقوبته",
+   "en": "rather he demands his punishment."
+  },
+  {
+   "s": 2281.8,
+   "e": 2290.4,
+   "ar": "ومقتضى مذهبهم الفاسد",
+   "en": "And the requirement of their corrupt doctrine"
+  },
+  {
+   "s": 2290.4,
+   "e": 2295.2,
+   "ar": "أن إثابة المحسن ظل",
+   "en": "is that rewarding the doer of good is an injustice"
+  },
+  {
+   "s": 2295.2,
+   "e": 2301.1,
+   "ar": "وأن عقوبة المسيء ظلم",
+   "en": "and that punishing the wrongdoer is an injustice,"
+  },
+  {
+   "s": 2301.1,
+   "e": 2306.1,
+   "ar": "لأنه لا شيء يقابله",
+   "en": "because there is nothing for it to match."
+  },
+  {
+   "s": 2306.1,
+   "e": 2306.9,
+   "ar": "هو مجبور",
+   "en": "He is compelled;"
+  },
+  {
+   "s": 2306.9,
+   "e": 2308.9,
+   "ar": "أطلاً هو ما صلى",
+   "en": "did he even pray?"
+  },
+  {
+   "s": 2308.9,
+   "e": 2312.8,
+   "ar": "على مذهبه هو ما صلى",
+   "en": "On his doctrine he did not pray;"
+  },
+  {
+   "s": 2312.8,
+   "e": 2314.9,
+   "ar": "كيف يذهب على الصلاة وهو ما صلى",
+   "en": "how is he rewarded for prayer when he did not pray,"
+  },
+  {
+   "s": 2314.9,
+   "e": 2319.7,
+   "ar": "وإنما الله فعل الصلاة فيه",
+   "en": "but Allah did the prayer in him?"
+  },
+  {
+   "s": 2319.7,
+   "e": 2323.2,
+   "ar": "الزاني على مذهبه أصلاً ما زنى",
+   "en": "The adulterer, on his doctrine, did not commit adultery at all;"
+  },
+  {
+   "s": 2323.2,
+   "e": 2329.1,
+   "ar": "كيف يعاقب على الزن وهو ما زنى",
+   "en": "how is he punished for adultery when he did not commit adultery"
+  },
+  {
+   "s": 2329.1,
+   "e": 2330.7,
+   "ar": "أصلاً",
+   "en": "at all?"
+  },
+  {
+   "s": 2330.7,
+   "e": 2333.1,
+   "ar": "هذا ظلم",
+   "en": "This is injustice."
+  },
+  {
+   "s": 2333.1,
+   "e": 2335.9,
+   "ar": "وهؤلاء الجبرية",
+   "en": "And these Jabriyyah"
+  },
+  {
+   "s": 2335.9,
+   "e": 2339.6,
+   "ar": "ومن وافقهم في الجبري",
+   "en": "and whoever agrees with them in compulsion,"
+  },
+  {
+   "s": 2339.6,
+   "e": 2343.0,
+   "ar": "وإن كان دونهم كالحشعرية",
+   "en": "even if less than them, like the Ash'ariyyah,"
+  },
+  {
+   "s": 2343.0,
+   "e": 2352.3,
+   "ar": "يرون أن الله يفعل لمحظ المشيئة",
+   "en": "see that Allah acts out of pure will;"
+  },
+  {
+   "s": 2352.3,
+   "e": 2357.2,
+   "ar": "فيثيب الطائعين",
+   "en": "so He rewards the obedient"
+  },
+  {
+   "s": 2357.2,
+   "e": 2360.5,
+   "ar": "لأنه شاء أن يثيبهم",
+   "en": "because He willed to reward them,"
+  },
+  {
+   "s": 2360.5,
+   "e": 2367.2,
+   "ar": "لا لمناسبة بين طاعتهم والثواب",
+   "en": "not because of a correspondence between their obedience and the reward"
+  },
+  {
+   "s": 2367.2,
+   "e": 2369.2,
+   "ar": "ولا لحكمة",
+   "en": "nor for a wisdom,"
+  },
+  {
+   "s": 2370.1,
+   "e": 2373.2,
+   "ar": "ويعاقب العصاة",
+   "en": "and punishes the disobedient"
+  },
+  {
+   "s": 2373.9,
+   "e": 2376.2,
+   "ar": "لأنه شاء أن يعاقبهم",
+   "en": "because He willed to punish them,"
+  },
+  {
+   "s": 2376.8,
+   "e": 2383.7,
+   "ar": "لا لمناسبة",
+   "en": "not because of a correspondence"
+  },
+  {
+   "s": 2383.7,
+   "e": 2387.7,
+   "ar": "بين الفعل والعقوبة",
+   "en": "between the act and the punishment;"
+  },
+  {
+   "s": 2388.6,
+   "e": 2396.8,
+   "ar": "فهم يرون أن الله يفعل لمحض المشيئة",
+   "en": "so they see that Allah acts out of pure will,"
+  },
+  {
+   "s": 2396.8,
+   "e": 2399.8,
+   "ar": "لا للمشيئة مع الحكمة",
+   "en": "not out of will with wisdom,"
+  },
+  {
+   "s": 2399.8,
+   "e": 2402.2,
+   "ar": "وإنما لمحض المشيئة",
+   "en": "but out of pure will."
+  },
+  {
+   "s": 2402.2,
+   "e": 2415.8,
+   "ar": "ولذلك يجوز عندهم عقلا وعدلا أن يعذب الطائعين وأن يثيب العصير",
+   "en": "And for that it is permissible in their view, by reason and justice, that He punish the obedient and reward the disobedient;"
+  },
+  {
+   "s": 2415.8,
+   "e": 2427.1,
+   "ar": "يجوز عندهم عقلا وعدلا أن الله يعذب الطائعين",
+   "en": "it is permissible in their view, by reason and justice, that Allah punish the obedient"
+  },
+  {
+   "s": 2427.1,
+   "e": 2440.6,
+   "ar": "لأنه لمحظ المشيء ويجوز أن يثيب العصار بدلا من الطائعين",
+   "en": "because it is out of pure will, and it is permissible that He reward the disobedient instead of the obedient,"
+  },
+  {
+   "s": 2440.6,
+   "e": 2448.0,
+   "ar": "وأن الله يشرع لمحض المشيئة",
+   "en": "and that Allah legislates out of pure will"
+  },
+  {
+   "s": 2448.0,
+   "e": 2452.6,
+   "ar": "لا لحسن ولا لحكمة",
+   "en": "not for good and not for wisdom;"
+  },
+  {
+   "s": 2452.6,
+   "e": 2456.0,
+   "ar": "فالله أمرنا بالصلاة لأنه شاء",
+   "en": "so Allah commanded us to pray because He willed"
+  },
+  {
+   "s": 2456.0,
+   "e": 2460.3,
+   "ar": "لا لأن الصلاة حسنة ومصلحة وفيها حكمة",
+   "en": "not because prayer is good and beneficial and has wisdom in it,"
+  },
+  {
+   "s": 2460.3,
+   "e": 2465.8,
+   "ar": "ونهانا عن الكذب لأنه شاء",
+   "en": "and forbade us from lying because He willed"
+  },
+  {
+   "s": 2465.8,
+   "e": 2472.1,
+   "ar": "لا لأن الكذب قبيح وفي النهي عنه حكمة",
+   "en": "not because lying is ugly and in forbidding it is wisdom;"
+  },
+  {
+   "s": 2472.1,
+   "e": 2478.2,
+   "ar": "فجردوا فعل الله",
+   "en": "so they stripped the act of Allah"
+  },
+  {
+   "s": 2478.2,
+   "e": 2483.1,
+   "ar": "وشرع الله عن الحكمة",
+   "en": "and the legislation of Allah of wisdom."
+  },
+  {
+   "s": 2483.1,
+   "e": 2495.4,
+   "ar": "قال شيخ الإسلام ابن تيمية رحمه الله",
+   "en": "Shaykh al-Islam Ibn Taymiyyah, may Allah have mercy on him, said"
+  },
+  {
+   "s": 2495.4,
+   "e": 2500.4,
+   "ar": "عن هاتين الطائفتين المنحرفتين في القدر",
+   "en": "about these two deviant groups in the divine decree,"
+  },
+  {
+   "s": 2500.4,
+   "e": 2503.2,
+   "ar": "في جانب الجفاء",
+   "en": "on the side of neglect"
+  },
+  {
+   "s": 2503.2,
+   "e": 2505.4,
+   "ar": "وفي جانب الغلو",
+   "en": "and on the side of exaggeration:"
+  },
+  {
+   "s": 2505.4,
+   "e": 2508.6,
+   "ar": "ومن أقر بالشرع",
+   "en": "\"And whoever affirms the Shari'ah,"
+  },
+  {
+   "s": 2508.6,
+   "e": 2510.7,
+   "ar": "والأمر",
+   "en": "the command"
+  },
+  {
+   "s": 2510.7,
+   "e": 2512.4,
+   "ar": "والنهي",
+   "en": "and the prohibition,"
+  },
+  {
+   "s": 2512.4,
+   "e": 2520.5,
+   "ar": "والحسن والقبح دون القدر وخلق الأفعال",
+   "en": "and good and ugly, without the divine decree and the creation of actions,"
+  },
+  {
+   "s": 2520.5,
+   "e": 2523.5,
+   "ar": "كما عليه المعتزلة",
+   "en": "as the Mu'tazilah hold,"
+  },
+  {
+   "s": 2523.5,
+   "e": 2528.4,
+   "ar": "فهو من القدرية المجوسية",
+   "en": "he is of the Magian Qadariyyah"
+  },
+  {
+   "s": 2528.4,
+   "e": 2532.0,
+   "ar": "الذين شابه المجوس",
+   "en": "who resemble the Magians;"
+  },
+  {
+   "s": 2532.0,
+   "e": 2536.4,
+   "ar": "ومن أقر بالقضاء والقدر",
+   "en": "and whoever affirms the decree and the divine decree"
+  },
+  {
+   "s": 2536.4,
+   "e": 2542.3,
+   "ar": "وخلق الأفعال وعموم الربوبية",
+   "en": "and the creation of actions and the generality of lordship"
+  },
+  {
+   "s": 2542.3,
+   "e": 2553.2,
+   "ar": "وأنكر المعروفة والمنكر والهدي والضلال والحسنات والسيئات",
+   "en": "and denies the command and the prohibition and guidance and misguidance and good deeds and evil deeds,"
+  },
+  {
+   "s": 2553.2,
+   "e": 2556.8,
+   "ar": "ففيه شبه من المشركين الصابية",
+   "en": "in him is a resemblance to the polytheists, the Sabians.\""
+  },
+  {
+   "s": 2556.8,
+   "e": 2559.3,
+   "ar": "وأولا الجبرية يا أخوة",
+   "en": "And first, the Jabriyyah, brothers:"
+  },
+  {
+   "s": 2559.3,
+   "e": 2565.9,
+   "ar": "نقتضى مذهب الجبرية أنهم لا يؤمنون ببعثة الرسل",
+   "en": "the requirement of the doctrine of the Jabriyyah is that they do not believe in the sending of the messengers"
+  },
+  {
+   "s": 2565.9,
+   "e": 2568.4,
+   "ar": "ولا يؤمنون بالكتب",
+   "en": "and do not believe in the books"
+  },
+  {
+   "s": 2568.4,
+   "e": 2573.2,
+   "ar": "ولا يؤمنون بالمعروف ولا يؤمنون بالمنكر",
+   "en": "and do not believe in the good and do not believe in the evil,"
+  },
+  {
+   "s": 2573.2,
+   "e": 2578.1,
+   "ar": "لأن العباد مجبورون",
+   "en": "because the servants are compelled"
+  },
+  {
+   "s": 2578.1,
+   "e": 2580.4,
+   "ar": "ولا إرادة لهم",
+   "en": "and have no will,"
+  },
+  {
+   "s": 2580.4,
+   "e": 2583.9,
+   "ar": "فلا حاجة إلى إرسال الرسل",
+   "en": "so there is no need to send messengers;"
+  },
+  {
+   "s": 2583.9,
+   "e": 2588.0,
+   "ar": "لماذا يرسل الله الرسل والعباد مجبورون",
+   "en": "why would Allah send messengers when the servants are compelled,"
+  },
+  {
+   "s": 2588.0,
+   "e": 2592.4,
+   "ar": "ولا لإنزال الكتب",
+   "en": "and no need to send down books,"
+  },
+  {
+   "s": 2592.4,
+   "e": 2597.6,
+   "ar": "ولا فرق بين المعروف والمنكر",
+   "en": "and no difference between good and evil."
+  },
+  {
+   "s": 2597.6,
+   "e": 2602.8,
+   "ar": "نعوذ بالله من الضلال",
+   "en": "We seek refuge in Allah from misguidance."
+  },
+  {
+   "s": 2602.8,
+   "e": 2606.4,
+   "ar": "وسلم الله أهل السنة",
+   "en": "And Allah kept Ahl al-Sunnah safe"
+  },
+  {
+   "s": 2606.4,
+   "e": 2610.5,
+   "ar": "من شناعة قول الطائفتين",
+   "en": "from the ugliness of the saying of the two groups,"
+  },
+  {
+   "s": 2610.5,
+   "e": 2615.1,
+   "ar": "فآمنوا بالقدر وآمنوا بالشرع",
+   "en": "so they believed in the divine decree and believed in the Shari'ah,"
+  },
+  {
+   "s": 2615.1,
+   "e": 2617.8,
+   "ar": "آمنوا بالقدر",
+   "en": "they believed in the divine decree"
+  },
+  {
+   "s": 2617.8,
+   "e": 2621.4,
+   "ar": "وآمنوا بالشرع",
+   "en": "and believed in the Shari'ah,"
+  },
+  {
+   "s": 2621.4,
+   "e": 2628.7,
+   "ar": "وفرقوا بين إرادة الله الكونية القدرية",
+   "en": "and distinguished between Allah's universal, decree-related will"
+  },
+  {
+   "s": 2628.7,
+   "e": 2631.8,
+   "ar": "وهي مشيئته الشاملة",
+   "en": "which is His will comprehensive"
+  },
+  {
+   "s": 2631.8,
+   "e": 2634.6,
+   "ar": "لجميع الكائنات",
+   "en": "of all existing things,"
+  },
+  {
+   "s": 2634.6,
+   "e": 2639.6,
+   "ar": "المحيطة بجميع الحادثات",
+   "en": "encompassing all occurrences,"
+  },
+  {
+   "s": 2639.6,
+   "e": 2645.0,
+   "ar": "وإرادته الشرعية الأمرية",
+   "en": "and His legislative, commanding will"
+  },
+  {
+   "s": 2645.0,
+   "e": 2649.6,
+   "ar": "المستلزمة محبته ورضه",
+   "en": "that necessarily involves His love and pleasure"
+  },
+  {
+   "s": 2650.5,
+   "e": 2653.7,
+   "ar": "وهي متعلقة بالطاعات",
+   "en": "and relates to acts of obedience,"
+  },
+  {
+   "s": 2653.7,
+   "e": 2655.5,
+   "ar": "الكائنة وغير",
+   "en": "whether they occur or do not"
+  },
+  {
+   "s": 2655.5,
+   "e": 2657.6,
+   "ar": "الكائنة",
+   "en": "occur;"
+  },
+  {
+   "s": 2658.2,
+   "e": 2662.7,
+   "ar": "وآمنوا أعني أهل السنة والجماعة",
+   "en": "and they believed, I mean Ahl al-Sunnah wa'l-Jama'ah,"
+  },
+  {
+   "s": 2662.7,
+   "e": 2671.6,
+   "ar": "بأن الله يفعل للمشيئة والحكمة",
+   "en": "that Allah acts by will and wisdom,"
+  },
+  {
+   "s": 2671.6,
+   "e": 2684.1,
+   "ar": "فالله شاء لحكمة ويشرع للمشيئة والحكمة",
+   "en": "so Allah willed for a wisdom and legislates by will and wisdom;"
+  },
+  {
+   "s": 2684.1,
+   "e": 2687.1,
+   "ar": "فالله شاء لحكمة",
+   "en": "so Allah willed for a wisdom,"
+  },
+  {
+   "s": 2688.0,
+   "e": 2689.6,
+   "ar": "أمرنا بالأمر",
+   "en": "He commanded us with the command,"
+  },
+  {
+   "s": 2689.6,
+   "e": 2692.5,
+   "ar": "أمرنا بالمأمورات",
+   "en": "He commanded us with what is commanded"
+  },
+  {
+   "s": 2692.5,
+   "e": 2696.1,
+   "ar": "لأنه شاء أن يأمرنا لحكمة",
+   "en": "because He willed to command us for a wisdom,"
+  },
+  {
+   "s": 2696.1,
+   "e": 2705.9,
+   "ar": "أنه يحبها ويرضاها ولأن فيها خيرنا ومصلحتنا",
+   "en": "that He loves and approves it and because in it is our good and benefit;"
+  },
+  {
+   "s": 2706.7,
+   "e": 2724.0,
+   "ar": "فالله عز وجل يفعل للمشيئة المقتنة بالحكمة تفضلا منه وإحسانا",
+   "en": "so Allah the Mighty and Majestic acts by will joined with wisdom, as a favor and kindness from Him,"
+  },
+  {
+   "s": 2724.0,
+   "e": 2729.0,
+   "ar": "ويشرع للمشيئة المقتننة بالحكمة",
+   "en": "and legislates by will joined with wisdom,"
+  },
+  {
+   "s": 2730.1,
+   "e": 2734.0,
+   "ar": "تفضلا منه وإحسانا",
+   "en": "as a favor and kindness from Him."
+  },
+  {
+   "s": 2734.5,
+   "e": 2741.5,
+   "ar": "وأختم هذا الباب بأنه بناء على ما تقدم",
+   "en": "And I conclude this chapter by saying that, based on what preceded,"
+  },
+  {
+   "s": 2741.5,
+   "e": 2748.8,
+   "ar": "فإنه ليس لأحد أن يحتج بالقدر على المعاصي",
+   "en": "no one may use the divine decree as an argument for sins;"
+  },
+  {
+   "s": 2749.4,
+   "e": 2754.8,
+   "ar": "لو فهمنا القدر كما فهمه أهل السنة والجماعة",
+   "en": "if we understood the divine decree as Ahl al-Sunnah wa'l-Jama'ah understood it,"
+  },
+  {
+   "s": 2754.8,
+   "e": 2757.3,
+   "ar": "والجماعة فإن نوخن",
+   "en": "and the Jama'ah, we are certain"
+  },
+  {
+   "s": 2757.3,
+   "e": 2758.9,
+   "ar": "أنه",
+   "en": "that"
+  },
+  {
+   "s": 2758.9,
+   "e": 2760.6,
+   "ar": "لا يسوغ لأحد",
+   "en": "it is not permissible for anyone"
+  },
+  {
+   "s": 2760.6,
+   "e": 2762.6,
+   "ar": "أن يحتج",
+   "en": "to argue"
+  },
+  {
+   "s": 2762.6,
+   "e": 2764.2,
+   "ar": "على معصيته",
+   "en": "for his disobedience"
+  },
+  {
+   "s": 2764.2,
+   "e": 2766.5,
+   "ar": "بقدر الله",
+   "en": "with the decree of Allah."
+  },
+  {
+   "s": 2766.5,
+   "e": 2778.8,
+   "ar": "وكيف يسوغ له",
+   "en": "And how could it be permissible for him"
+  },
+  {
+   "s": 2778.8,
+   "e": 2779.5,
+   "ar": "ذلك",
+   "en": "to do that?"
+  },
+  {
+   "s": 2779.5,
+   "e": 2783.0,
+   "ar": "ولا يوجد عاقل",
+   "en": "And there is no sensible person"
+  },
+  {
+   "s": 2783.0,
+   "e": 2785.1,
+   "ar": "في الدنيا",
+   "en": "in the world"
+  },
+  {
+   "s": 2785.1,
+   "e": 2786.6,
+   "ar": "يستسلم",
+   "en": "who surrenders"
+  },
+  {
+   "s": 2786.6,
+   "e": 2788.2,
+   "ar": "لما يضره",
+   "en": "to what harms him"
+  },
+  {
+   "s": 2788.2,
+   "e": 2790.2,
+   "ar": "بحجة القدر",
+   "en": "on the pretext of the divine decree."
+  },
+  {
+   "s": 2790.2,
+   "e": 2795.6,
+   "ar": "يعني يا إخوة",
+   "en": "Meaning, brothers,"
+  },
+  {
+   "s": 2795.6,
+   "e": 2798.6,
+   "ar": "هل يوجد عاقل في الدنيا",
+   "en": "is there a sensible person in the world"
+  },
+  {
+   "s": 2798.6,
+   "e": 2800.7,
+   "ar": "يرى سيارة مسرع قادمة",
+   "en": "who sees a speeding car coming"
+  },
+  {
+   "s": 2800.7,
+   "e": 2802.2,
+   "ar": "باتجاهه",
+   "en": "toward him"
+  },
+  {
+   "s": 2802.2,
+   "e": 2805.2,
+   "ar": "ويقف يقول إن شاء الله",
+   "en": "and stands and says, \"If Allah wills"
+  },
+  {
+   "s": 2805.2,
+   "e": 2806.5,
+   "ar": "أن تصدمني صدمتني",
+   "en": "that it hit me it will hit me,"
+  },
+  {
+   "s": 2806.5,
+   "e": 2808.7,
+   "ar": "وإن شاء الله أن لا تصدمني لن تصدمني",
+   "en": "and if Allah wills that it not hit me it will not hit me\"?"
+  },
+  {
+   "s": 2808.7,
+   "e": 2811.2,
+   "ar": "يوجد أحد يفعل هذا",
+   "en": "Does anyone do this?"
+  },
+  {
+   "s": 2811.2,
+   "e": 2813.2,
+   "ar": "لا يوجد أبدا",
+   "en": "Never."
+  },
+  {
+   "s": 2813.2,
+   "e": 2815.2,
+   "ar": "لو جاء إنسان",
+   "en": "If a person came"
+  },
+  {
+   "s": 2815.2,
+   "e": 2816.1,
+   "ar": "بسكين",
+   "en": "with a knife"
+  },
+  {
+   "s": 2816.1,
+   "e": 2819.0,
+   "ar": "إلى إنسان",
+   "en": "to a person"
+  },
+  {
+   "s": 2819.0,
+   "e": 2821.4,
+   "ar": "ليضربه بها",
+   "en": "to strike him with it,"
+  },
+  {
+   "s": 2821.4,
+   "e": 2823.4,
+   "ar": "هل يوجد أحد يقف",
+   "en": "is there anyone who would stand"
+  },
+  {
+   "s": 2823.4,
+   "e": 2827.4,
+   "ar": "ولا يمد يده يرد السكين",
+   "en": "and not stretch out his hand to repel the knife"
+  },
+  {
+   "s": 2827.4,
+   "e": 2828.9,
+   "ar": "أو يبتعد عنها",
+   "en": "or move away from it?"
+  },
+  {
+   "s": 2828.9,
+   "e": 2830.8,
+   "ar": "لا يوجد عاقل",
+   "en": "There is no sensible person."
+  },
+  {
+   "s": 2830.8,
+   "e": 2834.7,
+   "ar": "وكذلك لا يوجد عاقل",
+   "en": "And likewise there is no sensible person"
+  },
+  {
+   "s": 2834.7,
+   "e": 2837.5,
+   "ar": "يترك ما ينفعه",
+   "en": "who leaves what benefits him"
+  },
+  {
+   "s": 2837.5,
+   "e": 2839.8,
+   "ar": "بحجة القدر",
+   "en": "on the pretext of the divine decree."
+  },
+  {
+   "s": 2839.8,
+   "e": 2845.1,
+   "ar": "يعني يا إخوة",
+   "en": "Meaning, brothers,"
+  },
+  {
+   "s": 2845.1,
+   "e": 2846.1,
+   "ar": "هل في عاقل",
+   "en": "is there a sensible person"
+  },
+  {
+   "s": 2846.1,
+   "e": 2848.5,
+   "ar": "يجلس على فراشه",
+   "en": "who sits on his bed"
+  },
+  {
+   "s": 2848.5,
+   "e": 2851.4,
+   "ar": "ويقول",
+   "en": "and says,"
+  },
+  {
+   "s": 2851.4,
+   "e": 2853.8,
+   "ar": "إن شاء الله",
+   "en": "\"If Allah wills,"
+  },
+  {
+   "s": 2853.8,
+   "e": 2857.6,
+   "ar": "ألبس الثياب جاءت الثياب لبستها",
+   "en": "\"If Allah wills, clothes will come and I will wear them,"
+  },
+  {
+   "s": 2857.6,
+   "e": 2861.0,
+   "ar": "وإن ما شاء الله ما لم ألبس",
+   "en": "and if Allah does not will, I will not wear them\"?"
+  },
+  {
+   "s": 2861.0,
+   "e": 2864.8,
+   "ar": "هل في عاقل يفعل هذا؟",
+   "en": "Is there a sensible person who does this?"
+  },
+  {
+   "s": 2866.3,
+   "e": 2867.4,
+   "ar": "هل في عاقل",
+   "en": "Is there a sensible person"
+  },
+  {
+   "s": 2867.4,
+   "e": 2870.8,
+   "ar": "يقول أبدا أنا ما أذهب",
+   "en": "who says, \"I will never go"
+  },
+  {
+   "s": 2870.8,
+   "e": 2871.8,
+   "ar": "أشرب الماء",
+   "en": "and drink water,"
+  },
+  {
+   "s": 2871.8,
+   "e": 2873.9,
+   "ar": "القدر",
+   "en": "the divine decree\"?"
+  },
+  {
+   "s": 2873.9,
+   "e": 2879.7,
+   "ar": "هل في عاقل يقول",
+   "en": "Is there a sensible person who says,"
+  },
+  {
+   "s": 2879.7,
+   "e": 2881.6,
+   "ar": "أنا ما أتزوج",
+   "en": "\"I will not marry"
+  },
+  {
+   "s": 2881.6,
+   "e": 2885.4,
+   "ar": "ولا أقرب امرأة",
+   "en": "and not approach a woman;"
+  },
+  {
+   "s": 2885.4,
+   "e": 2888.3,
+   "ar": "إن شاء الله أن يكون",
+   "en": "if Allah wills that I have children"
+  },
+  {
+   "s": 2888.3,
+   "e": 2890.0,
+   "ar": "عندي أولاد سيكون",
+   "en": "I will have them\"?"
+  },
+  {
+   "s": 2890.0,
+   "e": 2897.0,
+   "ar": "هل في عاقل يفعل هذا؟",
+   "en": "Is there a sensible person who does this?"
+  },
+  {
+   "s": 2897.0,
+   "e": 2898.3,
+   "ar": "لو وجدنا رجلا",
+   "en": "If we found a man"
+  },
+  {
+   "s": 2898.3,
+   "e": 2901.6,
+   "ar": "في المسجد",
+   "en": "in the mosque"
+  },
+  {
+   "s": 2901.6,
+   "e": 2903.6,
+   "ar": "يا رب رزقني أولاد",
+   "en": "saying, \"My Lord, grant me children,"
+  },
+  {
+   "s": 2903.6,
+   "e": 2904.7,
+   "ar": "يا رب رزقني",
+   "en": "my Lord, grant me,\""
+  },
+  {
+   "s": 2904.7,
+   "e": 2908.5,
+   "ar": "قال لا أنا ما أريد الزواج",
+   "en": "and then said, \"No, I do not want marriage\":"
+  },
+  {
+   "s": 2908.5,
+   "e": 2919.5,
+   "ar": "لا يوجد عاقل يترك ما ينفعه",
+   "en": "there is no sensible person who leaves what benefits him"
+  },
+  {
+   "s": 2919.5,
+   "e": 2920.5,
+   "ar": "بحجة القدر",
+   "en": "on the pretext of the divine decree."
+  },
+  {
+   "s": 2920.5,
+   "e": 2923.2,
+   "ar": "فكيف يسوغ له مع ذلك",
+   "en": "So how is it permissible for him, despite that,"
+  },
+  {
+   "s": 2923.2,
+   "e": 2925.9,
+   "ar": "أن يحتج بالقدر",
+   "en": "to argue with the divine decree"
+  },
+  {
+   "s": 2925.9,
+   "e": 2927.9,
+   "ar": "على المعاصر",
+   "en": "for sins,"
+  },
+  {
+   "s": 2927.9,
+   "e": 2931.4,
+   "ar": "والقدر غيب",
+   "en": "when the divine decree is unseen,"
+  },
+  {
+   "s": 2931.4,
+   "e": 2933.4,
+   "ar": "لا تدري كنهه",
+   "en": "you do not know its reality"
+  },
+  {
+   "s": 2933.4,
+   "e": 2934.3,
+   "ar": "حتى يقع",
+   "en": "until it occurs?"
+  },
+  {
+   "s": 2934.3,
+   "e": 2941.9,
+   "ar": "فليس لأحد أن يحتج بالقدر على المعاصي",
+   "en": "So no one may argue with the divine decree for sins;"
+  },
+  {
+   "s": 2941.9,
+   "e": 2946.0,
+   "ar": "بل القدر يجعلك دائم الحذر",
+   "en": "rather the divine decree makes you always cautious,"
+  },
+  {
+   "s": 2946.0,
+   "e": 2950.9,
+   "ar": "القدر يجعلك دائم الحذر",
+   "en": "the divine decree makes you always cautious,"
+  },
+  {
+   "s": 2950.9,
+   "e": 2955.4,
+   "ar": "تخاف العاقبة",
+   "en": "you fear the outcome"
+  },
+  {
+   "s": 2955.4,
+   "e": 2959.8,
+   "ar": "فتحرص على أسباب السلامة",
+   "en": "so you are keen on the causes of safety,"
+  },
+  {
+   "s": 2961.9,
+   "e": 2964.4,
+   "ar": "تحرص على ما يقربك إلى الله",
+   "en": "keen on what brings you closer to Allah,"
+  },
+  {
+   "s": 2964.4,
+   "e": 2968.1,
+   "ar": "على ما يقوي صلتك بالله",
+   "en": "on what strengthens your tie with Allah."
+  },
+  {
+   "s": 2968.1,
+   "e": 2975.7,
+   "ar": "القدر من آمن به على ما في كتاب الله",
+   "en": "The divine decree, whoever believes in it as in the Book of Allah"
+  },
+  {
+   "s": 2975.7,
+   "e": 2981.9,
+   "ar": "وعلى ما في سنة رسول الله صلى الله عليه وسلم",
+   "en": "and as in the Sunnah of the Messenger of Allah, peace and blessings be upon him,"
+  },
+  {
+   "s": 2981.9,
+   "e": 2985.1,
+   "ar": "حارص على أن يعمل الطاعات",
+   "en": "is keen to do acts of obedience"
+  },
+  {
+   "s": 2985.1,
+   "e": 2989.0,
+   "ar": "وعلى أن يجتنب المعاصي",
+   "en": "and to avoid sins,"
+  },
+  {
+   "s": 2989.0,
+   "e": 2993.8,
+   "ar": "وكان كثير الوجل والخوف من الله",
+   "en": "and was full of apprehension and fear of Allah"
+  },
+  {
+   "s": 2993.8,
+   "e": 2997.3,
+   "ar": "وكان شجاعا",
+   "en": "and was brave"
+  },
+  {
+   "s": 2997.3,
+   "e": 3000.4,
+   "ar": "لأنه يعلم",
+   "en": "because he knows"
+  },
+  {
+   "s": 3000.4,
+   "e": 3005.4,
+   "ar": "أن ما أخطأه لم يكن ليصيبه",
+   "en": "that what missed him was never going to befall him"
+  },
+  {
+   "s": 3005.4,
+   "e": 3010.4,
+   "ar": "وما أصابه لم يكن ليخطئه",
+   "en": "and what befell him was never going to miss him,"
+  },
+  {
+   "s": 3010.4,
+   "e": 3012.5,
+   "ar": "وأن الأمة",
+   "en": "and that the Ummah,"
+  },
+  {
+   "s": 3012.5,
+   "e": 3017.0,
+   "ar": "لو اجتمعت على أن ينفعوه بشيء",
+   "en": "if it gathered to benefit him with something"
+  },
+  {
+   "s": 3017.0,
+   "e": 3019.6,
+   "ar": "لم يكتبه الله له",
+   "en": "Allah did not write for him,"
+  },
+  {
+   "s": 3019.6,
+   "e": 3020.9,
+   "ar": "لن ينفعوه",
+   "en": "would not benefit him,"
+  },
+  {
+   "s": 3020.9,
+   "e": 3029.8,
+   "ar": "وأن الأمة لو اجتمعت على أن يضروه بشيء لم يكتبه الله عليه",
+   "en": "and that the Ummah, if it gathered to harm him with something Allah did not write against him,"
+  },
+  {
+   "s": 3029.8,
+   "e": 3031.8,
+   "ar": "فلن يضروه",
+   "en": "would not harm him;"
+  },
+  {
+   "s": 3031.8,
+   "e": 3038.6,
+   "ar": "فكيف يصرف قلبه وحاله عن الله",
+   "en": "so how could he turn his heart and condition away from Allah?"
+  },
+  {
+   "s": 3038.6,
+   "e": 3040.6,
+   "ar": "هو قوي بالله",
+   "en": "He is strong by Allah,"
+  },
+  {
+   "s": 3040.6,
+   "e": 3043.1,
+   "ar": "سبحانه وتعالى",
+   "en": "glorified and exalted is He;"
+  },
+  {
+   "s": 3043.1,
+   "e": 3046.9,
+   "ar": "يقول الحق ويقرر الحق",
+   "en": "he speaks the truth, establishes the truth"
+  },
+  {
+   "s": 3046.9,
+   "e": 3049.0,
+   "ar": "ويدعو إلى الحق",
+   "en": "and calls to the truth"
+  },
+  {
+   "s": 3049.0,
+   "e": 3051.8,
+   "ar": "ولو لم يكن معه أحد",
+   "en": "even if no one is with him;"
+  },
+  {
+   "s": 3051.8,
+   "e": 3056.7,
+   "ar": "هو قوي بالله",
+   "en": "he is strong by Allah,"
+  },
+  {
+   "s": 3056.7,
+   "e": 3060.3,
+   "ar": "سبحانه وتعالى",
+   "en": "glorified and exalted is He;"
+  },
+  {
+   "s": 3060.3,
+   "e": 3062.6,
+   "ar": "تأتيه",
+   "en": "attacks come to him"
+  },
+  {
+   "s": 3062.6,
+   "e": 3066.9,
+   "ar": "الطعون من أعداء الحق",
+   "en": "from the enemies of the truth"
+  },
+  {
+   "s": 3066.9,
+   "e": 3070.6,
+   "ar": "يمينا وشمالا وهو ثابت",
+   "en": "on the right and on the left and he is firm"
+  },
+  {
+   "s": 3070.6,
+   "e": 3074.2,
+   "ar": "لأنه يؤمن بقدر الله",
+   "en": "because he believes in the decree of Allah,"
+  },
+  {
+   "s": 3074.2,
+   "e": 3076.8,
+   "ar": "سبحانه وتعالى",
+   "en": "glorified and exalted is He,"
+  },
+  {
+   "s": 3076.8,
+   "e": 3078.3,
+   "ar": "ويؤمن بشرع الله",
+   "en": "and believes in the Shari'ah of Allah,"
+  },
+  {
+   "s": 3078.3,
+   "e": 3082.8,
+   "ar": "سبحانه وتعالى",
+   "en": "glorified and exalted is He."
+  },
+  {
+   "s": 3082.8,
+   "e": 3090.0,
+   "ar": "وكما قدمت في المقدمات المهمات في باب القدر",
+   "en": "And as I presented in the important introductions in the chapter of the divine decree,"
+  },
+  {
+   "s": 3090.0,
+   "e": 3095.2,
+   "ar": "أن المؤمن وهو يدرس باب القدر",
+   "en": "the believer, while studying the chapter of the divine decree,"
+  },
+  {
+   "s": 3095.2,
+   "e": 3098.6,
+   "ar": "لا بد له من ثلاثة أمور",
+   "en": "needs three things:"
+  },
+  {
+   "s": 3098.6,
+   "e": 3107.3,
+   "ar": "الأمر الأول أن يوقن بأن الله عدل لا يظلم شيئا",
+   "en": "the first matter is to be certain that Allah is just and wrongs nothing,"
+  },
+  {
+   "s": 3107.3,
+   "e": 3112.4,
+   "ar": "فقدر الله كله عدل",
+   "en": "so the decree of Allah is all justice;"
+  },
+  {
+   "s": 3112.4,
+   "e": 3115.7,
+   "ar": "والله",
+   "en": "and by Allah,"
+  },
+  {
+   "s": 3115.7,
+   "e": 3118.3,
+   "ar": "والثانية",
+   "en": "and the second"
+  },
+  {
+   "s": 3118.3,
+   "e": 3122.6,
+   "ar": "أن يؤمن بأن الله حكيم",
+   "en": "is to believe that Allah is Wise,"
+  },
+  {
+   "s": 3122.6,
+   "e": 3126.8,
+   "ar": "فقدر الله كله",
+   "en": "so the decree of Allah is all"
+  },
+  {
+   "s": 3126.8,
+   "e": 3128.9,
+   "ar": "فيه الحكمة التامة",
+   "en": "perfect wisdom;"
+  },
+  {
+   "s": 3129.7,
+   "e": 3131.9,
+   "ar": "والثالثة",
+   "en": "and the third"
+  },
+  {
+   "s": 3132.6,
+   "e": 3137.3,
+   "ar": "أن يوقن أن القدر سر الله",
+   "en": "is to be certain that the divine decree is the secret of Allah,"
+  },
+  {
+   "s": 3137.3,
+   "e": 3142.4,
+   "ar": "فلا يخوض فيه",
+   "en": "so he does not plunge into it"
+  },
+  {
+   "s": 3142.4,
+   "e": 3146.4,
+   "ar": "إلا بما ورد في الكتاب والسنة",
+   "en": "except with what came in the Book and the Sunnah,"
+  },
+  {
+   "s": 3146.4,
+   "e": 3150.8,
+   "ar": "فيكون على بصيرة",
+   "en": "so he is upon insight"
+  },
+  {
+   "s": 3150.8,
+   "e": 3153.8,
+   "ar": "ويكون على علم",
+   "en": "and upon knowledge."
+  },
+  {
+   "s": 3153.8,
+   "e": 3158.1,
+   "ar": "ومن استصحب هذه القواعد الثلاث",
+   "en": "And whoever takes along these three rules"
+  },
+  {
+   "s": 3158.1,
+   "e": 3161.8,
+   "ar": "ودرس القدر كما في كتاب الله",
+   "en": "and studies the divine decree as in the Book of Allah"
+  },
+  {
+   "s": 3161.8,
+   "e": 3164.8,
+   "ar": "وكما في سنة رسول الله",
+   "en": "and as in the Sunnah of the Messenger of Allah,"
+  },
+  {
+   "s": 3164.8,
+   "e": 3167.3,
+   "ar": "صلى الله عليه وسلم",
+   "en": "peace and blessings be upon him,"
+  },
+  {
+   "s": 3167.3,
+   "e": 3172.2,
+   "ar": "على طريقة وعقيدة أهل السنة والجماعة",
+   "en": "upon the way and belief of Ahl al-Sunnah wa'l-Jama'ah"
+  },
+  {
+   "s": 3172.2,
+   "e": 3176.2,
+   "ar": "كان من أهل الإيمان والسلامة",
+   "en": "is of the people of faith and safety,"
+  },
+  {
+   "s": 3176.7,
+   "e": 3183.6,
+   "ar": "وأثمر القدر في حياته خيرا عظيما",
+   "en": "and the divine decree bears in his life great good"
+  },
+  {
+   "s": 3183.6,
+   "e": 3187.4,
+   "ar": "وبرا كريما",
+   "en": "and noble righteousness."
+  },
+  {
+   "s": 3187.4,
+   "e": 3190.3,
+   "ar": "لعلنا نقف عند هذه النقطة",
+   "en": "Perhaps we stop at this point,"
+  },
+  {
+   "s": 3190.3,
+   "e": 3193.1,
+   "ar": "وفي الأسبوع القادم إن شاء الله",
+   "en": "and next week, if Allah wills,"
+  },
+  {
+   "s": 3193.1,
+   "e": 3196.6,
+   "ar": "نشرع في الكلام عن الإيمان",
+   "en": "we begin the discussion of faith (iman)"
+  },
+  {
+   "s": 3196.6,
+   "e": 3199.2,
+   "ar": "وحقيقة الإيمان",
+   "en": "and the reality of faith"
+  },
+  {
+   "s": 3199.2,
+   "e": 3201.2,
+   "ar": "وعن المرجئة",
+   "en": "and of the Murji'ah"
+  },
+  {
+   "s": 3201.2,
+   "e": 3205.6,
+   "ar": "وحقيقة الإرجاء",
+   "en": "and the reality of irja',"
+  },
+  {
+   "s": 3205.6,
+   "e": 3209.3,
+   "ar": "إن شاء الله تعالى",
+   "en": "if Allah the Exalted wills."
+  },
+  {
+   "s": 3209.3,
+   "e": 3212.5,
+   "ar": "أسأل الله عز وجل",
+   "en": "I ask Allah the Mighty and Majestic"
+  },
+  {
+   "s": 3212.5,
+   "e": 3215.4,
+   "ar": "أن يتقبل من الجميع",
+   "en": "to accept from everyone"
+  },
+  {
+   "s": 3215.4,
+   "e": 3218.6,
+   "ar": "وأن يجعل هذا المجلس",
+   "en": "and to make this gathering"
+  },
+  {
+   "s": 3218.6,
+   "e": 3221.6,
+   "ar": "مما تنار به قلوبهم",
+   "en": "among what illuminates their hearts"
+  },
+  {
+   "s": 3221.6,
+   "e": 3224.5,
+   "ar": "وترفع به درجاتهم",
+   "en": "and raises their ranks"
+  },
+  {
+   "s": 3224.5,
+   "e": 3227.7,
+   "ar": "ويرضى به عنهم ربهم",
+   "en": "and by which their Lord is pleased with them,"
+  },
+  {
+   "s": 3227.7,
+   "e": 3231.3,
+   "ar": "وأن يجعل هذا المجلس",
+   "en": "and to make this gathering"
+  },
+  {
+   "s": 3231.3,
+   "e": 3237.7,
+   "ar": "مما يسرنا جميعا عند لقائه سبحانه وتعالى",
+   "en": "among what gladdens us all at the meeting with Him, glorified and exalted is He."
+  },
+  {
+   "s": 3237.7,
+   "e": 3239.8,
+   "ar": "والله تعالى أعلى وأعلم",
+   "en": "And Allah the Exalted is Most High and Knows best,"
+  },
+  {
+   "s": 3239.8,
+   "e": 3242.6,
+   "ar": "وصلى الله على نبينا وسلم",
+   "en": "and may Allah send blessings and peace upon our Prophet."
+  }
+ ]
+}

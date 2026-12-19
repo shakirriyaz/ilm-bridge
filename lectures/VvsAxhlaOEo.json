@@ -1,0 +1,4704 @@
+{
+ "id": "VvsAxhlaOEo",
+ "title": "Al-Aqidah al-Wasitiyyah – Lesson 43 – Sh. Sulayman al-Ruhayli",
+ "segments": [
+  {
+   "s": 0.0,
+   "e": 3.8,
+   "ar": "السلام عليكم ورحمة الله وبركاته.",
+   "en": "Peace be upon you and the mercy of Allah and His blessings."
+  },
+  {
+   "s": 5.1,
+   "e": 8.4,
+   "ar": "الحمد لله رب العالمين.",
+   "en": "Praise be to Allah, Lord of the worlds,"
+  },
+  {
+   "s": 9.4,
+   "e": 15.7,
+   "ar": "والصلاة والسلام الأتمان الأكملان على المبعوث رحمة للعالمين.",
+   "en": "and the most perfect blessings and peace upon the one sent as a mercy to the worlds"
+  },
+  {
+   "s": 16.9,
+   "e": 21.0,
+   "ar": "وعلى آله وصحبه أجمعين.",
+   "en": "and upon his family and all his Companions."
+  },
+  {
+   "s": 21.0,
+   "e": 26.4,
+   "ar": "أما بعد فمرحبا بطلاب العلم.",
+   "en": "To proceed: welcome to the students of knowledge"
+  },
+  {
+   "s": 26.4,
+   "e": 34.5,
+   "ar": "في هذا المجلس في مسجد رسول الله صلى الله عليه وسلم",
+   "en": "in this gathering in the mosque of the Messenger of Allah, peace and blessings be upon him,"
+  },
+  {
+   "s": 34.5,
+   "e": 40.7,
+   "ar": "والذي نسأل الله عز وجل أن يكتب لنا فيه القبول",
+   "en": "in which we ask Allah the Mighty and Majestic to write acceptance for us"
+  },
+  {
+   "s": 40.7,
+   "e": 47.6,
+   "ar": "وأن يثيبنا عليه من فضله أضعاف أضعاف ما نرجو",
+   "en": "and to reward us for it from His bounty many times over what we hope."
+  },
+  {
+   "s": 47.6,
+   "e": 55.6,
+   "ar": "درسنا كما تعلمون في شرح العقيدة الواسطية",
+   "en": "Our lesson, as you know, is in the explanation of al-'Aqidah al-Wasitiyyah"
+  },
+  {
+   "s": 55.6,
+   "e": 60.9,
+   "ar": "لشيخ الإسلام ابن تيمية رحمه الله عز وجل",
+   "en": "of Shaykh al-Islam Ibn Taymiyyah, may Allah the Mighty and Majestic have mercy on him,"
+  },
+  {
+   "s": 60.9,
+   "e": 67.2,
+   "ar": "ولازلنا مع الإيمان باليوم الآخر",
+   "en": "and we are still with faith in the Last Day"
+  },
+  {
+   "s": 67.2,
+   "e": 77.3,
+   "ar": "ومع موقف عظيم من مواقف الآخرة",
+   "en": "and with a great stand of the stands of the Hereafter,"
+  },
+  {
+   "s": 77.3,
+   "e": 81.9,
+   "ar": "موقف الشفاعة",
+   "en": "the stand of intercession."
+  },
+  {
+   "s": 81.9,
+   "e": 87.5,
+   "ar": "وقد تقدم معنا أن الشفاعة في الآخرة",
+   "en": "And it has preceded with us that intercession in the Hereafter"
+  },
+  {
+   "s": 88.5,
+   "e": 92.0,
+   "ar": "تُشترط لها ثلاثة شروط",
+   "en": "has three conditions required for it:"
+  },
+  {
+   "s": 92.0,
+   "e": 94.7,
+   "ar": "الشرط الأول",
+   "en": "the first condition"
+  },
+  {
+   "s": 94.7,
+   "e": 98.7,
+   "ar": "إذن الله للشافع",
+   "en": "is Allah's permission for the intercessor,"
+  },
+  {
+   "s": 98.7,
+   "e": 103.1,
+   "ar": "فالشفاعة كلها لله",
+   "en": "for all intercession belongs to Allah"
+  },
+  {
+   "s": 103.1,
+   "e": 109.3,
+   "ar": "ولا يشفع أحد إلا بإذن الله",
+   "en": "and none intercedes except by Allah's permission,"
+  },
+  {
+   "s": 109.3,
+   "e": 112.0,
+   "ar": "سبحانه وتعالى",
+   "en": "glorified and exalted is He,"
+  },
+  {
+   "s": 112.0,
+   "e": 117.2,
+   "ar": "وهذا الشرط لا يُستثنى منه أحد",
+   "en": "and no one is excepted from this condition"
+  },
+  {
+   "s": 117.2,
+   "e": 121.4,
+   "ar": "ولا تستثنى منه شفاعة",
+   "en": "and no intercession is excepted from it;"
+  },
+  {
+   "s": 121.4,
+   "e": 124.4,
+   "ar": "والشرط الثاني",
+   "en": "and the second condition"
+  },
+  {
+   "s": 124.4,
+   "e": 127.7,
+   "ar": "رضى الله عن الشافع",
+   "en": "is Allah's pleasure with the intercessor,"
+  },
+  {
+   "s": 127.7,
+   "e": 131.8,
+   "ar": "فإن الله لا يأذن بالشفاعة",
+   "en": "for Allah does not permit intercession"
+  },
+  {
+   "s": 131.8,
+   "e": 135.2,
+   "ar": "إلا لمن رضي عنه",
+   "en": "except for one with whom He is pleased,"
+  },
+  {
+   "s": 135.9,
+   "e": 138.2,
+   "ar": "وهذا الشرط أيضا",
+   "en": "and this condition too"
+  },
+  {
+   "s": 138.2,
+   "e": 142.0,
+   "ar": "لا تستثنى منه شفاعة",
+   "en": "has no intercession excepted from it"
+  },
+  {
+   "s": 142.0,
+   "e": 145.7,
+   "ar": "ولا يستثنى منه أحد",
+   "en": "and no one excepted from it;"
+  },
+  {
+   "s": 145.7,
+   "e": 152.2,
+   "ar": "والشرط الثالث رضى الله عن المشفوع له",
+   "en": "and the third condition is Allah's pleasure with the one interceded for,"
+  },
+  {
+   "s": 152.2,
+   "e": 159.0,
+   "ar": "وقلنا إن المقصود برضى الله عن المشفوع له",
+   "en": "and we said what is meant by Allah's pleasure with the one interceded for"
+  },
+  {
+   "s": 159.0,
+   "e": 163.4,
+   "ar": "أن يكون المشفوع له موحدا",
+   "en": "is that the one interceded for be a monotheist,"
+  },
+  {
+   "s": 163.4,
+   "e": 168.4,
+   "ar": "فالشفاعة لا تنفع المشركين",
+   "en": "for intercession does not benefit polytheists"
+  },
+  {
+   "s": 168.4,
+   "e": 173.1,
+   "ar": "وإنما تنفع الموحدين",
+   "en": "but benefits monotheists,"
+  },
+  {
+   "s": 173.1,
+   "e": 179.9,
+   "ar": "وهذا الشرط تستثنى منه شفاعتان",
+   "en": "and two intercessions are excepted from this condition:"
+  },
+  {
+   "s": 179.9,
+   "e": 185.1,
+   "ar": "الشفاعة الأولى الشفاعة العظمى",
+   "en": "the first intercession, the greatest intercession"
+  },
+  {
+   "s": 185.1,
+   "e": 189.2,
+   "ar": "لفصل القضاء بين الناس",
+   "en": "for judgment among people to begin,"
+  },
+  {
+   "s": 189.2,
+   "e": 194.6,
+   "ar": "فإن هذا ينتفع به المؤمن والكافر",
+   "en": "for from this the believer and the disbeliever benefit,"
+  },
+  {
+   "s": 194.6,
+   "e": 199.5,
+   "ar": "والشفاعة الثانية",
+   "en": "and the second intercession,"
+  },
+  {
+   "s": 199.5,
+   "e": 204.4,
+   "ar": "شفاعة النبي صلى الله عليه وسلم لعمه",
+   "en": "the intercession of the Prophet, peace and blessings be upon him, for his uncle"
+  },
+  {
+   "s": 204.4,
+   "e": 205.9,
+   "ar": "أبي طالب",
+   "en": "Abu Talib"
+  },
+  {
+   "s": 205.9,
+   "e": 209.0,
+   "ar": "أن يخفف عنه العذاب",
+   "en": "that his punishment be lightened."
+  },
+  {
+   "s": 209.0,
+   "e": 214.5,
+   "ar": "وعرفنا أن الشفاعة يوم القيامة",
+   "en": "And we learned that intercession on the Day of Resurrection"
+  },
+  {
+   "s": 214.5,
+   "e": 217.1,
+   "ar": "تنقسم إلى قسمين",
+   "en": "is divided into two categories:"
+  },
+  {
+   "s": 217.1,
+   "e": 220.1,
+   "ar": "شفاعة خاصة",
+   "en": "a special intercession"
+  },
+  {
+   "s": 220.1,
+   "e": 223.9,
+   "ar": "بنبينا صلى الله عليه وسلم",
+   "en": "for our Prophet, peace and blessings be upon him,"
+  },
+  {
+   "s": 223.9,
+   "e": 227.7,
+   "ar": "فلا يشفع فيها أحد",
+   "en": "in which no one intercedes"
+  },
+  {
+   "s": 227.7,
+   "e": 232.0,
+   "ar": "إلا النبي محمد صلى الله عليه وسلم",
+   "en": "except the Prophet Muhammad, peace and blessings be upon him,"
+  },
+  {
+   "s": 232.0,
+   "e": 237.5,
+   "ar": "وهي أربع شفاعات",
+   "en": "and it is four intercessions:"
+  },
+  {
+   "s": 237.5,
+   "e": 244.1,
+   "ar": "الشفاعة الأولى الشفاعة العظمى لفصل القضاء",
+   "en": "the first intercession, the greatest intercession for judgment to begin,"
+  },
+  {
+   "s": 244.1,
+   "e": 253.4,
+   "ar": "والشفاعة الثانية الشفاعة لأهل الجنة بدخول الجنة",
+   "en": "and the second intercession, the intercession for the people of Paradise to enter Paradise,"
+  },
+  {
+   "s": 253.4,
+   "e": 261.3,
+   "ar": "والشفاعة الثالثة شفاعة النبي صلى الله عليه وسلم لعمه أبي طالب",
+   "en": "and the third intercession, the intercession of the Prophet, peace and blessings be upon him, for his uncle Abu Talib"
+  },
+  {
+   "s": 261.3,
+   "e": 264.2,
+   "ar": "الذي مات كافرا",
+   "en": "who died a disbeliever,"
+  },
+  {
+   "s": 264.2,
+   "e": 267.4,
+   "ar": "والشفاعة الرابعة",
+   "en": "and the fourth intercession,"
+  },
+  {
+   "s": 267.4,
+   "e": 271.6,
+   "ar": "شفاعة النبي صلى الله عليه وسلم",
+   "en": "the intercession of the Prophet, peace and blessings be upon him,"
+  },
+  {
+   "s": 271.6,
+   "e": 276.3,
+   "ar": "لمن مات موحدا من أهل المدينة",
+   "en": "for whoever died a monotheist among the people of Madinah."
+  },
+  {
+   "s": 277.1,
+   "e": 280.3,
+   "ar": "وأما القسم الثاني",
+   "en": "And as for the second category,"
+  },
+  {
+   "s": 280.3,
+   "e": 283.3,
+   "ar": "فهو شفاعة عامة",
+   "en": "it is a general intercession"
+  },
+  {
+   "s": 283.3,
+   "e": 286.3,
+   "ar": "تشفع فيها الملائكة",
+   "en": "in which the angels intercede,"
+  },
+  {
+   "s": 286.9,
+   "e": 289.2,
+   "ar": "ويشفع النبيون",
+   "en": "the prophets intercede"
+  },
+  {
+   "s": 289.2,
+   "e": 291.9,
+   "ar": "ويشفع المؤمنون",
+   "en": "and the believers intercede,"
+  },
+  {
+   "s": 291.9,
+   "e": 297.0,
+   "ar": "ولكن النصيب الأعظم منها لنبينا",
+   "en": "but the greatest share of it is for our Prophet,"
+  },
+  {
+   "s": 297.0,
+   "e": 300.5,
+   "ar": "صلى الله عليه وسلم",
+   "en": "peace and blessings be upon him,"
+  },
+  {
+   "s": 300.5,
+   "e": 306.8,
+   "ar": "وهي الشفاعة لمن استحق دخول النار",
+   "en": "and it is the intercession for those who deserve to enter the Fire,"
+  },
+  {
+   "s": 306.8,
+   "e": 310.0,
+   "ar": "من الموحدين العصاه",
+   "en": "of the sinful monotheists,"
+  },
+  {
+   "s": 310.0,
+   "e": 312.2,
+   "ar": "أن لا يدخلها",
+   "en": "that they not enter it"
+  },
+  {
+   "s": 312.2,
+   "e": 319.3,
+   "ar": "أو أن يخرج منها بعد أن دخلها",
+   "en": "or that they come out of it after entering it."
+  },
+  {
+   "s": 319.3,
+   "e": 326.8,
+   "ar": "ونقرأ اليوم ما كتبه شيخ الإسلام رحمه الله",
+   "en": "And today we read what Shaykh al-Islam, may Allah have mercy on him, wrote"
+  },
+  {
+   "s": 326.8,
+   "e": 331.6,
+   "ar": "ونعلق عليه وندلل له",
+   "en": "and comment on it and give evidence for it."
+  },
+  {
+   "s": 331.6,
+   "e": 334.9,
+   "ar": "فيتفضل الإبن نور الدين",
+   "en": "So let our son Nur al-Din,"
+  },
+  {
+   "s": 334.9,
+   "e": 337.3,
+   "ar": "وفقه الله والسامعين",
+   "en": "may Allah grant success to him and to the listeners,"
+  },
+  {
+   "s": 337.3,
+   "e": 339.2,
+   "ar": "يقرأ لنا",
+   "en": "read to us."
+  },
+  {
+   "s": 339.2,
+   "e": 342.4,
+   "ar": "الحمد لله رب العالمين",
+   "en": "Praise be to Allah, Lord of the worlds,"
+  },
+  {
+   "s": 342.4,
+   "e": 345.5,
+   "ar": "الصلاة والسلام على أشرف الأنبياء والمرسلين",
+   "en": "blessings and peace upon the noblest of the prophets and messengers,"
+  },
+  {
+   "s": 345.5,
+   "e": 349.7,
+   "ar": "نبينا محمد على آله وصحبه أجمعين أما بعد",
+   "en": "our Prophet Muhammad, upon his family and all his Companions. To proceed:"
+  },
+  {
+   "s": 349.7,
+   "e": 353.0,
+   "ar": "فاللهم اغفر لنا ولشيخنا والسامعين",
+   "en": "O Allah, forgive us, our shaykh and the listeners."
+  },
+  {
+   "s": 353.0,
+   "e": 359.1,
+   "ar": "قال شيخ الإسلام بن تيمية رحمه الله تعالى في العقيدة الواسطية",
+   "en": "Shaykh al-Islam Ibn Taymiyyah, may Allah the Exalted have mercy on him, said in al-'Aqidah al-Wasitiyyah:"
+  },
+  {
+   "s": 359.1,
+   "e": 362.9,
+   "ar": "وله في القيامة ثلاث شفاعات",
+   "en": "\"And he has three intercessions on the Day of Resurrection."
+  },
+  {
+   "s": 362.9,
+   "e": 369.4,
+   "ar": "أما الشفاعة الأولى فيشفع لأهل الموقف حتى يقضى بينهم",
+   "en": "As for the first intercession, he intercedes for the people of the standing place so that judgment is passed among them,"
+  },
+  {
+   "s": 369.4,
+   "e": 378.3,
+   "ar": "بعد أن يتراجع الأنبياء آدم ونوح وإبراهيم وموسى وعيسى بن مريم عليهم من الله السلام",
+   "en": "after the prophets Adam, Nuh, Ibrahim, Musa and 'Isa ibn Maryam, peace from Allah be upon them, retreat from"
+  },
+  {
+   "s": 378.3,
+   "e": 383.7,
+   "ar": "الشفاعة حتى تنتهي إليه صلى الله عليه وسلم",
+   "en": "the intercession until it reaches him, peace and blessings be upon him.\""
+  },
+  {
+   "s": 383.7,
+   "e": 392.7,
+   "ar": "نعم هذه الشفاعة الأولى لنبينا صلى الله عليه وسلم يوم القيامة",
+   "en": "Yes, this is the first intercession of our Prophet, peace and blessings be upon him, on the Day of Resurrection,"
+  },
+  {
+   "s": 393.2,
+   "e": 401.2,
+   "ar": "وهي الشفاعة العظمى فيشفع في أهل الموقف جميعا",
+   "en": "and it is the greatest intercession, so he intercedes for all the people of the standing place"
+  },
+  {
+   "s": 401.9,
+   "e": 405.2,
+   "ar": "حتى يقضى بينهم",
+   "en": "until judgment is passed among them,"
+  },
+  {
+   "s": 405.8,
+   "e": 412.2,
+   "ar": "بعد أن يتراجع الأنبياء أولو العزم من الرسل",
+   "en": "after the prophets, the resolute messengers, retreat"
+  },
+  {
+   "s": 412.2,
+   "e": 422.0,
+   "ar": "ويعتذرون عن هذه الشفاعة حتى تصل إلى نبينا صلى الله عليه وسلم",
+   "en": "and excuse themselves from this intercession until it reaches our Prophet, peace and blessings be upon him."
+  },
+  {
+   "s": 422.0,
+   "e": 432.1,
+   "ar": "وهذه الشفاعة العظمى والمقام المحمود لنبينا صلى الله عليه وسلم",
+   "en": "And this greatest intercession and Praised Station is for our Prophet, peace and blessings be upon him,"
+  },
+  {
+   "s": 432.1,
+   "e": 438.6,
+   "ar": "وينتفع بها كل الناس مؤمنهم وكافرهم",
+   "en": "and all people benefit from it, their believers and their disbelievers,"
+  },
+  {
+   "s": 438.6,
+   "e": 444.6,
+   "ar": "فهي أعظم الشفاعات نفعاً",
+   "en": "so it is the greatest of intercessions in benefit,"
+  },
+  {
+   "s": 444.6,
+   "e": 447.2,
+   "ar": "وقد أجمع عليها المسلمون",
+   "en": "and the Muslims are united upon it."
+  },
+  {
+   "s": 447.2,
+   "e": 452.9,
+   "ar": "وقد جاء في حديث أبي هريرة رضي الله عنه",
+   "en": "And it came in the hadith of Abu Hurayrah, may Allah be pleased with him,"
+  },
+  {
+   "s": 452.9,
+   "e": 457.9,
+   "ar": "أن رسول الله صلى الله عليه وسلم أتي بلحم",
+   "en": "that the Messenger of Allah, peace and blessings be upon him, was brought meat"
+  },
+  {
+   "s": 457.9,
+   "e": 461.9,
+   "ar": "فرفع إليه الذراع",
+   "en": "and the foreleg was raised to him,"
+  },
+  {
+   "s": 461.9,
+   "e": 464.5,
+   "ar": "وكانت تعجبه",
+   "en": "and it pleased him,"
+  },
+  {
+   "s": 464.5,
+   "e": 471.2,
+   "ar": "كانت لحمة الذراع تعجب النبي صلى الله عليه وسلم ويحبها",
+   "en": "the meat of the foreleg pleased the Prophet, peace and blessings be upon him, and he loved it,"
+  },
+  {
+   "s": 471.2,
+   "e": 474.7,
+   "ar": "فنهش منها نهشة",
+   "en": "so he took a bite of it"
+  },
+  {
+   "s": 474.7,
+   "e": 482.1,
+   "ar": "ثم قال أنا سيد الناس يوم القيامة",
+   "en": "then said, \"I am the master of the people on the Day of Resurrection."
+  },
+  {
+   "s": 482.6,
+   "e": 487.1,
+   "ar": "وهل تدرون مما ذلك؟",
+   "en": "And do you know why that is?"
+  },
+  {
+   "s": 487.1,
+   "e": 494.1,
+   "ar": "يجمع الله الناس الأولين والآخرين في صعيد واحد",
+   "en": "Allah will gather the people, the first and the last, on one plain,"
+  },
+  {
+   "s": 494.1,
+   "e": 500.0,
+   "ar": "يسمعهم الداعي وينفذهم البصر",
+   "en": "so that the caller can make them hear and the sight can penetrate them,"
+  },
+  {
+   "s": 500.0,
+   "e": 513.1,
+   "ar": "وتدن الشمس فيبلغ الناس من الغم والكرض ما لا يطيقون ولا يحتملون",
+   "en": "and the sun will draw near, and the people will reach from distress and affliction what they cannot bear or endure."
+  },
+  {
+   "s": 513.1,
+   "e": 519.1,
+   "ar": "فيقول الناس ألا ترون ما قد بلغكم",
+   "en": "The people will say, 'Do you not see what has reached you?"
+  },
+  {
+   "s": 519.1,
+   "e": 524.5,
+   "ar": "ألا تنظرون من يشفع لكم إلى ربكم",
+   "en": "Will you not look for someone to intercede for you with your Lord?'"
+  },
+  {
+   "s": 524.5,
+   "e": 528.1,
+   "ar": "فيقول بعض الناس لبعض",
+   "en": "Some of the people will say to others,"
+  },
+  {
+   "s": 528.1,
+   "e": 530.7,
+   "ar": "عليكم بآدم",
+   "en": "'Go to Adam.'"
+  },
+  {
+   "s": 530.7,
+   "e": 534.7,
+   "ar": "فيأتون آدم عليه السلام",
+   "en": "So they will come to Adam, peace be upon him,"
+  },
+  {
+   "s": 534.7,
+   "e": 536.9,
+   "ar": "فيقولون له",
+   "en": "and say to him,"
+  },
+  {
+   "s": 536.9,
+   "e": 538.9,
+   "ar": "أنت أبو البشر",
+   "en": "'You are the father of mankind;"
+  },
+  {
+   "s": 538.9,
+   "e": 541.9,
+   "ar": "خلقك الله بيده",
+   "en": "Allah created you with His hand"
+  },
+  {
+   "s": 541.9,
+   "e": 545.1,
+   "ar": "ونفخ فيك من روحه",
+   "en": "and breathed into you of His spirit"
+  },
+  {
+   "s": 545.1,
+   "e": 549.4,
+   "ar": "وأمر الملائكة فسجدوا لك",
+   "en": "and commanded the angels so they prostrated to you;"
+  },
+  {
+   "s": 549.4,
+   "e": 552.2,
+   "ar": "اشفع لنا إلى ربك",
+   "en": "intercede for us with your Lord."
+  },
+  {
+   "s": 552.2,
+   "e": 554.7,
+   "ar": "ألا ترى إلى ما نحن فيه",
+   "en": "Do you not see what we are in?"
+  },
+  {
+   "s": 554.7,
+   "e": 557.6,
+   "ar": "ألا ترى إلى ما قد بلغنا",
+   "en": "Do you not see what has reached us?'"
+  },
+  {
+   "s": 557.6,
+   "e": 561.3,
+   "ar": "فيقول آدم عليه السلام",
+   "en": "Adam, peace be upon him, will say:"
+  },
+  {
+   "s": 561.3,
+   "e": 567.0,
+   "ar": "إن ربي قد غضب اليوم غضبا لم يغضب قبله مثله",
+   "en": "'My Lord is angry today with an anger the like of which He has never been angry before"
+  },
+  {
+   "s": 567.0,
+   "e": 570.2,
+   "ar": "ولن يغضب بعده مثله",
+   "en": "and will never be angry after.'"
+  },
+  {
+   "s": 570.2,
+   "e": 571.8,
+   "ar": "نعوذ بالله من غضب الله",
+   "en": "We seek refuge in Allah from the anger of Allah."
+  },
+  {
+   "s": 571.8,
+   "e": 577.9,
+   "ar": "وإنه قد نهاني عن الشجرة فعصيته",
+   "en": "'And He forbade me from the tree and I disobeyed Him."
+  },
+  {
+   "s": 577.9,
+   "e": 583.2,
+   "ar": "نفسي نفسي نفسي",
+   "en": "Myself, myself, myself!'"
+  },
+  {
+   "s": 583.2,
+   "e": 585.4,
+   "ar": "هذا نبي من أنبياء الله",
+   "en": "This is a prophet of the prophets of Allah,"
+  },
+  {
+   "s": 585.4,
+   "e": 587.0,
+   "ar": "أبو البشر",
+   "en": "the father of mankind,"
+  },
+  {
+   "s": 587.0,
+   "e": 590.4,
+   "ar": "يقول في ذاك الموقف نفسي",
+   "en": "saying in that stand \"myself,\""
+  },
+  {
+   "s": 590.4,
+   "e": 593.2,
+   "ar": "نفسي نفسي",
+   "en": "\"myself, myself,\""
+  },
+  {
+   "s": 594.3,
+   "e": 596.0,
+   "ar": "اذهبوا إلى غيري",
+   "en": "'Go to someone other than me;"
+  },
+  {
+   "s": 596.0,
+   "e": 598.7,
+   "ar": "اذهبوا إلى نوش",
+   "en": "go to Nuh.'"
+  },
+  {
+   "s": 598.7,
+   "e": 602.3,
+   "ar": "فيأتون نوحا عليه السلام",
+   "en": "So they will come to Nuh, peace be upon him,"
+  },
+  {
+   "s": 602.3,
+   "e": 603.4,
+   "ar": "فيقولون",
+   "en": "and say,"
+  },
+  {
+   "s": 603.4,
+   "e": 607.9,
+   "ar": "يا نوح إنك أنت أول الرسل",
+   "en": "'O Nuh, you are the first of the messengers"
+  },
+  {
+   "s": 607.9,
+   "e": 610.3,
+   "ar": "إلى أهل الأرض",
+   "en": "to the people of the earth"
+  },
+  {
+   "s": 610.3,
+   "e": 615.2,
+   "ar": "وقد سمات الله عبدا شكورا",
+   "en": "and Allah named you a grateful servant;"
+  },
+  {
+   "s": 615.2,
+   "e": 618.5,
+   "ar": "اشفع لنا إلى ربك",
+   "en": "intercede for us with your Lord."
+  },
+  {
+   "s": 618.5,
+   "e": 621.4,
+   "ar": "ألا ترى إلى ما نحن فيه",
+   "en": "Do you not see what we are in?'"
+  },
+  {
+   "s": 621.4,
+   "e": 632.4,
+   "ar": "فيقول إن ربي عز وجل قد غضب اليوم غضبا لم يغضب قبله مثله",
+   "en": "He will say, 'My Lord, the Mighty and Majestic, is angry today with an anger the like of which He has never been angry before"
+  },
+  {
+   "s": 632.4,
+   "e": 635.7,
+   "ar": "ولن يغضب بعده مثله",
+   "en": "and will never be angry after,"
+  },
+  {
+   "s": 635.7,
+   "e": 641.9,
+   "ar": "وإنه قد كانت لي دعوة دعوتها على قومي",
+   "en": "and I had a supplication I made against my people."
+  },
+  {
+   "s": 641.9,
+   "e": 646.2,
+   "ar": "نفسي نفسي نفسي",
+   "en": "Myself, myself, myself!"
+  },
+  {
+   "s": 646.2,
+   "e": 649.0,
+   "ar": "اذهبوا إلى غيري",
+   "en": "Go to someone other than me;"
+  },
+  {
+   "s": 649.0,
+   "e": 651.9,
+   "ar": "اذهبوا إلى إبراهيم",
+   "en": "go to Ibrahim.'"
+  },
+  {
+   "s": 651.9,
+   "e": 655.9,
+   "ar": "فيأتون إبراهيم عليه السلام",
+   "en": "So they will come to Ibrahim, peace be upon him,"
+  },
+  {
+   "s": 655.9,
+   "e": 658.2,
+   "ar": "فيقولون يا إبراهيم",
+   "en": "and say, 'O Ibrahim,"
+  },
+  {
+   "s": 658.2,
+   "e": 662.4,
+   "ar": "أنت نبي الله وخليله من أهل الأرض",
+   "en": "you are the Prophet of Allah and His close friend from among the people of the earth;"
+  },
+  {
+   "s": 662.4,
+   "e": 664.9,
+   "ar": "اشفع لنا إلى ربك",
+   "en": "intercede for us with your Lord."
+  },
+  {
+   "s": 664.9,
+   "e": 667.6,
+   "ar": "ألا ترى إلى ما نحن فيه",
+   "en": "Do you not see what we are in?'"
+  },
+  {
+   "s": 667.6,
+   "e": 674.5,
+   "ar": "فيقول لهم إن ربي قد غضب اليوم غضبا لم يغضب قبله مثله",
+   "en": "He will say to them, 'My Lord is angry today with an anger the like of which He has never been angry before"
+  },
+  {
+   "s": 674.5,
+   "e": 677.7,
+   "ar": "ولن يغضب بعده مثله",
+   "en": "and will never be angry after,"
+  },
+  {
+   "s": 677.7,
+   "e": 682.4,
+   "ar": "وإني كنت كذبت ثلاث كذبات",
+   "en": "and I told three lies."
+  },
+  {
+   "s": 682.4,
+   "e": 689.0,
+   "ar": "نفسي نفسي نفسي",
+   "en": "Myself, myself, myself!"
+  },
+  {
+   "s": 689.0,
+   "e": 690.8,
+   "ar": "اذهبوا إلى غيري",
+   "en": "Go to someone other than me;"
+  },
+  {
+   "s": 690.8,
+   "e": 693.3,
+   "ar": "اذهبوا إلى موسى",
+   "en": "go to Musa.'"
+  },
+  {
+   "s": 693.3,
+   "e": 696.7,
+   "ar": "فيأتون موسى فيقولون",
+   "en": "So they will come to Musa and say,"
+  },
+  {
+   "s": 696.7,
+   "e": 700.1,
+   "ar": "يا موسى أنت رسول الله",
+   "en": "'O Musa, you are the Messenger of Allah;"
+  },
+  {
+   "s": 700.1,
+   "e": 705.6,
+   "ar": "فاضلك الله برسالته وبكلامه على الناس",
+   "en": "Allah favored you with His message and His speech over the people;"
+  },
+  {
+   "s": 705.6,
+   "e": 708.2,
+   "ar": "اشفع لنا إلى ربك",
+   "en": "intercede for us with your Lord."
+  },
+  {
+   "s": 708.2,
+   "e": 711.5,
+   "ar": "ألا ترى إلى ما نحن فيه",
+   "en": "Do you not see what we are in?'"
+  },
+  {
+   "s": 711.5,
+   "e": 717.8,
+   "ar": "فيقول إن ربي قد غضب اليوم غضبا لم يغضب قبله مثله",
+   "en": "He will say, 'My Lord is angry today with an anger the like of which He has never been angry before"
+  },
+  {
+   "s": 717.8,
+   "e": 721.4,
+   "ar": "ولن يغضب بعده مثله",
+   "en": "and will never be angry after,"
+  },
+  {
+   "s": 721.4,
+   "e": 726.1,
+   "ar": "وإني قد قتلت نفسا لم أمر بقتلها",
+   "en": "and I killed a soul I was not commanded to kill."
+  },
+  {
+   "s": 726.1,
+   "e": 730.9,
+   "ar": "نفسي نفسي نفسي",
+   "en": "Myself, myself, myself!"
+  },
+  {
+   "s": 730.9,
+   "e": 733.3,
+   "ar": "اذهبوا إلى غيري",
+   "en": "Go to someone other than me;"
+  },
+  {
+   "s": 733.3,
+   "e": 737.3,
+   "ar": "اذهبوا إلى عيسى بن مريم",
+   "en": "go to 'Isa ibn Maryam.'"
+  },
+  {
+   "s": 737.3,
+   "e": 740.8,
+   "ar": "فيأتون عيسى فيقولون",
+   "en": "So they will come to 'Isa and say,"
+  },
+  {
+   "s": 740.8,
+   "e": 744.6,
+   "ar": "يا عيسى أنت رسول الله",
+   "en": "'O 'Isa, you are the Messenger of Allah"
+  },
+  {
+   "s": 744.6,
+   "e": 749.3,
+   "ar": "وكلمته ألقاها إلى مريم وروح منه",
+   "en": "and His word which He cast to Maryam and a spirit from Him,"
+  },
+  {
+   "s": 752.0,
+   "e": 755.0,
+   "ar": "وكلمت الناس في المهد صبيا",
+   "en": "and you spoke to people in the cradle as an infant;"
+  },
+  {
+   "s": 755.0,
+   "e": 757.6,
+   "ar": "اشفع لنا إلى ربك",
+   "en": "intercede for us with your Lord."
+  },
+  {
+   "s": 757.6,
+   "e": 760.5,
+   "ar": "ألا ترى إلى ما نحن فيه",
+   "en": "Do you not see what we are in?'"
+  },
+  {
+   "s": 760.5,
+   "e": 763.3,
+   "ar": "فيقول عيسى عليه السلام",
+   "en": "'Isa, peace be upon him, will say:"
+  },
+  {
+   "s": 763.3,
+   "e": 768.4,
+   "ar": "إن ربي قد غضب اليوم غضبا",
+   "en": "'My Lord is angry today with an anger"
+  },
+  {
+   "s": 768.4,
+   "e": 771.1,
+   "ar": "لم يغضب قبله مثله",
+   "en": "the like of which He has never been angry before"
+  },
+  {
+   "s": 771.1,
+   "e": 775.7,
+   "ar": "ولن يغضب بعده مثله",
+   "en": "and will never be angry after,'"
+  },
+  {
+   "s": 775.7,
+   "e": 778.2,
+   "ar": "ولم يذكر ذنبا",
+   "en": "and he did not mention a sin,"
+  },
+  {
+   "s": 778.2,
+   "e": 781.4,
+   "ar": "نفسي نفسي نفسي",
+   "en": "'myself, myself, myself!"
+  },
+  {
+   "s": 781.4,
+   "e": 783.4,
+   "ar": "اذهبوا إلى غيري",
+   "en": "Go to someone other than me;"
+  },
+  {
+   "s": 783.4,
+   "e": 786.1,
+   "ar": "اذهبوا إلى محمد",
+   "en": "go to Muhammad.'"
+  },
+  {
+   "s": 786.1,
+   "e": 790.9,
+   "ar": "فيأتون محمدا صلى الله عليه وسلم",
+   "en": "So they will come to Muhammad, peace and blessings be upon him,"
+  },
+  {
+   "s": 790.9,
+   "e": 796.2,
+   "ar": "فيقولون يا محمد أنت رسول الله",
+   "en": "and say, 'O Muhammad, you are the Messenger of Allah"
+  },
+  {
+   "s": 796.2,
+   "e": 798.9,
+   "ar": "وخاتم الأنبياء",
+   "en": "and the seal of the prophets,"
+  },
+  {
+   "s": 798.9,
+   "e": 804.2,
+   "ar": "وقد غفر الله لك ما تقدم من ذنبك وما تأخر",
+   "en": "and Allah has forgiven you what came before of your sin and what will come after;"
+  },
+  {
+   "s": 804.2,
+   "e": 807.4,
+   "ar": "اشفع لنا إلى ربك",
+   "en": "intercede for us with your Lord."
+  },
+  {
+   "s": 807.4,
+   "e": 810.5,
+   "ar": "ألا ترى إلى ما نحن فيه",
+   "en": "Do you not see what we are in?'\""
+  },
+  {
+   "s": 810.5,
+   "e": 813.1,
+   "ar": "يقول صلى الله عليه وسلم",
+   "en": "He, peace and blessings be upon him, says:"
+  },
+  {
+   "s": 813.1,
+   "e": 815.3,
+   "ar": "فأنطلقوا",
+   "en": "\"So I set out"
+  },
+  {
+   "s": 815.3,
+   "e": 817.8,
+   "ar": "فآتي تحت العرش",
+   "en": "and come under the Throne"
+  },
+  {
+   "s": 817.8,
+   "e": 822.1,
+   "ar": "فأقع ساجدا لربي عز وجل",
+   "en": "and fall in prostration to my Lord, the Mighty and Majestic,"
+  },
+  {
+   "s": 822.1,
+   "e": 826.5,
+   "ar": "ثم يفتح الله علي من محامده",
+   "en": "then Allah opens to me of His praises"
+  },
+  {
+   "s": 826.5,
+   "e": 830.1,
+   "ar": "وحسن الثناء عليه شيئا",
+   "en": "and beautiful commendation of Him something"
+  },
+  {
+   "s": 830.1,
+   "e": 833.5,
+   "ar": "لم يفتح على أحد قبلي",
+   "en": "that He did not open to anyone before me."
+  },
+  {
+   "s": 833.5,
+   "e": 839.4,
+   "ar": "ثم يقال يا محمد ارفع رأسك",
+   "en": "Then it is said, 'O Muhammad, raise your head;"
+  },
+  {
+   "s": 839.4,
+   "e": 843.7,
+   "ar": "سلتعطه واشفع تشفع",
+   "en": "ask and you will be given, intercede and you will be granted intercession,'\""
+  },
+  {
+   "s": 843.7,
+   "e": 845.9,
+   "ar": "متفق عليه",
+   "en": "agreed upon."
+  },
+  {
+   "s": 845.9,
+   "e": 850.8,
+   "ar": "فيأتي نبينا صلى الله عليه وسلم",
+   "en": "So our Prophet, peace and blessings be upon him, comes"
+  },
+  {
+   "s": 850.8,
+   "e": 853.1,
+   "ar": "فيسجد تحت عرش الرحمن",
+   "en": "and prostrates under the Throne of the Most Merciful"
+  },
+  {
+   "s": 853.1,
+   "e": 856.4,
+   "ar": "تذللا لله عز وجل",
+   "en": "in humility to Allah the Mighty and Majestic,"
+  },
+  {
+   "s": 856.4,
+   "e": 858.3,
+   "ar": "ويحمد الله",
+   "en": "and praises Allah"
+  },
+  {
+   "s": 858.3,
+   "e": 860.1,
+   "ar": "ويثني عليه",
+   "en": "and glorifies Him"
+  },
+  {
+   "s": 860.1,
+   "e": 863.4,
+   "ar": "ويبقى طويلة",
+   "en": "and remains for a long time"
+  },
+  {
+   "s": 863.4,
+   "e": 866.5,
+   "ar": "حتى يأذن الله له بالشفاعة",
+   "en": "until Allah permits him to intercede,"
+  },
+  {
+   "s": 866.5,
+   "e": 871.2,
+   "ar": "فيشفع للناس",
+   "en": "then he intercedes for the people."
+  },
+  {
+   "s": 871.2,
+   "e": 875.2,
+   "ar": "وعن ابن عمر رضي الله عنهما",
+   "en": "And from Ibn 'Umar, may Allah be pleased with them both,"
+  },
+  {
+   "s": 875.2,
+   "e": 883.2,
+   "ar": "أنه قال إن الناس يصيرون يوم القيامة جثاً",
+   "en": "he said: On the Day of Resurrection people become kneeling groups,"
+  },
+  {
+   "s": 884.3,
+   "e": 886.2,
+   "ar": "كل أمة تتبع نبيها",
+   "en": "each nation following its prophet,"
+  },
+  {
+   "s": 886.8,
+   "e": 891.2,
+   "ar": "يقولون يا فلان اشفع",
+   "en": "saying, \"O so-and-so, intercede,"
+  },
+  {
+   "s": 891.2,
+   "e": 894.1,
+   "ar": "يا فلان اشفع",
+   "en": "O so-and-so, intercede,\""
+  },
+  {
+   "s": 894.1,
+   "e": 899.3,
+   "ar": "حتى تنتهي الشفاعة إلى النبي صلى الله عليه وسلم",
+   "en": "until the intercession ends with the Prophet, peace and blessings be upon him,"
+  },
+  {
+   "s": 899.3,
+   "e": 906.3,
+   "ar": "فذلك يوم يبعثه الله المقام المحمود",
+   "en": "and that is the day Allah raises him to the Praised Station,"
+  },
+  {
+   "s": 906.3,
+   "e": 910.7,
+   "ar": "رواه البخاري في الصحيح",
+   "en": "narrated by al-Bukhari in the Sahih."
+  },
+  {
+   "s": 910.7,
+   "e": 918.2,
+   "ar": "فهذه الشفاعة الأولى لنبينا صلى الله عليه وسلم",
+   "en": "So this is the first intercession of our Prophet, peace and blessings be upon him."
+  },
+  {
+   "s": 918.2,
+   "e": 923.0,
+   "ar": "قال رحمه الله وأما الشفاعة الثانية",
+   "en": "He, may Allah have mercy on him, said: \"And as for the second intercession,"
+  },
+  {
+   "s": 923.0,
+   "e": 926.8,
+   "ar": "فيشفع في أهل الجنة أن يدخل الجنة",
+   "en": "he intercedes for the people of Paradise that they enter Paradise,"
+  },
+  {
+   "s": 926.8,
+   "e": 929.5,
+   "ar": "وهاتان الشفاعتان خاصتان له",
+   "en": "and these two intercessions are special to him.\""
+  },
+  {
+   "s": 929.5,
+   "e": 934.6,
+   "ar": "نعم هذه الشفاعة الثانية",
+   "en": "Yes, this second intercession,"
+  },
+  {
+   "s": 934.6,
+   "e": 939.2,
+   "ar": "وذلك أن أهل الجنة",
+   "en": "and that is that the people of Paradise,"
+  },
+  {
+   "s": 939.2,
+   "e": 944.0,
+   "ar": "إذا اجتازوا الصراط",
+   "en": "when they have crossed the Sirat"
+  },
+  {
+   "s": 944.0,
+   "e": 949.0,
+   "ar": "ووقفوا في القناة",
+   "en": "and stood at the arch"
+  },
+  {
+   "s": 949.7,
+   "e": 954.0,
+   "ar": "وهذبوا ونقوا",
+   "en": "and been refined and purified,"
+  },
+  {
+   "s": 954.0,
+   "e": 957.5,
+   "ar": "لا يدخلون الجنة",
+   "en": "do not enter Paradise"
+  },
+  {
+   "s": 957.5,
+   "e": 963.7,
+   "ar": "حتى يشفع لهم محمد صلى الله عليه وسلم",
+   "en": "until Muhammad, peace and blessings be upon him, intercedes for them."
+  },
+  {
+   "s": 963.7,
+   "e": 968.4,
+   "ar": "فعن أنس بن مالك رضي الله عنه قال",
+   "en": "From Anas ibn Malik, may Allah be pleased with him, he said:"
+  },
+  {
+   "s": 968.4,
+   "e": 971.5,
+   "ar": "قال النبي صلى الله عليه وسلم",
+   "en": "The Prophet, peace and blessings be upon him, said:"
+  },
+  {
+   "s": 972.1,
+   "e": 976.3,
+   "ar": "أنا أول شفيع في الجنة",
+   "en": "\"I am the first intercessor in Paradise;"
+  },
+  {
+   "s": 976.3,
+   "e": 981.5,
+   "ar": "لم يصدق نبي من الأنبياء ما صدقت",
+   "en": "no prophet of the prophets was believed as I was believed,"
+  },
+  {
+   "s": 981.5,
+   "e": 984.5,
+   "ar": "وإن من الأنبياء نبيا",
+   "en": "and among the prophets is a prophet"
+  },
+  {
+   "s": 984.5,
+   "e": 990.9,
+   "ar": "ما يصدقه من أمته إلا رجل واحد",
+   "en": "who was believed by only one man of his nation,\""
+  },
+  {
+   "s": 990.9,
+   "e": 993.6,
+   "ar": "رواه مسلم في الصحيح",
+   "en": "narrated by Muslim in the Sahih."
+  },
+  {
+   "s": 993.6,
+   "e": 996.6,
+   "ar": "الأنبياء عليهم السلام",
+   "en": "The prophets, peace be upon them,"
+  },
+  {
+   "s": 996.6,
+   "e": 999.6,
+   "ar": "بعثهم الله",
+   "en": "were sent by Allah"
+  },
+  {
+   "s": 999.6,
+   "e": 1004.7,
+   "ar": "وبلغوا ما بعثوا به",
+   "en": "and conveyed what they were sent with"
+  },
+  {
+   "s": 1004.7,
+   "e": 1006.1,
+   "ar": "واجتهدوا",
+   "en": "and strove,"
+  },
+  {
+   "s": 1007.0,
+   "e": 1013.0,
+   "ar": "لكن من الأنبياء من لا يصدقه أحد",
+   "en": "but among the prophets are those whom no one believes,"
+  },
+  {
+   "s": 1013.0,
+   "e": 1017.4,
+   "ar": "ومن الأنبياء من يصدقه واحد",
+   "en": "and among the prophets are those whom one believes,"
+  },
+  {
+   "s": 1017.4,
+   "e": 1022.1,
+   "ar": "ومن الأنبياء من يصدقه اثنان وهكذا",
+   "en": "and among the prophets are those whom two believe, and so on."
+  },
+  {
+   "s": 1022.1,
+   "e": 1025.1,
+   "ar": "ولذلك يا إخوة",
+   "en": "And for that, brothers,"
+  },
+  {
+   "s": 1025.1,
+   "e": 1028.2,
+   "ar": "الكثرة ليست علامة الحق",
+   "en": "multitude is not a sign of truth;"
+  },
+  {
+   "s": 1028.2,
+   "e": 1031.7,
+   "ar": "وإنما علامة الحق",
+   "en": "the sign of truth"
+  },
+  {
+   "s": 1031.7,
+   "e": 1034.6,
+   "ar": "أن تكون على نور من الله",
+   "en": "is that you be upon light from Allah,"
+  },
+  {
+   "s": 1034.6,
+   "e": 1037.4,
+   "ar": "أن تكون",
+   "en": "that you be"
+  },
+  {
+   "s": 1037.4,
+   "e": 1041.0,
+   "ar": "متمسكا بكتاب الله",
+   "en": "holding fast to the Book of Allah,"
+  },
+  {
+   "s": 1041.0,
+   "e": 1047.7,
+   "ar": "سائراً على سنة رسول الله صلى الله عليه وسلم",
+   "en": "walking on the Sunnah of the Messenger of Allah, peace and blessings be upon him,"
+  },
+  {
+   "s": 1047.7,
+   "e": 1055.8,
+   "ar": "فاهماً دين الله بفهم صحابة رسول الله صلى الله عليه وسلم",
+   "en": "understanding the religion of Allah with the understanding of the Companions of the Messenger of Allah, peace and blessings be upon him;"
+  },
+  {
+   "s": 1055.8,
+   "e": 1060.8,
+   "ar": "فلا حجة في كثرة الناس على شيء",
+   "en": "so there is no proof in the multitude of people for anything."
+  },
+  {
+   "s": 1060.8,
+   "e": 1073.5,
+   "ar": "والنبي صلى الله عليه وسلم هو أكثر الأنبياء تصديقاً",
+   "en": "And the Prophet, peace and blessings be upon him, is the prophet with the most believers,"
+  },
+  {
+   "s": 1073.5,
+   "e": 1094.0,
+   "ar": "فأمته صلى الله عليه وسلم هي أكثر الأمم وهو الشفيع في الجنة صلى الله عليه وسلم",
+   "en": "so his Ummah, peace and blessings be upon him, is the largest of nations and he is the intercessor in Paradise, peace and blessings be upon him."
+  },
+  {
+   "s": 1094.0,
+   "e": 1102.0,
+   "ar": "وعن أبي هريرة رضي الله عنه وحذيفة رضي الله عنه قال",
+   "en": "And from Abu Hurayrah, may Allah be pleased with him, and Hudhayfah, may Allah be pleased with him, he said:"
+  },
+  {
+   "s": 1102.0,
+   "e": 1107.3,
+   "ar": "قال رسول الله صلى الله عليه وسلم",
+   "en": "The Messenger of Allah, peace and blessings be upon him, said:"
+  },
+  {
+   "s": 1107.3,
+   "e": 1111.9,
+   "ar": "يجمع الله تبارك وتعالى الناس",
+   "en": "\"Allah, blessed and exalted is He, will gather the people,"
+  },
+  {
+   "s": 1111.9,
+   "e": 1115.8,
+   "ar": "فيقوم المؤمنون",
+   "en": "and the believers will stand,\""
+  },
+  {
+   "s": 1115.8,
+   "e": 1118.8,
+   "ar": "أي يخلص المؤمنون من الكفار",
+   "en": "meaning the believers are separated from the disbelievers,"
+  },
+  {
+   "s": 1118.8,
+   "e": 1125.0,
+   "ar": "حتى تزلف لهم الجنة",
+   "en": "\"until Paradise is brought near to them,\""
+  },
+  {
+   "s": 1125.6,
+   "e": 1128.3,
+   "ar": "أي حتى تقرب لهم الجنة",
+   "en": "meaning until Paradise is brought close to them,"
+  },
+  {
+   "s": 1128.3,
+   "e": 1130.4,
+   "ar": "وذلك باجتيازهم الصراط",
+   "en": "and that is by their crossing the Sirat"
+  },
+  {
+   "s": 1130.4,
+   "e": 1133.1,
+   "ar": "والقنطرة",
+   "en": "and the arch,"
+  },
+  {
+   "s": 1133.1,
+   "e": 1137.7,
+   "ar": "فيأتون آدم",
+   "en": "\"so they come to Adam,"
+  },
+  {
+   "s": 1137.7,
+   "e": 1140.2,
+   "ar": "عليه السلام",
+   "en": "peace be upon him,"
+  },
+  {
+   "s": 1140.2,
+   "e": 1145.9,
+   "ar": "فيقولون يا أبانا استفتح لنا الجنة",
+   "en": "and say, 'O our father, open Paradise for us,'\""
+  },
+  {
+   "s": 1145.9,
+   "e": 1152.0,
+   "ar": "يعني أطلب من ربنا أن يفتح لنا الجنة",
+   "en": "meaning ask our Lord to open Paradise for us,"
+  },
+  {
+   "s": 1152.0,
+   "e": 1162.1,
+   "ar": "فيقول وهل أخرجكم من الجنة إلا خطيئة أبيكم آدم",
+   "en": "\"he says, 'Was it not the sin of your father Adam that took you out of Paradise?"
+  },
+  {
+   "s": 1162.1,
+   "e": 1165.2,
+   "ar": "لست بصاحب ذلك",
+   "en": "I am not the one for that;"
+  },
+  {
+   "s": 1165.2,
+   "e": 1169.9,
+   "ar": "اذهبوا إلى ابني إبراهيم",
+   "en": "go to my son Ibrahim,"
+  },
+  {
+   "s": 1169.9,
+   "e": 1172.7,
+   "ar": "خليل الله",
+   "en": "the close friend of Allah.'"
+  },
+  {
+   "s": 1172.7,
+   "e": 1176.7,
+   "ar": "فيقول إبراهيم عليه السلام",
+   "en": "Ibrahim, peace be upon him, says,"
+  },
+  {
+   "s": 1176.7,
+   "e": 1179.8,
+   "ar": "لست بصاحب ذلك",
+   "en": "'I am not the one for that;"
+  },
+  {
+   "s": 1179.8,
+   "e": 1186.5,
+   "ar": "اعمدوا إلى موسى صلى الله عليه وسلم",
+   "en": "go to Musa, peace and blessings be upon him,"
+  },
+  {
+   "s": 1186.5,
+   "e": 1190.2,
+   "ar": "الذي كلمه الله تكليما",
+   "en": "to whom Allah spoke directly.'"
+  },
+  {
+   "s": 1190.2,
+   "e": 1194.6,
+   "ar": "فيأتون موسى صلى الله عليه وسلم",
+   "en": "So they come to Musa, peace and blessings be upon him,"
+  },
+  {
+   "s": 1194.6,
+   "e": 1197.9,
+   "ar": "فيقول لست بصاحب ذلك",
+   "en": "and he says, 'I am not the one for that;"
+  },
+  {
+   "s": 1197.9,
+   "e": 1200.8,
+   "ar": "اذهبوا إلى عيسى",
+   "en": "go to 'Isa,"
+  },
+  {
+   "s": 1200.8,
+   "e": 1204.0,
+   "ar": "كلمة الله وروحه",
+   "en": "the word of Allah and His spirit.'"
+  },
+  {
+   "s": 1204.0,
+   "e": 1208.2,
+   "ar": "فيقول عيسى صلى الله عليه وسلم",
+   "en": "'Isa, peace and blessings be upon him, says,"
+  },
+  {
+   "s": 1208.2,
+   "e": 1210.5,
+   "ar": "لست بصاحب ذلك",
+   "en": "'I am not the one for that.'"
+  },
+  {
+   "s": 1210.5,
+   "e": 1215.3,
+   "ar": "فيأتون محمدا صلى الله عليه وسلم",
+   "en": "So they come to Muhammad, peace and blessings be upon him,"
+  },
+  {
+   "s": 1215.3,
+   "e": 1216.4,
+   "ar": "فيقوم",
+   "en": "and he stands"
+  },
+  {
+   "s": 1216.4,
+   "e": 1226.4,
+   "ar": "فيقذن له صلى الله عليه وسلم",
+   "en": "and is permitted, peace and blessings be upon him,\""
+  },
+  {
+   "s": 1226.4,
+   "e": 1230.5,
+   "ar": "رواه مسلم في الصحيح",
+   "en": "narrated by Muslim in the Sahih."
+  },
+  {
+   "s": 1230.5,
+   "e": 1236.9,
+   "ar": "ثم يأتي صلى الله عليه وسلم باب الجنة",
+   "en": "Then he, peace and blessings be upon him, comes to the door of Paradise"
+  },
+  {
+   "s": 1236.9,
+   "e": 1243.6,
+   "ar": "فيقرعه كما تقدم معنا",
+   "en": "and knocks on it as preceded with us."
+  },
+  {
+   "s": 1243.6,
+   "e": 1251.7,
+   "ar": "وهتان الشفاعتان خاصتان لنبينا صلى الله عليه وسلم",
+   "en": "And these two intercessions are special to our Prophet, peace and blessings be upon him,"
+  },
+  {
+   "s": 1251.7,
+   "e": 1256.1,
+   "ar": "وكلاهما من المقام المحمود",
+   "en": "and both are part of the Praised Station"
+  },
+  {
+   "s": 1256.1,
+   "e": 1260.6,
+   "ar": "الذي يتأخر عنه الأنبياء",
+   "en": "from which the prophets hold back"
+  },
+  {
+   "s": 1260.6,
+   "e": 1266.5,
+   "ar": "ويتقدم له محمد صلى الله عليه وسلم",
+   "en": "and Muhammad, peace and blessings be upon him, steps forward for it."
+  },
+  {
+   "s": 1266.5,
+   "e": 1271.6,
+   "ar": "وقد جاء الجمع بينهما في صحيح البخاري",
+   "en": "And the combination of the two came in Sahih al-Bukhari:"
+  },
+  {
+   "s": 1272.2,
+   "e": 1277.6,
+   "ar": "إن الشمس تدنو يوم القيامة",
+   "en": "\"The sun will draw near on the Day of Resurrection"
+  },
+  {
+   "s": 1277.6,
+   "e": 1281.6,
+   "ar": "حتى يبلغ العرق نصف الأذن",
+   "en": "until the sweat reaches halfway up the ear;"
+  },
+  {
+   "s": 1282.4,
+   "e": 1288.9,
+   "ar": "فبينهم كذلك استغاثوا بآدم",
+   "en": "while they are like that they will seek help from Adam,"
+  },
+  {
+   "s": 1288.9,
+   "e": 1291.7,
+   "ar": "ثم بموسى",
+   "en": "then Musa,"
+  },
+  {
+   "s": 1291.7,
+   "e": 1295.9,
+   "ar": "ثم بمحمد صلى الله عليه وسلم",
+   "en": "then Muhammad, peace and blessings be upon him,"
+  },
+  {
+   "s": 1295.9,
+   "e": 1302.3,
+   "ar": "فيشفع ليقضى بين الخلق",
+   "en": "so he intercedes for judgment to be passed among creation,"
+  },
+  {
+   "s": 1302.3,
+   "e": 1309.0,
+   "ar": "فيمشي حتى يأخذ بحلقة الباب",
+   "en": "and he walks until he takes hold of the ring of the door,"
+  },
+  {
+   "s": 1309.0,
+   "e": 1313.4,
+   "ar": "فيشفع حتى يقضى بين الخلق",
+   "en": "and he intercedes until judgment is passed among creation.\""
+  },
+  {
+   "s": 1313.4,
+   "e": 1316.0,
+   "ar": "هذه الشفاعة العظمى الأولى",
+   "en": "This is the first greatest intercession,"
+  },
+  {
+   "s": 1316.0,
+   "e": 1322.2,
+   "ar": "فيمشي حتى يأخذ بحلقة الباب أي بحلقة باب الجنة",
+   "en": "\"and he walks until he takes hold of the ring of the door,\" meaning the ring of the door of Paradise;"
+  },
+  {
+   "s": 1322.2,
+   "e": 1326.6,
+   "ar": "هذه الشفاعة الثانية",
+   "en": "this is the second intercession."
+  },
+  {
+   "s": 1326.6,
+   "e": 1331.9,
+   "ar": "قال رحمه الله وأما الشفاعة الثالثة",
+   "en": "He, may Allah have mercy on him, said: \"And as for the third intercession,"
+  },
+  {
+   "s": 1331.9,
+   "e": 1334.1,
+   "ar": "فيشفع في من استحق النار",
+   "en": "he intercedes for those who deserve the Fire,"
+  },
+  {
+   "s": 1334.1,
+   "e": 1339.2,
+   "ar": "وهذه الشفاعة له ولسائر النبيين والصديقين وغيرهم",
+   "en": "and this intercession is his and for the rest of the prophets, the truthful and others.\""
+  },
+  {
+   "s": 1339.2,
+   "e": 1345.6,
+   "ar": "نعم أن يشفع النبي محمد صلى الله عليه وسلم",
+   "en": "Yes, that the Prophet Muhammad, peace and blessings be upon him, intercedes"
+  },
+  {
+   "s": 1345.6,
+   "e": 1352.7,
+   "ar": "في من استحق دخول النار بذنوبه من الموحدين",
+   "en": "for those who deserve to enter the Fire by their sins, of the monotheists,"
+  },
+  {
+   "s": 1352.7,
+   "e": 1356.1,
+   "ar": "وهؤلاء على قسمين",
+   "en": "and these are of two kinds:"
+  },
+  {
+   "s": 1356.1,
+   "e": 1364.9,
+   "ar": "قسم منهم استحق دخول النار لكنه لم يدخلها",
+   "en": "a kind of them deserved to enter the Fire but has not entered it,"
+  },
+  {
+   "s": 1364.9,
+   "e": 1369.9,
+   "ar": "فيشفع له النبي صلى الله عليه وسلم",
+   "en": "so the Prophet, peace and blessings be upon him, intercedes for them"
+  },
+  {
+   "s": 1369.9,
+   "e": 1373.3,
+   "ar": "أن لا يدخلها أصلا",
+   "en": "that they not enter it at all,"
+  },
+  {
+   "s": 1373.3,
+   "e": 1378.7,
+   "ar": "فيسلم بشفاعته من دخولها",
+   "en": "so they are safe by his intercession from entering it"
+  },
+  {
+   "s": 1378.7,
+   "e": 1381.4,
+   "ar": "إلا المرور على الصراط",
+   "en": "except passing over the Sirat,"
+  },
+  {
+   "s": 1381.4,
+   "e": 1387.5,
+   "ar": "الذي هو ورود على النار للجميع",
+   "en": "which is a coming to the Fire for everyone;"
+  },
+  {
+   "s": 1387.5,
+   "e": 1394.3,
+   "ar": "وقسم يدخلون النار فعلا",
+   "en": "and a kind who do enter the Fire in fact,"
+  },
+  {
+   "s": 1394.3,
+   "e": 1400.3,
+   "ar": "فيشفع لهم النبي صلى الله عليه وسلم",
+   "en": "so the Prophet, peace and blessings be upon him, intercedes for them"
+  },
+  {
+   "s": 1400.3,
+   "e": 1405.2,
+   "ar": "حتى يخرجوا من النار",
+   "en": "until they come out of the Fire."
+  },
+  {
+   "s": 1405.2,
+   "e": 1408.9,
+   "ar": "وهذه الشفاعة كما تقدم",
+   "en": "And this intercession, as preceded,"
+  },
+  {
+   "s": 1408.9,
+   "e": 1410.9,
+   "ar": "ليست خاصة بنبينا",
+   "en": "is not special to our Prophet,"
+  },
+  {
+   "s": 1410.9,
+   "e": 1413.5,
+   "ar": "صلى الله عليه وسلم",
+   "en": "peace and blessings be upon him,"
+  },
+  {
+   "s": 1413.5,
+   "e": 1415.0,
+   "ar": "بل من رحمة الله",
+   "en": "but part of Allah's mercy"
+  },
+  {
+   "s": 1415.0,
+   "e": 1419.2,
+   "ar": "بالموحدين العصاة",
+   "en": "to the sinful monotheists"
+  },
+  {
+   "s": 1419.2,
+   "e": 1424.3,
+   "ar": "أنه يشفع فيهم الملائكة",
+   "en": "is that the angels intercede for them"
+  },
+  {
+   "s": 1424.3,
+   "e": 1428.6,
+   "ar": "ويشفع فيهم الأنبياء",
+   "en": "and the prophets intercede for them,"
+  },
+  {
+   "s": 1428.6,
+   "e": 1430.5,
+   "ar": "عليهم السلام جميعا",
+   "en": "peace be upon them all,"
+  },
+  {
+   "s": 1430.5,
+   "e": 1434.0,
+   "ar": "ويشفع فيهم",
+   "en": "and servants"
+  },
+  {
+   "s": 1434.0,
+   "e": 1438.3,
+   "ar": "عبادا من عباده المؤمنين",
+   "en": "of His believing servants intercede for them,"
+  },
+  {
+   "s": 1438.3,
+   "e": 1444.4,
+   "ar": "ويخرج أقواما منهم",
+   "en": "and He brings out some of them"
+  },
+  {
+   "s": 1444.4,
+   "e": 1447.8,
+   "ar": "بغير شفاعة من أحد كما سيأتي إن شاء الله",
+   "en": "without the intercession of anyone, as will come, if Allah wills,"
+  },
+  {
+   "s": 1447.8,
+   "e": 1452.7,
+   "ar": "لكن لنبينا صلى الله عليه وسلم",
+   "en": "but our Prophet, peace and blessings be upon him,"
+  },
+  {
+   "s": 1452.7,
+   "e": 1454.1,
+   "ar": "من هذه الشفاعة",
+   "en": "has from this intercession"
+  },
+  {
+   "s": 1454.1,
+   "e": 1458.5,
+   "ar": "النصيب الأعظم",
+   "en": "the greatest share."
+  },
+  {
+   "s": 1458.5,
+   "e": 1468.0,
+   "ar": "وقد أخبر النبي صلى الله عليه وسلم بهذا",
+   "en": "And the Prophet, peace and blessings be upon him, informed of this;"
+  },
+  {
+   "s": 1468.0,
+   "e": 1470.4,
+   "ar": "قال النبي صلى الله عليه وسلم",
+   "en": "the Prophet, peace and blessings be upon him, said:"
+  },
+  {
+   "s": 1470.4,
+   "e": 1473.1,
+   "ar": "ثم تحل الشفاعة",
+   "en": "\"Then intercession is permitted,\""
+  },
+  {
+   "s": 1473.1,
+   "e": 1476.2,
+   "ar": "أي بإذن الله عز وجل",
+   "en": "meaning by the permission of Allah the Mighty and Majestic,"
+  },
+  {
+   "s": 1476.2,
+   "e": 1482.1,
+   "ar": "ويشفعون حتى يخرج من النار",
+   "en": "\"and they intercede until there comes out of the Fire"
+  },
+  {
+   "s": 1482.1,
+   "e": 1486.3,
+   "ar": "من قال لا إله إلا الله",
+   "en": "whoever said 'There is no god but Allah'"
+  },
+  {
+   "s": 1486.3,
+   "e": 1492.2,
+   "ar": "وكان في قلبه من الخير ما يزن شعيره",
+   "en": "and had in his heart of good the weight of a barley grain;"
+  },
+  {
+   "s": 1492.2,
+   "e": 1496.7,
+   "ar": "فيجعلون بفناء الجنة",
+   "en": "so they are placed at the courtyard of Paradise"
+  },
+  {
+   "s": 1496.7,
+   "e": 1503.1,
+   "ar": "ويجعل أهل الجنة يرشون عليهم الماء",
+   "en": "and the people of Paradise sprinkle water on them"
+  },
+  {
+   "s": 1503.1,
+   "e": 1508.4,
+   "ar": "حتى ينبت نبات الشيء في السيل",
+   "en": "until they grow like the growth of something in a flood,"
+  },
+  {
+   "s": 1508.4,
+   "e": 1512.5,
+   "ar": "ويذهب حراقه",
+   "en": "and their burning goes away."
+  },
+  {
+   "s": 1512.5,
+   "e": 1517.2,
+   "ar": "ثم يسأل",
+   "en": "Then he is asked,\""
+  },
+  {
+   "s": 1517.2,
+   "e": 1519.7,
+   "ar": "يعني آخرهم",
+   "en": "meaning the last of them,"
+  },
+  {
+   "s": 1519.7,
+   "e": 1522.1,
+   "ar": "يسأل",
+   "en": "\"he is asked"
+  },
+  {
+   "s": 1522.1,
+   "e": 1525.8,
+   "ar": "حتى تجعل له الدنيا",
+   "en": "until the world is made for him"
+  },
+  {
+   "s": 1525.8,
+   "e": 1529.4,
+   "ar": "وعشرة أمثالها معها",
+   "en": "and ten times its like with it,\""
+  },
+  {
+   "s": 1529.4,
+   "e": 1531.2,
+   "ar": "رواه مسلم في الصحيح",
+   "en": "narrated by Muslim in the Sahih."
+  },
+  {
+   "s": 1531.2,
+   "e": 1538.3,
+   "ar": "فآخر الموحدين العصاء خروجا من النار",
+   "en": "So the last of the sinful monotheists to come out of the Fire"
+  },
+  {
+   "s": 1538.3,
+   "e": 1543.9,
+   "ar": "هو أدنى أهل الجنة منزلة",
+   "en": "is the lowest of the people of Paradise in rank."
+  },
+  {
+   "s": 1543.9,
+   "e": 1545.7,
+   "ar": "ماذا يعطى؟",
+   "en": "What is he given?"
+  },
+  {
+   "s": 1547.2,
+   "e": 1552.9,
+   "ar": "يعطى الدنيا ومعها عشرة أمثالها",
+   "en": "He is given the world and ten times its like with it;"
+  },
+  {
+   "s": 1552.9,
+   "e": 1558.8,
+   "ar": "فكيف بمن هو أعلى من ذلك؟",
+   "en": "so what of one who is higher than that?"
+  },
+  {
+   "s": 1559.8,
+   "e": 1561.6,
+   "ar": "نسأل الله من فضله",
+   "en": "We ask Allah for His bounty."
+  },
+  {
+   "s": 1561.6,
+   "e": 1565.5,
+   "ar": "وقال النبي صلى الله عليه وسلم",
+   "en": "And the Prophet, peace and blessings be upon him, said:"
+  },
+  {
+   "s": 1565.5,
+   "e": 1569.5,
+   "ar": "حتى إذا خلص المؤمنون من النار",
+   "en": "\"Until, when the believers are delivered from the Fire,"
+  },
+  {
+   "s": 1569.5,
+   "e": 1573.0,
+   "ar": "فوالذي نفسي بيده",
+   "en": "by Him in whose hand is my soul,"
+  },
+  {
+   "s": 1573.0,
+   "e": 1579.1,
+   "ar": "ما منكم من أحد بأشد مناشدة لله",
+   "en": "none of you is more earnest in pleading with Allah"
+  },
+  {
+   "s": 1579.1,
+   "e": 1586.0,
+   "ar": "في استقصاء الحق من المؤمنين لله يوم القيامة",
+   "en": "in claiming the right than the believers pleading with Allah on the Day of Resurrection"
+  },
+  {
+   "s": 1586.0,
+   "e": 1588.8,
+   "ar": "لإخوانهم الذين في النار",
+   "en": "for their brothers who are in the Fire."
+  },
+  {
+   "s": 1588.8,
+   "e": 1598.4,
+   "ar": "إذا خلص المؤمنون وتجاوزوا الصراط",
+   "en": "When the believers are delivered and have passed the Sirat,"
+  },
+  {
+   "s": 1598.4,
+   "e": 1603.3,
+   "ar": "نظروا فافتقدوا بعض إخوانهم",
+   "en": "they look and miss some of their brothers,"
+  },
+  {
+   "s": 1603.3,
+   "e": 1610.6,
+   "ar": "فيناشدون الله ربهم لإخوانهم",
+   "en": "so they plead with Allah their Lord for their brothers"
+  },
+  {
+   "s": 1610.6,
+   "e": 1619.1,
+   "ar": "ويشفعون لإخوانهم الذين في النار",
+   "en": "and intercede for their brothers who are in the Fire."
+  },
+  {
+   "s": 1619.1,
+   "e": 1624.2,
+   "ar": "يقولون ربنا كانوا يصومون معنا",
+   "en": "They say, 'Our Lord, they used to fast with us"
+  },
+  {
+   "s": 1624.2,
+   "e": 1635.9,
+   "ar": "ويصلون ويحجون الناصح لنفسه",
+   "en": "and pray and perform Hajj.\" The one who is sincere to himself"
+  },
+  {
+   "s": 1635.9,
+   "e": 1644.2,
+   "ar": "يتخذ في الدنيا جلساء خيرا منه",
+   "en": "takes in the world companions better than himself"
+  },
+  {
+   "s": 1644.2,
+   "e": 1650.2,
+   "ar": "ينفعونه في الدنيا بأن يذكرونه",
+   "en": "who benefit him in the world by reminding him,"
+  },
+  {
+   "s": 1650.2,
+   "e": 1656.2,
+   "ar": "بأن يذكروه وأن يعظوه",
+   "en": "by reminding him and admonishing him"
+  },
+  {
+   "s": 1656.2,
+   "e": 1661.1,
+   "ar": "وأن يرفعوا همته",
+   "en": "and raising his aspiration,"
+  },
+  {
+   "s": 1661.1,
+   "e": 1665.5,
+   "ar": "وينفعونه في الآخرة بإذن الله",
+   "en": "and they benefit him in the Hereafter by Allah's permission"
+  },
+  {
+   "s": 1665.5,
+   "e": 1669.9,
+   "ar": "إن احتاج إلى الشفاعة",
+   "en": "if he needs intercession."
+  },
+  {
+   "s": 1669.9,
+   "e": 1677.0,
+   "ar": "فيقال لهم أخرجوا من عرفتم",
+   "en": "\"So it is said to them, 'Bring out whoever you recognize.'"
+  },
+  {
+   "s": 1677.0,
+   "e": 1682.8,
+   "ar": "فتحرم صورهم على النار",
+   "en": "Their forms are forbidden to the Fire,\""
+  },
+  {
+   "s": 1682.8,
+   "e": 1690.9,
+   "ar": "أي أن الله يحرم صورهم على النار",
+   "en": "meaning Allah forbids their forms to the Fire"
+  },
+  {
+   "s": 1690.9,
+   "e": 1693.4,
+   "ar": "فلا ينالهم عذابها",
+   "en": "so its punishment does not reach them;"
+  },
+  {
+   "s": 1693.4,
+   "e": 1695.8,
+   "ar": "فيدخلون النار",
+   "en": "\"so they enter the Fire"
+  },
+  {
+   "s": 1695.8,
+   "e": 1700.3,
+   "ar": "محرمين عليها",
+   "en": "forbidden to it,"
+  },
+  {
+   "s": 1700.3,
+   "e": 1706.8,
+   "ar": "فينظرون من يعرفون",
+   "en": "and they look for those they know;"
+  },
+  {
+   "s": 1706.8,
+   "e": 1711.5,
+   "ar": "كل يخرج من يعرف",
+   "en": "each brings out those he knows.\""
+  },
+  {
+   "s": 1711.5,
+   "e": 1719.2,
+   "ar": "قال صلى الله عليه وسلم",
+   "en": "He, peace and blessings be upon him, said:"
+  },
+  {
+   "s": 1719.2,
+   "e": 1722.2,
+   "ar": "فيخرجون خلقا كثيرا",
+   "en": "\"So they bring out many people"
+  },
+  {
+   "s": 1722.2,
+   "e": 1727.2,
+   "ar": "قد أخذت النار إلى نصف ساقيه",
+   "en": "whom the Fire had taken up to the middle of their shins;"
+  },
+  {
+   "s": 1727.2,
+   "e": 1730.3,
+   "ar": "منهم من يجد في النار",
+   "en": "among them is one who finds in the Fire"
+  },
+  {
+   "s": 1730.3,
+   "e": 1733.8,
+   "ar": "وقد وصلت النار إلى نصف ساقيه",
+   "en": "that it has reached the middle of his shins.\""
+  },
+  {
+   "s": 1733.8,
+   "e": 1737.3,
+   "ar": "نعوذ بالله من العذاب",
+   "en": "We seek refuge in Allah from the punishment:"
+  },
+  {
+   "s": 1737.3,
+   "e": 1744.0,
+   "ar": "إذا كان المخفف عنه",
+   "en": "if the one given the lightest punishment"
+  },
+  {
+   "s": 1744.0,
+   "e": 1748.2,
+   "ar": "في أخمص قدميه جمرتان",
+   "en": "has two coals on the soles of his feet"
+  },
+  {
+   "s": 1748.2,
+   "e": 1751.8,
+   "ar": "يغلي منهما دماغه",
+   "en": "from which his brain boils,"
+  },
+  {
+   "s": 1751.8,
+   "e": 1760.1,
+   "ar": "فكيف بمن بلغت النار إلى نص ساقيه",
+   "en": "then what of one whom the Fire reached to the middle of his shins"
+  },
+  {
+   "s": 1760.1,
+   "e": 1762.7,
+   "ar": "نعوذ بالله من عذاب الله",
+   "en": "and we seek refuge in Allah from the punishment of Allah"
+  },
+  {
+   "s": 1762.7,
+   "e": 1769.2,
+   "ar": "وإلى رقبتيه",
+   "en": "and to his neck?"
+  },
+  {
+   "s": 1769.2,
+   "e": 1773.6,
+   "ar": "ثم يقولون ربنا",
+   "en": "\"Then they say, 'Our Lord,"
+  },
+  {
+   "s": 1773.6,
+   "e": 1778.7,
+   "ar": "ما بقي فيها أحد ممن أمرتنا به",
+   "en": "no one remains in it of those you commanded us about;"
+  },
+  {
+   "s": 1778.7,
+   "e": 1782.8,
+   "ar": "كل واحد منا قد أخرج من يعرف",
+   "en": "each of us has brought out those he knows;"
+  },
+  {
+   "s": 1782.8,
+   "e": 1789.5,
+   "ar": "ما بقي أحد ممن نعرفه",
+   "en": "no one remains of those we know.'"
+  },
+  {
+   "s": 1789.5,
+   "e": 1794.6,
+   "ar": "فيقول ارجعوا",
+   "en": "He says, 'Go back,"
+  },
+  {
+   "s": 1794.6,
+   "e": 1802.4,
+   "ar": "فمن وجدتم في قلبه مثقال دينار من خير فأخرجوه",
+   "en": "and whoever you find in his heart the weight of a dinar of good, bring him out.'\""
+  },
+  {
+   "s": 1802.4,
+   "e": 1806.9,
+   "ar": "الآن لا يدخلون ليخرجوا من يعرفون",
+   "en": "Now they do not enter to bring out those they know,"
+  },
+  {
+   "s": 1806.9,
+   "e": 1811.8,
+   "ar": "وإنما يجعل الله لهم علامة",
+   "en": "rather Allah gives them a sign:"
+  },
+  {
+   "s": 1811.8,
+   "e": 1820.3,
+   "ar": "فمن رأوا في قلبه مثقال دينار من إيمان",
+   "en": "whoever they see has in his heart the weight of a dinar of faith,"
+  },
+  {
+   "s": 1820.3,
+   "e": 1823.0,
+   "ar": "أخرجوه",
+   "en": "\"bring him out,\""
+  },
+  {
+   "s": 1823.0,
+   "e": 1826.8,
+   "ar": "فيخرجون خلقا كثيرا",
+   "en": "\"so they bring out many people."
+  },
+  {
+   "s": 1826.8,
+   "e": 1831.7,
+   "ar": "ثم يقولون ربنا",
+   "en": "Then they say, 'Our Lord,"
+  },
+  {
+   "s": 1831.7,
+   "e": 1837.0,
+   "ar": "لم نذر فيها أحدا ممن أمرتنا",
+   "en": "we have not left in it anyone of those you commanded us about.'"
+  },
+  {
+   "s": 1837.0,
+   "e": 1841.1,
+   "ar": "ثم يقول ارجعوا",
+   "en": "Then He says, 'Go back,"
+  },
+  {
+   "s": 1841.1,
+   "e": 1847.7,
+   "ar": "فمن وجدتم في قلبه مثقال نصف دينار من خير",
+   "en": "and whoever you find in his heart half a dinar's weight of good,"
+  },
+  {
+   "s": 1847.7,
+   "e": 1853.1,
+   "ar": "فأخرجوه فيخرجون خلقا كثيرا",
+   "en": "bring him out,' so they bring out many people."
+  },
+  {
+   "s": 1853.1,
+   "e": 1861.1,
+   "ar": "ثم يقولون ربنا لم نذر ممن أمرتنا أحدا",
+   "en": "Then they say, 'Our Lord, we have not left anyone of those you commanded us about.'"
+  },
+  {
+   "s": 1861.1,
+   "e": 1863.1,
+   "ar": "ثم يقول ارجعوا",
+   "en": "Then He says, 'Go back,"
+  },
+  {
+   "s": 1863.8,
+   "e": 1868.9,
+   "ar": "فمن وجدتم في قلبه مثقال ذرة من خير",
+   "en": "and whoever you find in his heart the weight of an atom of good\""
+  },
+  {
+   "s": 1868.9,
+   "e": 1870.8,
+   "ar": "وفي رواية من إيمان",
+   "en": "and in one narration \"of faith,"
+  },
+  {
+   "s": 1870.8,
+   "e": 1871.9,
+   "ar": "فأخرجوه",
+   "en": "\"bring him out,'"
+  },
+  {
+   "s": 1871.9,
+   "e": 1875.1,
+   "ar": "فيخرجون خلقا كثيرا",
+   "en": "so they bring out many people."
+  },
+  {
+   "s": 1875.1,
+   "e": 1877.2,
+   "ar": "ثم يقولون",
+   "en": "Then they say,"
+  },
+  {
+   "s": 1877.2,
+   "e": 1880.5,
+   "ar": "ربنا لم نذر فيها",
+   "en": "'Our Lord, we have not left in it"
+  },
+  {
+   "s": 1880.5,
+   "e": 1882.7,
+   "ar": "أحدا",
+   "en": "anyone,'\""
+  },
+  {
+   "s": 1882.7,
+   "e": 1884.7,
+   "ar": "رواه مسلم في الصحيح",
+   "en": "narrated by Muslim in the Sahih."
+  },
+  {
+   "s": 1884.7,
+   "e": 1888.9,
+   "ar": "والمقصود من إراد هذه الأحاديث",
+   "en": "And what is meant by mentioning these hadiths"
+  },
+  {
+   "s": 1888.9,
+   "e": 1892.4,
+   "ar": "أن هذه الشفاعة ليست خاصة",
+   "en": "is that this intercession is not special"
+  },
+  {
+   "s": 1892.4,
+   "e": 1896.2,
+   "ar": "بالنبي صلى الله عليه وسلم",
+   "en": "to the Prophet, peace and blessings be upon him,"
+  },
+  {
+   "s": 1896.2,
+   "e": 1904.2,
+   "ar": "وتقدم ذكر بعض هذه الشفاعات في مقدمة كلامنا عن الشفاعة",
+   "en": "and some of these intercessions were mentioned earlier in the introduction to our discussion of intercession."
+  },
+  {
+   "s": 1904.2,
+   "e": 1914.9,
+   "ar": "قال رحمه الله فيشفع فيمن استحق النار وهذه الشفاعة له ولسائر النبيين والصديقين وغيرهم",
+   "en": "He, may Allah have mercy on him, said: \"He intercedes for those who deserve the Fire, and this intercession is his and for the rest of the prophets, the truthful and others.\""
+  },
+  {
+   "s": 1914.9,
+   "e": 1918.3,
+   "ar": "يشفع فيمن استحق النار ألا يدخلها",
+   "en": "He intercedes for those who deserve the Fire that they not enter it."
+  },
+  {
+   "s": 1918.3,
+   "e": 1932.8,
+   "ar": "نعم هذا القسم الأول يشفع في من استحق دخول النار من الموحدين العصاه قبل أن يدخلها ألا يدخلها",
+   "en": "Yes, this first category: he intercedes for those among the sinful monotheists who deserve to enter the Fire, before they enter it, that they not enter it."
+  },
+  {
+   "s": 1933.3,
+   "e": 1948.0,
+   "ar": "فعن أنس رضي الله عنه قال قال رسول الله صلى الله عليه وسلم شفاعتي لأهل الكبائر من أمتي",
+   "en": "From Anas, may Allah be pleased with him, he said the Messenger of Allah, peace and blessings be upon him, said: \"My intercession is for the people of major sins of my Ummah,\""
+  },
+  {
+   "s": 1948.0,
+   "e": 1952.7,
+   "ar": "رواه أبو داود والترمذي وابن ماجه",
+   "en": "narrated by Abu Dawud, al-Tirmidhi and Ibn Majah"
+  },
+  {
+   "s": 1952.7,
+   "e": 1955.1,
+   "ar": "وصححه الألباني",
+   "en": "and al-Albani declared it authentic."
+  },
+  {
+   "s": 1955.1,
+   "e": 1961.4,
+   "ar": "فشفاعة النبي صلى الله عليه وسلم",
+   "en": "So the intercession of the Prophet, peace and blessings be upon him,"
+  },
+  {
+   "s": 1961.4,
+   "e": 1964.9,
+   "ar": "في أهل الكبائر من الموحدين",
+   "en": "for the people of major sins among the monotheists:"
+  },
+  {
+   "s": 1964.9,
+   "e": 1972.5,
+   "ar": "يشفع لهم النبي صلى الله عليه وسلم",
+   "en": "the Prophet, peace and blessings be upon him, intercedes for them"
+  },
+  {
+   "s": 1972.5,
+   "e": 1973.8,
+   "ar": "أن لا يعذبوا",
+   "en": "that they not be punished"
+  },
+  {
+   "s": 1973.8,
+   "e": 1978.7,
+   "ar": "وأن لا يدخلوا النار",
+   "en": "and not enter the Fire."
+  },
+  {
+   "s": 1978.7,
+   "e": 1979.1,
+   "ar": "نعم",
+   "en": "Yes."
+  },
+  {
+   "s": 1979.1,
+   "e": 1983.6,
+   "ar": "قال رحمه الله ويشفع في من دخلها أن يخرج منها",
+   "en": "He, may Allah have mercy on him, said: \"And he intercedes for those who entered it that they come out of it.\""
+  },
+  {
+   "s": 1983.6,
+   "e": 2003.6,
+   "ar": "نعم هذا القسم الثاني يشفع في موحدين عصاه استحقوا دخول النار بذنوبهم ودخلوا النار يشفعوا أن يخرجهم الله منها",
+   "en": "Yes, this second category: he intercedes for sinful monotheists who deserved to enter the Fire by their sins and entered the Fire, that Allah bring them out of it."
+  },
+  {
+   "s": 2003.6,
+   "e": 2013.3,
+   "ar": "فعن جابر بن عبد الله رضي الله عنهما كان يحدث عن رسول الله صلى الله عليه وسلم فيقول",
+   "en": "From Jabir ibn 'Abd Allah, may Allah be pleased with them both, who used to narrate from the Messenger of Allah, peace and blessings be upon him, saying:"
+  },
+  {
+   "s": 2013.3,
+   "e": 2019.0,
+   "ar": "إن الله يخرج قوما من النار بالشفاعة",
+   "en": "\"Allah brings people out of the Fire by intercession,\""
+  },
+  {
+   "s": 2019.0,
+   "e": 2022.2,
+   "ar": "رواه مسلم في الصحيح",
+   "en": "narrated by Muslim in the Sahih."
+  },
+  {
+   "s": 2023.5,
+   "e": 2027.1,
+   "ar": "وعن أنس رضي الله عنه قال",
+   "en": "And from Anas, may Allah be pleased with him, he said:"
+  },
+  {
+   "s": 2027.1,
+   "e": 2031.6,
+   "ar": "حدثنا محمد صلى الله عليه وسلم قال",
+   "en": "Muhammad, peace and blessings be upon him, told us, saying:"
+  },
+  {
+   "s": 2031.6,
+   "e": 2034.4,
+   "ar": "إذا كان يوم القيامة",
+   "en": "\"When it is the Day of Resurrection"
+  },
+  {
+   "s": 2034.4,
+   "e": 2038.6,
+   "ar": "ماجى الناس بعضهم إلى بعض",
+   "en": "the people will surge into one another,"
+  },
+  {
+   "s": 2038.6,
+   "e": 2040.8,
+   "ar": "فيأتون آدم",
+   "en": "so they will come to Adam"
+  },
+  {
+   "s": 2040.8,
+   "e": 2044.3,
+   "ar": "فيقولون له شفع لدريتك",
+   "en": "and say to him, 'Intercede for your offspring.'"
+  },
+  {
+   "s": 2044.3,
+   "e": 2046.5,
+   "ar": "فيقول لست لها",
+   "en": "He will say, 'I am not for it,"
+  },
+  {
+   "s": 2046.5,
+   "e": 2050.4,
+   "ar": "ولكن عليكم بإبراهيم عليه السلام",
+   "en": "but go to Ibrahim, peace be upon him,"
+  },
+  {
+   "s": 2050.4,
+   "e": 2052.5,
+   "ar": "فإنه خليل الله",
+   "en": "for he is the close friend of Allah.'"
+  },
+  {
+   "s": 2052.5,
+   "e": 2055.6,
+   "ar": "فيأتون إبراهيم عليه السلام",
+   "en": "So they come to Ibrahim, peace be upon him,"
+  },
+  {
+   "s": 2055.6,
+   "e": 2057.7,
+   "ar": "فيقول لست لها",
+   "en": "and he says, 'I am not for it,"
+  },
+  {
+   "s": 2057.7,
+   "e": 2061.2,
+   "ar": "ولكن عليكم بموسى عليه السلام",
+   "en": "but go to Musa, peace be upon him,"
+  },
+  {
+   "s": 2061.2,
+   "e": 2065.9,
+   "ar": "فإنه كليم الله فيؤتى موسى عليه السلام",
+   "en": "for he is the one Allah spoke to.' So Musa, peace be upon him, is approached"
+  },
+  {
+   "s": 2065.9,
+   "e": 2072.0,
+   "ar": "فيقول لست لها ولكن عليكم بعيسى عليه السلام",
+   "en": "and says, 'I am not for it, but go to 'Isa, peace be upon him,"
+  },
+  {
+   "s": 2072.0,
+   "e": 2077.3,
+   "ar": "فإنه روح الله وكلمته فيؤتى عيسى عليه السلام",
+   "en": "for he is the spirit of Allah and His word.' So 'Isa, peace be upon him, is approached"
+  },
+  {
+   "s": 2077.3,
+   "e": 2084.5,
+   "ar": "فيقول لست لها ولكن عليكم بمحمد صلى الله عليه وسلم",
+   "en": "and says, 'I am not for it, but go to Muhammad, peace and blessings be upon him.'\""
+  },
+  {
+   "s": 2084.5,
+   "e": 2093.2,
+   "ar": "قال فأوتى فأقول أنا لها فأنطلق فأستأذن على ربي فيؤذن لي",
+   "en": "He said: \"So I am approached and I say, 'I am for it.' So I set out and ask permission of my Lord and am given permission,"
+  },
+  {
+   "s": 2093.2,
+   "e": 2099.6,
+   "ar": "فأقوم بين يديه فأحمده بمحامد لا أقدر عليها الآن",
+   "en": "and I stand before Him and praise Him with praises I am not able to give now,"
+  },
+  {
+   "s": 2099.6,
+   "e": 2104.3,
+   "ar": "يلهمنيه الله ثم أخر له ساجدا",
+   "en": "Allah inspires them to me; then I fall down before Him in prostration."
+  },
+  {
+   "s": 2104.3,
+   "e": 2113.4,
+   "ar": "فيقال لي يا محمد ارفع رأسك وقل يسمع لك وسل تعطه واشفع تشفع",
+   "en": "It is said to me, 'O Muhammad, raise your head, speak and you will be heard, ask and you will be given, intercede and you will be granted intercession.'"
+  },
+  {
+   "s": 2113.4,
+   "e": 2127.3,
+   "ar": "فأقول ربي أمتي أمتي يعني من دخل من أمتي النار",
+   "en": "I say, 'My Lord, my Ummah, my Ummah,' meaning those of my Ummah who entered the Fire."
+  },
+  {
+   "s": 2127.3,
+   "e": 2141.6,
+   "ar": "فيقال لي انطلق فمن كان في قلبه مثقال حبة من خردل من إيمان",
+   "en": "It is said to me, 'Go, and whoever has in his heart the weight of a mustard seed of faith,"
+  },
+  {
+   "s": 2141.6,
+   "e": 2149.0,
+   "ar": "فأخرجه منها فانطلق فأفعل ثم أعود إلى ربي",
+   "en": "bring him out of it,' so I go and do so, then I return to my Lord"
+  },
+  {
+   "s": 2149.0,
+   "e": 2153.1,
+   "ar": "فأحمده بتلك المحامد",
+   "en": "and praise Him with those praises,"
+  },
+  {
+   "s": 2153.1,
+   "e": 2155.9,
+   "ar": "ثم أخر له ساجدا",
+   "en": "then fall down before Him in prostration."
+  },
+  {
+   "s": 2155.9,
+   "e": 2159.8,
+   "ar": "فيقال لي يا محمد ارفع رأسك",
+   "en": "It is said to me, 'O Muhammad, raise your head,"
+  },
+  {
+   "s": 2159.8,
+   "e": 2161.9,
+   "ar": "وقل يسمع لك",
+   "en": "speak and you will be heard,"
+  },
+  {
+   "s": 2161.9,
+   "e": 2163.9,
+   "ar": "وسل تعطه",
+   "en": "ask and you will be given,"
+  },
+  {
+   "s": 2163.9,
+   "e": 2165.9,
+   "ar": "واشفع تشفع",
+   "en": "intercede and you will be granted intercession.'"
+  },
+  {
+   "s": 2165.9,
+   "e": 2168.3,
+   "ar": "فأقول يا ربي",
+   "en": "I say, 'My Lord,"
+  },
+  {
+   "s": 2168.3,
+   "e": 2171.1,
+   "ar": "أمتي أمتي",
+   "en": "my Ummah, my Ummah.'"
+  },
+  {
+   "s": 2171.1,
+   "e": 2173.9,
+   "ar": "فيقال لي انطلق",
+   "en": "It is said to me, 'Go,"
+  },
+  {
+   "s": 2173.9,
+   "e": 2179.1,
+   "ar": "فمن كان في قلبه أدنى أدنى أدنى",
+   "en": "and whoever has in his heart less, less, less"
+  },
+  {
+   "s": 2179.1,
+   "e": 2183.0,
+   "ar": "من مثقال حبة من خردل من إيمان",
+   "en": "than the weight of a mustard seed of faith,"
+  },
+  {
+   "s": 2183.0,
+   "e": 2185.4,
+   "ar": "فأخرجه من النار",
+   "en": "bring him out of the Fire,'"
+  },
+  {
+   "s": 2185.4,
+   "e": 2187.4,
+   "ar": "فأنطلق فأفعل",
+   "en": "so I go and do so,\""
+  },
+  {
+   "s": 2187.4,
+   "e": 2189.8,
+   "ar": "رواه مسلم في الصحيح",
+   "en": "narrated by Muslim in the Sahih."
+  },
+  {
+   "s": 2189.8,
+   "e": 2193.1,
+   "ar": "وعن جابر رضي الله عنه وعن أبيه",
+   "en": "And from Jabir, may Allah be pleased with him and with his father,"
+  },
+  {
+   "s": 2193.1,
+   "e": 2197.8,
+   "ar": "قال قال رسول الله صلى الله عليه وسلم",
+   "en": "he said the Messenger of Allah, peace and blessings be upon him, said:"
+  },
+  {
+   "s": 2197.8,
+   "e": 2202.9,
+   "ar": "إذا ميز أهل الجنة وأهل النار",
+   "en": "\"When the people of Paradise and the people of the Fire are distinguished,"
+  },
+  {
+   "s": 2202.9,
+   "e": 2213.9,
+   "ar": "فدخل أهل الجنة الجنة وأهل النار النار قامت الرسل",
+   "en": "and the people of Paradise enter Paradise and the people of the Fire enter the Fire, the messengers stand"
+  },
+  {
+   "s": 2213.9,
+   "e": 2219.5,
+   "ar": "فشفعوا فيقول انطلقوا أو اذهبوا",
+   "en": "and intercede, and He says, 'Go,' or 'Go off,"
+  },
+  {
+   "s": 2220.3,
+   "e": 2225.5,
+   "ar": "فمن عرفتم فأخرجوه فيخرجونهم قدم تحشوا",
+   "en": "and whoever you recognize, bring him out,' so they bring them out, burnt to charcoal,"
+  },
+  {
+   "s": 2226.4,
+   "e": 2230.5,
+   "ar": "فيلقونهم في نهر يقال له الحياة",
+   "en": "and cast them into a river called the River of Life,"
+  },
+  {
+   "s": 2231.1,
+   "e": 2235.6,
+   "ar": "فتسقط محاشهم أي أثر النار عليهم",
+   "en": "so their burns fall off, meaning the mark of the Fire on them,"
+  },
+  {
+   "s": 2235.6,
+   "e": 2238.2,
+   "ar": "على حافة النهر",
+   "en": "on the bank of the river,"
+  },
+  {
+   "s": 2238.2,
+   "e": 2240.6,
+   "ar": "ويخرجون بيضاً",
+   "en": "and they come out white"
+  },
+  {
+   "s": 2241.4,
+   "e": 2242.6,
+   "ar": "مثل الثغارير",
+   "en": "like the tha'arir,"
+  },
+  {
+   "s": 2243.2,
+   "e": 2245.3,
+   "ar": "وهو القثاء",
+   "en": "which is cucumber-like gourd (qiththa'),"
+  },
+  {
+   "s": 2245.3,
+   "e": 2247.6,
+   "ar": "الذي يشبه الخيار",
+   "en": "that resembles the cucumber"
+  },
+  {
+   "s": 2247.6,
+   "e": 2248.9,
+   "ar": "وهو سريع النمو",
+   "en": "and grows quickly,"
+  },
+  {
+   "s": 2248.9,
+   "e": 2251.6,
+   "ar": "سريع النمو",
+   "en": "grows quickly."
+  },
+  {
+   "s": 2252.3,
+   "e": 2253.6,
+   "ar": "ثم يشفعون",
+   "en": "Then they intercede"
+  },
+  {
+   "s": 2254.4,
+   "e": 2257.6,
+   "ar": "فيقول اذهبوا أو انطلقوا",
+   "en": "and He says, 'Go' or 'Go off,"
+  },
+  {
+   "s": 2258.3,
+   "e": 2261.1,
+   "ar": "فمن وجدتم في قلبه",
+   "en": "and whoever you find in his heart"
+  },
+  {
+   "s": 2261.1,
+   "e": 2265.0,
+   "ar": "مثقال حبة من خردلة من إيمان",
+   "en": "the weight of a mustard seed of faith,"
+  },
+  {
+   "s": 2265.0,
+   "e": 2279.9,
+   "ar": "فأخرجوه ثم يقول الله أنا الآن أخرج بعلمي ورحمتي فيخرج أضعاف ما أخرجوه وأضعافه",
+   "en": "bring him out.' Then Allah says, 'Now I bring out by My knowledge and My mercy,' and He brings out many times what they brought out and more,"
+  },
+  {
+   "s": 2279.9,
+   "e": 2285.3,
+   "ar": "فيكتب في رقابهم عتقاء الله",
+   "en": "and on their necks is written 'Freed by Allah,'\""
+  },
+  {
+   "s": 2285.3,
+   "e": 2289.9,
+   "ar": "رواه أحمد وصححه الأرنؤوت",
+   "en": "narrated by Ahmad and al-Arna'ut declared it authentic,"
+  },
+  {
+   "s": 2289.9,
+   "e": 2295.8,
+   "ar": "وقال الألباني صحيح لغيره",
+   "en": "and al-Albani said it is authentic through other chains."
+  },
+  {
+   "s": 2295.8,
+   "e": 2301.5,
+   "ar": "قال رحمه الله ويخرج الله من النار أقوام بغير شفاعة",
+   "en": "He, may Allah have mercy on him, said: \"And Allah brings people out of the Fire without intercession,"
+  },
+  {
+   "s": 2301.5,
+   "e": 2303.3,
+   "ar": "بل بفضل الله ورحمته",
+   "en": "but by Allah's bounty and mercy,\""
+  },
+  {
+   "s": 2303.3,
+   "e": 2309.0,
+   "ar": "بعد أن يتفضل الله",
+   "en": "after Allah bestows favor,"
+  },
+  {
+   "s": 2309.0,
+   "e": 2313.4,
+   "ar": "فيأذن للشفعاء بالشفاعة",
+   "en": "so He permits the intercessors to intercede,"
+  },
+  {
+   "s": 2313.4,
+   "e": 2320.4,
+   "ar": "ويفرغ الشافعون والشفعاء من شفاعاتهم",
+   "en": "and the intercessors finish their intercessions,"
+  },
+  {
+   "s": 2320.4,
+   "e": 2327.1,
+   "ar": "يزيد الله المؤمنين فضلا",
+   "en": "Allah increases the believers in bounty,"
+  },
+  {
+   "s": 2327.1,
+   "e": 2334.2,
+   "ar": "فيخرج برحمته أقواما من النار",
+   "en": "so He brings out by His mercy people from the Fire"
+  },
+  {
+   "s": 2334.2,
+   "e": 2336.6,
+   "ar": "بغير شفاعة",
+   "en": "without intercession,"
+  },
+  {
+   "s": 2336.6,
+   "e": 2342.0,
+   "ar": "وهم أضعاف أضعاف من أخرجوا بالشفاعة",
+   "en": "and they are many times over those brought out by intercession."
+  },
+  {
+   "s": 2342.0,
+   "e": 2348.2,
+   "ar": "قال النبي صلى الله عليه وسلم يقول الله",
+   "en": "The Prophet, peace and blessings be upon him, said: \"Allah says,"
+  },
+  {
+   "s": 2348.2,
+   "e": 2355.6,
+   "ar": "شفعت الملائكة وشفع النبيون وشفع المؤمنون",
+   "en": "'The angels have interceded, the prophets have interceded and the believers have interceded,"
+  },
+  {
+   "s": 2355.6,
+   "e": 2359.9,
+   "ar": "ولم يبق إلا أرحم الراحمين",
+   "en": "and none remains but the Most Merciful of those who show mercy.'"
+  },
+  {
+   "s": 2359.9,
+   "e": 2369.4,
+   "ar": "فيقبض قبضة من النار فيخرج منها قوما لم يعملوا خيرا قط",
+   "en": "So He takes a handful from the Fire and brings out of it people who never did any good at all,\""
+  },
+  {
+   "s": 2369.4,
+   "e": 2371.9,
+   "ar": "أي فوق ما يحصل به الإيمان",
+   "en": "meaning beyond what brings about faith,"
+  },
+  {
+   "s": 2371.9,
+   "e": 2377.7,
+   "ar": "كما سيأتينا إن شاء الله في تقرير عقيدة أهل السنة والجماعة",
+   "en": "as will come to us, if Allah wills, in establishing the belief of Ahl al-Sunnah wa'l-Jama'ah"
+  },
+  {
+   "s": 2377.7,
+   "e": 2379.1,
+   "ar": "في الإيمان",
+   "en": "on faith,"
+  },
+  {
+   "s": 2379.1,
+   "e": 2381.7,
+   "ar": "قد عادوا حمما",
+   "en": "\"who have returned as charcoal,"
+  },
+  {
+   "s": 2381.7,
+   "e": 2386.8,
+   "ar": "فيلقيهم في نهر في أفواه الجنة",
+   "en": "and He casts them into a river at the mouths of Paradise"
+  },
+  {
+   "s": 2386.8,
+   "e": 2389.4,
+   "ar": "يقال له نهر الحياة",
+   "en": "called the River of Life,"
+  },
+  {
+   "s": 2389.4,
+   "e": 2391.3,
+   "ar": "فيخرجون",
+   "en": "so they come out"
+  },
+  {
+   "s": 2391.3,
+   "e": 2396.1,
+   "ar": "كما تخرج الحبة في حميل السيل",
+   "en": "as a seed comes out in the silt carried by a flood,\""
+  },
+  {
+   "s": 2396.1,
+   "e": 2400.6,
+   "ar": "نبتة يعرفها أهل البادية",
+   "en": "a plant known to the people of the desert"
+  },
+  {
+   "s": 2400.6,
+   "e": 2404.6,
+   "ar": "تخرج ضعيفة",
+   "en": "that comes out weak;"
+  },
+  {
+   "s": 2405.2,
+   "e": 2410.6,
+   "ar": "ألا ترونها تكون إلى الحجر أو إلى الشجر",
+   "en": "\"do you not see it growing by the rock or by the tree,"
+  },
+  {
+   "s": 2410.6,
+   "e": 2416.1,
+   "ar": "ما يكون إلى الشمس أصيفر وأخيضر",
+   "en": "what is toward the sun is yellowish and greenish,"
+  },
+  {
+   "s": 2416.1,
+   "e": 2421.4,
+   "ar": "منها ما يكون إلى الظل أبيض",
+   "en": "and what is toward the shade is white?\""
+  },
+  {
+   "s": 2421.4,
+   "e": 2427.6,
+   "ar": "فقالوا يا رسول الله كأنك كنت ترعى بالبادية",
+   "en": "They said, \"O Messenger of Allah, it is as if you had grazed in the desert,\""
+  },
+  {
+   "s": 2428.2,
+   "e": 2432.5,
+   "ar": "يعني كأنك من أهل البادية وصفتها وصفا دقيقة",
+   "en": "meaning as if you were from the people of the desert, you described it precisely."
+  },
+  {
+   "s": 2432.5,
+   "e": 2442.7,
+   "ar": "قال فيخرجون كاللؤلؤ في رقابهم الخواتم",
+   "en": "He said: \"So they come out like pearls with seals on their necks;"
+  },
+  {
+   "s": 2442.7,
+   "e": 2445.5,
+   "ar": "يعرفهم أهل الجنة",
+   "en": "the people of Paradise recognize them:"
+  },
+  {
+   "s": 2446.3,
+   "e": 2449.8,
+   "ar": "هؤلاء عتقاء الله",
+   "en": "'These are the freed ones of Allah"
+  },
+  {
+   "s": 2449.8,
+   "e": 2452.5,
+   "ar": "الذين أدخلهم الله الجنة",
+   "en": "whom Allah has admitted to Paradise"
+  },
+  {
+   "s": 2453.3,
+   "e": 2457.5,
+   "ar": "بغير عمل عملوه ولا خير قدموه",
+   "en": "without any deed they did or any good they sent ahead.'"
+  },
+  {
+   "s": 2458.0,
+   "e": 2461.5,
+   "ar": "ثم يقولوا ادخلوا الجنة",
+   "en": "Then it is said, 'Enter Paradise;"
+  },
+  {
+   "s": 2461.5,
+   "e": 2465.5,
+   "ar": "فما رأيتموه فهو لكم",
+   "en": "whatever you see is yours.'"
+  },
+  {
+   "s": 2465.5,
+   "e": 2469.3,
+   "ar": "فيقولون ربنا",
+   "en": "They say, 'Our Lord,"
+  },
+  {
+   "s": 2469.3,
+   "e": 2471.1,
+   "ar": "أعطيتنا",
+   "en": "You have given us"
+  },
+  {
+   "s": 2471.8,
+   "e": 2476.2,
+   "ar": "ما لم تعطي أحدا من العالمين",
+   "en": "what You have not given anyone of the worlds.'"
+  },
+  {
+   "s": 2476.2,
+   "e": 2479.2,
+   "ar": "فيقول لكم عندي",
+   "en": "He says, 'With Me for you"
+  },
+  {
+   "s": 2479.2,
+   "e": 2489.2,
+   "ar": "فيقول لكم عندي أفضل من هذا",
+   "en": "is something better than this.'"
+  },
+  {
+   "s": 2489.2,
+   "e": 2491.7,
+   "ar": "فيقولون يا ربنا",
+   "en": "They say, 'Our Lord,"
+  },
+  {
+   "s": 2491.7,
+   "e": 2495.5,
+   "ar": "أي شيء أفضل من هذا",
+   "en": "what thing is better than this?'"
+  },
+  {
+   "s": 2495.5,
+   "e": 2497.9,
+   "ar": "فيقول رضايا",
+   "en": "He says, 'My pleasure,"
+  },
+  {
+   "s": 2497.9,
+   "e": 2502.2,
+   "ar": "فلا أسخط عليكم بعده أبدا",
+   "en": "so I will never be angry with you after it,'\""
+  },
+  {
+   "s": 2502.2,
+   "e": 2504.7,
+   "ar": "رواه مسلم في الصحيح",
+   "en": "narrated by Muslim in the Sahih."
+  },
+  {
+   "s": 2504.7,
+   "e": 2512.3,
+   "ar": "وعن أنس بن مالك رضي الله عنه عن النبي صلى الله عليه وسلم قال",
+   "en": "And from Anas ibn Malik, may Allah be pleased with him, from the Prophet, peace and blessings be upon him, he said:"
+  },
+  {
+   "s": 2512.3,
+   "e": 2515.5,
+   "ar": "يخرج قوم من النار",
+   "en": "\"A people will come out of the Fire"
+  },
+  {
+   "s": 2515.5,
+   "e": 2519.9,
+   "ar": "بعدما مسهم منها سفع",
+   "en": "after a scorching from it has touched them,\""
+  },
+  {
+   "s": 2519.9,
+   "e": 2522.7,
+   "ar": "أي من النار",
+   "en": "meaning from the Fire,"
+  },
+  {
+   "s": 2522.7,
+   "e": 2525.5,
+   "ar": "فيصبح عليهم سواد",
+   "en": "\"so blackness comes upon them,"
+  },
+  {
+   "s": 2525.5,
+   "e": 2530.2,
+   "ar": "فيدخلون الجنة",
+   "en": "and they enter Paradise,"
+  },
+  {
+   "s": 2530.2,
+   "e": 2536.7,
+   "ar": "فيسميهم أهل الجنة الجهنميين",
+   "en": "and the people of Paradise call them the Jahannamis,\""
+  },
+  {
+   "s": 2536.7,
+   "e": 2539.5,
+   "ar": "رواه البخاري في الصحيح",
+   "en": "narrated by al-Bukhari in the Sahih."
+  },
+  {
+   "s": 2539.5,
+   "e": 2543.3,
+   "ar": "وعن عمران بن حسين رضي الله عنه",
+   "en": "And from 'Imran ibn Husayn, may Allah be pleased with him,"
+  },
+  {
+   "s": 2543.3,
+   "e": 2546.8,
+   "ar": "عن النبي صلى الله عليه وسلم أنه قال",
+   "en": "from the Prophet, peace and blessings be upon him, that he said:"
+  },
+  {
+   "s": 2546.8,
+   "e": 2550.1,
+   "ar": "يخرج قوم من النار",
+   "en": "\"A people will come out of the Fire"
+  },
+  {
+   "s": 2550.1,
+   "e": 2555.1,
+   "ar": "بشفاعة محمد صلى الله عليه وسلم",
+   "en": "by the intercession of Muhammad, peace and blessings be upon him,"
+  },
+  {
+   "s": 2555.1,
+   "e": 2561.7,
+   "ar": "فيدخلون الجنة يسمون الجهنميين",
+   "en": "and enter Paradise and be called the Jahannamis,\""
+  },
+  {
+   "s": 2561.7,
+   "e": 2565.6,
+   "ar": "رواه البخاري والظاهر والله أعلم",
+   "en": "narrated by al-Bukhari, and apparently, and Allah knows best,"
+  },
+  {
+   "s": 2565.6,
+   "e": 2569.2,
+   "ar": "أنهم أول ما يدخلون الجنة",
+   "en": "that when they first enter Paradise"
+  },
+  {
+   "s": 2569.2,
+   "e": 2576.5,
+   "ar": "ويراهم أهل الجنة يسمونهم الجهنميين",
+   "en": "and the people of Paradise see them, they call them the Jahannamis,"
+  },
+  {
+   "s": 2576.5,
+   "e": 2578.3,
+   "ar": "يعني الذين كانوا في جهنم",
+   "en": "meaning those who were in Jahannam,"
+  },
+  {
+   "s": 2578.3,
+   "e": 2583.0,
+   "ar": "لكن هذا الاسم يزول عنهم فيما بعد",
+   "en": "but this name leaves them afterward"
+  },
+  {
+   "s": 2583.0,
+   "e": 2589.0,
+   "ar": "فلا يبقى ملازما لهم في الجنة",
+   "en": "and does not remain attached to them in Paradise,"
+  },
+  {
+   "s": 2589.0,
+   "e": 2594.3,
+   "ar": "فيسمون بعد ذلك عتقاء الله",
+   "en": "so after that they are called the freed ones of Allah."
+  },
+  {
+   "s": 2594.3,
+   "e": 2600.4,
+   "ar": "فعن أبي سعيد الخدري رضي الله عنه",
+   "en": "From Abu Sa'id al-Khudri, may Allah be pleased with him,"
+  },
+  {
+   "s": 2600.4,
+   "e": 2603.6,
+   "ar": "عن النبي صلى الله عليه وسلم قال",
+   "en": "from the Prophet, peace and blessings be upon him, he said:"
+  },
+  {
+   "s": 2603.6,
+   "e": 2608.6,
+   "ar": "يخرج الله أناسا من المؤمنين من النار",
+   "en": "\"Allah will bring out people of the believers from the Fire"
+  },
+  {
+   "s": 2608.6,
+   "e": 2612.3,
+   "ar": "بعد أن يأخذ نقمته منهم",
+   "en": "after taking His retribution from them.\""
+  },
+  {
+   "s": 2612.3,
+   "e": 2618.0,
+   "ar": "قال لما أدخلهم الله النار مع المشركين",
+   "en": "He said: \"When Allah admitted them to the Fire with the polytheists,"
+  },
+  {
+   "s": 2618.0,
+   "e": 2620.3,
+   "ar": "قال المشركون",
+   "en": "the polytheists said,"
+  },
+  {
+   "s": 2620.3,
+   "e": 2625.8,
+   "ar": "ألستم كنتم تزعمون في الدنيا أنكم أولياء",
+   "en": "'Did you not claim in the world that you were friends of Allah?'"
+  },
+  {
+   "s": 2625.8,
+   "e": 2629.3,
+   "ar": "وفي رواية أنكم مسلمون",
+   "en": "and in one narration 'that you were Muslims,"
+  },
+  {
+   "s": 2629.3,
+   "e": 2634.1,
+   "ar": "فما لكم معنا في النار",
+   "en": "so what is it with you that you are with us in the Fire?'"
+  },
+  {
+   "s": 2634.1,
+   "e": 2639.4,
+   "ar": "فإذا سمع الله ذلك منهم",
+   "en": "When Allah hears that from them,"
+  },
+  {
+   "s": 2639.4,
+   "e": 2641.8,
+   "ar": "أذن في الشفاعة",
+   "en": "He permits intercession,"
+  },
+  {
+   "s": 2641.8,
+   "e": 2644.9,
+   "ar": "فتشفع لهم الملائكة",
+   "en": "so the angels intercede for them"
+  },
+  {
+   "s": 2644.9,
+   "e": 2651.5,
+   "ar": "والنبيون حتى يخرجوا بإذن الله",
+   "en": "and the prophets, until they come out by Allah's permission,"
+  },
+  {
+   "s": 2651.5,
+   "e": 2657.3,
+   "ar": "ويسمون في الجنة الجهنميين",
+   "en": "and they are called in Paradise the Jahannamis"
+  },
+  {
+   "s": 2657.3,
+   "e": 2661.1,
+   "ar": "من أجل سواد وجوههم",
+   "en": "because of the blackness of their faces,"
+  },
+  {
+   "s": 2661.1,
+   "e": 2668.4,
+   "ar": "فيقولون ربنا أذهب عنا هذا الاسم",
+   "en": "so they say, 'Our Lord, take this name away from us.'"
+  },
+  {
+   "s": 2668.4,
+   "e": 2671.6,
+   "ar": "فيأمرهم",
+   "en": "So He commands them"
+  },
+  {
+   "s": 2671.6,
+   "e": 2675.4,
+   "ar": "فيغتسلون في نهر الجنة",
+   "en": "and they bathe in a river of Paradise,"
+  },
+  {
+   "s": 2675.4,
+   "e": 2681.1,
+   "ar": "فيذهب ذلك السواد عنهم",
+   "en": "so that blackness goes away from them"
+  },
+  {
+   "s": 2681.1,
+   "e": 2684.8,
+   "ar": "فيذهب ذلك الإسم عنهم",
+   "en": "and that name goes away from them,"
+  },
+  {
+   "s": 2684.8,
+   "e": 2688.5,
+   "ar": "ويصير اسمهم عتقاء الله",
+   "en": "and their name becomes 'the freed ones of Allah.'\""
+  },
+  {
+   "s": 2688.5,
+   "e": 2692.9,
+   "ar": "هذا الحديث رواه ابن خزيمة في التوحيد",
+   "en": "This hadith was narrated by Ibn Khuzaymah in al-Tawhid"
+  },
+  {
+   "s": 2692.9,
+   "e": 2694.9,
+   "ar": "وابن حبان",
+   "en": "and Ibn Hibban,"
+  },
+  {
+   "s": 2694.9,
+   "e": 2700.2,
+   "ar": "وقال الألباني صحيح لغيره",
+   "en": "and al-Albani said it is authentic through other chains."
+  },
+  {
+   "s": 2700.2,
+   "e": 2700.7,
+   "ar": "نعم",
+   "en": "Yes."
+  },
+  {
+   "s": 2700.7,
+   "e": 2704.4,
+   "ar": "قال رحمه الله ويبقى في الجنة",
+   "en": "He, may Allah have mercy on him, said: \"And there remains in Paradise"
+  },
+  {
+   "s": 2704.4,
+   "e": 2706.8,
+   "ar": "فضل عن من دخل من أهل الدنيا",
+   "en": "a surplus beyond those of the people of the world who entered,"
+  },
+  {
+   "s": 2706.8,
+   "e": 2710.5,
+   "ar": "فينشئ الله لها أقواما فيدخلهم الجنة",
+   "en": "so Allah creates for it people and admits them to Paradise.\""
+  },
+  {
+   "s": 2710.5,
+   "e": 2714.5,
+   "ar": "نعم الجنة واسعة",
+   "en": "Yes, Paradise is vast,"
+  },
+  {
+   "s": 2714.5,
+   "e": 2726.3,
+   "ar": "ومع أن الله يتفضل فيها",
+   "en": "and although Allah bestows favor in it"
+  },
+  {
+   "s": 2726.3,
+   "e": 2728.9,
+   "ar": "على أهلها",
+   "en": "upon its people"
+  },
+  {
+   "s": 2728.9,
+   "e": 2734.3,
+   "ar": "بما لا يخطر على قلب بشر",
+   "en": "with what has not occurred to the heart of any human,"
+  },
+  {
+   "s": 2734.3,
+   "e": 2739.8,
+   "ar": "حتى أن أدنى أهل الجنة منزلة",
+   "en": "so that the lowest of the people of Paradise in rank"
+  },
+  {
+   "s": 2739.8,
+   "e": 2743.4,
+   "ar": "يعطى الدنيا وعشرة أمثالها",
+   "en": "is given the world and ten times its like,"
+  },
+  {
+   "s": 2743.4,
+   "e": 2750.9,
+   "ar": "ومع ذلك يبقى فيها فضل مكان",
+   "en": "even so there remains in it extra space,"
+  },
+  {
+   "s": 2750.9,
+   "e": 2754.5,
+   "ar": "تبقى فيها زيادة",
+   "en": "there remains in it an excess,"
+  },
+  {
+   "s": 2754.5,
+   "e": 2761.3,
+   "ar": "وقد وعد الله الجنة أن يملأها",
+   "en": "and Allah promised Paradise that He would fill it,"
+  },
+  {
+   "s": 2761.3,
+   "e": 2768.1,
+   "ar": "فينشئ الله للجنة خلقاً",
+   "en": "so Allah creates for Paradise a creation"
+  },
+  {
+   "s": 2768.1,
+   "e": 2771.1,
+   "ar": "يوم القيامة",
+   "en": "on the Day of Resurrection"
+  },
+  {
+   "s": 2771.1,
+   "e": 2772.9,
+   "ar": "ليس من أهل الدنيا",
+   "en": "that is not from the people of the world,"
+  },
+  {
+   "s": 2772.9,
+   "e": 2776.9,
+   "ar": "والله أعلم بهذا الخلق",
+   "en": "and Allah knows best about this creation,"
+  },
+  {
+   "s": 2776.9,
+   "e": 2780.7,
+   "ar": "لكن اليقين أن الله ينشئ خلقا",
+   "en": "but what is certain is that Allah creates a creation"
+  },
+  {
+   "s": 2780.7,
+   "e": 2785.3,
+   "ar": "فيدخلهم الجنة",
+   "en": "and admits them to Paradise"
+  },
+  {
+   "s": 2785.3,
+   "e": 2789.1,
+   "ar": "حتى تمتلي الجنة",
+   "en": "until Paradise is filled."
+  },
+  {
+   "s": 2789.8,
+   "e": 2791.3,
+   "ar": "وأما النار",
+   "en": "And as for the Fire,"
+  },
+  {
+   "s": 2791.3,
+   "e": 2794.1,
+   "ar": "فإنها واسعة أيضا",
+   "en": "it too is vast,"
+  },
+  {
+   "s": 2794.1,
+   "e": 2798.1,
+   "ar": "وإذا دخل أهل النار النار",
+   "en": "and when the people of the Fire enter the Fire"
+  },
+  {
+   "s": 2798.1,
+   "e": 2801.9,
+   "ar": "فإنها تبقى تقول هل من مزيد",
+   "en": "it keeps saying, \"Is there any more?\""
+  },
+  {
+   "s": 2801.9,
+   "e": 2810.2,
+   "ar": "فيضع عليها الجبار قدمه",
+   "en": "until the Compeller places His foot upon it,"
+  },
+  {
+   "s": 2810.2,
+   "e": 2824.7,
+   "ar": "وفي رواية رجلة حتى تقول قط قط أو قط قط أو قدني قدني فينزوي بعضها على بعض",
+   "en": "and in one narration His leg, until it says \"Enough, enough,\" or \"Qat, qat,\" or \"Qadni, qadni,\" and parts of it fold over one another."
+  },
+  {
+   "s": 2824.7,
+   "e": 2835.3,
+   "ar": "الجنة يدخلها الناس بفضل الله",
+   "en": "Paradise is entered by people through Allah's bounty,"
+  },
+  {
+   "s": 2835.3,
+   "e": 2838.8,
+   "ar": "لن يدخل أحد الجنة بعمله",
+   "en": "no one will enter Paradise by his deeds,"
+  },
+  {
+   "s": 2838.8,
+   "e": 2842.2,
+   "ar": "فيدخلها الناس بفضل الله",
+   "en": "so people enter it through Allah's bounty,"
+  },
+  {
+   "s": 2842.2,
+   "e": 2849.1,
+   "ar": "ولذلك ينشئ الله لفضول الجنة أقواما",
+   "en": "and for that Allah creates people for the surplus of Paradise"
+  },
+  {
+   "s": 2849.1,
+   "e": 2851.2,
+   "ar": "يدخلهم بفضله",
+   "en": "whom He admits by His bounty"
+  },
+  {
+   "s": 2851.2,
+   "e": 2854.7,
+   "ar": "ما سبقت لهم عبادة",
+   "en": "though no worship preceded for them;"
+  },
+  {
+   "s": 2854.7,
+   "e": 2861.4,
+   "ar": "أما النار فلا يدخلها أحد إلا بعمله",
+   "en": "but the Fire, no one enters it except by his deeds,"
+  },
+  {
+   "s": 2861.4,
+   "e": 2869.7,
+   "ar": "ولذلك لا ينشئ الله لفضولها أقواما",
+   "en": "and for that Allah does not create people for its surplus,"
+  },
+  {
+   "s": 2869.7,
+   "e": 2874.1,
+   "ar": "فإن الله لا يظلم أحدا",
+   "en": "for Allah does not wrong anyone,"
+  },
+  {
+   "s": 2874.1,
+   "e": 2879.8,
+   "ar": "ولكنه كما قلنا يضع قدمه",
+   "en": "but, as we said, He places His foot"
+  },
+  {
+   "s": 2879.8,
+   "e": 2884.1,
+   "ar": "عليها أو فيها حتى تنزوي",
+   "en": "upon it or in it until it folds over"
+  },
+  {
+   "s": 2884.1,
+   "e": 2888.4,
+   "ar": "وتقول حسبي حسبي امتلأت",
+   "en": "and says, \"Enough, enough, I am full.\""
+  },
+  {
+   "s": 2888.4,
+   "e": 2893.6,
+   "ar": "ولم يرد في النصوص متى يكون هذا",
+   "en": "And it did not come in the texts when this will be,"
+  },
+  {
+   "s": 2893.6,
+   "e": 2900.6,
+   "ar": "أيكون بعد دخول أهل الجنة الجنة مباشرة",
+   "en": "will it be right after the people of Paradise enter Paradise"
+  },
+  {
+   "s": 2900.6,
+   "e": 2905.6,
+   "ar": "وبعد دخول أهل النار النار مباشرة",
+   "en": "and right after the people of the Fire enter the Fire,"
+  },
+  {
+   "s": 2905.6,
+   "e": 2912.1,
+   "ar": "أم يكون بعد خروج الموحدين العصاه",
+   "en": "or after the sinful monotheists"
+  },
+  {
+   "s": 2912.1,
+   "e": 2915.0,
+   "ar": "الذين أدخلوا النار من النار",
+   "en": "who were admitted to the Fire come out of the Fire"
+  },
+  {
+   "s": 2915.0,
+   "e": 2918.5,
+   "ar": "ودخولهم الجنة",
+   "en": "and enter Paradise,"
+  },
+  {
+   "s": 2918.5,
+   "e": 2922.5,
+   "ar": "حتى لا يبقى في النار موحد",
+   "en": "so that no monotheist remains in the Fire,"
+  },
+  {
+   "s": 2922.5,
+   "e": 2926.0,
+   "ar": "ثم يكون هذا",
+   "en": "then this happens,"
+  },
+  {
+   "s": 2926.0,
+   "e": 2930.7,
+   "ar": "فينشئ الله للجنة أقواما",
+   "en": "so Allah creates for Paradise people"
+  },
+  {
+   "s": 2930.7,
+   "e": 2933.2,
+   "ar": "للفضول للجنة",
+   "en": "for the surplus of Paradise"
+  },
+  {
+   "s": 2933.2,
+   "e": 2939.6,
+   "ar": "ويضع الجبار قدمه على جهنم أو في جهنم",
+   "en": "and the Compeller places His foot upon Jahannam or in Jahannam?"
+  },
+  {
+   "s": 2939.6,
+   "e": 2944.4,
+   "ar": "ما ورد في النص",
+   "en": "What came in the text"
+  },
+  {
+   "s": 2944.4,
+   "e": 2946.0,
+   "ar": "ولذلك نقول الله أعلم",
+   "en": "and for that we say Allah knows best,"
+  },
+  {
+   "s": 2946.0,
+   "e": 2953.2,
+   "ar": "لكن الأظهر أن ذلك يكون بعد خروج الموحدين العصاه من النار",
+   "en": "but the most apparent is that this happens after the sinful monotheists come out of the Fire"
+  },
+  {
+   "s": 2953.2,
+   "e": 2956.0,
+   "ar": "ودخولهم الجنة",
+   "en": "and enter Paradise."
+  },
+  {
+   "s": 2956.0,
+   "e": 2962.8,
+   "ar": "وقد جاء عن أبي هريرة رضي الله عنه",
+   "en": "And it came from Abu Hurayrah, may Allah be pleased with him,"
+  },
+  {
+   "s": 2962.8,
+   "e": 2966.5,
+   "ar": "قال قال النبي صلى الله عليه وسلم",
+   "en": "he said the Prophet, peace and blessings be upon him, said:"
+  },
+  {
+   "s": 2966.5,
+   "e": 2971.3,
+   "ar": "تحاجت أي تخاصمت وتجادلت",
+   "en": "\"Paradise and the Fire disputed,\" meaning argued and debated,"
+  },
+  {
+   "s": 2971.3,
+   "e": 2974.9,
+   "ar": "تخاصمت وتجادلت",
+   "en": "argued and debated,"
+  },
+  {
+   "s": 2974.9,
+   "e": 2977.6,
+   "ar": "الجنة والنار",
+   "en": "\"Paradise and the Fire,\""
+  },
+  {
+   "s": 2977.6,
+   "e": 2979.6,
+   "ar": "أي عند الله",
+   "en": "meaning before Allah,"
+  },
+  {
+   "s": 2979.6,
+   "e": 2982.5,
+   "ar": "فقالت النار",
+   "en": "\"and the Fire said,"
+  },
+  {
+   "s": 2982.5,
+   "e": 2988.4,
+   "ar": "أوثرت بالمتكبرين والمتجبرين",
+   "en": "'I have been favored with the arrogant and the tyrants.'\""
+  },
+  {
+   "s": 2988.4,
+   "e": 2990.0,
+   "ar": "قال العلماء",
+   "en": "The scholars said:"
+  },
+  {
+   "s": 2990.0,
+   "e": 2992.9,
+   "ar": "المتكبرون عن الحق",
+   "en": "the arrogant toward the truth"
+  },
+  {
+   "s": 2992.9,
+   "e": 2996.5,
+   "ar": "والمتجبرون على الخلق",
+   "en": "and the tyrants over creation,"
+  },
+  {
+   "s": 2996.5,
+   "e": 3002.2,
+   "ar": "وهذان وصفان يتلازمان",
+   "en": "and these two descriptions go together,"
+  },
+  {
+   "s": 3002.2,
+   "e": 3011.0,
+   "ar": "فهم متكبرون عن الحق",
+   "en": "so they are arrogant toward the truth;"
+  },
+  {
+   "s": 3011.0,
+   "e": 3014.1,
+   "ar": "يعلمون الحق",
+   "en": "they know the truth"
+  },
+  {
+   "s": 3014.1,
+   "e": 3017.2,
+   "ar": "ولا يقولون به ولا يعملون به",
+   "en": "and do not say it or act upon it,"
+  },
+  {
+   "s": 3017.2,
+   "e": 3023.5,
+   "ar": "ولا ربما بيّن لهم خطاؤهم",
+   "en": "and perhaps their mistake is made clear to them"
+  },
+  {
+   "s": 3023.5,
+   "e": 3024.8,
+   "ar": "وأوقفوا عليه",
+   "en": "and they are shown it"
+  },
+  {
+   "s": 3024.8,
+   "e": 3028.8,
+   "ar": "ويتكبرون عن الرجوع إلى الحق",
+   "en": "and they are arrogant about returning to the truth,"
+  },
+  {
+   "s": 3028.8,
+   "e": 3034.6,
+   "ar": "ويتجبرون على الخلق ولا سيّم الضعفاء",
+   "en": "and they tyrannize over creation, especially the weak."
+  },
+  {
+   "s": 3034.6,
+   "e": 3044.7,
+   "ar": "وقالت الجنة ما لي لا يدخلني إلا ضعفاء الناس",
+   "en": "\"And Paradise said, 'What is it with me that none enter me except the weak of the people"
+  },
+  {
+   "s": 3044.7,
+   "e": 3053.9,
+   "ar": "وسقطهم أي أقل الناس شأنا عند أكثر الناس",
+   "en": "and their lowly ones?'\" meaning the least of people in standing among most people,"
+  },
+  {
+   "s": 3053.9,
+   "e": 3061.2,
+   "ar": "ولكنهم عند الله لهم مقام عظيم",
+   "en": "but they have a great station with Allah"
+  },
+  {
+   "s": 3061.2,
+   "e": 3067.9,
+   "ar": "وكذلك عند العلماء من عباد الله",
+   "en": "and likewise with the scholars among the servants of Allah."
+  },
+  {
+   "s": 3067.9,
+   "e": 3071.4,
+   "ar": "وفي هذا تسلي",
+   "en": "And in this is consolation"
+  },
+  {
+   "s": 3071.4,
+   "e": 3078.0,
+   "ar": "لمن لا يجدون لهم مكانة في الدنيا",
+   "en": "for those who find no standing for themselves in the world,"
+  },
+  {
+   "s": 3078.0,
+   "e": 3080.4,
+   "ar": "الضعفة الذين لا يؤبه بهم",
+   "en": "the weak who are not paid attention to"
+  },
+  {
+   "s": 3080.4,
+   "e": 3084.5,
+   "ar": "ولا يكون لهم مكانة لكنهم من أهل التوحيد",
+   "en": "and have no standing, but they are of the people of monotheism;"
+  },
+  {
+   "s": 3084.5,
+   "e": 3090.7,
+   "ar": "هذه تسلي لهم أنهم أكثر أهل الجنة",
+   "en": "this is consolation for them that they are the majority of the people of Paradise"
+  },
+  {
+   "s": 3090.7,
+   "e": 3094.1,
+   "ar": "وأن شأنهم عند الله عظيم",
+   "en": "and that their matter with Allah is great."
+  },
+  {
+   "s": 3094.1,
+   "e": 3096.4,
+   "ar": "وإذا رفع الله شأنك",
+   "en": "And if Allah raises your standing,"
+  },
+  {
+   "s": 3096.4,
+   "e": 3097.6,
+   "ar": "ماذا يضرك",
+   "en": "what harm can it do you?"
+  },
+  {
+   "s": 3097.6,
+   "e": 3104.5,
+   "ar": "والله إن الذي يرفعه الناس",
+   "en": "By Allah, the one whom people raise"
+  },
+  {
+   "s": 3104.5,
+   "e": 3106.8,
+   "ar": "وهو عند الله وضيع",
+   "en": "while he is lowly with Allah,"
+  },
+  {
+   "s": 3106.8,
+   "e": 3111.8,
+   "ar": "ذليل لا خير فيه",
+   "en": "humiliated, no good in him,"
+  },
+  {
+   "s": 3111.8,
+   "e": 3113.1,
+   "ar": "وإنما الشأن",
+   "en": "the matter is only"
+  },
+  {
+   "s": 3113.1,
+   "e": 3115.3,
+   "ar": "من يرفعه الله",
+   "en": "about whom Allah raises,"
+  },
+  {
+   "s": 3115.3,
+   "e": 3118.1,
+   "ar": "سبحانه وتعالى",
+   "en": "glorified and exalted is He,"
+  },
+  {
+   "s": 3118.1,
+   "e": 3120.5,
+   "ar": "بأن كان من الموحدين",
+   "en": "because he was among the monotheists"
+  },
+  {
+   "s": 3120.5,
+   "e": 3124.5,
+   "ar": "المتقربين إلى الله عز وجل",
+   "en": "who draw near to Allah the Mighty and Majestic"
+  },
+  {
+   "s": 3124.5,
+   "e": 3125.5,
+   "ar": "بالصالحات",
+   "en": "with righteous deeds."
+  },
+  {
+   "s": 3125.5,
+   "e": 3129.0,
+   "ar": "قال النبي صلى الله عليه وسلم",
+   "en": "The Prophet, peace and blessings be upon him, said:"
+  },
+  {
+   "s": 3129.0,
+   "e": 3133.4,
+   "ar": "قال الله تبارك وتعالى للجنة",
+   "en": "\"Allah, blessed and exalted is He, said to Paradise,"
+  },
+  {
+   "s": 3133.4,
+   "e": 3134.8,
+   "ar": "أنت رحمتي",
+   "en": "'You are My mercy;"
+  },
+  {
+   "s": 3134.8,
+   "e": 3138.5,
+   "ar": "أرحم بك من أشاء من عبادي",
+   "en": "through you I show mercy to whom I will of My servants.'"
+  },
+  {
+   "s": 3138.5,
+   "e": 3143.1,
+   "ar": "وقال للنار إنما أنت عذابي",
+   "en": "And He said to the Fire, 'You are My punishment;"
+  },
+  {
+   "s": 3143.1,
+   "e": 3146.9,
+   "ar": "أعذب بك من أشاء من عبادي",
+   "en": "through you I punish whom I will of My servants."
+  },
+  {
+   "s": 3146.9,
+   "e": 3151.8,
+   "ar": "ولكل واحدة منكما ملؤها",
+   "en": "And each of you will have its fill,'"
+  },
+  {
+   "s": 3151.8,
+   "e": 3156.0,
+   "ar": "أي من أهلها",
+   "en": "meaning of its people."
+  },
+  {
+   "s": 3156.0,
+   "e": 3161.0,
+   "ar": "فأما النار فلا تمتلي",
+   "en": "'As for the Fire, it will not be filled"
+  },
+  {
+   "s": 3161.0,
+   "e": 3164.7,
+   "ar": "حتى يضع رجله فتقول",
+   "en": "until He places His leg and it says,"
+  },
+  {
+   "s": 3164.7,
+   "e": 3167.7,
+   "ar": "قط قط أو قط قط",
+   "en": "\"Qat, qat,\"'"
+  },
+  {
+   "s": 3167.7,
+   "e": 3173.3,
+   "ar": "فهنالك تمتلي ويزوى بعضها إلى بعض",
+   "en": "and there it is filled and parts of it fold over one another,"
+  },
+  {
+   "s": 3173.3,
+   "e": 3179.1,
+   "ar": "ولا يظلم الله عز وجل من خلقه أحدا",
+   "en": "and Allah the Mighty and Majestic does not wrong any of His creation,\""
+  },
+  {
+   "s": 3179.1,
+   "e": 3185.3,
+   "ar": "أي لا يدخل الله أحدا من خلقه النار بغير عمله",
+   "en": "meaning Allah does not admit any of His creation to the Fire except by his deeds,"
+  },
+  {
+   "s": 3185.3,
+   "e": 3190.4,
+   "ar": "والمقصود هنا أن الله لا ينشئ لها خلقا",
+   "en": "and what is meant here is that Allah does not create a creation for it,"
+  },
+  {
+   "s": 3190.4,
+   "e": 3199.0,
+   "ar": "وأما الجنة فإن الله عز وجل ينشئ لها خلقا",
+   "en": "but as for Paradise, Allah the Mighty and Majestic creates a creation for it,"
+  },
+  {
+   "s": 3199.0,
+   "e": 3200.2,
+   "ar": "متفق عليه",
+   "en": "agreed upon."
+  },
+  {
+   "s": 3200.2,
+   "e": 3205.8,
+   "ar": "وعن أنس بن مالك رضي الله عنه عن النبي صلى الله عليه وسلم",
+   "en": "And from Anas ibn Malik, may Allah be pleased with him, from the Prophet, peace and blessings be upon him,"
+  },
+  {
+   "s": 3205.8,
+   "e": 3206.7,
+   "ar": "أنه قال",
+   "en": "that he said:"
+  },
+  {
+   "s": 3206.7,
+   "e": 3213.6,
+   "ar": "لا تزال جهنم يلقى فيها وتقول هل من مزيد",
+   "en": "\"Jahannam will continue to be thrown into and will say, 'Is there any more?'"
+  },
+  {
+   "s": 3213.6,
+   "e": 3218.1,
+   "ar": "حتى يضع رب العزة فيها قدمه",
+   "en": "until the Lord of Might places His foot in it,"
+  },
+  {
+   "s": 3218.1,
+   "e": 3221.8,
+   "ar": "فينزوي بعضها إلى بعض",
+   "en": "so parts of it fold over one another"
+  },
+  {
+   "s": 3221.8,
+   "e": 3227.2,
+   "ar": "وتقول قط بعزتك وكرمك",
+   "en": "and it says, 'Qat, by Your might and generosity.'"
+  },
+  {
+   "s": 3227.2,
+   "e": 3231.2,
+   "ar": "ولا يزال في الجنة فضل",
+   "en": "And there will continue to be a surplus in Paradise"
+  },
+  {
+   "s": 3231.2,
+   "e": 3236.0,
+   "ar": "حتى ينشأ الله لها خلقا",
+   "en": "until Allah creates a creation for it,"
+  },
+  {
+   "s": 3236.0,
+   "e": 3239.7,
+   "ar": "فيسكنهم فضل الجنة",
+   "en": "so He settles them in the surplus of Paradise,\""
+  },
+  {
+   "s": 3239.7,
+   "e": 3243.2,
+   "ar": "رواه مسلم في الصحيح",
+   "en": "narrated by Muslim in the Sahih."
+  },
+  {
+   "s": 3243.2,
+   "e": 3243.6,
+   "ar": "نعم",
+   "en": "Yes."
+  },
+  {
+   "s": 3243.6,
+   "e": 3247.6,
+   "ar": "قال رحمة الله عليه وأصناف ما تتضمنه",
+   "en": "He, may Allah have mercy on him, said: \"And the kinds of what the Last Abode includes"
+  },
+  {
+   "s": 3248.1,
+   "e": 3253.2,
+   "ar": "الدار الآخرة من الحساب والثواب والعقاب والجنة والنار",
+   "en": "of the reckoning, reward, punishment, Paradise and the Fire,"
+  },
+  {
+   "s": 3253.2,
+   "e": 3257.9,
+   "ar": "وتفاصيل ذلك مذكورة في الكتب المنزلة من السماء",
+   "en": "and the details of that are mentioned in the books sent down from the heavens"
+  },
+  {
+   "s": 3257.9,
+   "e": 3261.4,
+   "ar": "والأثارة من العلم المأثورة عن الأنبياء",
+   "en": "and in the remnants of knowledge handed down from the prophets,"
+  },
+  {
+   "s": 3261.4,
+   "e": 3265.9,
+   "ar": "وفي العلم الموروث عن محمد صلى الله عليه وسلم",
+   "en": "and in the knowledge inherited from Muhammad, peace and blessings be upon him,"
+  },
+  {
+   "s": 3265.9,
+   "e": 3270.0,
+   "ar": "من ذلك ما يشفي ويكفي فما نبتغاه وجده",
+   "en": "there is from that what heals and suffices; whoever seeks it will find it.\""
+  },
+  {
+   "s": 3270.0,
+   "e": 3275.9,
+   "ar": "مقصود الشيخ رحمه الله أن الإيمان باليوم الآخر",
+   "en": "The Shaykh's, may Allah have mercy on him, intent is that faith in the Last Day"
+  },
+  {
+   "s": 3275.9,
+   "e": 3281.9,
+   "ar": "وما فيه من مواقف قد جاءت به الأنبياء جميعاً",
+   "en": "and the stands in it were brought by all the prophets"
+  },
+  {
+   "s": 3282.7,
+   "e": 3285.7,
+   "ar": "وذكر في جميع كتب الله",
+   "en": "and mentioned in all the books of Allah,"
+  },
+  {
+   "s": 3285.7,
+   "e": 3292.9,
+   "ar": "ومع أن الكتب السابقة كالتوراة والإنجيل قد دخلها التحريف",
+   "en": "and although the previous books like the Torah and the Gospel were subject to distortion,"
+  },
+  {
+   "s": 3293.7,
+   "e": 3299.8,
+   "ar": "إلا أن تفاصيل اليوم الآخر مذكورة في تلك الكتب",
+   "en": "the details of the Last Day are mentioned in those books,"
+  },
+  {
+   "s": 3299.8,
+   "e": 3307.7,
+   "ar": "والمعلوم أن لا نحتاج في ديننا إلى شيء من ذلك",
+   "en": "and it is known that we do not need in our religion anything of that,"
+  },
+  {
+   "s": 3307.7,
+   "e": 3311.9,
+   "ar": "ولا نحتاج أن نطالع تلك الكتب",
+   "en": "and we do not need to read those books."
+  },
+  {
+   "s": 3311.9,
+   "e": 3317.1,
+   "ar": "وقد جاء عن جابر عن النبي صلى الله عليه وسلم",
+   "en": "And it came from Jabir from the Prophet, peace and blessings be upon him,"
+  },
+  {
+   "s": 3317.1,
+   "e": 3318.4,
+   "ar": "حين أتاه عمر",
+   "en": "when 'Umar came to him"
+  },
+  {
+   "s": 3318.4,
+   "e": 3323.1,
+   "ar": "فقال إنا نسمع أحاديث من يهود",
+   "en": "and said, \"We hear reports from the Jews"
+  },
+  {
+   "s": 3323.1,
+   "e": 3328.1,
+   "ar": "تعجبنا أفترى أن نكتب بعضها",
+   "en": "that please us; do you think we should write down some of them?\""
+  },
+  {
+   "s": 3328.1,
+   "e": 3337.2,
+   "ar": "فقال صلى الله عليه وسلم أمتهوّقون أنتم كما تهوّكت اليهود والنصارى",
+   "en": "So he, peace and blessings be upon him, said, \"Are you confused, as the Jews and Christians were confused?"
+  },
+  {
+   "s": 3337.2,
+   "e": 3341.9,
+   "ar": "لقد جئتكم بها بيضاء نقية",
+   "en": "I have brought it to you white and pure,"
+  },
+  {
+   "s": 3341.9,
+   "e": 3348.9,
+   "ar": "ولو كان موسى عليه السلام حيّا ما وسعه إلا اتباعي",
+   "en": "and if Musa, peace be upon him, were alive, he would have no choice but to follow me,\""
+  },
+  {
+   "s": 3348.9,
+   "e": 3353.3,
+   "ar": "رواه أحمد والبيهقي وحسّنه الألباني",
+   "en": "narrated by Ahmad and al-Bayhaqi and al-Albani declared it good."
+  },
+  {
+   "s": 3353.3,
+   "e": 3358.4,
+   "ar": "وفي رواية أن عمر بن الخطاب رضي الله عنه",
+   "en": "And in one narration that 'Umar ibn al-Khattab, may Allah be pleased with him,"
+  },
+  {
+   "s": 3358.4,
+   "e": 3360.8,
+   "ar": "أتى النبي صلى الله عليه وسلم",
+   "en": "came to the Prophet, peace and blessings be upon him,"
+  },
+  {
+   "s": 3360.8,
+   "e": 3364.9,
+   "ar": "بكتاب أصابه من بعض أهل الكتاب",
+   "en": "with a book he had gotten from some of the People of the Book,"
+  },
+  {
+   "s": 3364.9,
+   "e": 3369.4,
+   "ar": "فغضب النبي صلى الله عليه وسلم وقال",
+   "en": "so the Prophet, peace and blessings be upon him, became angry and said:"
+  },
+  {
+   "s": 3369.4,
+   "e": 3372.6,
+   "ar": "أم تهوّكون فيها يا بن الخطاب",
+   "en": "\"Are you confused about it, O son of al-Khattab?"
+  },
+  {
+   "s": 3372.6,
+   "e": 3377.3,
+   "ar": "والذي نفسي بيده لقد جئتكم بها نقية",
+   "en": "By Him in whose hand is my soul, I have brought it to you pure;"
+  },
+  {
+   "s": 3377.3,
+   "e": 3380.6,
+   "ar": "لا تسألوهم عن شيء",
+   "en": "do not ask them about anything,"
+  },
+  {
+   "s": 3380.6,
+   "e": 3383.3,
+   "ar": "فيخبروكم بحق",
+   "en": "for they may tell you something true"
+  },
+  {
+   "s": 3383.3,
+   "e": 3384.7,
+   "ar": "فتكذبوا به",
+   "en": "and you would deny it,"
+  },
+  {
+   "s": 3384.7,
+   "e": 3388.0,
+   "ar": "أو بباطل فتصدقوا به",
+   "en": "or something false and you would believe it."
+  },
+  {
+   "s": 3388.0,
+   "e": 3390.8,
+   "ar": "والذي نفسي بيده",
+   "en": "By Him in whose hand is my soul,"
+  },
+  {
+   "s": 3390.8,
+   "e": 3395.2,
+   "ar": "لو أن موسى صلى الله عليه وسلم حيا",
+   "en": "if Musa, peace and blessings be upon him, were alive,"
+  },
+  {
+   "s": 3395.2,
+   "e": 3398.0,
+   "ar": "ما وسعه إلا اتباعي",
+   "en": "he would have no choice but to follow me,\""
+  },
+  {
+   "s": 3398.0,
+   "e": 3399.1,
+   "ar": "رواه أحمد",
+   "en": "narrated by Ahmad,"
+  },
+  {
+   "s": 3399.1,
+   "e": 3402.9,
+   "ar": "وقال الألباني الحديث قوي",
+   "en": "and al-Albani said the hadith is strong"
+  },
+  {
+   "s": 3402.9,
+   "e": 3405.3,
+   "ar": "فإن له شواهد",
+   "en": "for it has supporting reports."
+  },
+  {
+   "s": 3405.3,
+   "e": 3408.1,
+   "ar": "ولذلك قال الشيخ",
+   "en": "And for that the Shaykh said:"
+  },
+  {
+   "s": 3408.1,
+   "e": 3413.2,
+   "ar": "وفي العلم الموروث عن محمد صلى الله عليه وسلم",
+   "en": "\"And in the knowledge inherited from Muhammad, peace and blessings be upon him,"
+  },
+  {
+   "s": 3413.2,
+   "e": 3416.7,
+   "ar": "من ذلك ما يشفي ويكفي",
+   "en": "there is from that what heals and suffices;"
+  },
+  {
+   "s": 3416.7,
+   "e": 3419.5,
+   "ar": "فمن ابتغاه وجده",
+   "en": "whoever seeks it will find it.\""
+  },
+  {
+   "s": 3419.5,
+   "e": 3422.0,
+   "ar": "يعني أنا لا أقول لك عن تلك الكتب",
+   "en": "Meaning, I am not telling you about those books"
+  },
+  {
+   "s": 3422.0,
+   "e": 3423.6,
+   "ar": "لتذهب وتقرأ فيها",
+   "en": "so that you go and read in them,"
+  },
+  {
+   "s": 3423.6,
+   "e": 3429.4,
+   "ar": "ولكن لتعلم أن ذلك موجود في كل الكتب",
+   "en": "but so that you know that this exists in all the books,"
+  },
+  {
+   "s": 3429.4,
+   "e": 3435.9,
+   "ar": "فما جاء به محمد صلى الله عليه وسلم",
+   "en": "and what Muhammad, peace and blessings be upon him, brought"
+  },
+  {
+   "s": 3435.9,
+   "e": 3437.6,
+   "ar": "يكفي ويشفي",
+   "en": "suffices and heals."
+  },
+  {
+   "s": 3437.6,
+   "e": 3441.6,
+   "ar": "والله كل الحق في القرآن والسنة",
+   "en": "By Allah, all the truth is in the Qur'an and the Sunnah,"
+  },
+  {
+   "s": 3442.2,
+   "e": 3446.9,
+   "ar": "ومن طلب الحق صادقا",
+   "en": "and whoever seeks the truth sincerely"
+  },
+  {
+   "s": 3446.9,
+   "e": 3450.6,
+   "ar": "من الكتاب والسنة وجده",
+   "en": "from the Book and the Sunnah will find it"
+  },
+  {
+   "s": 3450.6,
+   "e": 3455.6,
+   "ar": "وهدي إليه ومن صدق الله صدقه الله",
+   "en": "and be guided to it, and whoever is truthful with Allah, Allah is truthful with him."
+  },
+  {
+   "s": 3455.6,
+   "e": 3460.0,
+   "ar": "وإنما يؤتى الإنسان من جانبين",
+   "en": "And a person is only let down from two sides:"
+  },
+  {
+   "s": 3460.0,
+   "e": 3462.5,
+   "ar": "من سوء قصده",
+   "en": "from his bad intention,"
+  },
+  {
+   "s": 3462.5,
+   "e": 3465.9,
+   "ar": "فإن بعض الناس لا يبحث عن الحق",
+   "en": "for some people do not search for the truth,"
+  },
+  {
+   "s": 3465.9,
+   "e": 3469.6,
+   "ar": "يبحث ليرد على فلان",
+   "en": "they search in order to refute so-and-so,"
+  },
+  {
+   "s": 3469.6,
+   "e": 3474.1,
+   "ar": "لا يبحث ليرى الحق معه أو مع غيره",
+   "en": "not to see whether the truth is with him or with someone else,"
+  },
+  {
+   "s": 3474.1,
+   "e": 3476.2,
+   "ar": "فلا يوفق",
+   "en": "so they are not granted success;"
+  },
+  {
+   "s": 3476.2,
+   "e": 3480.8,
+   "ar": "والأمر الثاني الإعراض",
+   "en": "and the second matter is turning away,"
+  },
+  {
+   "s": 3480.8,
+   "e": 3484.3,
+   "ar": "بأن يعرض عن طلب الحق",
+   "en": "by turning away from seeking the truth;"
+  },
+  {
+   "s": 3484.3,
+   "e": 3490.5,
+   "ar": "وإلا إذا طلب الإنسان الحق من القرآن والسنة صادقا",
+   "en": "otherwise, if a person seeks the truth sincerely from the Qur'an and the Sunnah,"
+  },
+  {
+   "s": 3490.5,
+   "e": 3496.1,
+   "ar": "فإنه يجده في القرآن والسنة",
+   "en": "he finds it in the Qur'an and the Sunnah."
+  },
+  {
+   "s": 3496.1,
+   "e": 3501.5,
+   "ar": "فتلك التفاصيل الموجودة في كتب المتقدمين",
+   "en": "So those details found in the books of those before"
+  },
+  {
+   "s": 3501.5,
+   "e": 3503.4,
+   "ar": "لا نبني عليها عقيدتنا",
+   "en": "we do not build our belief upon,"
+  },
+  {
+   "s": 3503.4,
+   "e": 3509.2,
+   "ar": "وإنما نبني عقيدتنا على ما في الكتاب والسنة",
+   "en": "rather we build our belief upon what is in the Book and the Sunnah."
+  },
+  {
+   "s": 3509.2,
+   "e": 3517.2,
+   "ar": "وأيضا يقصد شيخ الإسلام من هذا الكلام الذي ختم به الكلام عن الإمام باليوم الآخر",
+   "en": "And Shaykh al-Islam also intends by this speech with which he concluded the discussion of faith in the Last Day"
+  },
+  {
+   "s": 3517.2,
+   "e": 3522.0,
+   "ar": "أنه ما ذكر كل تفاصيل اليوم الآخر",
+   "en": "that he did not mention all the details of the Last Day,"
+  },
+  {
+   "s": 3522.0,
+   "e": 3529.9,
+   "ar": "وقد ذكرت لكم سابقا هذا وأن شيخ الإسلام لم يذكر كل مواقف اليوم الآخر",
+   "en": "and I mentioned this to you before, that Shaykh al-Islam did not mention all the stands of the Last Day,"
+  },
+  {
+   "s": 3529.9,
+   "e": 3539.4,
+   "ar": "لأن مقصود شيخ الإسلام في هذا الكتاب أن يبين منهج أهل السنة والجماعة في العقيدة",
+   "en": "because Shaykh al-Islam's aim in this book is to explain the methodology of Ahl al-Sunnah wa'l-Jama'ah in belief"
+  },
+  {
+   "s": 3539.4,
+   "e": 3544.0,
+   "ar": "وكليات أهل السنة والجماعة في العقيدة",
+   "en": "and the general principles of Ahl al-Sunnah wa'l-Jama'ah in belief,"
+  },
+  {
+   "s": 3544.0,
+   "e": 3547.9,
+   "ar": "لا أن يذكر كل تفاصيل العقيدة",
+   "en": "not to mention all the details of belief."
+  },
+  {
+   "s": 3548.6,
+   "e": 3556.0,
+   "ar": "وبهذا نكون انتهينا من عقيدة أهل السنة والجماعة في الإيمان باليوم الآخر",
+   "en": "And with this we have finished the belief of Ahl al-Sunnah wa'l-Jama'ah in faith in the Last Day,"
+  },
+  {
+   "s": 3556.0,
+   "e": 3560.1,
+   "ar": "وفي الدرس القادم إن شاء الله نبدأ في أمر عظيم",
+   "en": "and in the next lesson, if Allah wills, we begin a great matter,"
+  },
+  {
+   "s": 3560.1,
+   "e": 3567.4,
+   "ar": "وهو عقيدة أهل السنة والجماعة في الإيمان بالقدر",
+   "en": "which is the belief of Ahl al-Sunnah wa'l-Jama'ah in faith in the divine decree (qadar),"
+  },
+  {
+   "s": 3567.4,
+   "e": 3570.9,
+   "ar": "إن شاء الله عز وجل",
+   "en": "if Allah the Mighty and Majestic wills."
+  },
+  {
+   "s": 3570.9,
+   "e": 3575.7,
+   "ar": "أسأل الله عز وجل أن يتقبل من الجميع",
+   "en": "I ask Allah the Mighty and Majestic to accept from everyone"
+  },
+  {
+   "s": 3575.7,
+   "e": 3580.4,
+   "ar": "وأن يفقهنا في دينه",
+   "en": "and to give us understanding in His religion"
+  },
+  {
+   "s": 3580.4,
+   "e": 3585.9,
+   "ar": "وأن يجعلنا رحمة على أمة محمد صلى الله عليه وسلم",
+   "en": "and to make us a mercy upon the Ummah of Muhammad, peace and blessings be upon him,"
+  },
+  {
+   "s": 3585.9,
+   "e": 3588.0,
+   "ar": "مفاتيح للخير",
+   "en": "keys to good"
+  },
+  {
+   "s": 3588.0,
+   "e": 3590.7,
+   "ar": "مغاليقة للشر",
+   "en": "and locks against evil,"
+  },
+  {
+   "s": 3590.7,
+   "e": 3592.7,
+   "ar": "ولعل في هذا كفاية",
+   "en": "and perhaps in this is sufficiency,"
+  },
+  {
+   "s": 3592.7,
+   "e": 3594.3,
+   "ar": "والله تعالى أعلى وأعلم",
+   "en": "and Allah the Exalted is Most High and Knows best,"
+  },
+  {
+   "s": 3594.3,
+   "e": 3596.8,
+   "ar": "وصلى الله على نبينا وسلم",
+   "en": "and may Allah send blessings and peace upon our Prophet,"
+  },
+  {
+   "s": 3596.8,
+   "e": 3599.0,
+   "ar": "ونلتقي إن شاء الله العصر",
+   "en": "and we meet, if Allah wills, in the afternoon"
+  },
+  {
+   "s": 3599.0,
+   "e": 3600.1,
+   "ar": "في درس الفقه",
+   "en": "in the fiqh lesson."
+  }
+ ]
+}

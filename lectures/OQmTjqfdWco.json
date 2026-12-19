@@ -1,0 +1,3936 @@
+{
+ "id": "OQmTjqfdWco",
+ "title": "Al-Aqidah al-Wasitiyyah – Lesson 36 – Sh. Sulayman al-Ruhayli",
+ "segments": [
+  {
+   "s": 3.0,
+   "e": 32.4,
+   "ar": "السلام عليكم ورحمة الله وبركاته. إن الحمد لله نحمده ونستعينه ونستغفره. ونعوذ بالله من شرور أنفسنا ومن سيئات أعمالنا. من يهدي الله فلا مضل له. ومن يضلل فلا هادي له. وأشهد أن لا إله إلا الله وحده لا شريك له.",
+   "en": "Peace be upon you and the mercy of Allah and His blessings. Indeed all praise is for Allah; we praise Him, seek His help and seek His forgiveness, and we seek refuge in Allah from the evils of ourselves and from our evil deeds. Whomever Allah guides, none can lead astray, and whomever He leads astray, none can guide. And I bear witness that there is no god but Allah alone, with no partner,"
+  },
+  {
+   "s": 32.4,
+   "e": 37.2,
+   "ar": "وأشهد أن محمدًا عبده ورسوله",
+   "en": "and I bear witness that Muhammad is His servant and Messenger."
+  },
+  {
+   "s": 37.2,
+   "e": 42.7,
+   "ar": "يا أيها الذين آمنوا اتقوا الله حق توقاته",
+   "en": "\"O you who believe, be mindful of Allah as He deserves to be feared,"
+  },
+  {
+   "s": 42.7,
+   "e": 47.7,
+   "ar": "ولا تموتن إلا وأنتم مسلمون",
+   "en": "and do not die except as Muslims.\""
+  },
+  {
+   "s": 47.7,
+   "e": 53.9,
+   "ar": "يا أيها الناس اتقوا ربكم الذي خلقكم من نفس واحدة",
+   "en": "\"O mankind, be mindful of your Lord, who created you from one soul"
+  },
+  {
+   "s": 53.9,
+   "e": 56.5,
+   "ar": "وخلق منها زوجها",
+   "en": "and created from it its mate"
+  },
+  {
+   "s": 56.5,
+   "e": 61.8,
+   "ar": "وبث منهما رجالًا كثيرًا ونساءً",
+   "en": "and spread from both many men and women;"
+  },
+  {
+   "s": 61.8,
+   "e": 66.9,
+   "ar": "واتقوا الله الذي تساءلون به والأرحام",
+   "en": "and be mindful of Allah through whom you ask one another, and the wombs;"
+  },
+  {
+   "s": 66.9,
+   "e": 71.1,
+   "ar": "إن الله كان عليكم رقيبا",
+   "en": "indeed Allah is ever Watchful over you.\""
+  },
+  {
+   "s": 71.1,
+   "e": 76.5,
+   "ar": "يا أيها الذين آمنوا اتقوا الله وقولوا قولا سديدا",
+   "en": "\"O you who believe, be mindful of Allah and speak a word of truth;"
+  },
+  {
+   "s": 76.5,
+   "e": 81.8,
+   "ar": "يصلح لكم أعمالكم ويغفر لكم ذنوبكم",
+   "en": "He will correct your deeds for you and forgive you your sins,"
+  },
+  {
+   "s": 81.8,
+   "e": 87.4,
+   "ar": "ومن يطع الله ورسوله فقد فاز فوزا عظيما",
+   "en": "and whoever obeys Allah and His Messenger has won a great victory.\""
+  },
+  {
+   "s": 87.4,
+   "e": 92.2,
+   "ar": "أما بعد فإن أحسن الحديث كتاب الله",
+   "en": "To proceed: the best speech is the Book of Allah"
+  },
+  {
+   "s": 92.2,
+   "e": 96.9,
+   "ar": "وخير الهدى هدى محمد صلى الله عليه وسلم",
+   "en": "and the best guidance is the guidance of Muhammad, peace and blessings be upon him,"
+  },
+  {
+   "s": 96.9,
+   "e": 99.7,
+   "ar": "وشر الأمور محدثاتها",
+   "en": "and the worst of matters are the newly invented ones,"
+  },
+  {
+   "s": 99.7,
+   "e": 104.5,
+   "ar": "وكل محدثة بدعة وكل بدعة ضلالة",
+   "en": "and every newly invented matter is an innovation and every innovation is misguidance"
+  },
+  {
+   "s": 104.5,
+   "e": 107.2,
+   "ar": "وكل ضلالة في النار",
+   "en": "and every misguidance is in the Fire."
+  },
+  {
+   "s": 107.2,
+   "e": 110.9,
+   "ar": "ثم يا معاشر الفضلاء",
+   "en": "Then, O noble gathering,"
+  },
+  {
+   "s": 110.9,
+   "e": 116.7,
+   "ar": "درسنا في مسجد رسولنا صلى الله عليه وسلم",
+   "en": "our lesson in the mosque of our Messenger, peace and blessings be upon him,"
+  },
+  {
+   "s": 116.7,
+   "e": 123.3,
+   "ar": "في كتابٍ صغير الحجمي غزير العلم",
+   "en": "is in a book small in size, abundant in knowledge,"
+  },
+  {
+   "s": 123.3,
+   "e": 127.7,
+   "ar": "كثير الفوائد عظيم العوائد",
+   "en": "many in benefits, great in returns,"
+  },
+  {
+   "s": 128.2,
+   "e": 132.7,
+   "ar": "ألا وهو كتاب العقيدة الواسطية",
+   "en": "namely the book al-'Aqidah al-Wasitiyyah"
+  },
+  {
+   "s": 133.2,
+   "e": 138.8,
+   "ar": "لشيخ الإسلام ابن تيمية رحمه الله عز وجل",
+   "en": "of Shaykh al-Islam Ibn Taymiyyah, may Allah the Mighty and Majestic have mercy on him,"
+  },
+  {
+   "s": 138.8,
+   "e": 145.9,
+   "ar": "حيث يبين شيخ الإسلام رحمه الله عز وجل في هذا الكتاب",
+   "en": "where Shaykh al-Islam, may Allah the Mighty and Majestic have mercy on him, shows in this book"
+  },
+  {
+   "s": 146.7,
+   "e": 151.3,
+   "ar": "منهج أهل السنة والجماعة في العقيدة",
+   "en": "the method of Ahl al-Sunnah wa'l-Jama'ah in creed,"
+  },
+  {
+   "s": 151.3,
+   "e": 157.4,
+   "ar": "وأنه منهج واحد لا يختلف ولا يضطرب",
+   "en": "and that it is one method that does not differ or waver,"
+  },
+  {
+   "s": 157.4,
+   "e": 159.9,
+   "ar": "عليه سلف الأمة",
+   "en": "which the predecessors of the Ummah were upon"
+  },
+  {
+   "s": 159.9,
+   "e": 167.0,
+   "ar": "وأخذه عنهم الخلف من أهل السنة والجماعة",
+   "en": "and which the later generations of Ahl al-Sunnah wa'l-Jama'ah took from them,"
+  },
+  {
+   "s": 167.0,
+   "e": 172.8,
+   "ar": "منهج يجمع سمتين عظيمتين",
+   "en": "a method that combines two great marks:"
+  },
+  {
+   "s": 172.8,
+   "e": 178.2,
+   "ar": "الأول أنه مبني على كتاب الله",
+   "en": "the first is that it is built on the Book of Allah"
+  },
+  {
+   "s": 178.2,
+   "e": 183.5,
+   "ar": "وعلى سنة رسول الله صلى الله عليه وسلم",
+   "en": "and the Sunnah of the Messenger of Allah, peace and blessings be upon him;"
+  },
+  {
+   "s": 183.5,
+   "e": 187.6,
+   "ar": "فعقيدة أهل السنة والجماعة",
+   "en": "so the creed of Ahl al-Sunnah wa'l-Jama'ah"
+  },
+  {
+   "s": 187.6,
+   "e": 191.1,
+   "ar": "مبنية على الوحي",
+   "en": "is built on revelation,"
+  },
+  {
+   "s": 191.1,
+   "e": 194.7,
+   "ar": "وكتاب الله عز وجل",
+   "en": "and the Book of Allah the Mighty and Majestic"
+  },
+  {
+   "s": 194.7,
+   "e": 198.0,
+   "ar": "كلام الله سبحانه",
+   "en": "is the speech of Allah, glorified is He,"
+  },
+  {
+   "s": 198.0,
+   "e": 202.8,
+   "ar": "وسنة رسول الله صلى الله عليه وسلم",
+   "en": "and the Sunnah of the Messenger of Allah, peace and blessings be upon him,"
+  },
+  {
+   "s": 202.8,
+   "e": 206.6,
+   "ar": "وحيٌ من الله",
+   "en": "is revelation from Allah;"
+  },
+  {
+   "s": 206.6,
+   "e": 212.9,
+   "ar": "فإذا ثبت الحديث عن رسول الله صلى الله عليه وسلم",
+   "en": "so if a hadith is established from the Messenger of Allah, peace and blessings be upon him,"
+  },
+  {
+   "s": 212.9,
+   "e": 215.8,
+   "ar": "آمن به أهل السنة والجماعة",
+   "en": "Ahl al-Sunnah wa'l-Jama'ah believe it"
+  },
+  {
+   "s": 216.5,
+   "e": 218.8,
+   "ar": "وصدقوا بما فيه",
+   "en": "and affirm what is in it"
+  },
+  {
+   "s": 219.4,
+   "e": 221.8,
+   "ar": "واعتقدوا ما فيه",
+   "en": "and hold as creed what is in it,"
+  },
+  {
+   "s": 222.6,
+   "e": 228.8,
+   "ar": "لا يفرقون بين أدلة الكتاب والسنة",
+   "en": "not separating between the evidences of the Book and the Sunnah."
+  },
+  {
+   "s": 228.8,
+   "e": 230.8,
+   "ar": "والسمة الثانية",
+   "en": "And the second mark"
+  },
+  {
+   "s": 230.8,
+   "e": 236.7,
+   "ar": "أنهم يفهمون نصوص الكتاب والسنة",
+   "en": "is that they understand the texts of the Book and the Sunnah"
+  },
+  {
+   "s": 236.7,
+   "e": 239.1,
+   "ar": "بفهم سلف الأمة",
+   "en": "with the understanding of the predecessors of the Ummah,"
+  },
+  {
+   "s": 239.1,
+   "e": 244.8,
+   "ar": "بفهم صحابة رسول الله صلى الله عليه وسلم",
+   "en": "with the understanding of the Companions of the Messenger of Allah, peace and blessings be upon him."
+  },
+  {
+   "s": 245.6,
+   "e": 252.0,
+   "ar": "ونحن لازلنا مع ما ذكره شيخ الإسلام",
+   "en": "And we are still with what Shaykh al-Islam mentioned,"
+  },
+  {
+   "s": 252.0,
+   "e": 254.7,
+   "ar": "رحمه الله عز وجل",
+   "en": "may Allah the Mighty and Majestic have mercy on him,"
+  },
+  {
+   "s": 254.7,
+   "e": 258.3,
+   "ar": "من عقيدة أهل السنة والجماعة",
+   "en": "of the creed of Ahl al-Sunnah wa'l-Jama'ah"
+  },
+  {
+   "s": 258.3,
+   "e": 262.3,
+   "ar": "في الإيمان باليوم الآخر",
+   "en": "in faith in the Last Day"
+  },
+  {
+   "s": 262.3,
+   "e": 265.7,
+   "ar": "وأن أهل السنة والجماعة",
+   "en": "and that Ahl al-Sunnah wa'l-Jama'ah"
+  },
+  {
+   "s": 265.7,
+   "e": 271.3,
+   "ar": "مطبقون على الإيمان بما يكون بعد الموت",
+   "en": "are united in believing in what will be after death,"
+  },
+  {
+   "s": 271.3,
+   "e": 275.9,
+   "ar": "من فتنة القبر ومن عذاب القبر",
+   "en": "of the trial of the grave and the punishment of the grave"
+  },
+  {
+   "s": 275.9,
+   "e": 279.2,
+   "ar": "ومن نعيم القبر",
+   "en": "and the bliss of the grave."
+  },
+  {
+   "s": 279.2,
+   "e": 282.7,
+   "ar": "فلعل الإبن نور الدين",
+   "en": "So perhaps our son Nur al-Din,"
+  },
+  {
+   "s": 282.7,
+   "e": 285.0,
+   "ar": "وفقه الله والسامعين",
+   "en": "may Allah grant success to him and to the listeners,"
+  },
+  {
+   "s": 285.0,
+   "e": 289.2,
+   "ar": "يذكرنا بكلام شيخ الإسلام",
+   "en": "will remind us of the words of Shaykh al-Islam,"
+  },
+  {
+   "s": 289.2,
+   "e": 291.9,
+   "ar": "رحمه الله عز وجل",
+   "en": "may Allah the Mighty and Majestic have mercy on him,"
+  },
+  {
+   "s": 291.9,
+   "e": 295.6,
+   "ar": "الذي سبق أن قرأناه",
+   "en": "which we read before"
+  },
+  {
+   "s": 295.6,
+   "e": 298.8,
+   "ar": "وعلقنا على شيء منه",
+   "en": "and commented on some of."
+  },
+  {
+   "s": 298.8,
+   "e": 302.5,
+   "ar": "الحمد لله رب العالمين",
+   "en": "Praise be to Allah, Lord of the worlds,"
+  },
+  {
+   "s": 302.5,
+   "e": 305.2,
+   "ar": "والصلاة والسلام على نبينا محمد",
+   "en": "and blessings and peace upon our Prophet Muhammad"
+  },
+  {
+   "s": 305.2,
+   "e": 307.9,
+   "ar": "وعلى آله وصحبه أجمعين",
+   "en": "and upon his family and all his Companions."
+  },
+  {
+   "s": 307.9,
+   "e": 309.1,
+   "ar": "أما بعد",
+   "en": "To proceed:"
+  },
+  {
+   "s": 309.1,
+   "e": 312.3,
+   "ar": "فاللهم اغفر لنا ولشيخنا والسامعين",
+   "en": "O Allah, forgive us, our shaykh and the listeners."
+  },
+  {
+   "s": 312.3,
+   "e": 318.3,
+   "ar": "قال شيخ الإسلام بن تيمية رحمه الله تعالى في العقيدة الواسطية",
+   "en": "Shaykh al-Islam Ibn Taymiyyah, may Allah the Exalted have mercy on him, said in al-'Aqidah al-Wasitiyyah:"
+  },
+  {
+   "s": 318.3,
+   "e": 321.1,
+   "ar": "ومن الإيمان باليوم الآخر",
+   "en": "\"And part of faith in the Last Day"
+  },
+  {
+   "s": 321.1,
+   "e": 326.4,
+   "ar": "الإيمان بكل ما أخبر به النبي صلى الله عليه وسلم",
+   "en": "is faith in everything the Prophet, peace and blessings be upon him, informed of"
+  },
+  {
+   "s": 326.4,
+   "e": 331.0,
+   "ar": "مما يكون بعد الموت فيؤمنون بفتنة القبر",
+   "en": "of what will be after death; so they believe in the trial of the grave"
+  },
+  {
+   "s": 331.0,
+   "e": 334.4,
+   "ar": "وبعذاب القبر ونعيمه",
+   "en": "and the punishment of the grave and its bliss."
+  },
+  {
+   "s": 334.4,
+   "e": 338.4,
+   "ar": "فأما فتنة القبر فأما الفتنة",
+   "en": "As for the trial of the grave, as for the trial,"
+  },
+  {
+   "s": 338.4,
+   "e": 340.8,
+   "ar": "فإن الناس يفتنون في قبورهم",
+   "en": "people are tried in their graves;"
+  },
+  {
+   "s": 340.8,
+   "e": 346.1,
+   "ar": "فيقال للرجل من ربك وما دينك ومن نبيك",
+   "en": "the man is asked, 'Who is your Lord, what is your religion and who is your prophet?'"
+  },
+  {
+   "s": 346.1,
+   "e": 349.9,
+   "ar": "فيثبت الله الذين آمنوا بالقول الثابت",
+   "en": "So Allah keeps firm those who believe with the firm word,"
+  },
+  {
+   "s": 349.9,
+   "e": 356.6,
+   "ar": "فيقول المؤمن الله ربي والإسلام ديني ومحمد النبي",
+   "en": "and the believer says, 'Allah is my Lord, Islam is my religion and Muhammad is the Prophet.'"
+  },
+  {
+   "s": 356.6,
+   "e": 362.0,
+   "ar": "وأما المرتاب فيقول آه آه لا أدري",
+   "en": "And as for the doubter, he says, 'Ah, ah, I do not know;"
+  },
+  {
+   "s": 362.0,
+   "e": 364.9,
+   "ar": "سمعت الناس يقولون شيئا فقلته",
+   "en": "I heard people saying something and I said it.'"
+  },
+  {
+   "s": 364.9,
+   "e": 367.7,
+   "ar": "فيضرب بمرزبة من حديد",
+   "en": "So he is struck with a mace of iron"
+  },
+  {
+   "s": 367.7,
+   "e": 371.8,
+   "ar": "فيصيح صيحة يسمعها كل شيء إلا الإنسان",
+   "en": "and cries out a cry heard by everything except mankind,"
+  },
+  {
+   "s": 371.8,
+   "e": 374.7,
+   "ar": "ولو سمعها الإنسان لصعق",
+   "en": "and if man heard it he would faint."
+  },
+  {
+   "s": 374.7,
+   "e": 381.1,
+   "ar": "ثم بعد هذه الفتنة إما نعيم وإما عذاب",
+   "en": "Then after this trial is either bliss or punishment"
+  },
+  {
+   "s": 381.1,
+   "e": 383.2,
+   "ar": "إلى يوم القيامة الكبرى",
+   "en": "until the greater Day of Resurrection.\""
+  },
+  {
+   "s": 383.2,
+   "e": 388.5,
+   "ar": "نعم تقدم الكلام معنا عن فتنة القبر",
+   "en": "Yes, the discussion on the trial of the grave has preceded with us,"
+  },
+  {
+   "s": 388.5,
+   "e": 396.0,
+   "ar": "وعن صفتها وعن المسائل المتعلقة بها",
+   "en": "and on its description and the issues related to it,"
+  },
+  {
+   "s": 396.0,
+   "e": 404.7,
+   "ar": "كما تقدم أن سردنا ما يقع للإنسان بعد موته",
+   "en": "as preceded that we narrated what happens to the person after his death"
+  },
+  {
+   "s": 404.7,
+   "e": 408.2,
+   "ar": "وما يقع له في قبره",
+   "en": "and what happens to him in his grave"
+  },
+  {
+   "s": 408.2,
+   "e": 416.2,
+   "ar": "من الأحاديث الصحيحة عن رسولنا صلى الله عليه وسلم",
+   "en": "from the authentic hadiths of our Messenger, peace and blessings be upon him,"
+  },
+  {
+   "s": 416.2,
+   "e": 425.3,
+   "ar": "ونختم هذا المبحث بمسائل تتعلق بعذاب القبر",
+   "en": "and we conclude this discussion with issues related to the punishment of the grave."
+  },
+  {
+   "s": 425.3,
+   "e": 429.2,
+   "ar": "المسألة الأولى",
+   "en": "The first issue:"
+  },
+  {
+   "s": 429.2,
+   "e": 432.9,
+   "ar": "اتفق أهل السنة والجماعة",
+   "en": "Ahl al-Sunnah wa'l-Jama'ah agreed"
+  },
+  {
+   "s": 432.9,
+   "e": 438.5,
+   "ar": "على الإيمان بعذاب القبر",
+   "en": "on faith in the punishment of the grave"
+  },
+  {
+   "s": 438.5,
+   "e": 443.0,
+   "ar": "وعلى إثبات عذاب القبر",
+   "en": "and on affirming the punishment of the grave;"
+  },
+  {
+   "s": 443.0,
+   "e": 446.2,
+   "ar": "فأهل السنة والجماعة",
+   "en": "so Ahl al-Sunnah wa'l-Jama'ah"
+  },
+  {
+   "s": 446.2,
+   "e": 451.9,
+   "ar": "مطبقون على إثبات عذاب القبر",
+   "en": "are united on affirming the punishment of the grave,"
+  },
+  {
+   "s": 451.9,
+   "e": 455.7,
+   "ar": "وكيف لا يثبتون عذاب القبر",
+   "en": "and how could they not affirm the punishment of the grave"
+  },
+  {
+   "s": 455.7,
+   "e": 460.5,
+   "ar": "وقد دل القرآن والسنة",
+   "en": "when the Qur'an and the Sunnah indicate it"
+  },
+  {
+   "s": 460.5,
+   "e": 468.7,
+   "ar": "وإجماع صحابة رسول الله صلى الله عليه وسلم عليه",
+   "en": "and the consensus of the Companions of the Messenger of Allah, peace and blessings be upon him, is upon it?"
+  },
+  {
+   "s": 468.7,
+   "e": 475.1,
+   "ar": "فقد جاءت آيات في كتاب الله عز وجل",
+   "en": "Verses came in the Book of Allah the Mighty and Majestic"
+  },
+  {
+   "s": 475.1,
+   "e": 481.8,
+   "ar": "تدل على أن الإنسان قد يعذب بعد موته",
+   "en": "indicating that a person may be punished after his death,"
+  },
+  {
+   "s": 481.8,
+   "e": 486.5,
+   "ar": "فالموت لا يمنع من العذاب",
+   "en": "so death does not prevent punishment."
+  },
+  {
+   "s": 486.5,
+   "e": 495.6,
+   "ar": "ومن ذلك قول الله عز وجل عن قوم نوح عليه السلام",
+   "en": "And from that is the saying of Allah the Mighty and Majestic about the people of Nuh, peace be upon him:"
+  },
+  {
+   "s": 495.6,
+   "e": 501.9,
+   "ar": "مما خطيئاتهم أغرقوا فأدخلوا نارا",
+   "en": "\"Because of their sins they were drowned and made to enter a Fire,"
+  },
+  {
+   "s": 501.9,
+   "e": 507.3,
+   "ar": "فلم يجدوا لهم من دون الله أنصارا",
+   "en": "and they found for themselves besides Allah no helpers.\""
+  },
+  {
+   "s": 507.3,
+   "e": 517.1,
+   "ar": "ومعنى هذه الآية أنه بسبب خطيئات أولئك القوم",
+   "en": "And the meaning of this verse is that because of the sins of those people"
+  },
+  {
+   "s": 517.1,
+   "e": 524.0,
+   "ar": "الذين كذبوا نوحا عليه السلام أغرقهم الله عز وجل",
+   "en": "who denied Nuh, peace be upon him, Allah the Mighty and Majestic drowned them,"
+  },
+  {
+   "s": 524.5,
+   "e": 533.0,
+   "ar": "فأدخلوا نارا بعد إغراقهم يعذبون فيها",
+   "en": "so they were made to enter a Fire after their drowning, being punished in it,"
+  },
+  {
+   "s": 533.0,
+   "e": 545.2,
+   "ar": "فيها وهذا يكون في البرزخ فالله عز وجل قال فأدخلوا نارا ولم",
+   "en": "in it; and this is in the barzakh, for Allah the Mighty and Majestic said \"so they were made to enter a Fire\" and did not"
+  },
+  {
+   "s": 545.2,
+   "e": 557.2,
+   "ar": "يقل ثم أدخلوا نارا والفاء تدل على التعقيب ومعنى ذلك أنهم",
+   "en": "say \"then they were made to enter a Fire\"; the fa' indicates immediate succession and its meaning is that they"
+  },
+  {
+   "s": 557.2,
+   "e": 558.9,
+   "ar": "بعد إغراقهم",
+   "en": "after their drowning"
+  },
+  {
+   "s": 558.9,
+   "e": 560.6,
+   "ar": "أدخلوا نارا",
+   "en": "were made to enter a Fire,"
+  },
+  {
+   "s": 560.6,
+   "e": 562.7,
+   "ar": "وهذا هو العذاب",
+   "en": "and this is the punishment"
+  },
+  {
+   "s": 562.7,
+   "e": 564.9,
+   "ar": "الذي يكون في البرزخ",
+   "en": "that is in the barzakh."
+  },
+  {
+   "s": 564.9,
+   "e": 567.3,
+   "ar": "وقد تقدم معنا",
+   "en": "And it has preceded with us"
+  },
+  {
+   "s": 567.3,
+   "e": 569.3,
+   "ar": "أن العذاب",
+   "en": "that the punishment"
+  },
+  {
+   "s": 569.3,
+   "e": 571.3,
+   "ar": "يكون بعد الموت",
+   "en": "is after death"
+  },
+  {
+   "s": 571.3,
+   "e": 573.4,
+   "ar": "وليس شرطا",
+   "en": "and it is not a condition"
+  },
+  {
+   "s": 573.4,
+   "e": 575.0,
+   "ar": "أن يكون في القبر",
+   "en": "that it be in the grave;"
+  },
+  {
+   "s": 575.0,
+   "e": 577.3,
+   "ar": "فقد يكون",
+   "en": "for a person may be"
+  },
+  {
+   "s": 577.3,
+   "e": 579.6,
+   "ar": "الإنسان مغرقا",
+   "en": "drowned"
+  },
+  {
+   "s": 579.6,
+   "e": 580.6,
+   "ar": "ولا يقبر",
+   "en": "and not buried,"
+  },
+  {
+   "s": 580.6,
+   "e": 582.9,
+   "ar": "أو يأكله حوت",
+   "en": "or a whale eats him"
+  },
+  {
+   "s": 582.9,
+   "e": 584.7,
+   "ar": "أو نحو ذلك",
+   "en": "or the like,"
+  },
+  {
+   "s": 584.7,
+   "e": 587.2,
+   "ar": "فيعذب هنا",
+   "en": "so he is punished there;"
+  },
+  {
+   "s": 587.2,
+   "e": 593.2,
+   "ar": "فدلت هذه الآية على العذاب في البرزخ",
+   "en": "so this verse indicated punishment in the barzakh."
+  },
+  {
+   "s": 593.7,
+   "e": 600.7,
+   "ar": "ومن ذلك أيضا قول الله عز وجل عن قوم لوط عليه السلام",
+   "en": "And from that also is the saying of Allah the Mighty and Majestic about the people of Lut, peace be upon him:"
+  },
+  {
+   "s": 600.7,
+   "e": 610.2,
+   "ar": "فجعلنا عاليها سافلها وأمطرنا عليهم حجارة من سجيل",
+   "en": "\"So We made its highest part its lowest and rained upon them stones of baked clay.\""
+  },
+  {
+   "s": 610.2,
+   "e": 624.8,
+   "ar": "فالله عز وجل عذب قوم لوط الذين كذبوه بهذا العذاب",
+   "en": "So Allah the Mighty and Majestic punished the people of Lut who denied him with this punishment:"
+  },
+  {
+   "s": 624.8,
+   "e": 629.5,
+   "ar": "فجعل عاليها سافلها",
+   "en": "He made its highest part its lowest,"
+  },
+  {
+   "s": 629.5,
+   "e": 634.5,
+   "ar": "ولا شك أنهم يموتون بذلك",
+   "en": "and no doubt they die by that,"
+  },
+  {
+   "s": 634.5,
+   "e": 640.6,
+   "ar": "ثم أمطر الله عليهم حجارة من سجيل",
+   "en": "then Allah rained upon them stones of baked clay"
+  },
+  {
+   "s": 640.6,
+   "e": 647.6,
+   "ar": "تعذيبا لهم بعد موتهم",
+   "en": "as a punishment for them after their death;"
+  },
+  {
+   "s": 647.6,
+   "e": 653.7,
+   "ar": "هذا المطر بالحجارة من السجيل عليهم",
+   "en": "this rain of stones of baked clay upon them"
+  },
+  {
+   "s": 653.7,
+   "e": 656.6,
+   "ar": "بعد أن أهلكوا بالخسف",
+   "en": "after they were destroyed by the swallowing,"
+  },
+  {
+   "s": 657.3,
+   "e": 662.6,
+   "ar": "وبجعل عالي الأرض سافلها",
+   "en": "and by making the high part of the earth its low part,"
+  },
+  {
+   "s": 663.1,
+   "e": 667.0,
+   "ar": "هذا تعذيب لهم بعد موتهم",
+   "en": "is a punishment for them after their death,"
+  },
+  {
+   "s": 667.0,
+   "e": 675.9,
+   "ar": "فدل ذلك على أن الإنسان قد يعذب بعد موته",
+   "en": "so that indicates that a person may be punished after his death,"
+  },
+  {
+   "s": 675.9,
+   "e": 680.1,
+   "ar": "قد يعذب بعد موته",
+   "en": "may be punished after his death;"
+  },
+  {
+   "s": 680.1,
+   "e": 688.8,
+   "ar": "ما كان الله عز وجل ليمطر عليهم الحجارة من سجيل عبثا",
+   "en": "Allah the Mighty and Majestic would not have rained stones of baked clay on them for nothing,"
+  },
+  {
+   "s": 688.8,
+   "e": 691.5,
+   "ar": "تعالى الله عن ذلك",
+   "en": "Allah is exalted above that,"
+  },
+  {
+   "s": 691.5,
+   "e": 699.1,
+   "ar": "وإنما كان ذلك لتعذيبهم بعد إهلاكهم بالخسف",
+   "en": "but that was to punish them after their destruction by the swallowing."
+  },
+  {
+   "s": 699.1,
+   "e": 707.9,
+   "ar": "أيضا من الآيات التي تدل على أن الإنسان قد يعذب بعد موته",
+   "en": "Also among the verses that indicate that a person may be punished after his death"
+  },
+  {
+   "s": 707.9,
+   "e": 712.4,
+   "ar": "قول الله عز وجل عن آل فرعون",
+   "en": "is the saying of Allah the Mighty and Majestic about the family of Pharaoh:"
+  },
+  {
+   "s": 712.4,
+   "e": 717.6,
+   "ar": "النار يعرضون عليها غدوا وعشيا",
+   "en": "\"The Fire, they are exposed to it morning and evening,"
+  },
+  {
+   "s": 717.6,
+   "e": 725.1,
+   "ar": "ويوم تقوم الساعة أدخلوا آل فرعون أشد العذاب",
+   "en": "and on the Day the Hour is established: Make the family of Pharaoh enter the severest punishment.\""
+  },
+  {
+   "s": 725.1,
+   "e": 731.5,
+   "ar": "ففرعون وأتباعه أغرقوا في البحر",
+   "en": "So Pharaoh and his followers were drowned in the sea,"
+  },
+  {
+   "s": 731.5,
+   "e": 745.9,
+   "ar": "وأخبرنا الله عز وجل أنهم يعذبون في حياة البرزخ بالعرض على النار غدوا وعشيا",
+   "en": "and Allah the Mighty and Majestic informed us that they are punished in the barzakh life by being exposed to the Fire morning and evening,"
+  },
+  {
+   "s": 745.9,
+   "e": 765.2,
+   "ar": "وهذا قبل يوم القيامة أما في يوم القيامة فإنهم يعذبون في النار عذابا مطبقا ليس عرضا ولا في الغدو والعشي وإنما هو عذاب مطبق",
+   "en": "and this is before the Day of Resurrection; as for the Day of Resurrection, they are punished in the Fire with an enveloping punishment, not exposure and not morning and evening, but an enveloping punishment;"
+  },
+  {
+   "s": 765.2,
+   "e": 774.6,
+   "ar": "فدل ذلك على أن العذاب الذي يعرضون فيه على النار غدوا وعشيا",
+   "en": "so that indicates that the punishment in which they are exposed to the Fire morning and evening"
+  },
+  {
+   "s": 774.6,
+   "e": 777.1,
+   "ar": "هو قبل يوم القيامة",
+   "en": "is before the Day of Resurrection"
+  },
+  {
+   "s": 777.1,
+   "e": 783.8,
+   "ar": "وقبل أن يعذبوا في عذاب جهنم",
+   "en": "and before they are punished with the punishment of Hell."
+  },
+  {
+   "s": 783.8,
+   "e": 790.7,
+   "ar": "وقال الله عز وجل عن أصحاب الأخدود",
+   "en": "And Allah the Mighty and Majestic said about the People of the Trench:"
+  },
+  {
+   "s": 790.7,
+   "e": 795.0,
+   "ar": "إن الذين فتنوا المؤمنين والمؤمنات",
+   "en": "\"Indeed, those who tormented the believing men and believing women"
+  },
+  {
+   "s": 795.0,
+   "e": 802.4,
+   "ar": "ثم لم يتوبوا فلهم عذاب جهنم ولهم عذاب الحريق",
+   "en": "then did not repent, for them is the punishment of Hell and for them is the punishment of the Burning.\""
+  },
+  {
+   "s": 802.4,
+   "e": 808.3,
+   "ar": "أخبر الله عز وجل أن أصحاب الأخدود",
+   "en": "Allah the Mighty and Majestic informed that the People of the Trench,"
+  },
+  {
+   "s": 808.3,
+   "e": 813.0,
+   "ar": "الذين حرقوا المؤمنين والمؤمنات",
+   "en": "who burned the believing men and women,"
+  },
+  {
+   "s": 813.0,
+   "e": 819.0,
+   "ar": "لهم عذابان فلهم عذاب جهنم",
+   "en": "have two punishments: for them is the punishment of Hell"
+  },
+  {
+   "s": 819.0,
+   "e": 823.1,
+   "ar": "ولهم عذاب الحريق",
+   "en": "and for them is the punishment of the Burning;"
+  },
+  {
+   "s": 823.1,
+   "e": 826.6,
+   "ar": "فلهم عذاب جهنم في الآخرة",
+   "en": "so for them is the punishment of Hell in the Hereafter"
+  },
+  {
+   "s": 826.6,
+   "e": 831.3,
+   "ar": "ولهم عذاب الحريق في قبورهم",
+   "en": "and for them is the punishment of the Burning in their graves,"
+  },
+  {
+   "s": 831.3,
+   "e": 837.9,
+   "ar": "جزاء ما فعلوه بالمؤمنين والمؤمنات",
+   "en": "as recompense for what they did to the believing men and women."
+  },
+  {
+   "s": 837.9,
+   "e": 844.0,
+   "ar": "وقال الله عز وجل عن المنافقين",
+   "en": "And Allah the Mighty and Majestic said about the hypocrites:"
+  },
+  {
+   "s": 844.0,
+   "e": 849.1,
+   "ar": "ومن من حولكم من الأعراب منافقون",
+   "en": "\"And among those around you of the Bedouins are hypocrites,"
+  },
+  {
+   "s": 849.1,
+   "e": 853.8,
+   "ar": "ومن أهل المدينة مردوا على النفاق",
+   "en": "and from the people of Madinah, who persist in hypocrisy;"
+  },
+  {
+   "s": 853.8,
+   "e": 857.6,
+   "ar": "لا تعلمهم نحن نعلمهم",
+   "en": "you do not know them, We know them;"
+  },
+  {
+   "s": 857.6,
+   "e": 864.5,
+   "ar": "سنعذبهم مرتين",
+   "en": "We will punish them twice.\""
+  },
+  {
+   "s": 864.5,
+   "e": 868.8,
+   "ar": "ثم يردون إلى عذاب عظيم",
+   "en": "\"Then they will be returned to a great punishment.\""
+  },
+  {
+   "s": 868.8,
+   "e": 871.4,
+   "ar": "قال المفسرون",
+   "en": "The exegetes said:"
+  },
+  {
+   "s": 871.4,
+   "e": 875.6,
+   "ar": "العذاب الأول في الدنيا",
+   "en": "the first punishment is in this world"
+  },
+  {
+   "s": 875.6,
+   "e": 879.6,
+   "ar": "والعذاب الثاني في القبور",
+   "en": "and the second punishment is in the graves;"
+  },
+  {
+   "s": 879.6,
+   "e": 881.8,
+   "ar": "سنعذبهم مرتين",
+   "en": "\"We will punish them twice\":"
+  },
+  {
+   "s": 881.8,
+   "e": 886.5,
+   "ar": "مر في الدنيا ومر في القبر",
+   "en": "once in this world and once in the grave,"
+  },
+  {
+   "s": 886.5,
+   "e": 893.0,
+   "ar": "ثم يعذبون في الآخرة في جهنم",
+   "en": "then they are punished in the Hereafter in Hell."
+  },
+  {
+   "s": 893.0,
+   "e": 903.1,
+   "ar": "فهذه الآيات تدل على أن الإنسان قد يعذب بعد موته",
+   "en": "So these verses indicate that a person may be punished after his death."
+  },
+  {
+   "s": 903.1,
+   "e": 907.8,
+   "ar": "كذلك مما يدل على ذلك من القرآن",
+   "en": "Likewise among what indicates that from the Qur'an"
+  },
+  {
+   "s": 907.8,
+   "e": 910.3,
+   "ar": "قول الله عز وجل",
+   "en": "is the saying of Allah the Mighty and Majestic:"
+  },
+  {
+   "s": 910.3,
+   "e": 918.2,
+   "ar": "ومن أعرض عن ذكري فإن له معيشة ضنكا",
+   "en": "\"And whoever turns away from My remembrance, indeed for him is a constricted life,\""
+  },
+  {
+   "s": 918.2,
+   "e": 922.6,
+   "ar": "فإن له معيشة ضنكا",
+   "en": "\"indeed for him is a constricted life\";"
+  },
+  {
+   "s": 922.6,
+   "e": 931.0,
+   "ar": "هذه المعيشة الضنك فسرها بعض المفسرين بأنها في القبر",
+   "en": "some exegetes explained this constricted life as being in the grave,"
+  },
+  {
+   "s": 931.0,
+   "e": 940.2,
+   "ar": "حيث تضيق عليهم قبورهم حتى تختلف فيها أضلاعهم",
+   "en": "where their graves are narrowed upon them until their ribs interlock"
+  },
+  {
+   "s": 940.2,
+   "e": 943.6,
+   "ar": "ويعذبون في قبورهم",
+   "en": "and they are punished in their graves;"
+  },
+  {
+   "s": 943.6,
+   "e": 948.2,
+   "ar": "وقد ورد ما يدل على ذلك",
+   "en": "and what indicates that came"
+  },
+  {
+   "s": 948.2,
+   "e": 952.2,
+   "ar": "عند البيهق في إثبات عذاب القبر",
+   "en": "with al-Bayhaqi in Affirming the Punishment of the Grave"
+  },
+  {
+   "s": 952.2,
+   "e": 955.8,
+   "ar": "وعند ابن حبان بسند حسن",
+   "en": "and with Ibn Hibban with a fair chain,"
+  },
+  {
+   "s": 955.8,
+   "e": 961.0,
+   "ar": "أعني أن هذه الآية في عذاب القبر",
+   "en": "I mean that this verse is about the punishment of the grave,"
+  },
+  {
+   "s": 961.0,
+   "e": 964.1,
+   "ar": "في عذاب القبر",
+   "en": "about the punishment of the grave."
+  },
+  {
+   "s": 964.1,
+   "e": 983.4,
+   "ar": "فكل هذه الآيات وغيرها مما تركناه تدل على أن الإنسان قد يعذب في قبره بعد موته ولا مانع من ذلك",
+   "en": "So all these verses and others that we left indicate that a person may be punished in his grave after his death and nothing prevents that."
+  },
+  {
+   "s": 983.4,
+   "e": 988.8,
+   "ar": "وأما سنة رسول الله صلى الله عليه وسلم",
+   "en": "And as for the Sunnah of the Messenger of Allah, peace and blessings be upon him,"
+  },
+  {
+   "s": 988.8,
+   "e": 995.4,
+   "ar": "فالأحاديث الدالة على عذاب القبر كثيرة جدا",
+   "en": "the hadiths indicating the punishment of the grave are very many,"
+  },
+  {
+   "s": 996.0,
+   "e": 1000.2,
+   "ar": "وقد روى أحاديث عذاب القبر",
+   "en": "and the hadiths of the punishment of the grave were narrated"
+  },
+  {
+   "s": 1000.2,
+   "e": 1009.6,
+   "ar": "32 صحابيا من صحابة رسول الله صلى الله عليه وسلم",
+   "en": "by thirty-two Companions of the Messenger of Allah, peace and blessings be upon him,"
+  },
+  {
+   "s": 1009.6,
+   "e": 1015.8,
+   "ar": "كلهم يروونها وكلهم يؤمنون بها",
+   "en": "all of them narrating them and all of them believing them,"
+  },
+  {
+   "s": 1015.8,
+   "e": 1020.7,
+   "ar": "وعلى هذا أهل السنة جميعا",
+   "en": "and on this are all of Ahl al-Sunnah."
+  },
+  {
+   "s": 1020.7,
+   "e": 1023.4,
+   "ar": "وأضرب أمثلة منها",
+   "en": "I give examples of them,"
+  },
+  {
+   "s": 1023.4,
+   "e": 1027.4,
+   "ar": "وإلا فهي كثيرة جدا",
+   "en": "otherwise they are very many,"
+  },
+  {
+   "s": 1027.4,
+   "e": 1031.9,
+   "ar": "ورد بعضها فيما تقدم من كلامنا",
+   "en": "some of which came in our earlier discussion."
+  },
+  {
+   "s": 1031.9,
+   "e": 1035.5,
+   "ar": "فمن ذلك ما ورد في الصحيحين",
+   "en": "From that is what came in the two Sahihs"
+  },
+  {
+   "s": 1035.5,
+   "e": 1039.0,
+   "ar": "عن ابن عباس رضي الله عنهما",
+   "en": "from Ibn 'Abbas, may Allah be pleased with them both,"
+  },
+  {
+   "s": 1039.0,
+   "e": 1044.2,
+   "ar": "أن النبي صلى الله عليه وسلم مر بقبرين",
+   "en": "that the Prophet, peace and blessings be upon him, passed by two graves"
+  },
+  {
+   "s": 1044.2,
+   "e": 1052.7,
+   "ar": "فقال إنهما ليعذبان وما يعذبان في كبير",
+   "en": "and said, \"Indeed they are being punished, and not for something major:"
+  },
+  {
+   "s": 1052.7,
+   "e": 1059.3,
+   "ar": "أما أحدهما فكان لا يستبرئ من البولي",
+   "en": "as for one of them, he did not protect himself from urine,"
+  },
+  {
+   "s": 1059.3,
+   "e": 1065.0,
+   "ar": "وأما الآخر فكان يمشي بالنميمة",
+   "en": "and as for the other, he used to go about spreading slander.\""
+  },
+  {
+   "s": 1065.0,
+   "e": 1070.0,
+   "ar": "ثم دعا بجريدة فشقها نصفين",
+   "en": "Then he called for a palm branch and split it in two halves"
+  },
+  {
+   "s": 1070.0,
+   "e": 1076.5,
+   "ar": "فقال لعله يخفف عنهما ما لم ييبسا",
+   "en": "and said, \"Perhaps it will be lightened for them as long as they do not dry.\""
+  },
+  {
+   "s": 1076.5,
+   "e": 1083.0,
+   "ar": "فدل هذا الحديث على إثبات عذاب القبر",
+   "en": "So this hadith indicates the affirmation of the punishment of the grave,"
+  },
+  {
+   "s": 1083.0,
+   "e": 1088.8,
+   "ar": "وأن من المقبورين من يعذب في قبره",
+   "en": "and that among the buried are those punished in their graves,"
+  },
+  {
+   "s": 1088.8,
+   "e": 1093.6,
+   "ar": "وعلى أن هذا العذاب قد يخفف",
+   "en": "and that this punishment may be lightened"
+  },
+  {
+   "s": 1093.6,
+   "e": 1101.2,
+   "ar": "وقد ينقطع مدة بدلالة قول النبي صلى الله عليه وسلم",
+   "en": "and may cease for a time, by the indication of the saying of the Prophet, peace and blessings be upon him:"
+  },
+  {
+   "s": 1101.2,
+   "e": 1106.7,
+   "ar": "لعله يخفف عنهما ما لم ييبسا",
+   "en": "\"Perhaps it will be lightened for them as long as they do not dry.\""
+  },
+  {
+   "s": 1106.7,
+   "e": 1114.3,
+   "ar": "وجاء في صحيح مسلم عن زيد بن ثابت رضي الله عنه",
+   "en": "And it came in Sahih Muslim from Zayd ibn Thabit, may Allah be pleased with him,"
+  },
+  {
+   "s": 1114.3,
+   "e": 1119.6,
+   "ar": "أنه قال بينما رسول الله صلى الله عليه وسلم",
+   "en": "that he said: While the Messenger of Allah, peace and blessings be upon him,"
+  },
+  {
+   "s": 1119.6,
+   "e": 1122.8,
+   "ar": "في حائط لبن النجار",
+   "en": "was in an orchard of Banu al-Najjar"
+  },
+  {
+   "s": 1122.8,
+   "e": 1137.5,
+   "ar": "ونحن معه فإذا أقبر ستة أو خمسة أو أربعة",
+   "en": "and we were with him, there were graves, six or five or four,"
+  },
+  {
+   "s": 1137.5,
+   "e": 1142.8,
+   "ar": "فقال من يعرف أصحاب هذه القبور",
+   "en": "he said, \"Who knows the people of these graves?\""
+  },
+  {
+   "s": 1142.8,
+   "e": 1145.5,
+   "ar": "فقال رجل أنا",
+   "en": "A man said, \"I do.\""
+  },
+  {
+   "s": 1145.5,
+   "e": 1148.8,
+   "ar": "فقال صلى الله عليه وسلم",
+   "en": "He, peace and blessings be upon him, said,"
+  },
+  {
+   "s": 1148.8,
+   "e": 1151.1,
+   "ar": "فمتى مات هؤلاء",
+   "en": "\"When did these die?\""
+  },
+  {
+   "s": 1151.1,
+   "e": 1154.1,
+   "ar": "قال في الإشراك",
+   "en": "He said, \"In polytheism.\""
+  },
+  {
+   "s": 1154.1,
+   "e": 1161.2,
+   "ar": "فقال إن هذه الأمة تبتلى في قبورها",
+   "en": "He said, \"Indeed this Ummah is tested in its graves;"
+  },
+  {
+   "s": 1161.2,
+   "e": 1164.8,
+   "ar": "فلولا ألا تدافنوا",
+   "en": "were it not that you would stop burying one another,"
+  },
+  {
+   "s": 1164.8,
+   "e": 1171.0,
+   "ar": "لدعوت الله أن يسمعكم من عذاب القبر",
+   "en": "I would have supplicated to Allah to make you hear of the punishment of the grave"
+  },
+  {
+   "s": 1171.0,
+   "e": 1174.3,
+   "ar": "الذي أسمع منه الحديث",
+   "en": "which I hear of.\""
+  },
+  {
+   "s": 1174.3,
+   "e": 1183.0,
+   "ar": "فدل ذلك على أن بعض المقبورين",
+   "en": "So that indicates that some of the buried"
+  },
+  {
+   "s": 1183.0,
+   "e": 1185.1,
+   "ar": "يعذبون في قبورهم",
+   "en": "are punished in their graves"
+  },
+  {
+   "s": 1185.1,
+   "e": 1196.0,
+   "ar": "وأنه عذاب عظيم حتى أن الناس لو سمعوا شيئا من عذاب القبر",
+   "en": "and that it is a great punishment, so much that if people heard something of the punishment of the grave"
+  },
+  {
+   "s": 1196.0,
+   "e": 1202.5,
+   "ar": "لما سمحت أنفسهم أن يدفن بعضهم أحبابهم",
+   "en": "their souls would not allow them to bury their loved ones."
+  },
+  {
+   "s": 1202.5,
+   "e": 1209.7,
+   "ar": "وفي صحيح مسلم عن أبي هريرة رضي الله عنه",
+   "en": "And in Sahih Muslim from Abu Hurayrah, may Allah be pleased with him,"
+  },
+  {
+   "s": 1209.7,
+   "e": 1213.9,
+   "ar": "أن النبي صلى الله عليه وسلم قال",
+   "en": "that the Prophet, peace and blessings be upon him, said:"
+  },
+  {
+   "s": 1213.9,
+   "e": 1218.5,
+   "ar": "إذا فرغ أحدكم من التشهد الأخير",
+   "en": "\"When one of you finishes the last tashahhud,"
+  },
+  {
+   "s": 1218.5,
+   "e": 1223.1,
+   "ar": "فليتعوذ بالله من أربع",
+   "en": "let him seek refuge in Allah from four:"
+  },
+  {
+   "s": 1223.1,
+   "e": 1225.9,
+   "ar": "من عذاب جهنم",
+   "en": "from the punishment of Hell,"
+  },
+  {
+   "s": 1225.9,
+   "e": 1229.3,
+   "ar": "ومن عذاب القبر",
+   "en": "from the punishment of the grave,"
+  },
+  {
+   "s": 1229.3,
+   "e": 1233.2,
+   "ar": "ومن فتنة المحيا والممات",
+   "en": "from the trial of life and death"
+  },
+  {
+   "s": 1233.2,
+   "e": 1237.6,
+   "ar": "ومن فتنة المسيح الدجال",
+   "en": "and from the trial of the False Messiah, the Dajjal.\""
+  },
+  {
+   "s": 1237.6,
+   "e": 1242.0,
+   "ar": "فأمر النبي صلى الله عليه وسلم",
+   "en": "So the Prophet, peace and blessings be upon him, commanded"
+  },
+  {
+   "s": 1242.0,
+   "e": 1244.8,
+   "ar": "أن يتعوذ المسلم في كل صلاة",
+   "en": "that the Muslim seek refuge in every prayer,"
+  },
+  {
+   "s": 1244.8,
+   "e": 1248.8,
+   "ar": "في كل صلاة يصليها",
+   "en": "in every prayer he prays,"
+  },
+  {
+   "s": 1248.8,
+   "e": 1252.0,
+   "ar": "فرضا كان أو نفلة",
+   "en": "obligatory or voluntary,"
+  },
+  {
+   "s": 1252.0,
+   "e": 1256.6,
+   "ar": "أن يتعوذ بالله من عذاب القبر",
+   "en": "in Allah from the punishment of the grave,"
+  },
+  {
+   "s": 1256.6,
+   "e": 1263.3,
+   "ar": "وهذا يدل على ثبوت عذاب القبر",
+   "en": "and this indicates the establishment of the punishment of the grave."
+  },
+  {
+   "s": 1263.3,
+   "e": 1269.5,
+   "ar": "وفي الصحيحين عن أبي أيوب رضي الله عنه قال",
+   "en": "And in the two Sahihs from Abu Ayyub, may Allah be pleased with him, he said:"
+  },
+  {
+   "s": 1269.5,
+   "e": 1273.2,
+   "ar": "خرج النبي صلى الله عليه وسلم",
+   "en": "The Prophet, peace and blessings be upon him, went out"
+  },
+  {
+   "s": 1273.2,
+   "e": 1275.4,
+   "ar": "وقد وجبت الشمس",
+   "en": "after the sun had set,"
+  },
+  {
+   "s": 1275.4,
+   "e": 1278.5,
+   "ar": "فسمع صوتا فقال",
+   "en": "and heard a sound and said:"
+  },
+  {
+   "s": 1278.5,
+   "e": 1282.5,
+   "ar": "يهود تعذب في قبورها",
+   "en": "\"Jews are being punished in their graves,"
+  },
+  {
+   "s": 1282.5,
+   "e": 1287.3,
+   "ar": "يهود تعذب في قبورها",
+   "en": "Jews are being punished in their graves.\""
+  },
+  {
+   "s": 1287.3,
+   "e": 1292.3,
+   "ar": "وفي الصحيحين عن عائشة رضي الله عنها قالت",
+   "en": "And in the two Sahihs from 'A'ishah, may Allah be pleased with her, she said:"
+  },
+  {
+   "s": 1292.3,
+   "e": 1297.5,
+   "ar": "دخلت علي عجوز من عجائز يهود المدينة",
+   "en": "An old woman of the old women of the Jews of Madinah came in to me"
+  },
+  {
+   "s": 1297.5,
+   "e": 1303.9,
+   "ar": "فقالت إن أهل القبور يعذبون في قبورهم",
+   "en": "and said, \"Indeed the people of the graves are punished in their graves.\""
+  },
+  {
+   "s": 1303.9,
+   "e": 1306.7,
+   "ar": "قالت فكذبتها",
+   "en": "She said, \"So I denied her.\""
+  },
+  {
+   "s": 1306.7,
+   "e": 1315.4,
+   "ar": "فخرجت ودخل علي رسول الله صلى الله عليه وسلم",
+   "en": "\"She went out and the Messenger of Allah, peace and blessings be upon him, came in to me,"
+  },
+  {
+   "s": 1315.4,
+   "e": 1323.3,
+   "ar": "فقلت يا رسول الله إن عجوزا من عجائز يهود أهل المدينة",
+   "en": "and I said, 'O Messenger of Allah, an old woman of the old women of the Jews of Madinah"
+  },
+  {
+   "s": 1323.3,
+   "e": 1331.9,
+   "ar": "دخلت علي فزعمت أن أهل القبور يعذبون في قبورهم",
+   "en": "came in to me and claimed that the people of the graves are punished in their graves.'"
+  },
+  {
+   "s": 1331.9,
+   "e": 1337.3,
+   "ar": "فقال صلى الله عليه وسلم صدقت",
+   "en": "He, peace and blessings be upon him, said, 'She spoke truth;"
+  },
+  {
+   "s": 1337.3,
+   "e": 1340.9,
+   "ar": "إنهم يعذبون عذابا",
+   "en": "indeed they are punished with a punishment"
+  },
+  {
+   "s": 1340.9,
+   "e": 1345.3,
+   "ar": "تسمعه البهائم كلها",
+   "en": "that all the animals hear.'\""
+  },
+  {
+   "s": 1345.3,
+   "e": 1351.1,
+   "ar": "قالت فما رأيته بعد في صلاة",
+   "en": "She said, \"After that I never saw him in a prayer"
+  },
+  {
+   "s": 1351.1,
+   "e": 1354.9,
+   "ar": "إلا يتعوذ من عذاب القبر",
+   "en": "without seeking refuge from the punishment of the grave.\""
+  },
+  {
+   "s": 1354.9,
+   "e": 1358.8,
+   "ar": "فدلت كل هذه الأدلة",
+   "en": "So all these evidences indicate"
+  },
+  {
+   "s": 1358.8,
+   "e": 1362.5,
+   "ar": "على إثبات عذاب القبر",
+   "en": "the affirmation of the punishment of the grave,"
+  },
+  {
+   "s": 1362.5,
+   "e": 1371.1,
+   "ar": "وعلى هذا أجمع صحابة رسول الله صلى الله عليه وسلم",
+   "en": "and on this the Companions of the Messenger of Allah, peace and blessings be upon him, agreed"
+  },
+  {
+   "s": 1371.1,
+   "e": 1376.3,
+   "ar": "وأجمع أهل السنة والجماعة من بعدهم",
+   "en": "and Ahl al-Sunnah wa'l-Jama'ah after them agreed,"
+  },
+  {
+   "s": 1376.3,
+   "e": 1381.8,
+   "ar": "وإنما أنكر عذاب القبر شرذمة من أهل البدع",
+   "en": "and only a handful of the people of innovation denied the punishment of the grave,"
+  },
+  {
+   "s": 1381.8,
+   "e": 1388.7,
+   "ar": "لا يؤبه بهم ولا يوقف عند كلامهم",
+   "en": "who are not taken notice of and whose words are not stopped at;"
+  },
+  {
+   "s": 1388.7,
+   "e": 1396.9,
+   "ar": "بل نص جماعة من السلف على أن من أنكر عذاب القبر يقفر",
+   "en": "rather a group of the predecessors stated that whoever denies the punishment of the grave becomes a disbeliever"
+  },
+  {
+   "s": 1396.9,
+   "e": 1405.8,
+   "ar": "لثبوت ذلك بالأدلة الكثيرة التي ذكرنا طرفا منها",
+   "en": "because of its establishment by the many evidences, part of which we mentioned."
+  },
+  {
+   "s": 1405.8,
+   "e": 1412.7,
+   "ar": "المسألة الثانية المتعلقة بعذاب القبر",
+   "en": "The second issue related to the punishment of the grave:"
+  },
+  {
+   "s": 1412.7,
+   "e": 1424.7,
+   "ar": "هل عذاب القبر يقع على الروح أو يقع على الجسد أو يقع على الروح والجسد معاً",
+   "en": "does the punishment of the grave fall on the soul, or on the body, or on the soul and body together?"
+  },
+  {
+   "s": 1425.7,
+   "e": 1435.9,
+   "ar": "زعم الطائفة أن عذاب القبر إنما يقع على الروش ولا علاقة له بالجسد",
+   "en": "A group claimed that the punishment of the grave falls only on the soul and has nothing to do with the body,"
+  },
+  {
+   "s": 1435.9,
+   "e": 1445.6,
+   "ar": "وهذا قول فاسد يخالف ما أطبق عليه أهل السنة والجماعة",
+   "en": "and this is a corrupt saying that contradicts what Ahl al-Sunnah wa'l-Jama'ah are united upon;"
+  },
+  {
+   "s": 1445.6,
+   "e": 1454.4,
+   "ar": "وزعم الطائفة أن عذاب القبر إنما هو على الجسد فقط",
+   "en": "and a group claimed that the punishment of the grave is only on the body"
+  },
+  {
+   "s": 1454.4,
+   "e": 1460.5,
+   "ar": "ولا علاقة للروح به وهذا أفسد من الذي قبله",
+   "en": "and the soul has nothing to do with it, and this is more corrupt than the one before it."
+  },
+  {
+   "s": 1461.2,
+   "e": 1465.6,
+   "ar": "والذي اتفق عليه أهل السنة والجماعة",
+   "en": "And what Ahl al-Sunnah wa'l-Jama'ah agreed on"
+  },
+  {
+   "s": 1465.6,
+   "e": 1476.6,
+   "ar": "وأطبق عليه أهل السنة والجماعة أن العذاب القبر يقع على الروح والجسد",
+   "en": "and are united upon is that the punishment of the grave falls on the soul and the body,"
+  },
+  {
+   "s": 1477.2,
+   "e": 1491.5,
+   "ar": "والروح كذلك تنعم في القبر مع الجسد وقد تنعم وحدها وقد تعذب وحدها",
+   "en": "and the soul likewise is blessed in the grave with the body, and may be blessed alone and may be punished alone,"
+  },
+  {
+   "s": 1491.5,
+   "e": 1499.7,
+   "ar": "أي أن العذاب الذي يقع بعد الموت قد يقع على الروح والجسد معا",
+   "en": "meaning the punishment that happens after death may fall on the soul and body together"
+  },
+  {
+   "s": 1499.7,
+   "e": 1506.2,
+   "ar": "وقد يقع على الروح فقط أحيانا",
+   "en": "and may fall on the soul only at times,"
+  },
+  {
+   "s": 1506.2,
+   "e": 1512.1,
+   "ar": "والنعيم قد يقع على الروح والجسد معا",
+   "en": "and the bliss may fall on the soul and body together"
+  },
+  {
+   "s": 1512.1,
+   "e": 1516.5,
+   "ar": "وقد يقع على الروح فقط أحيانا",
+   "en": "and may fall on the soul only at times."
+  },
+  {
+   "s": 1516.5,
+   "e": 1526.5,
+   "ar": "يدل لذلك ما جاء في الصحيحين من حديث أنس رضي الله عنه",
+   "en": "What indicates that is what came in the two Sahihs from the hadith of Anas, may Allah be pleased with him,"
+  },
+  {
+   "s": 1527.1,
+   "e": 1531.2,
+   "ar": "أن النبي صلى الله عليه وسلم قال",
+   "en": "that the Prophet, peace and blessings be upon him, said:"
+  },
+  {
+   "s": 1531.2,
+   "e": 1537.5,
+   "ar": "إن العبد إذا وضع في قبره وتولى عنه أصحابه",
+   "en": "\"Indeed the servant, when he is placed in his grave and his companions turn away from him,"
+  },
+  {
+   "s": 1537.5,
+   "e": 1545.3,
+   "ar": "حتى أنه ليسمع قرع نعالهم أتاه ملكان",
+   "en": "so that he hears the sound of their sandals, two angels come to him,"
+  },
+  {
+   "s": 1545.3,
+   "e": 1549.3,
+   "ar": "فيقعدانه فيقولان له",
+   "en": "make him sit up and say to him:"
+  },
+  {
+   "s": 1549.3,
+   "e": 1552.3,
+   "ar": "ما كنت تقول في هذا الرجل",
+   "en": "'What did you used to say about this man?'"
+  },
+  {
+   "s": 1553.3,
+   "e": 1557.3,
+   "ar": "أي لمحمد صلى الله عليه وسلم",
+   "en": "meaning Muhammad, peace and blessings be upon him."
+  },
+  {
+   "s": 1558.1,
+   "e": 1561.4,
+   "ar": "فأما المؤمن فيقول",
+   "en": "As for the believer, he says:"
+  },
+  {
+   "s": 1561.4,
+   "e": 1565.3,
+   "ar": "أشهد أنه عبد الله ورسوله",
+   "en": "'I bear witness that he is the servant of Allah and His Messenger.'"
+  },
+  {
+   "s": 1566.1,
+   "e": 1570.7,
+   "ar": "فيقال انظر إلى مقعدك من النار",
+   "en": "It is said, 'Look at your seat in the Fire;"
+  },
+  {
+   "s": 1570.7,
+   "e": 1574.3,
+   "ar": "قد أبدلك الله به مقعدا",
+   "en": "Allah has replaced it for you with a seat"
+  },
+  {
+   "s": 1574.3,
+   "e": 1576.3,
+   "ar": "من الجنة",
+   "en": "in Paradise.'"
+  },
+  {
+   "s": 1577.4,
+   "e": 1578.3,
+   "ar": "فيراهما",
+   "en": "He sees both,"
+  },
+  {
+   "s": 1579.0,
+   "e": 1580.8,
+   "ar": "ويفسح له",
+   "en": "and it is widened for him"
+  },
+  {
+   "s": 1580.8,
+   "e": 1582.0,
+   "ar": "في قبره",
+   "en": "in his grave,"
+  },
+  {
+   "s": 1582.0,
+   "e": 1583.8,
+   "ar": "سبعون ذراعا",
+   "en": "seventy cubits,"
+  },
+  {
+   "s": 1583.8,
+   "e": 1586.3,
+   "ar": "ويملأ عليه",
+   "en": "and it is filled for him"
+  },
+  {
+   "s": 1586.3,
+   "e": 1588.5,
+   "ar": "خضرا إلى يوم",
+   "en": "with greenery until the day"
+  },
+  {
+   "s": 1588.5,
+   "e": 1589.5,
+   "ar": "يبعثون",
+   "en": "they are resurrected."
+  },
+  {
+   "s": 1589.5,
+   "e": 1592.0,
+   "ar": "وأما الكافر",
+   "en": "And as for the disbeliever"
+  },
+  {
+   "s": 1592.0,
+   "e": 1593.4,
+   "ar": "أو المنافق",
+   "en": "or the hypocrite,"
+  },
+  {
+   "s": 1593.4,
+   "e": 1595.2,
+   "ar": "فيقال له",
+   "en": "it is said to him,"
+  },
+  {
+   "s": 1595.2,
+   "e": 1598.3,
+   "ar": "ما كنت تقول في هذا الرجل",
+   "en": "'What did you used to say about this man?'"
+  },
+  {
+   "s": 1598.3,
+   "e": 1600.3,
+   "ar": "فيقول لا أدري",
+   "en": "He says, 'I do not know;"
+  },
+  {
+   "s": 1600.9,
+   "e": 1602.3,
+   "ar": "كنت أقول",
+   "en": "I used to say"
+  },
+  {
+   "s": 1602.3,
+   "e": 1609.2,
+   "ar": "ما يقول الناس فيقال له لا دريت ولا تليت",
+   "en": "what people say.' It is said to him, 'You did not know and did not recite.'"
+  },
+  {
+   "s": 1609.2,
+   "e": 1616.6,
+   "ar": "ثم يضرب بمطارق من حديد ضربة بين أذنيه",
+   "en": "Then he is struck with hammers of iron, a blow between his ears,"
+  },
+  {
+   "s": 1616.6,
+   "e": 1625.3,
+   "ar": "فيصيح صيحة يسمعها من يليه غير الثقلين",
+   "en": "and he cries out a cry heard by those near him except the two weighty ones,"
+  },
+  {
+   "s": 1625.3,
+   "e": 1631.3,
+   "ar": "ويضيق عليه قبره حتى تختلف أضلاعه",
+   "en": "and his grave is narrowed for him until his ribs interlock.\""
+  },
+  {
+   "s": 1631.3,
+   "e": 1635.3,
+   "ar": "فقوله صلى الله عليه وسلم",
+   "en": "So his saying, peace and blessings be upon him,"
+  },
+  {
+   "s": 1636.0,
+   "e": 1638.8,
+   "ar": "يسمع قرع نعالهم",
+   "en": "\"he hears the sound of their sandals,\""
+  },
+  {
+   "s": 1638.8,
+   "e": 1640.3,
+   "ar": "فيقعدانه",
+   "en": "\"they make him sit up,\""
+  },
+  {
+   "s": 1640.9,
+   "e": 1643.3,
+   "ar": "ضربة بين أذنيه",
+   "en": "\"a blow between his ears,\""
+  },
+  {
+   "s": 1643.9,
+   "e": 1645.3,
+   "ar": "فيصيح صيحة",
+   "en": "\"he cries out a cry,\""
+  },
+  {
+   "s": 1646.2,
+   "e": 1648.3,
+   "ar": "حتى تختلف أضلاعه",
+   "en": "\"until his ribs interlock\":"
+  },
+  {
+   "s": 1649.2,
+   "e": 1650.3,
+   "ar": "كل ذلك",
+   "en": "all of that"
+  },
+  {
+   "s": 1650.9,
+   "e": 1653.3,
+   "ar": "دليل واضح",
+   "en": "is clear evidence"
+  },
+  {
+   "s": 1653.3,
+   "e": 1657.2,
+   "ar": "على أن العذاب الذي يقع في القبر",
+   "en": "that the punishment that happens in the grave"
+  },
+  {
+   "s": 1657.2,
+   "e": 1658.8,
+   "ar": "يقع على الروح",
+   "en": "falls on the soul"
+  },
+  {
+   "s": 1658.8,
+   "e": 1661.5,
+   "ar": "والجسد",
+   "en": "and body."
+  },
+  {
+   "s": 1661.5,
+   "e": 1663.5,
+   "ar": "وروى الترمذي",
+   "en": "And al-Tirmidhi narrated"
+  },
+  {
+   "s": 1663.5,
+   "e": 1667.5,
+   "ar": "من حديث أبي هريرة رضي الله عنه",
+   "en": "from the hadith of Abu Hurayrah, may Allah be pleased with him,"
+  },
+  {
+   "s": 1667.5,
+   "e": 1671.7,
+   "ar": "أن النبي صلى الله عليه وسلم قال",
+   "en": "that the Prophet, peace and blessings be upon him, said:"
+  },
+  {
+   "s": 1671.7,
+   "e": 1678.9,
+   "ar": "إذا قبر الميت أتاه ملكان أسودان أزرقان",
+   "en": "\"When the dead person is buried, two angels, black and blue, come to him,"
+  },
+  {
+   "s": 1678.9,
+   "e": 1682.0,
+   "ar": "يقال لأحدهم المنكر",
+   "en": "one of them is called al-Munkar"
+  },
+  {
+   "s": 1682.0,
+   "e": 1685.2,
+   "ar": "وللآخر النكير",
+   "en": "and the other al-Nakir,"
+  },
+  {
+   "s": 1685.2,
+   "e": 1690.1,
+   "ar": "فيقولان ما كنت تقول في هذا الرجل",
+   "en": "and they say, 'What did you used to say about this man?'"
+  },
+  {
+   "s": 1690.1,
+   "e": 1693.6,
+   "ar": "فيقول ما كان يقول",
+   "en": "He says what he used to say:"
+  },
+  {
+   "s": 1693.6,
+   "e": 1696.8,
+   "ar": "هو عبد الله ورسوله",
+   "en": "'He is the servant of Allah and His Messenger;"
+  },
+  {
+   "s": 1696.8,
+   "e": 1700.4,
+   "ar": "أشهد أن لا إله إلا الله",
+   "en": "I bear witness that there is no god but Allah"
+  },
+  {
+   "s": 1700.4,
+   "e": 1704.4,
+   "ar": "وأن محمدا عبده ورسوله",
+   "en": "and that Muhammad is His servant and Messenger.'"
+  },
+  {
+   "s": 1704.4,
+   "e": 1709.2,
+   "ar": "فيقولان قد كنا نعلم أنك",
+   "en": "They say, 'We used to know that you"
+  },
+  {
+   "s": 1709.2,
+   "e": 1712.5,
+   "ar": "كنت تقول ذلك",
+   "en": "would say that.'"
+  },
+  {
+   "s": 1712.5,
+   "e": 1717.0,
+   "ar": "ثم يفسح له في قبره سبعون ذراعا",
+   "en": "Then his grave is widened for him seventy cubits,"
+  },
+  {
+   "s": 1717.0,
+   "e": 1719.8,
+   "ar": "ثم ينور له فيه",
+   "en": "then it is lit up for him in it,"
+  },
+  {
+   "s": 1719.8,
+   "e": 1723.6,
+   "ar": "ثم يقال نم",
+   "en": "then it is said, 'Sleep.'"
+  },
+  {
+   "s": 1723.6,
+   "e": 1727.8,
+   "ar": "فيقول أرجع إلى أهلي فأخبرهم",
+   "en": "He says, 'I will return to my family and tell them.'"
+  },
+  {
+   "s": 1727.8,
+   "e": 1732.5,
+   "ar": "فيقولاني نم كنومة العروس",
+   "en": "They say, 'Sleep like the sleep of the bridegroom"
+  },
+  {
+   "s": 1732.5,
+   "e": 1735.3,
+   "ar": "الذي لا يوقظه",
+   "en": "whom no one wakes"
+  },
+  {
+   "s": 1735.3,
+   "e": 1739.5,
+   "ar": "إلا أحب أهله إليه",
+   "en": "except the dearest of his family to him,"
+  },
+  {
+   "s": 1739.5,
+   "e": 1744.2,
+   "ar": "حتى يبعثه الله من مضجعه ذلك",
+   "en": "until Allah resurrects him from that resting place.'"
+  },
+  {
+   "s": 1744.2,
+   "e": 1746.5,
+   "ar": "وإن كان منافقا",
+   "en": "And if he was a hypocrite,"
+  },
+  {
+   "s": 1747.1,
+   "e": 1753.0,
+   "ar": "قال سمعت الناس يقولون قولا",
+   "en": "he says, 'I heard people saying something"
+  },
+  {
+   "s": 1753.0,
+   "e": 1755.7,
+   "ar": "فقلت مثله لا أدري",
+   "en": "and I said the same; I do not know.'"
+  },
+  {
+   "s": 1755.7,
+   "e": 1762.5,
+   "ar": "فيقولاني كنا نعلم أنك كنت تقول ذلك",
+   "en": "They say, 'We used to know that you would say that.'"
+  },
+  {
+   "s": 1762.5,
+   "e": 1765.0,
+   "ar": "فيقال للأرض",
+   "en": "Then it is said to the earth,"
+  },
+  {
+   "s": 1765.0,
+   "e": 1767.7,
+   "ar": "التأمي عليه",
+   "en": "'Close in upon him,'"
+  },
+  {
+   "s": 1767.7,
+   "e": 1770.5,
+   "ar": "فتلتأم عليه",
+   "en": "so it closes in upon him"
+  },
+  {
+   "s": 1770.5,
+   "e": 1772.9,
+   "ar": "فتختلف أضلاعه",
+   "en": "and his ribs interlock,"
+  },
+  {
+   "s": 1772.9,
+   "e": 1776.8,
+   "ar": "فلا يزال فيها معذبا",
+   "en": "and he is continually punished in it"
+  },
+  {
+   "s": 1776.8,
+   "e": 1781.7,
+   "ar": "حتى يبعثه الله من مضجعه ذلك",
+   "en": "until Allah resurrects him from that resting place.\""
+  },
+  {
+   "s": 1781.7,
+   "e": 1789.3,
+   "ar": "فهذا الحديث يدل على أن النعيم يكون للجسد والروش",
+   "en": "So this hadith indicates that bliss is for the body and the soul"
+  },
+  {
+   "s": 1789.3,
+   "e": 1796.2,
+   "ar": "وعلى أن العذاب يكون للجسد والروش",
+   "en": "and that punishment is for the body and the soul,"
+  },
+  {
+   "s": 1796.2,
+   "e": 1810.8,
+   "ar": "والأدلة في هذا كثيرة جدا",
+   "en": "and the evidences on this are very many."
+  },
+  {
+   "s": 1810.8,
+   "e": 1815.2,
+   "ar": "وأما وقوع العذاب على الروح فقط",
+   "en": "And as for punishment falling on the soul only"
+  },
+  {
+   "s": 1815.2,
+   "e": 1818.4,
+   "ar": "أو وقوع النعيم للروح فقط",
+   "en": "or bliss falling on the soul only,"
+  },
+  {
+   "s": 1818.4,
+   "e": 1824.4,
+   "ar": "فكما تقدم معنا أن الروح إذا خرجت",
+   "en": "as preceded with us, when the soul leaves"
+  },
+  {
+   "s": 1824.4,
+   "e": 1827.2,
+   "ar": "يصعد بها الملائكة",
+   "en": "the angels ascend with it"
+  },
+  {
+   "s": 1827.2,
+   "e": 1833.1,
+   "ar": "ويبشر المؤمن وتسلم عليه الملائكة",
+   "en": "and the believer is given glad tidings and the angels greet him"
+  },
+  {
+   "s": 1833.1,
+   "e": 1837.5,
+   "ar": "ويتنعم بهذا وهذا للروح",
+   "en": "and he is blessed by this, and this is for the soul,"
+  },
+  {
+   "s": 1837.5,
+   "e": 1844.1,
+   "ar": "والكافر والمنافق يقع له ما تقدم معنا",
+   "en": "and the disbeliever and hypocrite have what preceded with us"
+  },
+  {
+   "s": 1844.1,
+   "e": 1847.8,
+   "ar": "وروحه تعذب بهذا",
+   "en": "and his soul is punished by this;"
+  },
+  {
+   "s": 1847.8,
+   "e": 1853.2,
+   "ar": "وروح المؤمن تنعم أيضا في الجنة",
+   "en": "and the soul of the believer is also blessed in Paradise,"
+  },
+  {
+   "s": 1853.2,
+   "e": 1860.1,
+   "ar": "فقد جاء عند أحمد والنساء وابن ماجة",
+   "en": "for it came with Ahmad, al-Nasa'i and Ibn Majah"
+  },
+  {
+   "s": 1860.1,
+   "e": 1865.6,
+   "ar": "من حديث كعب بن مالك رضي الله عنه",
+   "en": "from the hadith of Ka'b ibn Malik, may Allah be pleased with him,"
+  },
+  {
+   "s": 1865.6,
+   "e": 1868.9,
+   "ar": "أن النبي صلى الله عليه وسلم قال",
+   "en": "that the Prophet, peace and blessings be upon him, said:"
+  },
+  {
+   "s": 1868.9,
+   "e": 1876.3,
+   "ar": "إنما نسمة المؤمن طائر معلق في شجر الجنة",
+   "en": "\"The soul of the believer is only a bird hanging in the trees of Paradise"
+  },
+  {
+   "s": 1876.3,
+   "e": 1883.3,
+   "ar": "حتى يبعثه الله إلى جسده يوم يبعثه",
+   "en": "until Allah sends it back to its body on the day He resurrects him.\""
+  },
+  {
+   "s": 1883.3,
+   "e": 1889.8,
+   "ar": "فروح المؤمن تكون في الجنة",
+   "en": "So the soul of the believer is in Paradise"
+  },
+  {
+   "s": 1889.8,
+   "e": 1895.4,
+   "ar": "وتكون طائراً معلقاً في شجر الجنة",
+   "en": "and is a bird hanging in the trees of Paradise"
+  },
+  {
+   "s": 1895.4,
+   "e": 1898.2,
+   "ar": "وتسرح في الجنة",
+   "en": "and roams in Paradise,"
+  },
+  {
+   "s": 1898.2,
+   "e": 1903.9,
+   "ar": "وهذا نعيم لها في مدة البرزخ",
+   "en": "and this is bliss for it during the period of the barzakh;"
+  },
+  {
+   "s": 1903.9,
+   "e": 1907.7,
+   "ar": "إذا روح المؤمن تتصل بجسده",
+   "en": "so the soul of the believer connects with his body"
+  },
+  {
+   "s": 1907.7,
+   "e": 1912.6,
+   "ar": "اتصالاً يعلمه الله سبحانه وتعالى",
+   "en": "in a connection that Allah, glorified and exalted is He, knows,"
+  },
+  {
+   "s": 1912.6,
+   "e": 1915.8,
+   "ar": "ويقع النعيم لها مع الجسد",
+   "en": "and bliss falls to it with the body"
+  },
+  {
+   "s": 1915.8,
+   "e": 1920.7,
+   "ar": "وتكون أيضا في الجنة",
+   "en": "and it is also in Paradise"
+  },
+  {
+   "s": 1920.7,
+   "e": 1922.6,
+   "ar": "وتتنعم بذلك",
+   "en": "and enjoys that."
+  },
+  {
+   "s": 1923.1,
+   "e": 1927.6,
+   "ar": "أسأل الله عز وجل أن يجعلني وإياكم",
+   "en": "I ask Allah the Mighty and Majestic to make me and you"
+  },
+  {
+   "s": 1928.4,
+   "e": 1932.6,
+   "ar": "ممن ينعم في قبره",
+   "en": "among those blessed in his grave,"
+  },
+  {
+   "s": 1932.6,
+   "e": 1938.5,
+   "ar": "ونعوذ بالله من عذابي القبر",
+   "en": "and we seek refuge in Allah from the punishment of the grave."
+  },
+  {
+   "s": 1938.5,
+   "e": 1940.6,
+   "ar": "المسألة الثالثة",
+   "en": "The third issue:"
+  },
+  {
+   "s": 1940.6,
+   "e": 1941.6,
+   "ar": "ثالثة",
+   "en": "third,"
+  },
+  {
+   "s": 1941.6,
+   "e": 1947.6,
+   "ar": "هل عذاب القبر دائم إلى يوم القيامة؟",
+   "en": "is the punishment of the grave permanent until the Day of Resurrection?"
+  },
+  {
+   "s": 1952.7,
+   "e": 1956.5,
+   "ar": "ثبت عذاب القبر لمن يستحقه",
+   "en": "The punishment of the grave is established for whoever deserves it,"
+  },
+  {
+   "s": 1956.5,
+   "e": 1967.3,
+   "ar": "لكن لا يلزم من ذلك أن يكون عذاباً مطبقاً مستغرقاً للزمان كله",
+   "en": "but it does not follow that it is an enveloping punishment covering all the time;"
+  },
+  {
+   "s": 1967.3,
+   "e": 1975.9,
+   "ar": "بل قد يكون في بعض اليوم دون بعضه",
+   "en": "rather it may be in part of the day and not part,"
+  },
+  {
+   "s": 1975.9,
+   "e": 1981.6,
+   "ar": "وقد يستمر إلى يوم القيامة",
+   "en": "and it may continue until the Day of Resurrection,"
+  },
+  {
+   "s": 1981.6,
+   "e": 1985.4,
+   "ar": "وقد يخفف وقد ينقطع",
+   "en": "and may be lightened and may cease."
+  },
+  {
+   "s": 1985.4,
+   "e": 1989.8,
+   "ar": "فالكافر والمنافق",
+   "en": "So the disbeliever and hypocrite,"
+  },
+  {
+   "s": 1989.8,
+   "e": 1995.5,
+   "ar": "عذابهما في القبر إلى يوم القيامة",
+   "en": "their punishment in the grave is until the Day of Resurrection,"
+  },
+  {
+   "s": 1995.5,
+   "e": 1999.5,
+   "ar": "إلى حين النومة",
+   "en": "until the time of the sleep"
+  },
+  {
+   "s": 1999.5,
+   "e": 2001.8,
+   "ar": "التي تسبق البعث",
+   "en": "that precedes the resurrection,"
+  },
+  {
+   "s": 2001.8,
+   "e": 2005.2,
+   "ar": "وهذا سيأتي الكلام عليها إن شاء الله في الدرس القادم",
+   "en": "and this will be discussed, if Allah wills, in the next lesson;"
+  },
+  {
+   "s": 2005.2,
+   "e": 2036.0,
+   "ar": "وأما عصاة المؤمنين الذين يستحقون عذاب القبر نعوذ بالله من عذاب القبر فإن عذابهم قد يكونوا إلى يوم القيامة وقد يكونوا إلى مدة ثم ينقطع بحسب جرمهم",
+   "en": "and as for sinful believers who deserve the punishment of the grave, we seek refuge in Allah from the punishment of the grave, their punishment may be until the Day of Resurrection and may be for a period then cease according to their offense,"
+  },
+  {
+   "s": 2036.0,
+   "e": 2047.9,
+   "ar": "أو قد ينقطعوا بسبب حسنات ترد عليهم في قبورهم بعد موتهم",
+   "en": "or may cease because of good deeds reaching them in their graves after their death,"
+  },
+  {
+   "s": 2047.9,
+   "e": 2054.8,
+   "ar": "وذلك إذا تركوا من الأعمال ما لا ينقطع",
+   "en": "and that is if they left deeds that do not cease,"
+  },
+  {
+   "s": 2054.8,
+   "e": 2064.0,
+   "ar": "كعلم علموه أو مصحف ورثوه أو صدقة جارية تركوها",
+   "en": "like knowledge they taught or a copy of the Qur'an they bequeathed or ongoing charity they left,"
+  },
+  {
+   "s": 2064.0,
+   "e": 2070.2,
+   "ar": "فهي حسنات بعد موتهم لا تنقطع",
+   "en": "for these are good deeds after their death that do not cease;"
+  },
+  {
+   "s": 2070.2,
+   "e": 2080.0,
+   "ar": "فقد تكون هذه الحسنات سببا لرفع العذاب عنهم في قبورهم",
+   "en": "these good deeds may be a reason for lifting the punishment from them in their graves,"
+  },
+  {
+   "s": 2080.0,
+   "e": 2086.9,
+   "ar": "وقد يكون انقطاع العذاب عذاب القبر عنهم",
+   "en": "and the punishment of the grave may cease for them"
+  },
+  {
+   "s": 2087.6,
+   "e": 2092.6,
+   "ar": "بسبب استغفار المؤمنين لهم",
+   "en": "because of the believers' seeking forgiveness for them"
+  },
+  {
+   "s": 2092.6,
+   "e": 2099.0,
+   "ar": "أو بسبب دعاء المؤمنين لهم",
+   "en": "or because of the believers' supplication for them"
+  },
+  {
+   "s": 2099.0,
+   "e": 2101.9,
+   "ar": "أو بسبب عمرة عنهم",
+   "en": "or because of an 'Umrah on their behalf"
+  },
+  {
+   "s": 2101.9,
+   "e": 2104.9,
+   "ar": "أو بسبب حج عنهم",
+   "en": "or a Hajj on their behalf"
+  },
+  {
+   "s": 2104.9,
+   "e": 2108.8,
+   "ar": "أو بسبب صدقة عنهم",
+   "en": "or charity on their behalf,"
+  },
+  {
+   "s": 2108.8,
+   "e": 2112.8,
+   "ar": "فينفعهم الله بذلك",
+   "en": "so Allah benefits them by that,"
+  },
+  {
+   "s": 2112.8,
+   "e": 2119.5,
+   "ar": "وقد يقطع ذلك عذاب القبر عنهم",
+   "en": "and that may cut off the punishment of the grave from them,"
+  },
+  {
+   "s": 2119.5,
+   "e": 2124.3,
+   "ar": "وقد يكون انقطاع عذاب القبر",
+   "en": "and the cessation of the punishment of the grave may be"
+  },
+  {
+   "s": 2124.3,
+   "e": 2130.2,
+   "ar": "بسبب مكافأة الجرم",
+   "en": "because of the offense having been repaid."
+  },
+  {
+   "s": 2130.2,
+   "e": 2140.0,
+   "ar": "المسألة التالية",
+   "en": "The next issue:"
+  },
+  {
+   "s": 2140.0,
+   "e": 2143.6,
+   "ar": "ما هي أسباب عذاب القبر",
+   "en": "what are the causes of the punishment of the grave?"
+  },
+  {
+   "s": 2143.6,
+   "e": 2149.7,
+   "ar": "عذاب القبر له أسباب",
+   "en": "The punishment of the grave has causes"
+  },
+  {
+   "s": 2149.7,
+   "e": 2157.3,
+   "ar": "تجمعها معصية الله سبحانه وتعالى",
+   "en": "that are gathered by disobedience to Allah, glorified and exalted is He."
+  },
+  {
+   "s": 2157.3,
+   "e": 2163.6,
+   "ar": "فمن أسباب عذاب القبر الكفر",
+   "en": "Among the causes of the punishment of the grave is disbelief,"
+  },
+  {
+   "s": 2163.6,
+   "e": 2168.6,
+   "ar": "فالكفار يعذبون في قبورهم",
+   "en": "so the disbelievers are punished in their graves;"
+  },
+  {
+   "s": 2168.6,
+   "e": 2174.1,
+   "ar": "ومن أسباب عذاب القبر النفاق",
+   "en": "and among the causes of the punishment of the grave is hypocrisy,"
+  },
+  {
+   "s": 2174.1,
+   "e": 2180.1,
+   "ar": "فالمنافقون يعذبون في قبورهم",
+   "en": "so the hypocrites are punished in their graves;"
+  },
+  {
+   "s": 2180.1,
+   "e": 2188.1,
+   "ar": "والمعاصي الصادرة من المؤمنين",
+   "en": "and the sins issuing from believers"
+  },
+  {
+   "s": 2188.1,
+   "e": 2193.0,
+   "ar": "قد تسبب عذاب القبر",
+   "en": "may cause the punishment of the grave,"
+  },
+  {
+   "s": 2193.0,
+   "e": 2198.1,
+   "ar": "وهناك معاصي جاء النص",
+   "en": "and there are sins for which the text came"
+  },
+  {
+   "s": 2198.1,
+   "e": 2204.3,
+   "ar": "بكونها تسبب عذاب القبر",
+   "en": "that they cause the punishment of the grave,"
+  },
+  {
+   "s": 2204.3,
+   "e": 2211.7,
+   "ar": "فهي ألصق بعذاب القبر من غيرها من المعاصي",
+   "en": "so they are more closely tied to the punishment of the grave than other sins."
+  },
+  {
+   "s": 2211.7,
+   "e": 2222.4,
+   "ar": "ومن تلك المعاصي عدم التنجز عن البول",
+   "en": "And among those sins is not keeping clean from urine,"
+  },
+  {
+   "s": 2222.4,
+   "e": 2230.5,
+   "ar": "عدم الاستتار وعدم التنجز",
+   "en": "not covering oneself and not keeping clean,"
+  },
+  {
+   "s": 2230.5,
+   "e": 2235.5,
+   "ar": "بحيث لا يستبرئ الإنسان من بوله",
+   "en": "in that a person does not protect himself from his urine,"
+  },
+  {
+   "s": 2235.5,
+   "e": 2242.7,
+   "ar": "بل يعجل ويقوم قبل أن يقضي حاجته",
+   "en": "but hurries and stands before he finishes relieving himself."
+  },
+  {
+   "s": 2242.7,
+   "e": 2251.2,
+   "ar": "والناس في هذا الباب طرفان ووسط",
+   "en": "And people in this chapter are two extremes and a middle:"
+  },
+  {
+   "s": 2251.2,
+   "e": 2256.0,
+   "ar": "طرفان مذمومان ووسط محمود",
+   "en": "two blameworthy extremes and a praiseworthy middle."
+  },
+  {
+   "s": 2256.0,
+   "e": 2261.9,
+   "ar": "أما أحد الطرفين فهو هذا الذي يعجل",
+   "en": "As for one of the two extremes, it is this one who hurries"
+  },
+  {
+   "s": 2262.4,
+   "e": 2265.5,
+   "ar": "ولا يستبرئ من بوله",
+   "en": "and does not protect himself from his urine"
+  },
+  {
+   "s": 2265.5,
+   "e": 2270.4,
+   "ar": "ويقوم قبل أن يفرغ من بوله",
+   "en": "and stands before he finishes his urine;"
+  },
+  {
+   "s": 2270.4,
+   "e": 2274.0,
+   "ar": "وهذا حرام",
+   "en": "and this is forbidden,"
+  },
+  {
+   "s": 2274.0,
+   "e": 2277.5,
+   "ar": "بل من كبائر الذنوب",
+   "en": "rather it is among the major sins"
+  },
+  {
+   "s": 2277.5,
+   "e": 2282.4,
+   "ar": "ويسبب عذاب القبر",
+   "en": "and causes the punishment of the grave."
+  },
+  {
+   "s": 2282.4,
+   "e": 2286.4,
+   "ar": "والطرف الثاني",
+   "en": "And the second extreme"
+  },
+  {
+   "s": 2286.4,
+   "e": 2292.1,
+   "ar": "يزيد عن المقدار المحتاج إليه في التنزه",
+   "en": "exceeds the amount needed for cleanliness,"
+  },
+  {
+   "s": 2292.1,
+   "e": 2294.9,
+   "ar": "فيبالغ",
+   "en": "so he goes to excess"
+  },
+  {
+   "s": 2294.9,
+   "e": 2298.0,
+   "ar": "ويبقى الوقت الطويل",
+   "en": "and stays a long time"
+  },
+  {
+   "s": 2298.0,
+   "e": 2300.9,
+   "ar": "الذي لا حاجة إليه",
+   "en": "that is not needed"
+  },
+  {
+   "s": 2300.9,
+   "e": 2302.7,
+   "ar": "ويدخل نفسه في الوسواس",
+   "en": "and puts himself into obsessive doubt,"
+  },
+  {
+   "s": 2302.7,
+   "e": 2306.5,
+   "ar": "وكلما جلس مدة",
+   "en": "and whenever he sits a while"
+  },
+  {
+   "s": 2306.5,
+   "e": 2308.9,
+   "ar": "كلما زادت عليه المدة",
+   "en": "the time increases on him;"
+  },
+  {
+   "s": 2308.9,
+   "e": 2313.6,
+   "ar": "وهذا مذموم",
+   "en": "and this is blameworthy"
+  },
+  {
+   "s": 2313.6,
+   "e": 2317.8,
+   "ar": "وليس من باب الاحتياط للدين",
+   "en": "and is not from caution for religion"
+  },
+  {
+   "s": 2317.8,
+   "e": 2320.4,
+   "ar": "وليس من باب الورع",
+   "en": "and not from scrupulousness;"
+  },
+  {
+   "s": 2320.4,
+   "e": 2324.6,
+   "ar": "والذي يدعو إليه الشيطان",
+   "en": "it is what Satan calls to"
+  },
+  {
+   "s": 2324.6,
+   "e": 2326.3,
+   "ar": "وليس الرحمن",
+   "en": "and not the Most Merciful,"
+  },
+  {
+   "s": 2326.3,
+   "e": 2332.9,
+   "ar": "والواجب على الإنسان أن ينتهي عنه",
+   "en": "and the duty upon a person is to stop it"
+  },
+  {
+   "s": 2332.9,
+   "e": 2337.3,
+   "ar": "وأن يفطم نفسه عنه",
+   "en": "and wean himself from it."
+  },
+  {
+   "s": 2337.3,
+   "e": 2349.8,
+   "ar": "وأما الوسط فهو الذي يبقى حتى يقضي حاجته فلا يعجل ولا يتأخر",
+   "en": "And as for the middle, it is the one who stays until he relieves himself, neither hurrying nor delaying."
+  },
+  {
+   "s": 2349.8,
+   "e": 2360.4,
+   "ar": "وأما السبب الثاني فهو النميمة",
+   "en": "And as for the second cause, it is slander (namimah),"
+  },
+  {
+   "s": 2360.4,
+   "e": 2371.4,
+   "ar": "والنميمة هي نقل الحديث بين الناس على سبيل الإفساد بينهم",
+   "en": "and namimah is transmitting talk between people in order to spoil things between them,"
+  },
+  {
+   "s": 2371.4,
+   "e": 2385.7,
+   "ar": "والذي ينبغي للمؤمن أن لا ينقل كلام أحد إلى أحد ما أمكنه ذلك",
+   "en": "and what is fitting for the believer is not to transmit anyone's words to anyone as far as he can,"
+  },
+  {
+   "s": 2385.7,
+   "e": 2388.6,
+   "ar": "إلا أن تقتضي النصيحة ذلك",
+   "en": "unless advice requires that;"
+  },
+  {
+   "s": 2388.6,
+   "e": 2394.8,
+   "ar": "احرص على أن لا تنقل كلام أحد في أحد",
+   "en": "be keen not to transmit someone's words about someone"
+  },
+  {
+   "s": 2394.8,
+   "e": 2398.5,
+   "ar": "إذا كان مما يسبب العداوة",
+   "en": "if it causes enmity;"
+  },
+  {
+   "s": 2398.5,
+   "e": 2404.8,
+   "ar": "أما إذا كان كلاما طيبا يلين القلوب ويقرب القلوب",
+   "en": "but if it is good speech that softens hearts and brings hearts close,"
+  },
+  {
+   "s": 2404.8,
+   "e": 2406.2,
+   "ar": "فهذا شيء طيب",
+   "en": "this is good,"
+  },
+  {
+   "s": 2406.2,
+   "e": 2412.6,
+   "ar": "لكن الكلام الذي يسبب العداوة احرص على أن لا تنقله",
+   "en": "but speech that causes enmity, be keen not to transmit it"
+  },
+  {
+   "s": 2412.6,
+   "e": 2415.4,
+   "ar": "وأن لا تكون نقالا له",
+   "en": "and not to be a transmitter of it,"
+  },
+  {
+   "s": 2415.4,
+   "e": 2421.8,
+   "ar": "إلا إذا تعين ذلك للنصيحة",
+   "en": "unless it is necessary for advice."
+  },
+  {
+   "s": 2426.3,
+   "e": 2430.3,
+   "ar": "وهذا ما ينبغي أن يعود الإنسان نفسه عليه",
+   "en": "And this is what a person should accustom himself to."
+  },
+  {
+   "s": 2430.8,
+   "e": 2435.2,
+   "ar": "في حديث ابن عباس رضي الله عنه وقد مر معنا",
+   "en": "In the hadith of Ibn 'Abbas, may Allah be pleased with him, which passed with us,"
+  },
+  {
+   "s": 2435.2,
+   "e": 2439.2,
+   "ar": "أن النبي صلى الله عليه وسلم مر على قبرين",
+   "en": "that the Prophet, peace and blessings be upon him, passed by two graves"
+  },
+  {
+   "s": 2439.2,
+   "e": 2445.0,
+   "ar": "فقال إنهما ليعذبان وما يعذبان في كبير",
+   "en": "and said, \"Indeed they are being punished, and not for something major:"
+  },
+  {
+   "s": 2445.0,
+   "e": 2451.1,
+   "ar": "أما أحدهما فكان لا يستنزه من بوله",
+   "en": "as for one of them, he did not keep clean of his urine,\""
+  },
+  {
+   "s": 2451.1,
+   "e": 2455.1,
+   "ar": "وفي رواية فكان لا يستتر من البول",
+   "en": "and in a narration, \"he did not cover himself from urine,"
+  },
+  {
+   "s": 2455.1,
+   "e": 2459.6,
+   "ar": "وأما الآخر فكان يمشي بالنميمة",
+   "en": "and as for the other, he used to go about spreading slander,\""
+  },
+  {
+   "s": 2459.6,
+   "e": 2462.4,
+   "ar": "متفق عليه",
+   "en": "agreed upon."
+  },
+  {
+   "s": 2462.4,
+   "e": 2469.8,
+   "ar": "إنهما ليعذبان وما يعذبان في كبير في ظنهما",
+   "en": "\"They are punished, and not for something major,\" in their supposition;"
+  },
+  {
+   "s": 2469.8,
+   "e": 2472.5,
+   "ar": "بلى إنه لكبير",
+   "en": "\"Indeed it is major,\""
+  },
+  {
+   "s": 2472.5,
+   "e": 2480.2,
+   "ar": "أو ما يعذبان في كبير يصعب تركه",
+   "en": "or \"not for something major that is hard to leave,"
+  },
+  {
+   "s": 2480.2,
+   "e": 2483.6,
+   "ar": "بل تركه يسير",
+   "en": "rather leaving it is easy.\""
+  },
+  {
+   "s": 2483.6,
+   "e": 2489.8,
+   "ar": "نعوذ بالله من عذاب القبر",
+   "en": "We seek refuge in Allah from the punishment of the grave."
+  },
+  {
+   "s": 2489.8,
+   "e": 2493.9,
+   "ar": "أيضا من أسباب عذاب القبر الغيبة",
+   "en": "Also among the causes of the punishment of the grave is backbiting (ghibah):"
+  },
+  {
+   "s": 2493.9,
+   "e": 2499.9,
+   "ar": "فكون الإنسان يتوسع ويتكلم في لحوم الناس",
+   "en": "a person's expanding and speaking about people's flesh"
+  },
+  {
+   "s": 2499.9,
+   "e": 2504.8,
+   "ar": "وفي أعراض الناس في غيبتهم بما يكرهون",
+   "en": "and honor in their absence with what they dislike"
+  },
+  {
+   "s": 2504.8,
+   "e": 2511.8,
+   "ar": "هذا سبب من أسباب عذاب القبر",
+   "en": "is a cause of the punishment of the grave."
+  },
+  {
+   "s": 2511.8,
+   "e": 2515.2,
+   "ar": "قال ابن حجر رحمه الله",
+   "en": "Ibn Hajar, may Allah have mercy on him, said:"
+  },
+  {
+   "s": 2515.2,
+   "e": 2521.1,
+   "ar": "أخرج أحمد والطبراني بإسناد صحيح",
+   "en": "Ahmad and al-Tabarani narrated with an authentic chain"
+  },
+  {
+   "s": 2521.1,
+   "e": 2524.9,
+   "ar": "عن أبي بكرة رضي الله عنه قال",
+   "en": "from Abu Bakrah, may Allah be pleased with him, he said:"
+  },
+  {
+   "s": 2524.9,
+   "e": 2530.4,
+   "ar": "مر النبي صلى الله عليه وسلم بقبرين",
+   "en": "The Prophet, peace and blessings be upon him, passed by two graves"
+  },
+  {
+   "s": 2530.4,
+   "e": 2535.2,
+   "ar": "فقال إنه ما يعذباني",
+   "en": "and said, \"Indeed they are being punished,"
+  },
+  {
+   "s": 2535.2,
+   "e": 2540.6,
+   "ar": "وما يعذباني في كبير وبكاء",
+   "en": "and not for something major,\" and he wept,"
+  },
+  {
+   "s": 2540.6,
+   "e": 2543.1,
+   "ar": "صلى الله عليه وسلم",
+   "en": "peace and blessings be upon him,"
+  },
+  {
+   "s": 2543.1,
+   "e": 2545.1,
+   "ar": "وفيه",
+   "en": "and in it:"
+  },
+  {
+   "s": 2545.1,
+   "e": 2551.3,
+   "ar": "وما يعذبان إلا في الغيبة والبول",
+   "en": "\"They are punished only for backbiting and urine.\""
+  },
+  {
+   "s": 2551.3,
+   "e": 2563.0,
+   "ar": "كذلك من أسباب عذاب القبر",
+   "en": "Likewise among the causes of the punishment of the grave"
+  },
+  {
+   "s": 2563.0,
+   "e": 2568.8,
+   "ar": "الأخذ من الغنيمة قبل قسمتها",
+   "en": "is taking from the spoils before their distribution;"
+  },
+  {
+   "s": 2568.8,
+   "e": 2571.7,
+   "ar": "قال بعض أهل العلم",
+   "en": "some of the people of knowledge said"
+  },
+  {
+   "s": 2571.7,
+   "e": 2578.1,
+   "ar": "ويلحق بذلك الأخذ من مال المسلمين العام",
+   "en": "that this includes taking from the general wealth of the Muslims"
+  },
+  {
+   "s": 2578.1,
+   "e": 2579.5,
+   "ar": "بغير وجه حق",
+   "en": "without right,"
+  },
+  {
+   "s": 2579.5,
+   "e": 2583.2,
+   "ar": "الأخذ من الأموال العامة",
+   "en": "taking from the public funds"
+  },
+  {
+   "s": 2583.2,
+   "e": 2585.2,
+   "ar": "التي هي للمسلمين",
+   "en": "that belong to the Muslims"
+  },
+  {
+   "s": 2585.2,
+   "e": 2588.7,
+   "ar": "بغير وجه حق",
+   "en": "without right."
+  },
+  {
+   "s": 2588.7,
+   "e": 2597.0,
+   "ar": "أيضا من أسباب",
+   "en": "Also among the causes"
+  },
+  {
+   "s": 2597.0,
+   "e": 2599.9,
+   "ar": "عذاب القبر",
+   "en": "of the punishment of the grave"
+  },
+  {
+   "s": 2599.9,
+   "e": 2602.7,
+   "ar": "هجر القرآن",
+   "en": "is abandoning the Qur'an"
+  },
+  {
+   "s": 2602.7,
+   "e": 2605.8,
+   "ar": "ورفض العمل به",
+   "en": "and refusing to act on it"
+  },
+  {
+   "s": 2605.8,
+   "e": 2607.5,
+   "ar": "بعد العلم به",
+   "en": "after knowing it;"
+  },
+  {
+   "s": 2607.5,
+   "e": 2611.9,
+   "ar": "من أسباب عذاب القبر",
+   "en": "among the causes of the punishment of the grave"
+  },
+  {
+   "s": 2611.9,
+   "e": 2613.7,
+   "ar": "أن ينعم الله",
+   "en": "is that Allah blesses"
+  },
+  {
+   "s": 2613.7,
+   "e": 2619.1,
+   "ar": "على المسلم بالقرآن فيهجر القرآن",
+   "en": "a Muslim with the Qur'an and he abandons the Qur'an:"
+  },
+  {
+   "s": 2619.1,
+   "e": 2624.5,
+   "ar": "يتيسر له أن يقرأ القرآن",
+   "en": "it becomes easy for him to read the Qur'an"
+  },
+  {
+   "s": 2624.5,
+   "e": 2628.6,
+   "ar": "وربما حفظ القرآن",
+   "en": "and perhaps he memorized the Qur'an,"
+  },
+  {
+   "s": 2628.6,
+   "e": 2636.7,
+   "ar": "ثم يهجره تلاوة ويرفض العمل به عملا",
+   "en": "then abandons it in recitation and refuses to act on it."
+  },
+  {
+   "s": 2636.7,
+   "e": 2645.5,
+   "ar": "قال بعض أهل العلم",
+   "en": "Some of the people of knowledge said"
+  },
+  {
+   "s": 2645.5,
+   "e": 2651.7,
+   "ar": "ويلحق بذلك من يعلم ولا يعمل",
+   "en": "that this includes whoever knows and does not act,"
+  },
+  {
+   "s": 2651.7,
+   "e": 2661.5,
+   "ar": "يلحق بذلك من يعلم ولا يعمل عيادا بالله من سوء الحال",
+   "en": "this includes whoever knows and does not act, and we seek refuge in Allah from a bad state."
+  },
+  {
+   "s": 2661.5,
+   "e": 2667.0,
+   "ar": "كذلك من أسباب عذاب القبر",
+   "en": "Likewise among the causes of the punishment of the grave"
+  },
+  {
+   "s": 2667.0,
+   "e": 2671.7,
+   "ar": "النوم عن الصلاة المكتوبة",
+   "en": "is sleeping through the obligatory prayer,"
+  },
+  {
+   "s": 2671.7,
+   "e": 2679.0,
+   "ar": "نوما بتفريط",
+   "en": "sleeping through negligence;"
+  },
+  {
+   "s": 2679.0,
+   "e": 2684.7,
+   "ar": "النوم عن الصلاة المكتوبة",
+   "en": "sleeping through the obligatory prayer"
+  },
+  {
+   "s": 2684.7,
+   "e": 2687.2,
+   "ar": "إن كان بغلبة النوم",
+   "en": "if it is from being overcome by sleep"
+  },
+  {
+   "s": 2687.2,
+   "e": 2690.4,
+   "ar": "وليس بتفريط من الإنسان",
+   "en": "and not from negligence of the person,"
+  },
+  {
+   "s": 2690.4,
+   "e": 2692.9,
+   "ar": "لا يؤاخذ به الإنسان",
+   "en": "the person is not held to account for it;"
+  },
+  {
+   "s": 2692.9,
+   "e": 2696.6,
+   "ar": "لكن النوم بتفريط",
+   "en": "but sleep through negligence,"
+  },
+  {
+   "s": 2696.6,
+   "e": 2699.2,
+   "ar": "كان يسهر الإنسان",
+   "en": "such as a person staying up"
+  },
+  {
+   "s": 2699.2,
+   "e": 2703.8,
+   "ar": "على أمور حلال أو حرام",
+   "en": "on lawful or unlawful matters"
+  },
+  {
+   "s": 2703.8,
+   "e": 2708.0,
+   "ar": "ثم ينام عن صلاة الفجر",
+   "en": "then sleeping through the Fajr prayer,"
+  },
+  {
+   "s": 2708.0,
+   "e": 2716.7,
+   "ar": "هذا والعياذ بالله من أسباب عذاب القبر",
+   "en": "this, and we seek refuge in Allah, is among the causes of the punishment of the grave."
+  },
+  {
+   "s": 2716.7,
+   "e": 2720.0,
+   "ar": "ومن المصائب",
+   "en": "And among the calamities"
+  },
+  {
+   "s": 2720.0,
+   "e": 2724.0,
+   "ar": "أن يكون الإنسان مستيقظاً",
+   "en": "is that a person is awake"
+  },
+  {
+   "s": 2724.8,
+   "e": 2728.0,
+   "ar": "ويهمل الصلاة المكتوبة",
+   "en": "and neglects the obligatory prayer:"
+  },
+  {
+   "s": 2728.7,
+   "e": 2733.6,
+   "ar": "اليوم تجد بعض الناس يسمع الأذان",
+   "en": "today you find some people hear the call to prayer"
+  },
+  {
+   "s": 2733.6,
+   "e": 2735.6,
+   "ar": "وهو مشتغل بالهاتف",
+   "en": "while busy with the phone,"
+  },
+  {
+   "s": 2735.6,
+   "e": 2739.2,
+   "ar": "يتكلم أو يكتب",
+   "en": "talking or typing,"
+  },
+  {
+   "s": 2739.2,
+   "e": 2743.0,
+   "ar": "ويسمع الإقامة ولا يذهب للصلاة",
+   "en": "and hear the iqamah and do not go to the prayer,"
+  },
+  {
+   "s": 2743.6,
+   "e": 2747.0,
+   "ar": "وربما ترك الصلاة إلى آخر الوقت",
+   "en": "and perhaps delay the prayer to the end of its time"
+  },
+  {
+   "s": 2748.0,
+   "e": 2750.0,
+   "ar": "وينقرها نقراً",
+   "en": "and peck it like pecking,"
+  },
+  {
+   "s": 2750.0,
+   "e": 2752.0,
+   "ar": "كفعل المنافقين",
+   "en": "like the action of the hypocrites;"
+  },
+  {
+   "s": 2752.0,
+   "e": 2755.0,
+   "ar": "هذا والعياذ بالله",
+   "en": "this, and we seek refuge in Allah,"
+  },
+  {
+   "s": 2755.0,
+   "e": 2760.3,
+   "ar": "من أسباب عذاب القبر",
+   "en": "is among the causes of the punishment of the grave."
+  },
+  {
+   "s": 2760.3,
+   "e": 2765.3,
+   "ar": "كذلك من أسباب عذاب القبر الكذب",
+   "en": "Likewise among the causes of the punishment of the grave is lying,"
+  },
+  {
+   "s": 2765.3,
+   "e": 2772.1,
+   "ar": "ولا سيما الكذب الذي يفشو وينتشر",
+   "en": "especially the lying that spreads and circulates,"
+  },
+  {
+   "s": 2772.1,
+   "e": 2775.7,
+   "ar": "وهو ما يسمى بالإشاعات",
+   "en": "which is called rumors;"
+  },
+  {
+   "s": 2775.7,
+   "e": 2780.5,
+   "ar": "وما أكثر الكذب الذي يفشو في زماننا",
+   "en": "and how much lying spreads in our time:"
+  },
+  {
+   "s": 2780.5,
+   "e": 2783.5,
+   "ar": "يجلس الواحد في غرفته",
+   "en": "one sits in his room"
+  },
+  {
+   "s": 2783.5,
+   "e": 2786.3,
+   "ar": "ثم يكتب كذبة",
+   "en": "then writes a lie,"
+  },
+  {
+   "s": 2786.3,
+   "e": 2788.8,
+   "ar": "وقد تكون على عالم",
+   "en": "and it may be about a scholar,"
+  },
+  {
+   "s": 2788.8,
+   "e": 2791.2,
+   "ar": "يكذب على عالم",
+   "en": "he lies about a scholar,"
+  },
+  {
+   "s": 2791.2,
+   "e": 2795.7,
+   "ar": "يتكثر ويتكبر ويتعالى بها",
+   "en": "boasting, becoming proud and exalting himself with it:"
+  },
+  {
+   "s": 2795.7,
+   "e": 2799.7,
+   "ar": "جلست مع الشيخ الفلاني",
+   "en": "\"I sat with Shaykh so-and-so,"
+  },
+  {
+   "s": 2799.7,
+   "e": 2802.4,
+   "ar": "فقال كذا وكذا وهو كذاب",
+   "en": "and he said such and such,\" and he is a liar,"
+  },
+  {
+   "s": 2802.4,
+   "e": 2806.2,
+   "ar": "ما جلس معه",
+   "en": "he did not sit with him;"
+  },
+  {
+   "s": 2806.2,
+   "e": 2809.6,
+   "ar": "أو عرضت القول الفلاني",
+   "en": "or \"I presented such-and-such opinion"
+  },
+  {
+   "s": 2809.6,
+   "e": 2811.7,
+   "ar": "على الشيخ الفلاني فأيده",
+   "en": "to Shaykh so-and-so and he supported it,\""
+  },
+  {
+   "s": 2811.7,
+   "e": 2813.4,
+   "ar": "وهو كذاب",
+   "en": "and he is a liar,"
+  },
+  {
+   "s": 2813.4,
+   "e": 2819.7,
+   "ar": "ما عرضه على الشيخ ولا أيده الشيخ ونحو ذلك",
+   "en": "he did not present it to the Shaykh and the Shaykh did not support it, and the like,"
+  },
+  {
+   "s": 2819.7,
+   "e": 2828.3,
+   "ar": "ويرسل هذا والعياذ بالله من أسباب عذاب القبر",
+   "en": "and sends this out, and we seek refuge in Allah, it is among the causes of the punishment of the grave;"
+  },
+  {
+   "s": 2828.3,
+   "e": 2835.2,
+   "ar": "فإن الكذبة التي تبلغ الآفاق من أسباب عذاب القبر",
+   "en": "for the lie that reaches the horizons is among the causes of the punishment of the grave."
+  },
+  {
+   "s": 2835.2,
+   "e": 2841.0,
+   "ar": "كذلك من أسباب عذاب القبر الزنة",
+   "en": "Likewise among the causes of the punishment of the grave is adultery,"
+  },
+  {
+   "s": 2841.0,
+   "e": 2844.8,
+   "ar": "والعياذ بالله وأكل الرباء",
+   "en": "and we seek refuge in Allah, and consuming usury;"
+  },
+  {
+   "s": 2844.8,
+   "e": 2851.0,
+   "ar": "كل ذلك جاء في حديث سامرة رضي الله عنه",
+   "en": "all of that came in the hadith of Samurah, may Allah be pleased with him,"
+  },
+  {
+   "s": 2851.0,
+   "e": 2859.1,
+   "ar": "في قصة الرؤية الطويلة التي أخبر بها النبي صلى الله عليه وسلم",
+   "en": "in the story of the long vision that the Prophet, peace and blessings be upon him, told."
+  },
+  {
+   "s": 2859.1,
+   "e": 2865.5,
+   "ar": "وكما أن لعذاب القبر أسبابا",
+   "en": "And just as the punishment of the grave has causes,"
+  },
+  {
+   "s": 2865.5,
+   "e": 2875.5,
+   "ar": "فإن هناك أمورا تنجي من عذاب القبر بفضل الله سبحانه وتعالى",
+   "en": "there are matters that save from the punishment of the grave by the bounty of Allah, glorified and exalted is He;"
+  },
+  {
+   "s": 2875.5,
+   "e": 2886.3,
+   "ar": "فإذا فعلها العبد كان ذلك سببا لنجاته من عذاب القبر أعظمها تحقيق التوحيد",
+   "en": "so if the servant does them it is a cause of his being saved from the punishment of the grave; the greatest is realizing monotheism,"
+  },
+  {
+   "s": 2886.3,
+   "e": 2894.0,
+   "ar": "أن يحقق العبد الشهادتين حقا وصدقا",
+   "en": "that the servant realizes the two testimonies truly and sincerely,"
+  },
+  {
+   "s": 2894.0,
+   "e": 2901.6,
+   "ar": "فإن ذلك مما ينعم بسببه العبد في قبره",
+   "en": "for that is among what the servant is blessed by in his grave"
+  },
+  {
+   "s": 2901.6,
+   "e": 2906.4,
+   "ar": "وبالتالي لا يعذب في قبره",
+   "en": "and consequently is not punished in his grave,"
+  },
+  {
+   "s": 2906.4,
+   "e": 2910.0,
+   "ar": "فإن المؤمن إذا سئل في قبره",
+   "en": "for the believer, when asked in his grave,"
+  },
+  {
+   "s": 2910.5,
+   "e": 2914.2,
+   "ar": "يشهد أن لا إله إلا الله",
+   "en": "testifies that there is no god but Allah"
+  },
+  {
+   "s": 2914.2,
+   "e": 2917.3,
+   "ar": "وأن محمد رسول الله",
+   "en": "and that Muhammad is the Messenger of Allah,"
+  },
+  {
+   "s": 2917.3,
+   "e": 2921.6,
+   "ar": "كما كان يقول ويعتقد وهو حي",
+   "en": "as he used to say and believe while alive."
+  },
+  {
+   "s": 2921.6,
+   "e": 2932.5,
+   "ar": "كذلك من أسباب النجاة من عذاب القبر",
+   "en": "Likewise among the causes of being saved from the punishment of the grave"
+  },
+  {
+   "s": 2932.5,
+   "e": 2936.3,
+   "ar": "الأعمال الصالحة بإخلاص",
+   "en": "are righteous deeds with sincerity:"
+  },
+  {
+   "s": 2936.3,
+   "e": 2942.8,
+   "ar": "إذا أكثر العبد من الأعمال الصالحة",
+   "en": "if the servant increases in righteous deeds,"
+  },
+  {
+   "s": 2942.8,
+   "e": 2946.5,
+   "ar": "مخلصا لله عز وجل",
+   "en": "sincere to Allah the Mighty and Majestic,"
+  },
+  {
+   "s": 2946.5,
+   "e": 2954.4,
+   "ar": "فإن أعماله الصالحة تدفع عنه بفضل الله",
+   "en": "his righteous deeds repel from him, by the bounty of Allah,"
+  },
+  {
+   "s": 2954.4,
+   "e": 2957.3,
+   "ar": "عذاب القبر",
+   "en": "the punishment of the grave."
+  },
+  {
+   "s": 2957.3,
+   "e": 2970.3,
+   "ar": "فقد روى ابن حبان والحاكم عن أبي هريرة رضي الله عنه قال قال رسول الله صلى الله عليه وسلم",
+   "en": "Ibn Hibban and al-Hakim narrated from Abu Hurayrah, may Allah be pleased with him, he said the Messenger of Allah, peace and blessings be upon him, said:"
+  },
+  {
+   "s": 2970.3,
+   "e": 2981.1,
+   "ar": "إن الميت إذا وضع في قبره إنه ليسمع خفق نعالهم حين يولون عنه",
+   "en": "\"Indeed the dead person, when placed in his grave, hears the sound of their sandals as they turn away from him;"
+  },
+  {
+   "s": 2981.1,
+   "e": 2988.1,
+   "ar": "فإن كان مؤمنا كانت الصلاة عند رأسه",
+   "en": "if he is a believer, the prayer is at his head,"
+  },
+  {
+   "s": 2988.1,
+   "e": 2991.9,
+   "ar": "وكان الصيام عن يمينه",
+   "en": "the fasting is on his right,"
+  },
+  {
+   "s": 2991.9,
+   "e": 2995.9,
+   "ar": "وكانت الزكاة عن يساره",
+   "en": "the charity is on his left,"
+  },
+  {
+   "s": 2995.9,
+   "e": 3009.0,
+   "ar": "وكان فعل الخيرات من الصدقة والصلة والمعروف والإحسان إلى الناس عند رجليه",
+   "en": "and the doing of good deeds, of charity, kinship ties, kindness and good to people, is at his feet."
+  },
+  {
+   "s": 3009.0,
+   "e": 3013.0,
+   "ar": "فيؤتى من قبل رأسه",
+   "en": "He is approached from the side of his head"
+  },
+  {
+   "s": 3013.0,
+   "e": 3018.0,
+   "ar": "فتقول الصلاة ما قبلي مدخل",
+   "en": "and the prayer says, 'There is no entry from my side.'"
+  },
+  {
+   "s": 3018.0,
+   "e": 3022.5,
+   "ar": "ثم يؤتى عن يمينه",
+   "en": "Then he is approached from his right"
+  },
+  {
+   "s": 3022.5,
+   "e": 3027.5,
+   "ar": "فيقول الصيام ما قبلي مدخل",
+   "en": "and the fasting says, 'There is no entry from my side.'"
+  },
+  {
+   "s": 3027.5,
+   "e": 3030.8,
+   "ar": "ثم يؤتى عن يساره",
+   "en": "Then he is approached from his left"
+  },
+  {
+   "s": 3030.8,
+   "e": 3034.8,
+   "ar": "فتقول الزكاة ما قبلي مدخل",
+   "en": "and the charity says, 'There is no entry from my side.'"
+  },
+  {
+   "s": 3034.8,
+   "e": 3038.3,
+   "ar": "ثم يؤتى من قبل رجليه",
+   "en": "Then he is approached from the side of his feet"
+  },
+  {
+   "s": 3038.3,
+   "e": 3044.5,
+   "ar": "فيقول فعل الخيرات ما قبل مدخل",
+   "en": "and the doing of good deeds says, 'There is no entry from my side.'\""
+  },
+  {
+   "s": 3044.5,
+   "e": 3049.9,
+   "ar": "كذلك من أسباب النجاح من عذاب القبر",
+   "en": "Likewise among the causes of being saved from the punishment of the grave"
+  },
+  {
+   "s": 3049.9,
+   "e": 3053.7,
+   "ar": "الرباط في سبيل الله",
+   "en": "is guarding the frontier (ribat) in the path of Allah;"
+  },
+  {
+   "s": 3053.7,
+   "e": 3062.9,
+   "ar": "قال العلماء ويدخل فيه من يرابط مدافعا عن دين الله",
+   "en": "the scholars said this includes one who stands guard defending the religion of Allah,"
+  },
+  {
+   "s": 3062.9,
+   "e": 3071.1,
+   "ar": "يدفع الشرك والبدع والإلحاد",
+   "en": "repelling polytheism, innovations and atheism,"
+  },
+  {
+   "s": 3071.1,
+   "e": 3077.8,
+   "ar": "فإنه مرابط في سبيل الله",
+   "en": "for he is a frontier guard in the path of Allah,"
+  },
+  {
+   "s": 3077.8,
+   "e": 3080.8,
+   "ar": "والرباط في سبيل الله",
+   "en": "and ribat in the path of Allah"
+  },
+  {
+   "s": 3080.8,
+   "e": 3088.6,
+   "ar": "يمنع من عذاب القبر بفضل الله سبحانه وتعالى",
+   "en": "prevents the punishment of the grave by the bounty of Allah, glorified and exalted is He,"
+  },
+  {
+   "s": 3088.6,
+   "e": 3093.8,
+   "ar": "وقد تقدم معنا في الكلام عن فتنة",
+   "en": "and it preceded with us in the discussion of the trial"
+  },
+  {
+   "s": 3093.8,
+   "e": 3095.5,
+   "ar": "القبر",
+   "en": "of the grave."
+  },
+  {
+   "s": 3095.5,
+   "e": 3098.6,
+   "ar": "كذلك هناك أمر",
+   "en": "Likewise there is a matter"
+  },
+  {
+   "s": 3098.6,
+   "e": 3099.7,
+   "ar": "يسير",
+   "en": "that is easy"
+  },
+  {
+   "s": 3099.7,
+   "e": 3102.3,
+   "ar": "يغفل عنه",
+   "en": "which many people"
+  },
+  {
+   "s": 3102.3,
+   "e": 3103.7,
+   "ar": "كثير من الناس",
+   "en": "neglect;"
+  },
+  {
+   "s": 3103.7,
+   "e": 3105.0,
+   "ar": "هو يسير",
+   "en": "it is easy"
+  },
+  {
+   "s": 3105.0,
+   "e": 3108.2,
+   "ar": "والعاملون به قلة",
+   "en": "and those who act on it are few."
+  },
+  {
+   "s": 3108.2,
+   "e": 3110.4,
+   "ar": "ما هو",
+   "en": "What is it?"
+  },
+  {
+   "s": 3110.4,
+   "e": 3112.8,
+   "ar": "هو قراءة",
+   "en": "It is reading"
+  },
+  {
+   "s": 3112.8,
+   "e": 3114.6,
+   "ar": "سورة تبارك",
+   "en": "Surah Tabarak (al-Mulk)"
+  },
+  {
+   "s": 3114.6,
+   "e": 3115.8,
+   "ar": "في كل ليلة",
+   "en": "every night;"
+  },
+  {
+   "s": 3115.8,
+   "e": 3118.3,
+   "ar": "مما ينجي",
+   "en": "among what saves"
+  },
+  {
+   "s": 3118.3,
+   "e": 3119.4,
+   "ar": "من عذاب القبر",
+   "en": "from the punishment of the grave"
+  },
+  {
+   "s": 3119.4,
+   "e": 3122.2,
+   "ar": "أن يقرأ المؤمن",
+   "en": "is that the believer reads"
+  },
+  {
+   "s": 3122.2,
+   "e": 3125.2,
+   "ar": "سورة تبارك في كل ليلة",
+   "en": "Surah Tabarak every night,"
+  },
+  {
+   "s": 3125.2,
+   "e": 3129.4,
+   "ar": "وقراءة سورة تبارك في كل ليلة",
+   "en": "and reading Surah Tabarak every night"
+  },
+  {
+   "s": 3129.4,
+   "e": 3134.3,
+   "ar": "سنة عن رسول الله صلى الله عليه وسلم",
+   "en": "is a Sunnah from the Messenger of Allah, peace and blessings be upon him;"
+  },
+  {
+   "s": 3134.3,
+   "e": 3138.8,
+   "ar": "فقد كان رسول الله صلى الله عليه وسلم لا ينام",
+   "en": "the Messenger of Allah, peace and blessings be upon him, would not sleep"
+  },
+  {
+   "s": 3138.8,
+   "e": 3143.4,
+   "ar": "حتى يقرأ سورة تبارك",
+   "en": "until he read Surah Tabarak,"
+  },
+  {
+   "s": 3143.4,
+   "e": 3147.8,
+   "ar": "وسورة الملك سورة تبارك",
+   "en": "and Surah al-Mulk, Surah Tabarak,"
+  },
+  {
+   "s": 3147.8,
+   "e": 3150.8,
+   "ar": "منجية من عذاب القبر",
+   "en": "saves from the punishment of the grave;"
+  },
+  {
+   "s": 3150.8,
+   "e": 3154.8,
+   "ar": "جاء عن ابن مسعود مرفوعا",
+   "en": "it came from Ibn Mas'ud, raised to the Prophet:"
+  },
+  {
+   "s": 3154.8,
+   "e": 3160.6,
+   "ar": "سورة تبارك هي المانعة من عذاب القبر",
+   "en": "\"Surah Tabarak is the one that prevents the punishment of the grave,\""
+  },
+  {
+   "s": 3160.6,
+   "e": 3165.0,
+   "ar": "رواه أبو الشيخ وحسنه الألباني",
+   "en": "narrated by Abu al-Shaykh and al-Albani declared it fair;"
+  },
+  {
+   "s": 3165.0,
+   "e": 3169.0,
+   "ar": "وجاء عن ابن مسعود رضي الله عنه",
+   "en": "and it came from Ibn Mas'ud, may Allah be pleased with him:"
+  },
+  {
+   "s": 3169.0,
+   "e": 3173.8,
+   "ar": "من قرأ سورة تبارك في كل ليلة",
+   "en": "\"Whoever reads Surah Tabarak every night,"
+  },
+  {
+   "s": 3173.8,
+   "e": 3180.6,
+   "ar": "منعه الله عز وجل بها من عذاب القبر",
+   "en": "Allah the Mighty and Majestic prevents him by it from the punishment of the grave,\""
+  },
+  {
+   "s": 3180.6,
+   "e": 3186.6,
+   "ar": "رواه النساء وحسنه الألباني",
+   "en": "narrated by al-Nasa'i and al-Albani declared it fair."
+  },
+  {
+   "s": 3186.6,
+   "e": 3190.1,
+   "ar": "والله يا إخوة لو كنا نعقل",
+   "en": "By Allah, brothers, if we had sense"
+  },
+  {
+   "s": 3190.1,
+   "e": 3193.9,
+   "ar": "لحارصنا على حفظ صورة تبارك",
+   "en": "we would be keen on memorizing Surah Tabarak"
+  },
+  {
+   "s": 3193.9,
+   "e": 3197.6,
+   "ar": "وعلى قراءتها في كل ليلة",
+   "en": "and reading it every night."
+  },
+  {
+   "s": 3198.4,
+   "e": 3200.5,
+   "ar": "سبحان الله ثلاثون آية",
+   "en": "Glory be to Allah, thirty verses,"
+  },
+  {
+   "s": 3200.5,
+   "e": 3205.7,
+   "ar": "ربما نقرأها في خمس دقائق",
+   "en": "perhaps we read it in five minutes,"
+  },
+  {
+   "s": 3205.7,
+   "e": 3208.4,
+   "ar": "وإن أبطأنا إلى سبع دقائق",
+   "en": "and if we are slow, seven minutes,"
+  },
+  {
+   "s": 3209.0,
+   "e": 3213.6,
+   "ar": "وربما قرأها بعضنا في أقل من خمس دقائق",
+   "en": "and perhaps some of us read it in less than five minutes;"
+  },
+  {
+   "s": 3213.6,
+   "e": 3219.1,
+   "ar": "لو حرصنا على أن نقرأها كل ليلة",
+   "en": "if we were keen to read it every night"
+  },
+  {
+   "s": 3220.1,
+   "e": 3226.9,
+   "ar": "كنا موعودين بأن تمنعنا بفضل الله من عذاب القبر",
+   "en": "we would be promised that, by the bounty of Allah, it would prevent us from the punishment of the grave."
+  },
+  {
+   "s": 3226.9,
+   "e": 3234.9,
+   "ar": "ولذلك أحث نفسي وإخواني",
+   "en": "And for that I urge myself and my brothers"
+  },
+  {
+   "s": 3234.9,
+   "e": 3238.8,
+   "ar": "على العناية بهذه السورة",
+   "en": "to care for this surah,"
+  },
+  {
+   "s": 3238.8,
+   "e": 3239.5,
+   "ar": "بحفظها",
+   "en": "by memorizing it"
+  },
+  {
+   "s": 3239.5,
+   "e": 3243.6,
+   "ar": "وتحفيظ أبنائنا هذه السورة",
+   "en": "and having our children memorize this surah"
+  },
+  {
+   "s": 3243.6,
+   "e": 3249.5,
+   "ar": "وتعليم أبنائنا أن يقرؤوها في كل ليلة",
+   "en": "and teaching our children to read it every night"
+  },
+  {
+   "s": 3249.5,
+   "e": 3255.3,
+   "ar": "وأن نحرص على قراءتها في كل ليلة",
+   "en": "and being keen to read it every night."
+  },
+  {
+   "s": 3255.3,
+   "e": 3259.3,
+   "ar": "أيضا من أسباب النجاة من عذاب القبر",
+   "en": "Also among the causes of being saved from the punishment of the grave"
+  },
+  {
+   "s": 3259.3,
+   "e": 3262.6,
+   "ar": "الموت بسبب البطن",
+   "en": "is death because of the stomach;"
+  },
+  {
+   "s": 3262.6,
+   "e": 3266.3,
+   "ar": "فمن مات بسبب البطن",
+   "en": "whoever died because of the stomach"
+  },
+  {
+   "s": 3266.3,
+   "e": 3273.5,
+   "ar": "موعود بأن ينجيه الله من عذاب القبر",
+   "en": "is promised that Allah will save him from the punishment of the grave;"
+  },
+  {
+   "s": 3273.5,
+   "e": 3277.8,
+   "ar": "فقد قال رسول الله صلى الله عليه وسلم",
+   "en": "the Messenger of Allah, peace and blessings be upon him, said:"
+  },
+  {
+   "s": 3277.8,
+   "e": 3284.1,
+   "ar": "من يقتله بطنه لن يعذب في قبره",
+   "en": "\"Whoever his stomach kills will not be punished in his grave,\""
+  },
+  {
+   "s": 3284.1,
+   "e": 3287.1,
+   "ar": "رواه أحمد بإسناد صحيح",
+   "en": "narrated by Ahmad with an authentic chain;"
+  },
+  {
+   "s": 3287.1,
+   "e": 3295.8,
+   "ar": "من يقتله بطنه لن يعذب في قبره",
+   "en": "\"Whoever his stomach kills will not be punished in his grave.\""
+  },
+  {
+   "s": 3295.8,
+   "e": 3298.9,
+   "ar": "أيضا من أسباب النجاح من عذاب القبر",
+   "en": "Also among the causes of being saved from the punishment of the grave"
+  },
+  {
+   "s": 3298.9,
+   "e": 3304.0,
+   "ar": "أن تكثر التعوذ بالله من عذاب القبر",
+   "en": "is that you often seek refuge in Allah from the punishment of the grave;"
+  },
+  {
+   "s": 3304.0,
+   "e": 3310.5,
+   "ar": "وقد كان النبي صلى الله عليه وسلم يتعوذ بالله من عذاب القبر",
+   "en": "the Prophet, peace and blessings be upon him, used to seek refuge in Allah from the punishment of the grave,"
+  },
+  {
+   "s": 3312.2,
+   "e": 3323.5,
+   "ar": "وأمرنا صلى الله عليه وسلم أن نتعوذ بالله من عذاب القبر في كل صلاة",
+   "en": "and he, peace and blessings be upon him, commanded us to seek refuge in Allah from the punishment of the grave in every prayer,"
+  },
+  {
+   "s": 3323.5,
+   "e": 3327.5,
+   "ar": "فحري بالمؤمن أن يحرص على هذا الدعاء",
+   "en": "so it is fitting for the believer to be keen on this supplication"
+  },
+  {
+   "s": 3327.5,
+   "e": 3336.5,
+   "ar": "وعلى أن لا يفارقه وأن يتعوذ بالله من عذاب القبر في صلاته وفي خارج صلاته",
+   "en": "and not to leave it, and to seek refuge in Allah from the punishment of the grave in his prayer and outside his prayer."
+  },
+  {
+   "s": 3337.3,
+   "e": 3344.7,
+   "ar": "هذه هم المسائل المتعلقة بعذاب القبر",
+   "en": "These are the issues related to the punishment of the grave."
+  },
+  {
+   "s": 3344.7,
+   "e": 3349.4,
+   "ar": "ثم إن شاء الله عز وجل في الدرس القادم في يوم السبت القادم",
+   "en": "Then, if Allah the Mighty and Majestic wills, in the next lesson, next Saturday,"
+  },
+  {
+   "s": 3350.6,
+   "e": 3357.4,
+   "ar": "سننتقل إلى القيامة الكبرى وما فيها من أحداث",
+   "en": "we move to the greater Resurrection and the events in it."
+  },
+  {
+   "s": 3357.4,
+   "e": 3362.7,
+   "ar": "أسأل الله عز وجل أن يعيدني وإياكم من عذاب القبر",
+   "en": "I ask Allah the Mighty and Majestic to save me and you from the punishment of the grave"
+  },
+  {
+   "s": 3362.7,
+   "e": 3369.2,
+   "ar": "وأن يجعلني وإياكم من المنعمين في قبورهم",
+   "en": "and to make me and you among those blessed in their graves."
+  },
+  {
+   "s": 3369.2,
+   "e": 3373.8,
+   "ar": "بارك الله في الجميع وتقبل الله من الجميع",
+   "en": "May Allah bless everyone and accept from everyone."
+  },
+  {
+   "s": 3373.8,
+   "e": 3378.3,
+   "ar": "لعلنا نجيب عن شيء من",
+   "en": "Perhaps we answer some of"
+  }
+ ]
+}

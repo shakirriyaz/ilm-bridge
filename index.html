@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>جسر العلم</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#0a1411; --bg2:#0f1d18; --card:#14281f; --line:#1f3a2e; --txt:#efede4; --mut:#8fa89c;
+  --gold:#dcb764; --gold2:#f6dd9c; --green:#3fcf9c; --fs:17px;
+}
+body.light{ --bg:#f4efe2; --bg2:#fbf8ee; --card:#ffffff; --line:#ddd5bf; --txt:#1d2a24; --mut:#6b7a70; --gold:#0f6b54; --gold2:#0a4d3c; --green:#0f6b54; }
+body.light .chip.on,body.light .chip.primary,body.light .ib.on,body.light #toast,body.light #pop .chip.primary,body.light .lc .st{color:#fff}
+body.light .les.ready .n{color:#fff}
+*{box-sizing:border-box;margin:0}
+html,body{height:100%}
+body{background:var(--bg);color:var(--txt);font:15px/1.55 Inter,system-ui,sans-serif;display:flex;flex-direction:column;overflow:hidden}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+.ar{font-family:Amiri,"Traditional Arabic",serif}
+/* top bar */
+#top{display:flex;align-items:center;gap:12px;padding:10px 18px;background:var(--bg2);border-bottom:1px solid var(--line);flex:none}
+#top .logo{display:flex;align-items:baseline;gap:8px;cursor:pointer}
+#top .logo b{font:700 26px Amiri,serif;color:var(--gold)}
+#top .logo span{font-weight:600;letter-spacing:.4px}
+#top .title{flex:1;color:var(--mut);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;padding-left:10px}
+.chip{padding:6px 12px;border:1px solid var(--line);border-radius:999px;font-size:13px;color:var(--mut);transition:.15s;white-space:nowrap}
+.chip:hover{border-color:var(--gold);color:var(--txt)}
+.chip.on{background:var(--gold);border-color:var(--gold);color:#10140f;font-weight:600}
+.chip.primary{background:var(--gold);border-color:var(--gold);color:#10140f;font-weight:600}
+/* HOME */
+#home{flex:1;overflow-y:auto;padding:0 0 60px}
+.hero{padding:44px 6vw 28px;background:radial-gradient(1200px 400px at 20% -10%,#dcb76422,transparent),linear-gradient(180deg,var(--bg2),var(--bg))}
+.hero h1{font:700 clamp(30px,4vw,46px)/1.15 Amiri,serif;color:var(--gold2)}
+.hero p{color:var(--mut);max-width:620px;margin-top:8px}
+.course{margin:24px 6vw 0;padding:22px;border:1px solid var(--line);border-radius:18px;background:linear-gradient(160deg,var(--card),var(--bg2));display:grid;grid-template-columns:1fr auto;gap:16px;align-items:center}
+.course h2{font-size:20px}
+.course .ar{font-size:26px;color:var(--gold2);direction:rtl;text-align:left}
+.course small{color:var(--mut)}
+.meter{height:8px;border-radius:6px;background:var(--line);margin:14px 0 6px;overflow:hidden}
+.meter i{display:block;height:100%;background:linear-gradient(90deg,var(--gold),var(--gold2))}
+.secT{margin:34px 6vw 12px;font-size:12px;letter-spacing:1.4px;text-transform:uppercase;color:var(--mut)}
+.grid{margin:0 6vw;display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:12px}
+.lc{position:relative;padding:16px;border:1px solid var(--line);border-radius:14px;background:var(--card);cursor:pointer;transition:.18s;min-height:116px;display:flex;flex-direction:column;gap:4px}
+.lc:hover{transform:translateY(-3px);border-color:var(--gold);box-shadow:0 10px 28px #0006}
+.lc .n{font:700 30px Amiri,serif;color:var(--gold)}
+.lc b{font-weight:600;font-size:14px}
+.lc small{color:var(--mut);font-size:12px}
+.lc .st{position:absolute;top:12px;right:12px;font-size:11px;padding:2px 8px;border-radius:999px;background:var(--green);color:#06281c;font-weight:600}
+.lc.soon{opacity:.5;cursor:default}
+.lc.soon:hover{transform:none;border-color:var(--line);box-shadow:none}
+.lc.soon .st{background:var(--line);color:var(--mut)}
+.lc .bar{height:3px;border-radius:2px;background:var(--line);margin-top:auto;overflow:hidden}
+.lc .bar i{display:block;height:100%;background:var(--gold)}
+/* PLAYER layout */
+#app{flex:1;display:none;grid-template-columns:230px minmax(0,1.25fr) minmax(0,1fr);min-height:0}
+body.inplayer #app{display:grid} body.inplayer #home{display:none}
+#side{border-right:1px solid var(--line);overflow-y:auto;padding:12px 8px;background:var(--bg2)}
+#side h3{font-size:11px;letter-spacing:1.2px;text-transform:uppercase;color:var(--mut);padding:6px 10px}
+.les{display:flex;gap:10px;align-items:center;padding:8px 10px;border-radius:10px;cursor:pointer;transition:.15s}
+.les:hover{background:var(--card)}
+.les.act{background:var(--card);box-shadow:inset 3px 0 var(--gold)}
+.les .n{width:26px;height:26px;border-radius:50%;display:grid;place-items:center;font-size:12px;font-weight:600;background:var(--line);flex:none}
+.les.ready .n{background:var(--green);color:#06281c}
+.les .t{flex:1;min-width:0;font-size:13.5px}
+.les .t small{display:block;color:var(--mut);font-size:11.5px}
+.les.soon{opacity:.4;cursor:default}
+#mid{display:flex;flex-direction:column;gap:12px;padding:16px;overflow-y:auto;min-height:0}
+#vwrap{position:relative;aspect-ratio:16/9;background:#000;border-radius:14px;overflow:hidden;box-shadow:0 10px 40px #0008;flex:none}
+#player,#player iframe{width:100%;height:100%}
+#prog{position:relative;height:8px;background:var(--line);border-radius:6px;cursor:pointer;flex:none}
+#prog i{position:absolute;left:0;top:0;bottom:0;background:linear-gradient(90deg,var(--gold),var(--gold2));border-radius:6px;pointer-events:none}
+#prog .tip{position:absolute;top:-24px;background:var(--card);border:1px solid var(--line);padding:1px 7px;border-radius:6px;font-size:11px;transform:translateX(-50%);display:none;pointer-events:none}
+#prog:hover .tip{display:block}
+#ctrl{display:flex;gap:8px;flex-wrap:wrap;align-items:center;flex:none}
+#ctrl .sp{flex:1}
+.ib{width:38px;height:38px;border-radius:10px;border:1px solid var(--line);display:grid;place-items:center;font-size:16px;transition:.15s}
+.ib:hover{border-color:var(--gold);color:var(--gold)}
+.ib.on{background:var(--gold);color:#10140f;border-color:var(--gold)}
+#now{background:linear-gradient(160deg,var(--card),var(--bg2));border:1px solid var(--line);border-radius:16px;padding:22px;flex:1;min-height:150px;display:flex;flex-direction:column;justify-content:center;gap:10px;position:relative}
+#now .ar{direction:rtl;font-size:calc(var(--fs)*1.9);line-height:2;color:var(--gold2);text-align:center}
+#now .en{font-size:calc(var(--fs)*1.15);text-align:center;font-weight:500}
+#now .ts{position:absolute;top:10px;left:14px;font-size:12px;color:var(--mut)}
+#now .cp{position:absolute;top:6px;right:8px;font-size:12px;color:var(--mut);padding:4px 8px;border-radius:8px}
+#now .cp:hover{color:var(--gold)}
+#hint{color:var(--mut);font-size:12px;text-align:center}
+body.hide-ar #now .ar,body.hide-ar .seg .ar{display:none}
+body.hide-en #now .en,body.hide-en .seg .en{display:none}
+.fade{animation:f .35s ease}
+@keyframes f{from{opacity:.2;transform:translateY(4px)}to{opacity:1;transform:none}}
+/* clickable words */
+.w{cursor:pointer;border-radius:5px;padding:0 1px;transition:background .12s}
+.w:hover{background:#dcb76433;color:var(--gold2)}
+.w.sel{background:var(--gold);color:#10140f}
+.w.saved{border-bottom:2px dotted var(--green)}
+#pop{position:fixed;z-index:50;width:310px;background:var(--card);border:1px solid var(--gold);border-radius:14px;padding:14px 16px;box-shadow:0 18px 50px #000a;display:none}
+#pop .big{font:700 34px Amiri,serif;direction:rtl;text-align:center;color:var(--gold2);line-height:1.5}
+#pop .lem{text-align:center;color:var(--mut);font-size:13px;margin-bottom:6px}
+#pop .mean{font-size:15px;line-height:1.5}
+#pop .ctx{margin-top:10px;padding:8px 10px;border-left:3px solid var(--gold);background:var(--bg2);border-radius:6px;font-size:13px;color:var(--mut)}
+#pop .src{font-size:11px;color:var(--mut);margin-top:8px;display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+#pop a{color:var(--gold)}
+#pop .row{display:flex;gap:8px;margin-top:10px}
+#pop .x{position:absolute;top:6px;right:10px;color:var(--mut);font-size:18px}
+#pop ul{padding-left:18px;margin:4px 0}
+/* transcript */
+#right{border-left:1px solid var(--line);display:flex;flex-direction:column;min-height:0;background:var(--bg2)}
+#sbar{padding:10px 12px;border-bottom:1px solid var(--line);display:flex;gap:8px}
+#q{flex:1;background:var(--bg);border:1px solid var(--line);color:var(--txt);border-radius:10px;padding:8px 12px;font:inherit;outline:none}
+#q:focus{border-color:var(--gold)}
+#list{flex:1;overflow-y:auto;padding:8px 8px 60px;scroll-behavior:smooth}
+#count{font-size:12px;color:var(--mut);padding:6px 14px 0}
+.seg{display:flex;gap:10px;padding:9px 10px;border-radius:10px;cursor:pointer;transition:background .15s}
+.seg:hover{background:var(--card)}
+.seg.active{background:var(--card);box-shadow:inset 3px 0 var(--gold)}
+.seg .ts{flex:none;width:50px;color:var(--gold);font-size:12px;font-variant-numeric:tabular-nums;padding-top:3px}
+.seg .en{font-size:var(--fs);line-height:1.5}
+.seg .ar{direction:rtl;font-size:calc(var(--fs)*1.2);line-height:1.9;color:var(--mut);margin-top:2px}
+mark{background:#dcb76455;color:inherit;border-radius:3px;padding:0 1px}
+#toast{position:fixed;bottom:18px;left:50%;transform:translateX(-50%);background:var(--gold);color:#10140f;padding:8px 16px;border-radius:999px;font-weight:600;font-size:13px;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+#toast.show{opacity:1}
+kbd{background:var(--line);border-radius:4px;padding:0 5px;font-size:11px}
+/* vocab panel */
+#vocab{position:fixed;inset:0;background:#000a;z-index:60;display:none;align-items:center;justify-content:center}
+#vocab .box{width:min(560px,92vw);max-height:80vh;overflow:auto;background:var(--bg2);border:1px solid var(--line);border-radius:16px;padding:20px}
+#vocab h3{margin-bottom:10px}
+#vocab .v{display:flex;gap:12px;align-items:baseline;padding:8px 0;border-bottom:1px solid var(--line)}
+#vocab .v b{font:700 22px Amiri,serif;color:var(--gold2);min-width:90px;direction:rtl}
+#vocab .v span{flex:1}
+@media (max-width:1100px){#app{grid-template-columns:minmax(0,1fr) minmax(0,1fr)} #side{display:none}}
+@media (max-width:760px){body.inplayer #app{grid-template-columns:1fr;grid-template-rows:auto minmax(0,1fr)} body{overflow:auto} #right{border-left:0;border-top:1px solid var(--line);height:70vh} .course{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div id="top">
+  <div class="logo" id="goHome"><b>جسر العلم</b></div>
+  <span class="title" id="ttl"></span>
+  <span id="playerOnly" style="display:none;gap:8px;align-items:center">
+    <button class="chip on" id="tAr">Arabic</button>
+    <button class="chip on" id="tEn">English</button>
+    <button class="chip on" id="tFollow">Follow</button>
+    <button class="chip" id="tFs" title="Text size">A+</button>
+  </span>
+  <button class="chip" id="tVocab">★ Words <span id="vcount">0</span></button>
+  <button class="chip" id="tTheme">Light</button>
+</div>
+
+<div id="home">
+  <div class="hero">
+    <h1>جسر العلم</h1>
+    <p>Listen to classical Arabic lectures with the English beside every line. Tap any Arabic word to see what it means.</p>
+  </div>
+  <div class="course" id="course"></div>
+  <div class="secT">Lessons</div>
+  <div class="grid" id="grid"></div>
+  <div id="extraWrap"><div class="secT">Other talks</div><div class="grid" id="extra"></div></div>
+</div>
+
+<div id="app">
+  <aside id="side"><h3>Lessons</h3><div id="lessons"></div></aside>
+  <section id="mid">
+    <div id="vwrap"><div id="player"></div></div>
+    <div id="prog"><i></i><span class="tip"></span></div>
+    <div id="ctrl">
+      <button class="ib" id="bPrev" title="Previous line (J)">⏮</button>
+      <button class="ib" id="bRep" title="Replay this line (R)">↺</button>
+      <button class="ib" id="bLoop" title="Loop this line (L)">⟲</button>
+      <button class="ib" id="bNext" title="Next line (K)">⏭</button>
+      <span class="sp"></span>
+      <button class="chip" data-sp="0.75">0.75×</button>
+      <button class="chip on" data-sp="1">1×</button>
+      <button class="chip" data-sp="1.25">1.25×</button>
+      <button class="chip" data-sp="1.5">1.5×</button>
+    </div>
+    <div id="now"><span class="ts"></span><button class="cp" id="bCopy">copy</button><div class="ar"></div><div class="en"></div></div>
+    <div id="hint"><b>Tap any Arabic word</b> for its meaning · <kbd>J</kbd> prev · <kbd>K</kbd> next · <kbd>R</kbd> replay · <kbd>L</kbd> loop · <kbd>/</kbd> search</div>
+  </section>
+  <section id="right">
+    <div id="sbar"><input id="q" placeholder="Search the lecture (English or Arabic)…"></div>
+    <div id="count"></div>
+    <div id="list"></div>
+  </section>
+</div>
+
+<div id="pop"><button class="x" id="popX">×</button><div class="big"></div><div class="lem"></div><div class="mean"></div><div class="ctx"></div><div class="src"></div><div class="row"><button class="chip primary" id="popSave">★ Save word</button><button class="chip" id="popLine">Play this line</button></div></div>
+<div id="vocab"><div class="box"><h3>Saved words</h3><div id="vlist"></div><div class="row" style="display:flex;gap:8px;margin-top:14px"><button class="chip primary" id="vCopy">Copy all</button><button class="chip" id="vClose">Close</button></div></div></div>
+<div id="toast"></div>
+
+<script>
+const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
+let player, data, segs=[], cur=-1, timer, playlist=[], ready=new Map(), loopLine=false, dur=0, glossary={}, popSeg=-1, popWord=null;
+const fmt=t=>{t=Math.floor(t);const h=Math.floor(t/3600),m=Math.floor(t%3600/60),s=t%60;return(h?h+':'+String(m).padStart(2,'0'):m)+':'+String(s).padStart(2,'0')};
+const store={get:(k,d)=>{try{return JSON.parse(localStorage.getItem(k))??d}catch{return d}},set:(k,v)=>localStorage.setItem(k,JSON.stringify(v))};
+const toast=m=>{const t=$('#toast');t.textContent=m;t.classList.add('show');clearTimeout(toast.h);toast.h=setTimeout(()=>t.classList.remove('show'),1500)};
+const esc=s=>(s||'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+
+/* ---------- Arabic normalisation (keep in sync with arabic_norm.py) ---------- */
+const norm=w=>w.replace(/[ً-ٰٟـ]/g,'').replace(/[أإآٱ]/g,'ا').replace(/ى/g,'ي').replace(/ؤ/g,'و').replace(/ئ/g,'ي').replace(/ة/g,'ه').replace(/[^ء-ي]/g,'');
+const PRE=['وال','فال','بال','كال','لل','ال','ول','فل','وب','فب','وك','و','ف','ب','ل','ك'];
+const SUF=['ونها','ونه','ها','هم','هن','كم','نا','ون','ين','ان','ات','ني','ه','ك','ي'].sort((a,b)=>b.length-a.length);
+function stem(w){w=norm(w);if(w.length<=3)return w;
+  for(const p of PRE){if(w.startsWith(p)&&w.length-p.length>=3){w=w.slice(p.length);break}}
+  for(const s of SUF){if(w.endsWith(s)&&w.length-s.length>=3){w=w.slice(0,-s.length);break}}
+  return w}
+const wrapWords=(t,f)=>(t||'').split(/(\s+)/).map(p=>/\S/.test(p)&&norm(p)?`<span class="w" data-w="${esc(p)}">${f?f(p):esc(p)}</span>`:esc(p)).join('');
+
+/* ---------- boot ---------- */
+async function init(){
+  const [idx,pl,gl]=await Promise.all([
+    fetch('lectures/index.json',{cache:'no-store'}).then(r=>r.json()),
+    fetch('lectures/playlist.json',{cache:'no-store'}).then(r=>r.json()).catch(()=>[]),
+    fetch('lectures/glossary.json',{cache:'no-store'}).then(r=>r.json()).catch(()=>({}))]);
+  glossary=gl; playlist=pl; idx.forEach(x=>ready.set(x.id,x));
+  applyPrefs(); updateVocabCount();
+  const tag=document.createElement('script');tag.src='https://www.youtube.com/iframe_api';document.head.appendChild(tag);
+  window.onYouTubeIframeAPIReady=()=>{window.ytReady=true;route()};
+  window.addEventListener('hashchange',route);
+  renderHome(); if(window.ytReady)route();
+}
+function route(){
+  const h=location.hash.slice(1);
+  if(h&&ready.has(h)){ if(!data||data.id!==h)load(h); document.body.classList.add('inplayer'); $('#playerOnly').style.display='flex'; }
+  else{ document.body.classList.remove('inplayer'); $('#playerOnly').style.display='none'; $('#ttl').textContent=''; renderHome(); if(player&&player.pauseVideo)try{player.pauseVideo()}catch{} }
+}
+const cleanTitle=t=>t.replace(/^Al-Aqidah al-Wasitiyyah\s*[–-]\s*/,'');
+function renderHome(){
+  const lessons=playlist.map(p=>({...p,r:ready.get(p.id)}));
+  const done=lessons.filter(l=>l.r).length, total=lessons.length||0;
+  const last=store.get('last',null);
+  $('#course').innerHTML=`<div><small>COURSE · Shaykh Dr. Sulayman al-Ruhayli</small><h2>Explanation of al-ʿAqīdah al-Wāsiṭiyyah</h2>
+    <div class="meter"><i style="width:${total?done/total*100:0}%"></i></div><small>${done} of ${total} lessons translated</small></div>
+    <div style="text-align:right"><div class="ar">شرح العقيدة الواسطية</div>${last&&ready.has(last)?`<button class="chip primary" style="margin-top:10px" onclick="location.hash='${last}'">▶ Continue</button>`:''}</div>`;
+  const card=l=>{const pos=store.get('pos:'+l.id,0),pct=l.duration?Math.min(100,pos/l.duration*100):0;
+    return `<div class="lc ${l.r?'':'soon'}" ${l.r?`onclick="location.hash='${l.id}'"`:''}>
+      <span class="st">${l.r?'Ready':'Soon'}</span><div class="n">${l.n}</div>
+      <b>Lesson ${l.n}</b><small>${l.duration?fmt(l.duration):''}${l.r?' · English ready':' · translation pending'}</small>
+      ${pct?`<div class="bar"><i style="width:${pct}%"></i></div>`:''}</div>`};
+  $('#grid').innerHTML=lessons.map(card).join('');
+  const extras=[...ready.values()].filter(x=>!playlist.find(p=>p.id===x.id));
+  $('#extraWrap').style.display=extras.length?'block':'none';
+  $('#extra').innerHTML=extras.map(x=>`<div class="lc" onclick="location.hash='${x.id}'"><span class="st">Ready</span><div class="n">★</div><b>${esc(x.title)}</b></div>`).join('');
+  $('#lessons').innerHTML=lessons.map(l=>`<div class="les ${l.r?'ready':'soon'} ${data&&data.id===l.id?'act':''}" ${l.r?`onclick="location.hash='${l.id}'"`:''}><div class="n">${l.n}</div><div class="t">Lesson ${l.n}<small>${l.duration?fmt(l.duration):''}</small></div></div>`).join('')
+   +[...ready.values()].filter(x=>!playlist.find(p=>p.id===x.id)).map(x=>`<div class="les ready ${data&&data.id===x.id?'act':''}" onclick="location.hash='${x.id}'"><div class="n">★</div><div class="t">${esc(x.title.slice(0,40))}</div></div>`).join('');
+}
+async function load(id){
+  store.set('last',id);
+  data=await (await fetch(`lectures/${id}.json`,{cache:'no-store'})).json();
+  segs=data.segments; cur=-1; $('#q').value='';
+  $('#ttl').textContent=cleanTitle(data.title);
+  renderList(); renderHome();
+  const start=store.get('pos:'+id,0);
+  if(player&&player.loadVideoById) player.loadVideoById(id,start>5?start-3:0);
+  else player=new YT.Player('player',{videoId:id,playerVars:{rel:0,start:Math.max(0,Math.floor(start-3)),modestbranding:1}});
+  clearInterval(timer); timer=setInterval(tick,200);
+}
+function renderList(filter=''){
+  const f=filter.trim().toLowerCase(); let n=0;
+  const re=f?new RegExp(f.replace(/[.*+?^${}()|[\]\\]/g,'\\$&'),'gi'):null;
+  const hl=t=>re?esc(t).replace(re,m=>`<mark>${m}</mark>`):esc(t);
+  $('#list').innerHTML=segs.map((s,i)=>{
+    if(f&&!((s.en||'').toLowerCase().includes(f)||(s.ar||'').includes(f)))return'';
+    n++; return`<div class="seg" data-i="${i}"><div class="ts">${fmt(s.s)}</div><div><div class="en">${hl(s.en)}</div><div class="ar">${wrapWords(s.ar,re?hl:null)}</div></div></div>`}).join('');
+  $('#count').textContent=f?`${n} matching lines`:`${segs.length} lines`;
+  if(cur>=0)mark(cur,false);
+}
+const seekTo=i=>{if(segs[i]){player.seekTo(segs[i].s,true);player.playVideo&&player.playVideo()}};
+function mark(i,scroll){
+  $$('.seg.active').forEach(e=>e.classList.remove('active'));
+  const el=$(`.seg[data-i="${i}"]`); if(!el)return;
+  el.classList.add('active');
+  if(scroll&&$('#tFollow').classList.contains('on'))el.scrollIntoView({block:'center'});
+}
+function tick(){
+  if(!player||!player.getCurrentTime||!segs.length)return;
+  const t=player.getCurrentTime(); dur=player.getDuration()||dur;
+  if(dur)$('#prog i').style.width=(t/dur*100)+'%';
+  if(Math.floor(t)%5===0&&t>5)store.set('pos:'+data.id,t);
+  let lo=0,hi=segs.length-1,idx=-1;
+  while(lo<=hi){const m=(lo+hi)>>1;if(segs[m].s<=t){idx=m;lo=m+1}else hi=m-1}
+  if(loopLine&&cur>=0&&idx!==cur&&t>=segs[cur].s){player.seekTo(segs[cur].s,true);return}
+  if(idx===cur)return;
+  cur=idx; if(idx<0)return;
+  mark(idx,true); showNow(idx);
+}
+function showNow(idx){
+  const n=$('#now'); n.querySelector('.ar').innerHTML=wrapWords(segs[idx].ar); n.querySelector('.en').textContent=segs[idx].en||'';
+  n.querySelector('.ts').textContent=fmt(segs[idx].s)+'  ·  line '+(idx+1)+' / '+segs.length;
+  n.classList.remove('fade'); void n.offsetWidth; n.classList.add('fade');
+}
+
+/* ---------- word popup ---------- */
+const savedWords=()=>store.get('vocab',[]);
+const isSaved=w=>savedWords().some(x=>x.stem===stem(w));
+function lookupLocal(w){
+  const s=stem(w), n=norm(w);
+  return glossary[s]||glossary[n]||glossary[n.replace(/^(ال|وال|فال|بال|لل)/,'')]||null;
+}
+async function lookupWiki(w){
+  const cands=[...new Set([norm(w),stem(w)])].filter(x=>x.length>1);
+  for(const c of cands){
+    const key='wk:'+c, hit=store.get(key,null); if(hit)return hit;
+    try{
+      const r=await fetch('https://en.wiktionary.org/api/rest_v1/page/definition/'+encodeURIComponent(c));
+      if(!r.ok)continue; const j=await r.json(); const ar=j.ar; if(!ar||!ar.length)continue;
+      const defs=[]; ar.forEach(e=>e.definitions.slice(0,2).forEach(d=>{const t=d.definition.replace(/<[^>]+>/g,'').trim(); if(t&&defs.length<4)defs.push(`${e.partOfSpeech}: ${t}`)}));
+      if(defs.length){const res={word:c,defs};store.set(key,res);return res}
+    }catch{}
+  }
+  return null;
+}
+async function openPop(el){
+  $$('.w.sel').forEach(x=>x.classList.remove('sel')); el.classList.add('sel');
+  const raw=el.dataset.w; popWord=raw; popSeg=+(el.closest('.seg')?.dataset.i ?? cur);
+  const pop=$('#pop'); pop.querySelector('.big').textContent=raw.replace(/[^ء-يً-ٰٟ]/g,'');
+  const g=lookupLocal(raw);
+  pop.querySelector('.lem').textContent=g?g.l:'';
+  pop.querySelector('.mean').innerHTML=g?esc(g.m):'<i style="color:var(--mut)">Looking it up…</i>';
+  pop.querySelector('.src').innerHTML=g?'<span>Glossary</span>':'';
+  pop.querySelector('.ctx').textContent=segs[popSeg]?.en?'In this line: '+segs[popSeg].en:'';
+  $('#popSave').textContent=isSaved(raw)?'★ Saved':'☆ Save word';
+  pop.style.display='block';
+  const r=el.getBoundingClientRect(), pw=pop.offsetWidth, ph=pop.offsetHeight;
+  let x=Math.min(Math.max(8,r.left+r.width/2-pw/2),innerWidth-pw-8), y=r.bottom+10; if(y+ph>innerHeight-8)y=Math.max(8,r.top-ph-10);
+  y=Math.min(Math.max(8,y),Math.max(8,innerHeight-ph-8));
+  pop.style.left=x+'px'; pop.style.top=y+'px';
+  const wkLink=`https://en.wiktionary.org/wiki/${encodeURIComponent(norm(raw))}#Arabic`;
+  if(!g){
+    const res=await lookupWiki(raw);
+    if(popWord!==raw)return;
+    pop.querySelector('.mean').innerHTML=res?'<ul>'+res.defs.map(d=>`<li>${esc(d)}</li>`).join('')+'</ul>':'No entry found for this form. Try the dictionary link below.';
+    pop.querySelector('.src').innerHTML=`<span>${res?'Wiktionary':''}</span><a href="${wkLink}" target="_blank" rel="noopener">Open in Wiktionary ↗</a>`;
+  }else pop.querySelector('.src').innerHTML+=`<a href="${wkLink}" target="_blank" rel="noopener">More on Wiktionary ↗</a>`;
+}
+function closePop(){$('#pop').style.display='none';$$('.w.sel').forEach(x=>x.classList.remove('sel'));popWord=null}
+$('#popX').onclick=closePop;
+$('#popLine').onclick=()=>{if(popSeg>=0)seekTo(popSeg);closePop()};
+$('#popSave').onclick=()=>{
+  const v=savedWords(), s=stem(popWord), i=v.findIndex(x=>x.stem===s);
+  if(i>=0){v.splice(i,1);toast('Removed')}
+  else{const g=lookupLocal(popWord);v.push({stem:s,word:norm(popWord)&&popWord.replace(/[^ء-يً-ٰٟ]/g,''),meaning:g?(g.l+' – '+g.m):($('#pop .mean').innerText||''),line:segs[popSeg]?.en||''});toast('Saved ★')}
+  store.set('vocab',v); updateVocabCount(); $('#popSave').textContent=i>=0?'☆ Save word':'★ Saved';
+};
+function updateVocabCount(){$('#vcount').textContent=savedWords().length}
+$('#tVocab').onclick=()=>{
+  const v=savedWords();
+  $('#vlist').innerHTML=v.length?v.map(x=>`<div class="v"><b>${esc(x.word)}</b><span>${esc(x.meaning)}</span></div>`).join(''):'<p style="color:var(--mut)">No saved words yet. Tap an Arabic word, then “Save word”.</p>';
+  $('#vocab').style.display='flex';
+};
+$('#vClose').onclick=()=>$('#vocab').style.display='none';
+$('#vCopy').onclick=()=>{navigator.clipboard.writeText(savedWords().map(x=>`${x.word}\t${x.meaning}`).join('\n'));toast('Copied')};
+document.addEventListener('click',e=>{
+  const w=e.target.closest('.w');
+  if(w){e.stopPropagation();openPop(w);return}
+  if(!e.target.closest('#pop'))closePop();
+  const seg=e.target.closest('.seg'); if(seg&&!w)seekTo(+seg.dataset.i);
+},true);
+
+/* ---------- controls ---------- */
+$('#goHome').onclick=()=>{location.hash=''};
+$('#bPrev').onclick=()=>seekTo(Math.max(0,cur-1));
+$('#bNext').onclick=()=>seekTo(Math.min(segs.length-1,cur+1));
+$('#bRep').onclick=()=>seekTo(Math.max(0,cur));
+$('#bLoop').onclick=e=>{loopLine=!loopLine;e.currentTarget.classList.toggle('on',loopLine);toast(loopLine?'Looping this line':'Loop off')};
+$('#bCopy').onclick=()=>{if(cur<0)return;navigator.clipboard.writeText(`${segs[cur].ar}\n${segs[cur].en}  [${fmt(segs[cur].s)}]`);toast('Copied')};
+$$('[data-sp]').forEach(b=>b.onclick=()=>{player.setPlaybackRate(+b.dataset.sp);$$('[data-sp]').forEach(x=>x.classList.toggle('on',x===b))});
+$('#prog').onclick=e=>{const r=e.currentTarget.getBoundingClientRect();if(dur)player.seekTo((e.clientX-r.left)/r.width*dur,true)};
+$('#prog').onmousemove=e=>{const r=e.currentTarget.getBoundingClientRect(),p=(e.clientX-r.left)/r.width,tip=e.currentTarget.querySelector('.tip');tip.style.left=(p*100)+'%';tip.textContent=fmt(p*dur)};
+$('#q').oninput=e=>renderList(e.target.value);
+const DEF={ar:true,en:true,follow:true,fs:17,light:false};
+function applyPrefs(){
+  const p={...DEF,...store.get('prefs',{})};
+  document.body.classList.toggle('hide-ar',!p.ar);document.body.classList.toggle('hide-en',!p.en);document.body.classList.toggle('light',p.light);
+  $('#tAr').classList.toggle('on',p.ar);$('#tEn').classList.toggle('on',p.en);$('#tFollow').classList.toggle('on',p.follow);
+  document.documentElement.style.setProperty('--fs',p.fs+'px');$('#tTheme').textContent=p.light?'Dark':'Light';
+}
+const pref=f=>{const p={...DEF,...store.get('prefs',{})};f(p);store.set('prefs',p);applyPrefs()};
+$('#tAr').onclick=()=>pref(p=>p.ar=!p.ar);
+$('#tEn').onclick=()=>pref(p=>p.en=!p.en);
+$('#tFollow').onclick=()=>pref(p=>p.follow=!p.follow);
+$('#tTheme').onclick=()=>pref(p=>p.light=!p.light);
+$('#tFs').onclick=()=>pref(p=>p.fs=p.fs>=23?14:p.fs+3);
+document.addEventListener('keydown',e=>{
+  if(e.target.id==='q'){if(e.key==='Escape'){e.target.blur();e.target.value='';renderList()}return}
+  if(e.key==='Escape'){closePop();$('#vocab').style.display='none';return}
+  if(!document.body.classList.contains('inplayer'))return;
+  if(e.key==='j')$('#bPrev').click(); else if(e.key==='k')$('#bNext').click(); else if(e.key==='r')$('#bRep').click();
+  else if(e.key==='l')$('#bLoop').click(); else if(e.key==='/'){e.preventDefault();$('#q').focus()}
+});
+init();
+</script>
+</body>
+</html>
