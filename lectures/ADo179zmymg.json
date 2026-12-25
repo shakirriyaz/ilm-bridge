@@ -1,0 +1,5328 @@
+{
+ "id": "ADo179zmymg",
+ "title": "Kitab al-Tawhid – Lesson 1 – Sh. Salih Sindi",
+ "segments": [
+  {
+   "s": 0.1,
+   "e": 8.1,
+   "ar": "الحمد لله الذي أرسل رسوله بالهدى ودين الحق ليظهره على الدين كله وكفى بالله شهيدا.",
+   "en": "All praise is for Allah, who sent His Messenger with guidance and the religion of truth to make it prevail over all religion, and Allah suffices as a witness."
+  },
+  {
+   "s": 9.5,
+   "e": 17.1,
+   "ar": "وأشهد أن لا إله إلا الله وحده لا شريك له إقرارا به وتوحيدا.",
+   "en": "And I bear witness that there is no god but Allah alone, with no partner, in acknowledgment of Him and in affirming His oneness."
+  },
+  {
+   "s": 18.5,
+   "e": 28.9,
+   "ar": "وأشهد أن نبينا محمدا عبده ورسوله صلى الله عليه وعلى آله وصحبه وسلم تسليما مزيدا.",
+   "en": "And I bear witness that our Prophet Muhammad is His servant and Messenger, may Allah send blessings and abundant peace upon him and upon his family and companions."
+  },
+  {
+   "s": 28.9,
+   "e": 48.0,
+   "ar": "وبعد ففي هذه الليلة ليلة الاثنين التاسع عشر من شهر ربيع الأول من عام ثلاثين واربعمائة",
+   "en": "To proceed: on this night, the night of Monday, the nineteenth of Rabi' al-Awwal in the year one thousand four hundred and thirty"
+  },
+  {
+   "s": 48.0,
+   "e": 51.8,
+   "ar": "بعد الألف من هجرة النبي صلى الله عليه وسلم",
+   "en": "after the Hijrah of the Prophet, peace and blessings be upon him,"
+  },
+  {
+   "s": 51.8,
+   "e": 56.4,
+   "ar": "نجتمع في هذا المسجد المبارك",
+   "en": "we gather in this blessed mosque"
+  },
+  {
+   "s": 56.4,
+   "e": 63.7,
+   "ar": "لنتدارس في متن عظيم النفع",
+   "en": "to study together a text of great benefit,"
+  },
+  {
+   "s": 63.7,
+   "e": 70.5,
+   "ar": "ألا وهو كتاب التوحيد",
+   "en": "namely Kitab al-Tawhid"
+  },
+  {
+   "s": 70.5,
+   "e": 75.4,
+   "ar": "للشيخ الإمام المجدد محمد بن عبد الوهاب رحمه الله",
+   "en": "by the Shaykh, the Imam, the reviver Muhammad ibn 'Abd al-Wahhab, may Allah have mercy on him."
+  },
+  {
+   "s": 75.4,
+   "e": 84.1,
+   "ar": "إن من نعمة الله على أهل النهج المحمدي",
+   "en": "Among the blessings of Allah upon the people of the Muhammadan way"
+  },
+  {
+   "s": 84.1,
+   "e": 86.6,
+   "ar": "والمسلك السلفي",
+   "en": "and the Salafi path"
+  },
+  {
+   "s": 86.6,
+   "e": 91.4,
+   "ar": "أن يكون لهم عناية فائقة",
+   "en": "is that they have exceptional care"
+  },
+  {
+   "s": 91.4,
+   "e": 94.3,
+   "ar": "بكتب التوحيد",
+   "en": "for the books of tawhid."
+  },
+  {
+   "s": 94.3,
+   "e": 109.0,
+   "ar": "فإن أهل العلم لم يزالوا معلمين ومدرسين",
+   "en": "For the people of knowledge have never ceased to teach and instruct,"
+  },
+  {
+   "s": 109.0,
+   "e": 121.5,
+   "ar": "ولم يزال طلبة العلم حريصين وجادين في تحصيل علم التوحيد",
+   "en": "and students of knowledge have never ceased to be keen and earnest in acquiring the knowledge of tawhid."
+  },
+  {
+   "s": 121.5,
+   "e": 126.2,
+   "ar": "فإن كل خير في الدنيا والآخرة",
+   "en": "For every good in this world and the next"
+  },
+  {
+   "s": 126.2,
+   "e": 128.9,
+   "ar": "فهو من ثمرات هذا العلم",
+   "en": "is among the fruits of this knowledge."
+  },
+  {
+   "s": 128.9,
+   "e": 135.2,
+   "ar": "والله عز وجل أكبر من كل شيء",
+   "en": "And Allah, Mighty and Majestic, is greater than everything,"
+  },
+  {
+   "s": 135.2,
+   "e": 139.1,
+   "ar": "فالعلم به أكبر من كل علم",
+   "en": "so knowledge of Him is greater than every other knowledge."
+  },
+  {
+   "s": 139.1,
+   "e": 146.0,
+   "ar": "لم يزل مشايخنا وأهل العلم فينا",
+   "en": "Our shaykhs and the people of knowledge among us have never ceased"
+  },
+  {
+   "s": 146.0,
+   "e": 155.2,
+   "ar": "عناية فائقة بهذا الكتاب العظيم",
+   "en": "to give exceptional care to this great book,"
+  },
+  {
+   "s": 155.2,
+   "e": 156.6,
+   "ar": "ألا وهو كتاب التوفيد",
+   "en": "namely Kitab al-Tawhid."
+  },
+  {
+   "s": 156.6,
+   "e": 166.3,
+   "ar": "ولم تزل السلسلة مستمرة في دراسة هذا الكتاب",
+   "en": "And the chain has continued in the study of this book;"
+  },
+  {
+   "s": 166.3,
+   "e": 172.6,
+   "ar": "لم يزل هناك من يدرسه ولم يزل هناك من يتعلمه",
+   "en": "there has always been someone who teaches it and someone who learns it."
+  },
+  {
+   "s": 172.6,
+   "e": 178.5,
+   "ar": "وقد حصل بسبب هذا الكتاب",
+   "en": "And great good has come about because of this book"
+  },
+  {
+   "s": 178.5,
+   "e": 182.2,
+   "ar": "وبسبب العناية به خير عظيم",
+   "en": "and because of the care given to it."
+  },
+  {
+   "s": 182.2,
+   "e": 191.6,
+   "ar": "ولما حصلت الغفلة والانشغال عن كتب التوحيد",
+   "en": "But when there was heedlessness and preoccupation away from the books of tawhid,"
+  },
+  {
+   "s": 191.6,
+   "e": 195.0,
+   "ar": "ولا سيما عن هذا الكتاب",
+   "en": "especially away from this book,"
+  },
+  {
+   "s": 195.0,
+   "e": 201.4,
+   "ar": "دب الضعف في التوحيد",
+   "en": "weakness crept into tawhid"
+  },
+  {
+   "s": 201.4,
+   "e": 205.6,
+   "ar": "علما وعملا ودعوة",
+   "en": "in knowledge, in practice and in calling to it,"
+  },
+  {
+   "s": 205.6,
+   "e": 208.4,
+   "ar": "بخلاف الأمر في السابق",
+   "en": "unlike the situation in the past,"
+  },
+  {
+   "s": 208.4,
+   "e": 211.2,
+   "ar": "لا سيما في هذه البلاد",
+   "en": "especially in this land."
+  },
+  {
+   "s": 211.2,
+   "e": 216.7,
+   "ar": "وقد أدركت شيخ الإسلام في وقته",
+   "en": "And I met the Shaykh of Islam of his time,"
+  },
+  {
+   "s": 216.7,
+   "e": 218.6,
+   "ar": "الشيخ أبو العزيز بن باز",
+   "en": "Shaykh 'Abd al-'Aziz ibn Baz,"
+  },
+  {
+   "s": 218.6,
+   "e": 220.9,
+   "ar": "رحمه الله رحمة واسعة",
+   "en": "may Allah have abundant mercy on him,"
+  },
+  {
+   "s": 220.9,
+   "e": 225.5,
+   "ar": "وله عناية عظيمة بهذا الكتاب",
+   "en": "and he had great care for this book,"
+  },
+  {
+   "s": 225.5,
+   "e": 233.1,
+   "ar": "حتى إنه كان يقرأ عليه في الأسبوع الواحد أكثر من مرة",
+   "en": "so much so that it would be read to him more than once in a single week,"
+  },
+  {
+   "s": 233.1,
+   "e": 238.8,
+   "ar": "وما أن ينتهي من الكتاب إلا ويعود إليه مرة أخرى",
+   "en": "and as soon as he finished the book he would return to it again."
+  },
+  {
+   "s": 238.8,
+   "e": 243.3,
+   "ar": "وهكذا إخوانه من أهل العلم",
+   "en": "And so did his brothers among the people of knowledge."
+  },
+  {
+   "s": 243.3,
+   "e": 246.9,
+   "ar": "فمن طب لله عز وجل",
+   "en": "So by the grace of Allah, Mighty and Majestic,"
+  },
+  {
+   "s": 246.9,
+   "e": 249.9,
+   "ar": "على طالب العلم",
+   "en": "it is upon the student of knowledge"
+  },
+  {
+   "s": 249.9,
+   "e": 252.1,
+   "ar": "أن يكون عنده همة منصرفة",
+   "en": "to have a determined ambition"
+  },
+  {
+   "s": 252.7,
+   "e": 254.0,
+   "ar": "لدراسة علم التوحيد",
+   "en": "to study the knowledge of tawhid,"
+  },
+  {
+   "s": 254.0,
+   "e": 256.7,
+   "ar": "ولا فيما هذا الكتاب المبارك",
+   "en": "and especially this blessed book."
+  },
+  {
+   "s": 256.7,
+   "e": 263.0,
+   "ar": "وقد رأيت أن أجعل الدرس الأول",
+   "en": "And I saw fit to make the first lesson"
+  },
+  {
+   "s": 263.0,
+   "e": 268.5,
+   "ar": "مقدمة في التعريف بالمؤلف",
+   "en": "an introduction to the author,"
+  },
+  {
+   "s": 268.5,
+   "e": 270.5,
+   "ar": "وبالمؤلف",
+   "en": "and to the author's life."
+  },
+  {
+   "s": 270.5,
+   "e": 273.5,
+   "ar": "ولي في هذا غرض",
+   "en": "And I have a purpose in this,"
+  },
+  {
+   "s": 273.5,
+   "e": 281.5,
+   "ar": "وهو حثوا الإخوة على حفظ هذا الكتاب العظيم",
+   "en": "which is to urge the brothers to memorize this great book,"
+  },
+  {
+   "s": 281.5,
+   "e": 286.4,
+   "ar": "بحيث أنه من الدرس القادم",
+   "en": "so that from the next lesson"
+  },
+  {
+   "s": 286.4,
+   "e": 293.4,
+   "ar": "يكون من كان له رغبة في حفظه",
+   "en": "whoever wishes to memorize it"
+  },
+  {
+   "s": 293.4,
+   "e": 295.9,
+   "ar": "مستعدا لذلك",
+   "en": "will be ready for that."
+  },
+  {
+   "s": 296.9,
+   "e": 301.6,
+   "ar": "وقد تبرع أحد الإخوة من طلبة العلم",
+   "en": "And one of the brothers among the students of knowledge has volunteered,"
+  },
+  {
+   "s": 301.6,
+   "e": 303.8,
+   "ar": "الأخ أبو صالح",
+   "en": "the brother Abu Salih,"
+  },
+  {
+   "s": 303.8,
+   "e": 305.4,
+   "ar": "ابصار جزاو الله خيرا",
+   "en": "Absar, may Allah reward him well,"
+  },
+  {
+   "s": 305.4,
+   "e": 309.0,
+   "ar": "تبرع أن يسمع",
+   "en": "he has volunteered to listen"
+  },
+  {
+   "s": 309.0,
+   "e": 310.7,
+   "ar": "من أراد من الإخوة",
+   "en": "to whichever of the brothers wishes,"
+  },
+  {
+   "s": 310.7,
+   "e": 312.3,
+   "ar": "بعد انتهاء الدرس",
+   "en": "after the lesson ends."
+  },
+  {
+   "s": 312.3,
+   "e": 315.6,
+   "ar": "فحثوا الإخوة",
+   "en": "So I urge the brothers"
+  },
+  {
+   "s": 315.6,
+   "e": 317.1,
+   "ar": "على",
+   "en": "to"
+  },
+  {
+   "s": 317.1,
+   "e": 319.8,
+   "ar": "أن يهتموا بهذا الأمر",
+   "en": "pay attention to this matter,"
+  },
+  {
+   "s": 319.8,
+   "e": 321.9,
+   "ar": "وهي فرصة",
+   "en": "and it is an opportunity"
+  },
+  {
+   "s": 321.9,
+   "e": 324.6,
+   "ar": "أن يحفظ الإنسان",
+   "en": "for a person to memorize"
+  },
+  {
+   "s": 324.6,
+   "e": 325.6,
+   "ar": "هذا المثل العظيم",
+   "en": "this great text."
+  },
+  {
+   "s": 325.6,
+   "e": 329.9,
+   "ar": "أما عن",
+   "en": "As for"
+  },
+  {
+   "s": 329.9,
+   "e": 333.2,
+   "ar": "التعريف بالمؤلف",
+   "en": "the introduction to the author,"
+  },
+  {
+   "s": 333.2,
+   "e": 335.8,
+   "ar": "فإنه",
+   "en": "he is"
+  },
+  {
+   "s": 335.8,
+   "e": 337.2,
+   "ar": "شيخ الإسلام",
+   "en": "Shaykh al-Islam,"
+  },
+  {
+   "s": 337.2,
+   "e": 339.8,
+   "ar": "الإمام المجدد",
+   "en": "the Imam, the reviver,"
+  },
+  {
+   "s": 339.8,
+   "e": 341.7,
+   "ar": "أبو علي",
+   "en": "Abu 'Ali"
+  },
+  {
+   "s": 341.7,
+   "e": 344.4,
+   "ar": "محمد بن عبد الوهاب",
+   "en": "Muhammad ibn 'Abd al-Wahhab"
+  },
+  {
+   "s": 344.4,
+   "e": 346.3,
+   "ar": "ابن سليمان",
+   "en": "ibn Sulayman"
+  },
+  {
+   "s": 346.3,
+   "e": 347.5,
+   "ar": "ابن علي",
+   "en": "ibn 'Ali"
+  },
+  {
+   "s": 347.5,
+   "e": 349.5,
+   "ar": "المشرف",
+   "en": "al-Mushrifi"
+  },
+  {
+   "s": 349.5,
+   "e": 352.1,
+   "ar": "التميمي النجدي",
+   "en": "al-Tamimi al-Najdi."
+  },
+  {
+   "s": 352.1,
+   "e": 355.0,
+   "ar": "ولد رحمه الله",
+   "en": "He was born, may Allah have mercy on him,"
+  },
+  {
+   "s": 355.0,
+   "e": 357.1,
+   "ar": "سنة",
+   "en": "in the year"
+  },
+  {
+   "s": 357.1,
+   "e": 359.3,
+   "ar": "خمس عشرة ومئة",
+   "en": "one hundred and fifteen"
+  },
+  {
+   "s": 359.3,
+   "e": 361.1,
+   "ar": "بعد الألف من الهجرة",
+   "en": "after one thousand of the Hijrah,"
+  },
+  {
+   "s": 361.1,
+   "e": 363.5,
+   "ar": "في بلدة العيينة",
+   "en": "in the town of al-'Uyaynah,"
+  },
+  {
+   "s": 363.5,
+   "e": 365.1,
+   "ar": "من",
+   "en": "one of"
+  },
+  {
+   "s": 365.1,
+   "e": 367.1,
+   "ar": "بلدات نجد",
+   "en": "the towns of Najd,"
+  },
+  {
+   "s": 367.1,
+   "e": 372.9,
+   "ar": "وتوفي رحمه الله بالدرعية",
+   "en": "and he died, may Allah have mercy on him, in al-Dir'iyyah,"
+  },
+  {
+   "s": 372.9,
+   "e": 378.8,
+   "ar": "وهي قرية متاخمة للرياض",
+   "en": "a village adjoining Riyadh,"
+  },
+  {
+   "s": 378.8,
+   "e": 384.4,
+   "ar": "سنة ستين ومائتين بعد الألف من الهجرة",
+   "en": "in the year one thousand two hundred and sixty of the Hijrah,"
+  },
+  {
+   "s": 384.4,
+   "e": 389.0,
+   "ar": "وقد نيف على إحدى وتسعين سنة",
+   "en": "having lived a little over ninety-one years"
+  },
+  {
+   "s": 389.7,
+   "e": 396.9,
+   "ar": "قضاها رحمه الله في العلم والتعليم والدعوة والجهاد",
+   "en": "that he spent, may Allah have mercy on him, in knowledge, teaching, calling to Allah and striving."
+  },
+  {
+   "s": 396.9,
+   "e": 401.4,
+   "ar": "وكان يوم وفاته يوما مشهودا",
+   "en": "And the day of his death was a momentous day,"
+  },
+  {
+   "s": 401.4,
+   "e": 406.8,
+   "ar": "ورثاه كثير من أهل العلم",
+   "en": "and many of the people of knowledge eulogized him."
+  },
+  {
+   "s": 406.8,
+   "e": 413.1,
+   "ar": "كان رحمه الله ذا زهد عظيم في الدنيا",
+   "en": "He, may Allah have mercy on him, had great asceticism toward this world,"
+  },
+  {
+   "s": 413.1,
+   "e": 419.1,
+   "ar": "حتى إنه لما توفي ذكر المؤرخون أنه لم تقسم له تركه",
+   "en": "so much so that when he died the historians mentioned that no estate of his was divided,"
+  },
+  {
+   "s": 419.1,
+   "e": 421.9,
+   "ar": "ما كان عنده شيء",
+   "en": "he had nothing,"
+  },
+  {
+   "s": 421.9,
+   "e": 423.9,
+   "ar": "فلم تقسم له تركه رحمه الله",
+   "en": "so no estate of his was divided, may Allah have mercy on him."
+  },
+  {
+   "s": 423.9,
+   "e": 431.0,
+   "ar": "نشأ الشيخ محمد رحمه الله",
+   "en": "Shaykh Muhammad, may Allah have mercy on him, grew up"
+  },
+  {
+   "s": 431.0,
+   "e": 435.9,
+   "ar": "نشأة علمية دينية",
+   "en": "in a scholarly, religious upbringing,"
+  },
+  {
+   "s": 435.9,
+   "e": 440.2,
+   "ar": "فبيته بيت علم وشرف",
+   "en": "for his home was a home of knowledge and honor."
+  },
+  {
+   "s": 440.2,
+   "e": 443.4,
+   "ar": "أبوه الشيخ عبدالوهاب",
+   "en": "His father, Shaykh 'Abd al-Wahhab,"
+  },
+  {
+   "s": 443.4,
+   "e": 450.9,
+   "ar": "كان فقيها حنبليا وقاضيا في العيينة",
+   "en": "was a Hanbali jurist and a judge in al-'Uyaynah,"
+  },
+  {
+   "s": 450.9,
+   "e": 452.3,
+   "ar": "ثم في حريملاء",
+   "en": "and then in Huraymila."
+  },
+  {
+   "s": 452.3,
+   "e": 456.5,
+   "ar": "وأما جده سليمان",
+   "en": "And his grandfather Sulayman"
+  },
+  {
+   "s": 456.5,
+   "e": 461.5,
+   "ar": "فإنه كان علامة نجد ومفتيها",
+   "en": "was the leading scholar of Najd and its mufti,"
+  },
+  {
+   "s": 461.5,
+   "e": 464.1,
+   "ar": "وأكبر علمائها في وقته",
+   "en": "and the greatest of its scholars in his time."
+  },
+  {
+   "s": 464.1,
+   "e": 471.3,
+   "ar": "نشأ الشيخ رحمه الله في هذا البيت العلمي",
+   "en": "The Shaykh, may Allah have mercy on him, grew up in this scholarly household"
+  },
+  {
+   "s": 471.3,
+   "e": 473.8,
+   "ar": "وفي هذه البيئة العلمية",
+   "en": "and in this scholarly environment,"
+  },
+  {
+   "s": 473.8,
+   "e": 478.2,
+   "ar": "نشأة صالحة",
+   "en": "a righteous upbringing."
+  },
+  {
+   "s": 478.2,
+   "e": 480.2,
+   "ar": "حفظ القرآن",
+   "en": "He memorized the Qur'an"
+  },
+  {
+   "s": 480.2,
+   "e": 484.2,
+   "ar": "ولم يبلغ العاشرة من عمره",
+   "en": "before reaching ten years of age,"
+  },
+  {
+   "s": 484.2,
+   "e": 489.6,
+   "ar": "وأكب على مطالعة كتب الحديث وكتب أهل العلم",
+   "en": "and devoted himself to reading the books of hadith and the books of the people of knowledge,"
+  },
+  {
+   "s": 489.6,
+   "e": 493.9,
+   "ar": "لا سيما كتب شيخ الإسلام ابن تيمية",
+   "en": "especially the books of Shaykh al-Islam Ibn Taymiyyah"
+  },
+  {
+   "s": 493.9,
+   "e": 495.9,
+   "ar": "وتلميذه ابن القيم",
+   "en": "and his student Ibn al-Qayyim."
+  },
+  {
+   "s": 495.9,
+   "e": 499.3,
+   "ar": "وبلغ رحمه الله",
+   "en": "And he, may Allah have mercy on him, reached"
+  },
+  {
+   "s": 499.3,
+   "e": 503.9,
+   "ar": "قبل الثانية عشرة من عمره",
+   "en": "before the age of twelve"
+  },
+  {
+   "s": 503.9,
+   "e": 511.5,
+   "ar": "وكان مشهورا بين أقرانه بحبة الذكاء",
+   "en": "a point where he was known among his peers for his sharp intelligence,"
+  },
+  {
+   "s": 511.5,
+   "e": 515.1,
+   "ar": "وسرعة الحفظ وسرعة الكتابة",
+   "en": "his quick memorization and his quick writing,"
+  },
+  {
+   "s": 515.7,
+   "e": 521.6,
+   "ar": "حتى إن أباه كان يذكر أنه كان يستفيد من ابنه",
+   "en": "so much so that his father used to mention that he benefited from his son."
+  },
+  {
+   "s": 521.6,
+   "e": 525.9,
+   "ar": "وكان يتناقش مع أبيه وعمه",
+   "en": "And he would discuss with his father and his uncle,"
+  },
+  {
+   "s": 525.9,
+   "e": 528.1,
+   "ar": "كلاهما من أهل العلم",
+   "en": "both of them people of knowledge."
+  },
+  {
+   "s": 528.1,
+   "e": 537.6,
+   "ar": "ومنذ أن بلغ أو بعيد ذلك طلب أن يحج",
+   "en": "And from the time he reached maturity, or soon after, he asked to perform Hajj,"
+  },
+  {
+   "s": 537.6,
+   "e": 545.4,
+   "ar": "فسمح له والده رحمه الله وعمره في ذلك الوقت 13 سنة",
+   "en": "and his father, may Allah have mercy on him, allowed him, and his age at that time was thirteen."
+  },
+  {
+   "s": 545.4,
+   "e": 553.3,
+   "ar": "ذهب إلى مكة ثم عرج بزيارة المدينة",
+   "en": "He went to Makkah and then went on to visit Madinah,"
+  },
+  {
+   "s": 553.3,
+   "e": 556.3,
+   "ar": "ومكت فيها شهرين يطلب العلم",
+   "en": "and stayed there two months seeking knowledge."
+  },
+  {
+   "s": 556.3,
+   "e": 562.9,
+   "ar": "هذا يدلك على أنه كان رحمه الله طرازا فريدا",
+   "en": "This shows you that he, may Allah have mercy on him, was a unique type."
+  },
+  {
+   "s": 562.9,
+   "e": 571.1,
+   "ar": "تخيل شاب صغير عمره 13 سنة يترك أهله وبيته",
+   "en": "Imagine a young boy of thirteen leaving his family and his home"
+  },
+  {
+   "s": 571.1,
+   "e": 575.8,
+   "ar": "ويرحل في طلب العلم ويمقف في المدينة شهرين",
+   "en": "and traveling in pursuit of knowledge and staying in Madinah for two months,"
+  },
+  {
+   "s": 575.8,
+   "e": 581.2,
+   "ar": "يأخذ عن أهل العلم فيها وعمره 13 سنة",
+   "en": "taking from its people of knowledge, at the age of thirteen."
+  },
+  {
+   "s": 581.2,
+   "e": 588.1,
+   "ar": "ثم إنه تتابعت رحلاته العلمية رحمه الله",
+   "en": "Then his journeys of knowledge followed one after another, may Allah have mercy on him,"
+  },
+  {
+   "s": 588.1,
+   "e": 605.9,
+   "ar": "وقد أحصى بعض الباحثين المدد التي قضاها في السفر والترحال والعودة والسفر مرة أخرى لطلب العلم",
+   "en": "and some researchers have counted the periods he spent traveling and moving about, returning and traveling again to seek knowledge,"
+  },
+  {
+   "s": 605.9,
+   "e": 609.9,
+   "ar": "فبلغت ما يزيد على عشر سنوات",
+   "en": "and they came to more than ten years,"
+  },
+  {
+   "s": 609.9,
+   "e": 613.7,
+   "ar": "ما بين سنتي عشرة سنة إلى ستة عشرة سنة",
+   "en": "between the age of about twelve and sixteen years"
+  },
+  {
+   "s": 614.2,
+   "e": 618.1,
+   "ar": "قضاها في حل وترحال في طلب العلم",
+   "en": "that he spent in travel and movement seeking knowledge."
+  },
+  {
+   "s": 618.1,
+   "e": 623.6,
+   "ar": "والأقاليم التي رحل إليها في الطلب",
+   "en": "And the regions he traveled to in his search"
+  },
+  {
+   "s": 623.6,
+   "e": 630.1,
+   "ar": "لم تتجاوز الحجاز والعراق والأحساء",
+   "en": "did not go beyond the Hijaz, Iraq and al-Ahsa,"
+  },
+  {
+   "s": 630.1,
+   "e": 641.4,
+   "ar": "وهي على وجه التفصيل مكة والمدينة والأحساء والبصرة والزبيض في العراق",
+   "en": "and in detail they were Makkah, Madinah, al-Ahsa, Basra and al-Zubayr in Iraq,"
+  },
+  {
+   "s": 642.4,
+   "e": 649.4,
+   "ar": "ويمكن على وجه الاحتمال وأورد هذا بعض المؤرخين أنه رحل أيضا إلى بغداد",
+   "en": "and it is possible, as some historians mention, that he also traveled to Baghdad,"
+  },
+  {
+   "s": 649.4,
+   "e": 650.6,
+   "ar": "والأمر محتمل",
+   "en": "and the matter is only a possibility."
+  },
+  {
+   "s": 650.6,
+   "e": 656.5,
+   "ar": "وقد استفاد رحمه الله",
+   "en": "And he, may Allah have mercy on him, benefited"
+  },
+  {
+   "s": 656.5,
+   "e": 661.3,
+   "ar": "من هذه الرحلة المتنوعة",
+   "en": "from this varied travel"
+  },
+  {
+   "s": 661.3,
+   "e": 663.6,
+   "ar": "فوائد جمه",
+   "en": "with many benefits,"
+  },
+  {
+   "s": 663.6,
+   "e": 667.8,
+   "ar": "منها أنه جمع علوما",
+   "en": "among them that he gathered sciences"
+  },
+  {
+   "s": 667.8,
+   "e": 672.8,
+   "ar": "إلى العلوم التي كانت تدرس في نجد",
+   "en": "beyond the sciences that were taught in Najd,"
+  },
+  {
+   "s": 672.8,
+   "e": 676.1,
+   "ar": "قد كانت شبه منحصرة",
+   "en": "which had been almost confined"
+  },
+  {
+   "s": 676.1,
+   "e": 678.6,
+   "ar": "في دراسة الفقه الحمدل",
+   "en": "to the study of Hanbali jurisprudence."
+  },
+  {
+   "s": 678.6,
+   "e": 687.1,
+   "ar": "لكنه لما زار تلك البلدان وكانت آهلة بأهل العلم",
+   "en": "But when he visited those lands, which were full of people of knowledge,"
+  },
+  {
+   "s": 687.1,
+   "e": 688.6,
+   "ar": "استفاد علوما جمه",
+   "en": "he gained many sciences:"
+  },
+  {
+   "s": 688.6,
+   "e": 692.1,
+   "ar": "علوم الآلة استفاد علوم الحديث",
+   "en": "the tool sciences, he benefited from the sciences of hadith,"
+  },
+  {
+   "s": 692.1,
+   "e": 697.8,
+   "ar": "استفاد علوم التفسير وما يلتحق بها",
+   "en": "from the sciences of tafsir and what is attached to them."
+  },
+  {
+   "s": 697.8,
+   "e": 709.2,
+   "ar": "كما أنه أصبح أكثر عناية بقضية التوحيد والعقيدة",
+   "en": "He also became more attentive to the issue of tawhid and creed."
+  },
+  {
+   "s": 710.2,
+   "e": 716.8,
+   "ar": "وقد كان معتنيا بها من قبل لكن زاد اهتمامه بذلك لما رحل تلك الرحلات",
+   "en": "He had cared about it before, but his interest increased when he made those journeys"
+  },
+  {
+   "s": 716.8,
+   "e": 722.5,
+   "ar": "والتقى ببعض العلماء السلفيين من أهل تلك الأمصار",
+   "en": "and met some of the Salafi scholars of those lands."
+  },
+  {
+   "s": 722.5,
+   "e": 730.3,
+   "ar": "وأشهر من أخذ عنه الشيخ والده وعمه",
+   "en": "And the most famous of those he took from were his father and his uncle,"
+  },
+  {
+   "s": 730.3,
+   "e": 738.9,
+   "ar": "والشيخ عبد الله بن إبراهيم بن سيف النجدي المدني",
+   "en": "and Shaykh 'Abdullah ibn Ibrahim ibn Sayf al-Najdi al-Madani,"
+  },
+  {
+   "s": 738.9,
+   "e": 743.1,
+   "ar": "والشيخ محمد حيات بن إبراهيم",
+   "en": "and Shaykh Muhammad Hayat ibn Ibrahim"
+  },
+  {
+   "s": 743.1,
+   "e": 745.4,
+   "ar": "السندي المدني",
+   "en": "al-Sindi al-Madani,"
+  },
+  {
+   "s": 745.4,
+   "e": 749.4,
+   "ar": "والشيخ المجموعي",
+   "en": "and Shaykh al-Majmu'i,"
+  },
+  {
+   "s": 749.4,
+   "e": 753.1,
+   "ar": "والشيخ الدغستاني",
+   "en": "and Shaykh al-Daghistani,"
+  },
+  {
+   "s": 753.1,
+   "e": 755.3,
+   "ar": "من علماء الشام",
+   "en": "from the scholars of the Levant,"
+  },
+  {
+   "s": 755.3,
+   "e": 758.8,
+   "ar": "وقد التقاه في الحجاز",
+   "en": "whom he met in the Hijaz,"
+  },
+  {
+   "s": 758.8,
+   "e": 762.9,
+   "ar": "وغيرهم من أهل العلم",
+   "en": "and others among the people of knowledge,"
+  },
+  {
+   "s": 762.9,
+   "e": 764.5,
+   "ar": "الشيخ عبدالله بن عبداللطيف",
+   "en": "Shaykh 'Abdullah ibn 'Abd al-Latif"
+  },
+  {
+   "s": 764.5,
+   "e": 765.4,
+   "ar": "النحسائي",
+   "en": "al-Ahsa'i,"
+  },
+  {
+   "s": 765.4,
+   "e": 767.9,
+   "ar": "وغيرهم من أهل العلم",
+   "en": "and others among the people of knowledge"
+  },
+  {
+   "s": 767.9,
+   "e": 771.9,
+   "ar": "الذين أخذ عنهم الشيخ محمد رحمه الله",
+   "en": "from whom Shaykh Muhammad, may Allah have mercy on him, took."
+  },
+  {
+   "s": 771.9,
+   "e": 774.2,
+   "ar": "وغفر لنا وله",
+   "en": "May Allah forgive us and him."
+  },
+  {
+   "s": 774.2,
+   "e": 779.3,
+   "ar": "الشيخ محمد رحمه الله",
+   "en": "Shaykh Muhammad, may Allah have mercy on him,"
+  },
+  {
+   "s": 779.3,
+   "e": 781.5,
+   "ar": "كما أسلفت",
+   "en": "as I mentioned,"
+  },
+  {
+   "s": 781.5,
+   "e": 783.0,
+   "ar": "بارك الله في عمره",
+   "en": "may Allah bless his life,"
+  },
+  {
+   "s": 783.0,
+   "e": 787.0,
+   "ar": "نيس على 91 سنة",
+   "en": "lived a little over ninety-one years,"
+  },
+  {
+   "s": 787.0,
+   "e": 790.2,
+   "ar": "وعنايته بالعلم",
+   "en": "and his care for knowledge"
+  },
+  {
+   "s": 790.2,
+   "e": 792.6,
+   "ar": "منذ صغره",
+   "en": "from his childhood,"
+  },
+  {
+   "s": 792.6,
+   "e": 795.5,
+   "ar": "قبل العاشر أتم حقب كتاب الله",
+   "en": "before the age of ten he completed memorizing the Book of Allah."
+  },
+  {
+   "s": 795.5,
+   "e": 798.8,
+   "ar": "يعني لك أن تتخيل",
+   "en": "That is, you can imagine"
+  },
+  {
+   "s": 798.8,
+   "e": 802.5,
+   "ar": "أنه عاش أكثر من 80 سنة",
+   "en": "that he lived more than eighty years"
+  },
+  {
+   "s": 802.5,
+   "e": 804.6,
+   "ar": "في العلم",
+   "en": "in knowledge,"
+  },
+  {
+   "s": 804.6,
+   "e": 807.4,
+   "ar": "والتعليم",
+   "en": "in teaching,"
+  },
+  {
+   "s": 807.4,
+   "e": 810.5,
+   "ar": "والدعوة والجهاد في سبيل الله عز وجل",
+   "en": "in calling to Allah and striving in the cause of Allah, Mighty and Majestic."
+  },
+  {
+   "s": 810.5,
+   "e": 813.2,
+   "ar": "ولذلك",
+   "en": "And for that reason"
+  },
+  {
+   "s": 813.2,
+   "e": 816.7,
+   "ar": "حصل بسبب هذا الشيخ",
+   "en": "there came about because of this Shaykh"
+  },
+  {
+   "s": 816.7,
+   "e": 818.5,
+   "ar": "من الخير",
+   "en": "so much good,"
+  },
+  {
+   "s": 818.5,
+   "e": 820.6,
+   "ar": "أمر عظيم جدا",
+   "en": "a very great matter."
+  },
+  {
+   "s": 820.6,
+   "e": 824.5,
+   "ar": "والناس ألف منهم كواحد",
+   "en": "And people are a thousand of whom one is like a thousand,"
+  },
+  {
+   "s": 824.5,
+   "e": 826.3,
+   "ar": "وواحد كالألف",
+   "en": "and one is like a thousand,"
+  },
+  {
+   "s": 826.3,
+   "e": 827.3,
+   "ar": "إن أمر عنه",
+   "en": "if something befalls him,"
+  },
+  {
+   "s": 827.3,
+   "e": 830.8,
+   "ar": "وترى كثيرا ولكن لا ترى أحدا",
+   "en": "you see many but you do not see anyone,"
+  },
+  {
+   "s": 830.8,
+   "e": 833.0,
+   "ar": "وقد ترى همة الآلاف في رجل",
+   "en": "and you may see the ambition of thousands in a single man,"
+  },
+  {
+   "s": 833.0,
+   "e": 835.1,
+   "ar": "وهذا حصل",
+   "en": "and this happened"
+  },
+  {
+   "s": 835.1,
+   "e": 837.0,
+   "ar": "للشيخ رحمه الله",
+   "en": "to the Shaykh, may Allah have mercy on him."
+  },
+  {
+   "s": 837.0,
+   "e": 841.4,
+   "ar": "وقد تميز رحمه الله بهمة عالية",
+   "en": "And he was distinguished, may Allah have mercy on him, by lofty ambition,"
+  },
+  {
+   "s": 841.4,
+   "e": 843.0,
+   "ar": "وصبر",
+   "en": "patience,"
+  },
+  {
+   "s": 843.0,
+   "e": 845.2,
+   "ar": "ومجاهدة",
+   "en": "striving,"
+  },
+  {
+   "s": 845.2,
+   "e": 849.5,
+   "ar": "وحرص عظيم على هداية الناس",
+   "en": "and great keenness for the guidance of people."
+  },
+  {
+   "s": 849.5,
+   "e": 854.5,
+   "ar": "وقد ذكر المؤرخون أنه لما حج",
+   "en": "The historians mentioned that when he performed Hajj"
+  },
+  {
+   "s": 854.5,
+   "e": 857.2,
+   "ar": "دعا الله عز وجل عند الملتزم",
+   "en": "he supplicated to Allah, Mighty and Majestic, at al-Multazam"
+  },
+  {
+   "s": 857.2,
+   "e": 863.3,
+   "ar": "أن ينصر الله الإسلام به",
+   "en": "that Allah give victory to Islam through him"
+  },
+  {
+   "s": 863.3,
+   "e": 866.0,
+   "ar": "وأن يجعل له قبولا في الناس",
+   "en": "and grant him acceptance among the people."
+  },
+  {
+   "s": 866.0,
+   "e": 871.0,
+   "ar": "ونرجو أن الله عز وجل قد استجاب له دعاءه",
+   "en": "And we hope that Allah, Mighty and Majestic, answered his supplication."
+  },
+  {
+   "s": 871.0,
+   "e": 876.4,
+   "ar": "وقد حصل بدعوة الشيخ من الخير العظيم",
+   "en": "And through the Shaykh's call there came about great good"
+  },
+  {
+   "s": 876.4,
+   "e": 879.1,
+   "ar": "والتجديد لهذا الدين",
+   "en": "and a renewal of this religion"
+  },
+  {
+   "s": 879.1,
+   "e": 882.2,
+   "ar": "ما لا يخفى على كل منصف",
+   "en": "that is not hidden from any fair-minded person."
+  },
+  {
+   "s": 882.2,
+   "e": 889.2,
+   "ar": "ولك أن تتخيل رجل واحد",
+   "en": "And you can imagine a single man"
+  },
+  {
+   "s": 889.2,
+   "e": 893.4,
+   "ar": "نشأ غريبا في فكره",
+   "en": "who grew up a stranger in his thinking"
+  },
+  {
+   "s": 893.4,
+   "e": 895.4,
+   "ar": "وما يدعو إليه",
+   "en": "and in what he called to,"
+  },
+  {
+   "s": 895.4,
+   "e": 900.4,
+   "ar": "حتى إنه حورب أشد المحاربة",
+   "en": "so much so that he was fought most fiercely,"
+  },
+  {
+   "s": 900.4,
+   "e": 905.8,
+   "ar": "ضرب وعتدي عليه وهدد بالقتل مرات",
+   "en": "he was beaten, assaulted and threatened with death many times,"
+  },
+  {
+   "s": 905.8,
+   "e": 912.3,
+   "ar": "وكانت الثمرة هذه الدعوة العظيمة التي نتفيأ ظلالها",
+   "en": "and the fruit was this great call whose shade we now sit in."
+  },
+  {
+   "s": 912.3,
+   "e": 918.4,
+   "ar": "نشأ بسبب دعوته دولة كاملة تدعو وتقوم على التوفيق",
+   "en": "Because of his call an entire state arose, calling to and standing upon tawhid,"
+  },
+  {
+   "s": 918.4,
+   "e": 923.4,
+   "ar": "ونفع الله بعلمه ودعوته وكتبه",
+   "en": "and Allah benefited through his knowledge, his call and his books"
+  },
+  {
+   "s": 923.4,
+   "e": 926.3,
+   "ar": "الجمّة الغفير من الناس",
+   "en": "a vast multitude of people"
+  },
+  {
+   "s": 926.3,
+   "e": 928.5,
+   "ar": "من ذلك الوقت",
+   "en": "from that time"
+  },
+  {
+   "s": 928.5,
+   "e": 929.5,
+   "ar": "وإلى اليوم",
+   "en": "until today,"
+  },
+  {
+   "s": 929.5,
+   "e": 930.7,
+   "ar": "وإلى ما شاء الله",
+   "en": "and to whatever Allah wills."
+  },
+  {
+   "s": 930.7,
+   "e": 933.2,
+   "ar": "وهذا",
+   "en": "And this"
+  },
+  {
+   "s": 933.2,
+   "e": 936.1,
+   "ar": "فضل من الله عز وجل",
+   "en": "is a favor from Allah, Mighty and Majestic,"
+  },
+  {
+   "s": 936.1,
+   "e": 937.8,
+   "ar": "وهو",
+   "en": "and He,"
+  },
+  {
+   "s": 937.8,
+   "e": 939.7,
+   "ar": "سبحانه يؤتيه من يشاء",
+   "en": "Glorified, gives it to whom He wills."
+  },
+  {
+   "s": 939.7,
+   "e": 942.0,
+   "ar": "لم يكن",
+   "en": "It was not"
+  },
+  {
+   "s": 942.0,
+   "e": 943.7,
+   "ar": "ولا شك الطريق مفروشا",
+   "en": "without doubt a path"
+  },
+  {
+   "s": 943.7,
+   "e": 945.8,
+   "ar": "كما أثلقت بالورود",
+   "en": "strewn, as they say, with roses"
+  },
+  {
+   "s": 945.8,
+   "e": 946.2,
+   "ar": "للشيخ",
+   "en": "for the Shaykh."
+  },
+  {
+   "s": 946.2,
+   "e": 949.5,
+   "ar": "كانت هناك عقبات عظيمة",
+   "en": "There were great obstacles,"
+  },
+  {
+   "s": 949.5,
+   "e": 952.2,
+   "ar": "منها عقبات في طريق طلب العلم",
+   "en": "among them obstacles on the path of seeking knowledge."
+  },
+  {
+   "s": 952.2,
+   "e": 960.8,
+   "ar": "من ذلك أنه لما كان راجعا من مكة إلى المدينة لغرض الطلب",
+   "en": "For example, when he was returning from Makkah to Madinah for the purpose of study"
+  },
+  {
+   "s": 960.8,
+   "e": 968.5,
+   "ar": "وقد حج رحمه الله مرة أو مرتين أو ثلاث مرات على خلاف بين المؤرخين",
+   "en": "(and he performed Hajj, may Allah have mercy on him, once, twice or three times, the historians differ),"
+  },
+  {
+   "s": 968.5,
+   "e": 971.1,
+   "ar": "لكنها أكثر من مرة فقطعة",
+   "en": "but it was certainly more than once."
+  },
+  {
+   "s": 972.6,
+   "e": 978.4,
+   "ar": "المقصود أنه لما عاد من مكة أو سافر من مكة إلى المدينة",
+   "en": "The point is that when he returned from Makkah, or traveled from Makkah to Madinah,"
+  },
+  {
+   "s": 978.4,
+   "e": 979.9,
+   "ar": "ترصد له بعض الأعراض",
+   "en": "some Bedouins lay in wait for him,"
+  },
+  {
+   "s": 979.9,
+   "e": 982.2,
+   "ar": "فضربوه",
+   "en": "and they beat him"
+  },
+  {
+   "s": 982.2,
+   "e": 983.9,
+   "ar": "وأخذوا ما معه",
+   "en": "and took what he had with him,"
+  },
+  {
+   "s": 983.9,
+   "e": 986.6,
+   "ar": "وتعطل عن الرحلة إلى الشام",
+   "en": "and he was kept from the journey to the Levant."
+  },
+  {
+   "s": 986.6,
+   "e": 988.2,
+   "ar": "كان ينوي الذهاب إلى الشام",
+   "en": "He had intended to go to the Levant,"
+  },
+  {
+   "s": 988.2,
+   "e": 991.4,
+   "ar": "فذهب الحاج الشامي",
+   "en": "and the Levantine pilgrim caravan left"
+  },
+  {
+   "s": 991.4,
+   "e": 993.3,
+   "ar": "وما استطاع أن يلحق بهم",
+   "en": "and he was unable to catch up with them"
+  },
+  {
+   "s": 993.3,
+   "e": 994.5,
+   "ar": "بسبب هذه الحادة",
+   "en": "because of this incident."
+  },
+  {
+   "s": 994.5,
+   "e": 996.6,
+   "ar": "وهذا فيه خير عظيم",
+   "en": "And in this there was great good,"
+  },
+  {
+   "s": 996.6,
+   "e": 999.5,
+   "ar": "فإنه ارتحل إلى حريم لاء",
+   "en": "for he traveled to Huraymila"
+  },
+  {
+   "s": 999.5,
+   "e": 1000.8,
+   "ar": "وبدأ دعوته",
+   "en": "and began his call,"
+  },
+  {
+   "s": 1000.8,
+   "e": 1003.5,
+   "ar": "لأن والده",
+   "en": "because his father"
+  },
+  {
+   "s": 1003.5,
+   "e": 1005.5,
+   "ar": "قد حصلت له واقع",
+   "en": "had had an incident happen to him,"
+  },
+  {
+   "s": 1005.5,
+   "e": 1007.3,
+   "ar": "فانتقل من العيينة",
+   "en": "so he moved from al-'Uyaynah"
+  },
+  {
+   "s": 1007.3,
+   "e": 1008.0,
+   "ar": "إلى حريم لاء",
+   "en": "to Huraymila"
+  },
+  {
+   "s": 1008.0,
+   "e": 1010.0,
+   "ar": "وصار قاضيا هناك",
+   "en": "and became a judge there."
+  },
+  {
+   "s": 1010.0,
+   "e": 1012.4,
+   "ar": "فعاد الشيخ رحمه الله",
+   "en": "So the Shaykh, may Allah have mercy on him, returned"
+  },
+  {
+   "s": 1012.4,
+   "e": 1014.0,
+   "ar": "إلى حريم الله",
+   "en": "to Huraymila"
+  },
+  {
+   "s": 1014.0,
+   "e": 1016.8,
+   "ar": "وبدأ يدعو إلى الله عز وجل",
+   "en": "and began calling to Allah, Mighty and Majestic."
+  },
+  {
+   "s": 1016.8,
+   "e": 1019.0,
+   "ar": "لكن الانطلاق",
+   "en": "But the actual launch"
+  },
+  {
+   "s": 1019.0,
+   "e": 1020.4,
+   "ar": "الفعلية لدعوته",
+   "en": "of his call"
+  },
+  {
+   "s": 1020.4,
+   "e": 1022.9,
+   "ar": "إنما بدأت بعد وفاة",
+   "en": "only began after the death"
+  },
+  {
+   "s": 1022.9,
+   "e": 1023.5,
+   "ar": "والده",
+   "en": "of his father"
+  },
+  {
+   "s": 1023.5,
+   "e": 1025.5,
+   "ar": "عام 53",
+   "en": "in the year 153"
+  },
+  {
+   "s": 1025.5,
+   "e": 1027.9,
+   "ar": "ومئة بعد الألف",
+   "en": "after one thousand one hundred,"
+  },
+  {
+   "s": 1027.9,
+   "e": 1030.5,
+   "ar": "بدأ رحمه الله",
+   "en": "when he, may Allah have mercy on him, began"
+  },
+  {
+   "s": 1030.5,
+   "e": 1032.9,
+   "ar": "ينشط في الدعوة إلى الله سبحانه وتعالى",
+   "en": "to be active in calling to Allah, Glorified and Exalted,"
+  },
+  {
+   "s": 1032.9,
+   "e": 1034.9,
+   "ar": "وينكر المنكرات",
+   "en": "and denouncing the great"
+  },
+  {
+   "s": 1034.9,
+   "e": 1035.8,
+   "ar": "العظيمة",
+   "en": "evils"
+  },
+  {
+   "s": 1035.8,
+   "e": 1038.4,
+   "ar": "التي تقدح في التوحيد",
+   "en": "that undermine tawhid."
+  },
+  {
+   "s": 1038.4,
+   "e": 1049.3,
+   "ar": "وحصل أن تسور عليه بعض أولئك الذين آذاهم ما يقوم به الشيخ رحمه الله من الدعوة للتوحيد",
+   "en": "And it happened that some of those who were harmed by what the Shaykh, may Allah have mercy on him, was doing in calling to tawhid climbed over the wall against him."
+  },
+  {
+   "s": 1049.3,
+   "e": 1051.8,
+   "ar": "تسوروا عليه وأرادوا قتله",
+   "en": "They climbed over to him and wanted to kill him,"
+  },
+  {
+   "s": 1051.8,
+   "e": 1055.3,
+   "ar": "وتنبه لذلك بعض جيرانه",
+   "en": "and some of his neighbors noticed it"
+  },
+  {
+   "s": 1055.3,
+   "e": 1059.2,
+   "ar": "وصرخوا بهذا العدو حتى ذهب",
+   "en": "and shouted at this enemy until he left."
+  },
+  {
+   "s": 1059.2,
+   "e": 1063.5,
+   "ar": "فأدرك الشيخ رحمه الله أنه في خطر",
+   "en": "So the Shaykh, may Allah have mercy on him, realized that he was in danger"
+  },
+  {
+   "s": 1063.5,
+   "e": 1067.8,
+   "ar": "فارتحل إلى العيينة",
+   "en": "and moved to al-'Uyaynah."
+  },
+  {
+   "s": 1067.8,
+   "e": 1069.8,
+   "ar": "وفي بداية الأمر",
+   "en": "And at the beginning"
+  },
+  {
+   "s": 1069.8,
+   "e": 1074.2,
+   "ar": "أواه أميرها ابن معمر",
+   "en": "its emir Ibn Mu'ammar sheltered him"
+  },
+  {
+   "s": 1074.2,
+   "e": 1077.9,
+   "ar": "وسانده",
+   "en": "and supported him,"
+  },
+  {
+   "s": 1077.9,
+   "e": 1079.9,
+   "ar": "وبدأ الشيخ يدعو إلى الله",
+   "en": "and the Shaykh began calling to Allah"
+  },
+  {
+   "s": 1079.9,
+   "e": 1082.0,
+   "ar": "وينكر المنكرات",
+   "en": "and denouncing evils,"
+  },
+  {
+   "s": 1082.0,
+   "e": 1085.2,
+   "ar": "لا فيما يتعلق منها بجانب الاعتقاد",
+   "en": "especially those relating to matters of belief."
+  },
+  {
+   "s": 1085.2,
+   "e": 1090.8,
+   "ar": "وحصل بهذا خير عظيم",
+   "en": "And great good came about through this."
+  },
+  {
+   "s": 1090.8,
+   "e": 1103.6,
+   "ar": "إلا أن هذا الأمير قد تراجع عن موقفه بسبب أنه قد حذره من ذلك وأنذره حاكم الأحساء",
+   "en": "However, this emir backed down from his position because the ruler of al-Ahsa had warned him and threatened him about it,"
+  },
+  {
+   "s": 1103.6,
+   "e": 1112.9,
+   "ar": "فخاف أن يقطع عنه ما كان يعطيه إياه من العطاء السنوي",
+   "en": "so he feared that the annual payment he used to receive from him would be cut off."
+  },
+  {
+   "s": 1112.9,
+   "e": 1118.2,
+   "ar": "فطلب من الشيخ أن يرحل ودبر له مكيدة",
+   "en": "So he asked the Shaykh to leave and devised a plot against him,"
+  },
+  {
+   "s": 1118.2,
+   "e": 1123.7,
+   "ar": "وذلك أنه أمر حارسا له أن يتبعه",
+   "en": "which was that he ordered one of his guards to follow him,"
+  },
+  {
+   "s": 1123.7,
+   "e": 1128.1,
+   "ar": "فإذا خرج إلى الصحراء قتله",
+   "en": "and when he went out into the desert, to kill him."
+  },
+  {
+   "s": 1128.1,
+   "e": 1132.3,
+   "ar": "وبهذا في زعمه تنتهي فتنة إذن عبد الوهاب",
+   "en": "By this, in his view, the trouble of Ibn 'Abd al-Wahhab would end."
+  },
+  {
+   "s": 1132.3,
+   "e": 1136.5,
+   "ar": "فكان الشيخ رحمه الله يمشي على قدمه",
+   "en": "So the Shaykh, may Allah have mercy on him, was walking on foot"
+  },
+  {
+   "s": 1136.5,
+   "e": 1140.1,
+   "ar": "وهذا الحارس راكب خلفه",
+   "en": "and this guard was riding behind him,"
+  },
+  {
+   "s": 1140.1,
+   "e": 1147.3,
+   "ar": "لكن رحمة الله سبحانه بهذا الشيخ كانت أعظم",
+   "en": "but Allah's mercy, Glorified, toward this Shaykh was greater."
+  },
+  {
+   "s": 1147.3,
+   "e": 1152.7,
+   "ar": "فأصاب هذا الحارس رعب عظيم من الشيخ",
+   "en": "Great fear of the Shaykh struck this guard,"
+  },
+  {
+   "s": 1152.7,
+   "e": 1155.6,
+   "ar": "فما استطاع أن يمسه بسوء ورجع",
+   "en": "so he could not harm him in any way and returned."
+  },
+  {
+   "s": 1155.6,
+   "e": 1157.7,
+   "ar": "ونجل الله الشيخ",
+   "en": "And Allah saved the Shaykh,"
+  },
+  {
+   "s": 1157.7,
+   "e": 1161.0,
+   "ar": "ووصل إلى الدرعية",
+   "en": "and he reached al-Dir'iyyah"
+  },
+  {
+   "s": 1161.0,
+   "e": 1165.5,
+   "ar": "ونزل على أحد الأشخاص هناك",
+   "en": "and stayed with one of the people there."
+  },
+  {
+   "s": 1165.5,
+   "e": 1169.2,
+   "ar": "ثم سمع به أميرها",
+   "en": "Then its emir heard of him,"
+  },
+  {
+   "s": 1169.2,
+   "e": 1172.4,
+   "ar": "الإمام محمد بن سعود رحمه الله",
+   "en": "the Imam Muhammad ibn Sa'ud, may Allah have mercy on him,"
+  },
+  {
+   "s": 1172.4,
+   "e": 1176.5,
+   "ar": "وحصل ما تعلمون من التقاء الإمامين",
+   "en": "and there happened what you know of the meeting of the two Imams"
+  },
+  {
+   "s": 1176.5,
+   "e": 1183.7,
+   "ar": "وحصول العهد والمثاق بينهما على الدعوة ونصرة التوحيد",
+   "en": "and the pledge and covenant between them to support the call and to aid tawhid."
+  },
+  {
+   "s": 1183.7,
+   "e": 1187.0,
+   "ar": "وأثمر ذلك",
+   "en": "And that bore fruit,"
+  },
+  {
+   "s": 1187.0,
+   "e": 1193.0,
+   "ar": "والفضل لله والمنة",
+   "en": "and the credit and favor belong to Allah,"
+  },
+  {
+   "s": 1193.0,
+   "e": 1196.1,
+   "ar": "هذه الدعوة العظيمة",
+   "en": "in this great call."
+  },
+  {
+   "s": 1196.1,
+   "e": 1199.6,
+   "ar": "وكان الشيخ رحمه الله في ذلك الوقت هو الآمر الناهد",
+   "en": "And the Shaykh, may Allah have mercy on him, was at that time the one who commanded and forbade,"
+  },
+  {
+   "s": 1199.6,
+   "e": 1203.0,
+   "ar": "والإمام محمد بن سعود هو المنفذ",
+   "en": "and Imam Muhammad ibn Sa'ud was the one who carried it out."
+  },
+  {
+   "s": 1203.0,
+   "e": 1205.8,
+   "ar": "الشيخ هو الذي يحكم ويأمر",
+   "en": "The Shaykh was the one who ruled and commanded,"
+  },
+  {
+   "s": 1205.8,
+   "e": 1209.2,
+   "ar": "والإمام محمد بن سعود هو الذي ينفذ",
+   "en": "and Imam Muhammad ibn Sa'ud was the one who executed."
+  },
+  {
+   "s": 1209.2,
+   "e": 1213.6,
+   "ar": "وحصل من إقامة الحدود",
+   "en": "And there came about the establishing of the legal penalties,"
+  },
+  {
+   "s": 1213.6,
+   "e": 1217.7,
+   "ar": "وإزالة المنكرات والجهاد في سبيل الله",
+   "en": "the removal of evils and jihad in the cause of Allah,"
+  },
+  {
+   "s": 1217.7,
+   "e": 1222.3,
+   "ar": "ما هو معلوم ومدون في صيرة هذا الإمام",
+   "en": "as is known and recorded in the biography of this Imam."
+  },
+  {
+   "s": 1222.3,
+   "e": 1226.7,
+   "ar": "حتى إذا شعر الشيخ رحمه الله بأن الأمور قد استقرت",
+   "en": "Until, when the Shaykh, may Allah have mercy on him, felt that matters had settled,"
+  },
+  {
+   "s": 1226.7,
+   "e": 1230.5,
+   "ar": "ألقى بمقاليد الحكم إلى الإمام محمد بن سعود",
+   "en": "he handed the reins of rule to Imam Muhammad ibn Sa'ud"
+  },
+  {
+   "s": 1230.5,
+   "e": 1233.8,
+   "ar": "وتفرغ هو للتعليم والعبادة",
+   "en": "and devoted himself to teaching and worship."
+  },
+  {
+   "s": 1233.8,
+   "e": 1237.1,
+   "ar": "ولم تكن دعوة الشيخ رحمه الله",
+   "en": "And the Shaykh's call, may Allah have mercy on him, was not"
+  },
+  {
+   "s": 1237.1,
+   "e": 1242.6,
+   "ar": "بعد أن وصل إلى حريم لاء",
+   "en": "only after he reached Huraymila;"
+  },
+  {
+   "s": 1242.6,
+   "e": 1243.8,
+   "ar": "بل كانت قبل ذلك",
+   "en": "rather it was before that,"
+  },
+  {
+   "s": 1243.8,
+   "e": 1246.1,
+   "ar": "حتى وهو في طريق الطلب",
+   "en": "even while he was on the path of seeking,"
+  },
+  {
+   "s": 1246.1,
+   "e": 1247.1,
+   "ar": "طلب العلم",
+   "en": "seeking knowledge."
+  },
+  {
+   "s": 1247.1,
+   "e": 1251.3,
+   "ar": "ما كان رحمه الله غافلا عن قضية الدعوة",
+   "en": "He, may Allah have mercy on him, was not heedless of the issue of calling,"
+  },
+  {
+   "s": 1251.3,
+   "e": 1255.6,
+   "ar": "كما هي حال كثير من طلبة العلم اليوم",
+   "en": "as is the case with many students of knowledge today,"
+  },
+  {
+   "s": 1255.6,
+   "e": 1259.1,
+   "ar": "بل كان رحمه الله يجمع بين العلم والعمل",
+   "en": "but he combined knowledge and action,"
+  },
+  {
+   "s": 1259.1,
+   "e": 1261.1,
+   "ar": "وهو يطلب العلم",
+   "en": "and while seeking knowledge"
+  },
+  {
+   "s": 1261.1,
+   "e": 1262.5,
+   "ar": "يدعو إلى الله",
+   "en": "he called to Allah,"
+  },
+  {
+   "s": 1262.5,
+   "e": 1263.7,
+   "ar": "يأمر بالمعروف",
+   "en": "enjoined what is right"
+  },
+  {
+   "s": 1263.7,
+   "e": 1264.7,
+   "ar": "ينهى عن المنكر",
+   "en": "and forbade what is wrong."
+  },
+  {
+   "s": 1264.7,
+   "e": 1268.4,
+   "ar": "وقد حصلت له واقعة مشهورة",
+   "en": "And a famous incident happened to him,"
+  },
+  {
+   "s": 1268.4,
+   "e": 1272.0,
+   "ar": "وهو أنه لما كان بالبصرة يطلب العلم",
+   "en": "which is that when he was in Basra seeking knowledge"
+  },
+  {
+   "s": 1272.0,
+   "e": 1276.5,
+   "ar": "كان ينكر ما يراه من مظاهر الشرك",
+   "en": "he used to denounce the manifestations of shirk that he saw,"
+  },
+  {
+   "s": 1276.5,
+   "e": 1281.5,
+   "ar": "فتجمع عليه أهل البدع والخرافة",
+   "en": "so the people of innovation and superstition gathered against him,"
+  },
+  {
+   "s": 1281.5,
+   "e": 1287.3,
+   "ar": "وضربوه وأخرجوه من البصرة في حر الظهيرة",
+   "en": "beat him and expelled him from Basra in the heat of midday."
+  },
+  {
+   "s": 1287.3,
+   "e": 1290.0,
+   "ar": "فكان يمشي رحمه الله",
+   "en": "So he walked, may Allah have mercy on him,"
+  },
+  {
+   "s": 1290.0,
+   "e": 1292.8,
+   "ar": "وليس معه طعام ولا شراب",
+   "en": "with no food or drink"
+  },
+  {
+   "s": 1292.8,
+   "e": 1295.0,
+   "ar": "تحت حر الشمس",
+   "en": "under the heat of the sun"
+  },
+  {
+   "s": 1295.0,
+   "e": 1297.9,
+   "ar": "حتى انه اشرف على الهلاك",
+   "en": "until he was close to perishing,"
+  },
+  {
+   "s": 1297.9,
+   "e": 1300.0,
+   "ar": "فلقيه رجل",
+   "en": "and a man met him"
+  },
+  {
+   "s": 1300.0,
+   "e": 1302.0,
+   "ar": "من اهل الزبير",
+   "en": "from the people of al-Zubayr"
+  },
+  {
+   "s": 1302.0,
+   "e": 1304.1,
+   "ar": "على حمار له",
+   "en": "on a donkey of his,"
+  },
+  {
+   "s": 1304.1,
+   "e": 1306.4,
+   "ar": "فسقاه وحمله معه",
+   "en": "gave him water and carried him with him"
+  },
+  {
+   "s": 1306.4,
+   "e": 1308.5,
+   "ar": "الى مدينة الزبير",
+   "en": "to the city of al-Zubayr,"
+  },
+  {
+   "s": 1308.5,
+   "e": 1310.8,
+   "ar": "ونجاه الله عز وجل",
+   "en": "and Allah, Mighty and Majestic, saved him."
+  },
+  {
+   "s": 1310.8,
+   "e": 1312.7,
+   "ar": "مقصود",
+   "en": "The point"
+  },
+  {
+   "s": 1312.7,
+   "e": 1314.7,
+   "ar": "ان الشيخ رحمه الله",
+   "en": "is that for the Shaykh, may Allah have mercy on him,"
+  },
+  {
+   "s": 1314.7,
+   "e": 1316.6,
+   "ar": "كانت قضية الدعوة الى التوحيد",
+   "en": "the matter of calling to tawhid"
+  },
+  {
+   "s": 1316.6,
+   "e": 1318.8,
+   "ar": "قضية تشغل باله",
+   "en": "was a concern that occupied his mind;"
+  },
+  {
+   "s": 1318.8,
+   "e": 1320.9,
+   "ar": "كان باذلا نفسه",
+   "en": "he spent himself"
+  },
+  {
+   "s": 1320.9,
+   "e": 1321.6,
+   "ar": "في سبيل الله",
+   "en": "in the cause of Allah."
+  },
+  {
+   "s": 1321.6,
+   "e": 1324.4,
+   "ar": "وهكذا العلماء الصادقون",
+   "en": "And so are the truthful scholars."
+  },
+  {
+   "s": 1324.4,
+   "e": 1327.5,
+   "ar": "سعيد بن المسيب رحمه الله",
+   "en": "Sa'id ibn al-Musayyib, may Allah have mercy on him,"
+  },
+  {
+   "s": 1327.5,
+   "e": 1329.2,
+   "ar": "ذكر في ترجمته",
+   "en": "it is mentioned in his biography"
+  },
+  {
+   "s": 1329.2,
+   "e": 1331.1,
+   "ar": "أنه",
+   "en": "that he"
+  },
+  {
+   "s": 1331.1,
+   "e": 1332.7,
+   "ar": "كان",
+   "en": "used to"
+  },
+  {
+   "s": 1332.7,
+   "e": 1335.5,
+   "ar": "يرى نسخه",
+   "en": "see his own body"
+  },
+  {
+   "s": 1335.5,
+   "e": 1337.2,
+   "ar": "في ذات الله",
+   "en": "in the cause of Allah"
+  },
+  {
+   "s": 1337.2,
+   "e": 1339.2,
+   "ar": "أهون من الذباب",
+   "en": "as less than a fly."
+  },
+  {
+   "s": 1339.2,
+   "e": 1342.1,
+   "ar": "وذكر",
+   "en": "And"
+  },
+  {
+   "s": 1342.1,
+   "e": 1345.7,
+   "ar": "ابن رجب رحمه الله في جامع العلوم والحكم",
+   "en": "Ibn Rajab, may Allah have mercy on him, mentioned in Jami' al-'Ulum wal-Hikam"
+  },
+  {
+   "s": 1345.7,
+   "e": 1346.7,
+   "ar": "عن بعض السلف",
+   "en": "about some of the predecessors"
+  },
+  {
+   "s": 1346.7,
+   "e": 1351.7,
+   "ar": "أنهم قالوا",
+   "en": "that they said,"
+  },
+  {
+   "s": 1351.7,
+   "e": 1352.4,
+   "ar": "وددنا",
+   "en": "\"We wish"
+  },
+  {
+   "s": 1352.4,
+   "e": 1356.4,
+   "ar": "لو أن لحومنا قرضت بالمقارير",
+   "en": "that our flesh were cut with scissors"
+  },
+  {
+   "s": 1356.4,
+   "e": 1359.5,
+   "ar": "وأن الناس ما عصوا الله عز وجل",
+   "en": "and that people would not disobey Allah, Mighty and Majestic.\""
+  },
+  {
+   "s": 1359.5,
+   "e": 1363.0,
+   "ar": "وكان عبد الملك ابن عمر",
+   "en": "And 'Abd al-Malik, son of 'Umar"
+  },
+  {
+   "s": 1363.0,
+   "e": 1365.2,
+   "ar": "ابن عبد العزيز رحمهم الله",
+   "en": "ibn 'Abd al-'Aziz, may Allah have mercy on them,"
+  },
+  {
+   "s": 1365.2,
+   "e": 1367.0,
+   "ar": "يقول لأبيه وددت",
+   "en": "used to say to his father, \"I wish"
+  },
+  {
+   "s": 1367.0,
+   "e": 1369.7,
+   "ar": "أنه قد غلت بنا القدور",
+   "en": "that the cooking pots were boiling with me"
+  },
+  {
+   "s": 1369.7,
+   "e": 1373.6,
+   "ar": "بي وبك في سبيل الله عز وجل",
+   "en": "and you, in the cause of Allah, Mighty and Majestic.\""
+  },
+  {
+   "s": 1373.6,
+   "e": 1375.9,
+   "ar": "كان هناك حرص",
+   "en": "There was keenness,"
+  },
+  {
+   "s": 1375.9,
+   "e": 1379.3,
+   "ar": "وكان هناك عناية عظيمة",
+   "en": "and there was great care,"
+  },
+  {
+   "s": 1379.3,
+   "e": 1383.0,
+   "ar": "كان هناك بذر في سبيل الله سبحانه وتعالى",
+   "en": "there was self-sacrifice in the cause of Allah, Glorified and Exalted;"
+  },
+  {
+   "s": 1383.0,
+   "e": 1384.4,
+   "ar": "يحرص",
+   "en": "each one of these good scholars was keen,"
+  },
+  {
+   "s": 1384.4,
+   "e": 1390.6,
+   "ar": "الواحد من هؤلاء العلام الأخيار",
+   "en": "extremely keen,"
+  },
+  {
+   "s": 1390.6,
+   "e": 1392.1,
+   "ar": "أشد الحرص",
+   "en": "that Allah, Glorified and Exalted, not be disobeyed."
+  },
+  {
+   "s": 1392.1,
+   "e": 1396.2,
+   "ar": "على أن لا يعصى الله سبحانه وتعالى",
+   "en": "He believes that Allah, Mighty and Majestic,"
+  },
+  {
+   "s": 1396.2,
+   "e": 1398.8,
+   "ar": "أنه يعتقد أن الله عز وجل",
+   "en": "is worthy to be remembered and not forgotten,"
+  },
+  {
+   "s": 1398.8,
+   "e": 1402.9,
+   "ar": "أهل أن يذكر فلا ينسى",
+   "en": "to be thanked and not disbelieved in,"
+  },
+  {
+   "s": 1402.9,
+   "e": 1405.5,
+   "ar": "وأن يشكر فلا يكفر",
+   "en": "to be obeyed and not disobeyed."
+  },
+  {
+   "s": 1405.5,
+   "e": 1408.2,
+   "ar": "وأن يطاع فلا يعصى",
+   "en": "So for Allah, Mighty and Majestic, within himself"
+  },
+  {
+   "s": 1408.2,
+   "e": 1411.1,
+   "ar": "فلله عز وجل في نفسه",
+   "en": "there is a magnification:"
+  },
+  {
+   "s": 1411.1,
+   "e": 1412.1,
+   "ar": "تعظيم",
+   "en": "that he sees evil"
+  },
+  {
+   "s": 1412.1,
+   "e": 1415.0,
+   "ar": "أن يرى المنكر",
+   "en": "and Allah being disobeyed and associated with partners"
+  },
+  {
+   "s": 1415.0,
+   "e": 1417.4,
+   "ar": "وأن يعصى وأن يشرك به",
+   "en": "and does not stir."
+  },
+  {
+   "s": 1417.4,
+   "e": 1419.5,
+   "ar": "وهو لا يحرك ساكنا",
+   "en": "So these are lessons and examples"
+  },
+  {
+   "s": 1419.5,
+   "e": 1422.4,
+   "ar": "فهذه دروس وعبر",
+   "en": "from the life of the Shaykh, may Allah have mercy on him,"
+  },
+  {
+   "s": 1422.4,
+   "e": 1425.2,
+   "ar": "من حياة الشيخ رحمه الله",
+   "en": "that the student of knowledge should"
+  },
+  {
+   "s": 1425.2,
+   "e": 1425.9,
+   "ar": "ينبغي",
+   "en": "stop at"
+  },
+  {
+   "s": 1425.9,
+   "e": 1428.7,
+   "ar": "أن يقف عندها طالب العلم",
+   "en": "when he wants to study"
+  },
+  {
+   "s": 1428.7,
+   "e": 1432.6,
+   "ar": "حينما يريد أن يدرس",
+   "en": "something of the knowledge of this Imam."
+  },
+  {
+   "s": 1432.6,
+   "e": 1434.4,
+   "ar": "شيئا من علم هذا الإمام",
+   "en": "As for this great book,"
+  },
+  {
+   "s": 1434.4,
+   "e": 1439.5,
+   "ar": "أما عن هذا الكتاب العظيم",
+   "en": "which is Kitab al-Tawhid,"
+  },
+  {
+   "s": 1439.5,
+   "e": 1441.8,
+   "ar": "وهو كتاب التوحيد",
+   "en": "its short name is Kitab al-Tawhid,"
+  },
+  {
+   "s": 1441.8,
+   "e": 1445.1,
+   "ar": "اسمه المختصر كتاب التوحيد",
+   "en": "and its full name is Kitab al-Tawhid, which is the right of Allah upon the servants."
+  },
+  {
+   "s": 1445.1,
+   "e": 1452.2,
+   "ar": "واسمه التام كتاب التوحيد الذي هو حق الله على العبيد",
+   "en": "As for the place where it was written, the historians and the people of knowledge differ about that."
+  },
+  {
+   "s": 1452.2,
+   "e": 1461.5,
+   "ar": "أما مكان تأليفه فقد اختلف المؤرخون وأهل العلم في ذلك",
+   "en": "Shaykh Husayn ibn Ghannam, may Allah have mercy on him,"
+  },
+  {
+   "s": 1461.5,
+   "e": 1467.4,
+   "ar": "ذكر الشيخ حسين بن غنام رحمه الله",
+   "en": "the historian of the call and the greatest who recorded the history of this Imam, because he was one of his students,"
+  },
+  {
+   "s": 1467.4,
+   "e": 1474.2,
+   "ar": "مؤرخ الدعوة وأعظم من أرخ لتاريخ هذا الإمام لأنه من تلاميذه",
+   "en": "mentioned in his history that the Shaykh wrote it in Huraymila"
+  },
+  {
+   "s": 1474.2,
+   "e": 1479.1,
+   "ar": "ذكر في تاريخه أن الشيخ ألفه بحري ملاء",
+   "en": "when he returned."
+  },
+  {
+   "s": 1479.1,
+   "e": 1481.2,
+   "ar": "لما رجع",
+   "en": "And another view,"
+  },
+  {
+   "s": 1481.2,
+   "e": 1486.7,
+   "ar": "ورأي آخر",
+   "en": "mentioned by Shaykh 'Abd al-Rahman ibn Hasan,"
+  },
+  {
+   "s": 1486.7,
+   "e": 1491.1,
+   "ar": "ذكره الشيخ عبد الرحمن بن حسن",
+   "en": "the grandson of the Imam,"
+  },
+  {
+   "s": 1491.1,
+   "e": 1492.9,
+   "ar": "حفيد الإمام",
+   "en": "is that the Shaykh, may Allah have mercy on him,"
+  },
+  {
+   "s": 1492.9,
+   "e": 1495.0,
+   "ar": "أن الشيخ رحمه الله",
+   "en": "wrote it while he was seeking knowledge in Basra,"
+  },
+  {
+   "s": 1495.0,
+   "e": 1498.9,
+   "ar": "ألفه لما كان يطلب العلم بالبصرة",
+   "en": "benefiting from or gathering it from the books of hadith"
+  },
+  {
+   "s": 1498.9,
+   "e": 1505.1,
+   "ar": "استفاده أو جمعه من كتب الحديث",
+   "en": "that were in the schools of Basra."
+  },
+  {
+   "s": 1505.1,
+   "e": 1507.8,
+   "ar": "التي كانت بمدارس البصرة",
+   "en": "This is how"
+  },
+  {
+   "s": 1507.8,
+   "e": 1509.5,
+   "ar": "هكذا مصر رحمه الله",
+   "en": "he summarized it, may Allah have mercy on him."
+  },
+  {
+   "s": 1509.5,
+   "e": 1516.1,
+   "ar": "الذي يظهر والله أعلم أن ما ذكره الشيخ عبد الرحمن فيه زيادة علم",
+   "en": "What appears, and Allah knows best, is that what Shaykh 'Abd al-Rahman mentioned contains additional knowledge,"
+  },
+  {
+   "s": 1516.1,
+   "e": 1518.3,
+   "ar": "وهذا الأقرب",
+   "en": "and this is the closer view:"
+  },
+  {
+   "s": 1518.3,
+   "e": 1520.3,
+   "ar": "أن الشيخ رحمه الله",
+   "en": "that the Shaykh, may Allah have mercy on him,"
+  },
+  {
+   "s": 1520.3,
+   "e": 1523.8,
+   "ar": "بدأ تأليف الكتاب بالبصرة",
+   "en": "began writing the book in Basra,"
+  },
+  {
+   "s": 1523.8,
+   "e": 1528.5,
+   "ar": "وجمعا بين هذا وما ذكره الشيخ بالغنان",
+   "en": "and combining this with what Shaykh Ibn Ghannam mentioned,"
+  },
+  {
+   "s": 1528.5,
+   "e": 1531.7,
+   "ar": "يقال إنه حرر الكتاب",
+   "en": "it is said that he refined the book"
+  },
+  {
+   "s": 1531.7,
+   "e": 1536.9,
+   "ar": "واستتم تأليفه في نجد في حريملاء لما رجع",
+   "en": "and completed its writing in Najd, in Huraymila, when he returned."
+  },
+  {
+   "s": 1536.9,
+   "e": 1552.9,
+   "ar": "عدة أبواب هذا الكتاب من أهل العلم من يقول إنها 66 بابا",
+   "en": "As for the number of chapters of this book, some of the people of knowledge say it has 66 chapters,"
+  },
+  {
+   "s": 1552.9,
+   "e": 1557.9,
+   "ar": "ومن أهل العلم من يقول إنها 67 بابا",
+   "en": "and some of the people of knowledge say it has 67 chapters."
+  },
+  {
+   "s": 1557.9,
+   "e": 1564.1,
+   "ar": "والخلاف راجع إلى المفتتح لهذا الكتاب",
+   "en": "The difference goes back to the opening of this book,"
+  },
+  {
+   "s": 1564.1,
+   "e": 1567.7,
+   "ar": "هل هو باب أو هو مجرد مقدمة",
+   "en": "whether it is a chapter or merely an introduction."
+  },
+  {
+   "s": 1567.7,
+   "e": 1570.2,
+   "ar": "أن الشيخ قال كتاب التوحيد",
+   "en": "The Shaykh said, \"Kitab al-Tawhid,\""
+  },
+  {
+   "s": 1570.2,
+   "e": 1571.3,
+   "ar": "بسم الله الرحمن الرحيم",
+   "en": "\"In the name of Allah, the Most Gracious, the Most Merciful,\""
+  },
+  {
+   "s": 1571.3,
+   "e": 1572.3,
+   "ar": "كتاب التوحيد",
+   "en": "\"Kitab al-Tawhid,\""
+  },
+  {
+   "s": 1572.3,
+   "e": 1576.4,
+   "ar": "وقول الله عز وجل وما خلقت الجن والإنس إلا ليعبدون",
+   "en": "and the saying of Allah, Mighty and Majestic: \"And I did not create the jinn and mankind except to worship Me.\""
+  },
+  {
+   "s": 1576.4,
+   "e": 1579.5,
+   "ar": "سرد في هذه القطعة",
+   "en": "In this section he listed"
+  },
+  {
+   "s": 1579.5,
+   "e": 1581.4,
+   "ar": "خمس آيات",
+   "en": "five verses,"
+  },
+  {
+   "s": 1581.4,
+   "e": 1584.4,
+   "ar": "وحديثا وأثرا",
+   "en": "a hadith and a report,"
+  },
+  {
+   "s": 1584.4,
+   "e": 1586.5,
+   "ar": "ثم المسائل",
+   "en": "then the issues:"
+  },
+  {
+   "s": 1586.5,
+   "e": 1588.9,
+   "ar": "ذكر",
+   "en": "he mentioned"
+  },
+  {
+   "s": 1588.9,
+   "e": 1591.8,
+   "ar": "24 مسألة",
+   "en": "24 issues."
+  },
+  {
+   "s": 1591.8,
+   "e": 1593.7,
+   "ar": "فهل أراد الشيخ بهذا",
+   "en": "So did the Shaykh intend by this"
+  },
+  {
+   "s": 1593.7,
+   "e": 1595.5,
+   "ar": "أنه الباب الأول",
+   "en": "that it is the first chapter,"
+  },
+  {
+   "s": 1595.5,
+   "e": 1600.7,
+   "ar": "ولأنه المقدمة اكتفى بالبسملة وأنه كتاب التوحيد",
+   "en": "and because it is the introduction he sufficed with the basmalah and \"Kitab al-Tawhid,\""
+  },
+  {
+   "s": 1600.7,
+   "e": 1603.7,
+   "ar": "الذي يعبر عن مضمون الكتاب",
+   "en": "which expresses the content of the book,"
+  },
+  {
+   "s": 1603.7,
+   "e": 1608.9,
+   "ar": "أو أراد أنه مقدمة والأبواب تبدأ من الباب الثاني الذي يليه",
+   "en": "or did he intend it as an introduction, with the chapters starting from the second chapter that follows?"
+  },
+  {
+   "s": 1608.9,
+   "e": 1613.1,
+   "ar": "والأظهر والله أعلم أن هذه المقدمة باب",
+   "en": "And the more apparent view, and Allah knows best, is that this introduction is a chapter,"
+  },
+  {
+   "s": 1613.1,
+   "e": 1617.9,
+   "ar": "لأن الشيخ رحمه الله عاملها معاملة سائر الأبواب",
+   "en": "because the Shaykh, may Allah have mercy on him, treated it as he treated the rest of the chapters,"
+  },
+  {
+   "s": 1617.9,
+   "e": 1622.3,
+   "ar": "ذكر فيها المسائل كما ذكر في سائر الأبواب",
+   "en": "mentioning issues in it as he mentioned them in the other chapters."
+  },
+  {
+   "s": 1622.3,
+   "e": 1624.2,
+   "ar": "والأمر في هذا يسير",
+   "en": "And the matter in this is easy."
+  },
+  {
+   "s": 1624.2,
+   "e": 1631.6,
+   "ar": "منهج الشيخ في كتاب التوحيد",
+   "en": "The Shaykh's methodology in Kitab al-Tawhid."
+  },
+  {
+   "s": 1631.6,
+   "e": 1645.4,
+   "ar": "كتاب التوحيد كل من له ممارسة له يدرك أنه كتاب بديع الوضع عظيم النفع",
+   "en": "Everyone who has worked with Kitab al-Tawhid realizes that it is a book of marvelous arrangement and great benefit."
+  },
+  {
+   "s": 1645.4,
+   "e": 1653.6,
+   "ar": "ومنهج الشيخ رحمه الله فيه أنه قسمه رحمه الله إلى أبواب",
+   "en": "And the Shaykh's methodology in it, may Allah have mercy on him, is that he divided it into chapters,"
+  },
+  {
+   "s": 1653.6,
+   "e": 1666.1,
+   "ar": "وهذه الأبواب في الغالب الأعم كان يعتني فيها بتقديم الأعم على الأخص",
+   "en": "and in these chapters, for the most part, he took care to put the more general before the more specific,"
+  },
+  {
+   "s": 1666.1,
+   "e": 1669.8,
+   "ar": "والأهم على المهم",
+   "en": "and the more important before the important."
+  },
+  {
+   "s": 1669.8,
+   "e": 1676.0,
+   "ar": "فهذا في الغالب وإلا فإنه قد يخالف ذلك أحيانا",
+   "en": "This is for the most part, otherwise he may occasionally depart from it."
+  },
+  {
+   "s": 1676.0,
+   "e": 1684.2,
+   "ar": "ضمن الشيخ رحمه الله هذه الأبواب موضوع التوحيد",
+   "en": "The Shaykh, may Allah have mercy on him, included in these chapters the subject of tawhid,"
+  },
+  {
+   "s": 1684.2,
+   "e": 1695.1,
+   "ar": "وكان رحمه الله جامعا في هذا الكتاب لأنواع التوحيد الثلاثة",
+   "en": "and in this book he, may Allah have mercy on him, covered the three types of tawhid:"
+  },
+  {
+   "s": 1695.9,
+   "e": 1699.2,
+   "ar": "الألوهية والربوبية والأسماء والصفات",
+   "en": "lordship, worship and the names and attributes."
+  },
+  {
+   "s": 1699.2,
+   "e": 1705.2,
+   "ar": "لكنه افتضب كثيرا في الربوبية والأسماء والصفات",
+   "en": "But he was brief on lordship and on the names and attributes,"
+  },
+  {
+   "s": 1705.2,
+   "e": 1710.9,
+   "ar": "وكان النصيب الأكبر من هذا الكتاب لتوحيد الألوهية",
+   "en": "and the greatest share of this book went to the tawhid of worship."
+  },
+  {
+   "s": 1710.9,
+   "e": 1716.5,
+   "ar": "ويظهر أن سبب ذلك راجع إلى أمرين",
+   "en": "And it appears that the reason for that goes back to two matters."
+  },
+  {
+   "s": 1716.5,
+   "e": 1725.2,
+   "ar": "الأمر الأول أن الحاجة أمس إلى توحيد الألوهية",
+   "en": "The first matter is that the need was greater for the tawhid of worship,"
+  },
+  {
+   "s": 1725.2,
+   "e": 1733.3,
+   "ar": "فإن الخلل الذي حصل في الأمة لا سيما في عصر الشيخ",
+   "en": "for the defect that occurred in the Ummah, especially in the Shaykh's era,"
+  },
+  {
+   "s": 1733.3,
+   "e": 1737.7,
+   "ar": "كان في جانب توحيد الألوهية أعظم",
+   "en": "was greater in the area of the tawhid of worship."
+  },
+  {
+   "s": 1737.7,
+   "e": 1749.1,
+   "ar": "والأمر الثاني أن عناية أهل العلم بجانب توحيد الربوبية والألوهية كثيرة",
+   "en": "And the second matter is that the care of the people of knowledge for the aspects of the tawhid of lordship and of names and attributes was great."
+  },
+  {
+   "s": 1749.1,
+   "e": 1758.1,
+   "ar": "عناية أهل العلم بنوعي التوحيد الأخيرين الربوبية والأسماء والصفات كثيرة",
+   "en": "The care of the people of knowledge for the other two types of tawhid, lordship and the names and attributes, is abundant,"
+  },
+  {
+   "s": 1758.1,
+   "e": 1766.2,
+   "ar": "كثرت المؤلفات من قديم في الربوبية وفي توحيد الأسماء والصفات",
+   "en": "and works on lordship and on the tawhid of the names and attributes have been numerous since long ago."
+  },
+  {
+   "s": 1766.2,
+   "e": 1783.2,
+   "ar": "أما الألوهية فإنه قد أجمع علماء التوحيد أنه لم يؤلف كتاب على منوال كتاب الشيخ من حيث الجمع وحسن الترتيب والتقسيم",
+   "en": "As for worship, the scholars of tawhid are agreed that no book had been written on the model of the Shaykh's book in terms of its gathering and its fine arrangement and division."
+  },
+  {
+   "s": 1783.2,
+   "e": 1788.7,
+   "ar": "أقول لم يؤلف قبل كتاب الشيخ كتاب",
+   "en": "I say, no book was written before the Shaykh's book"
+  },
+  {
+   "s": 1788.7,
+   "e": 1797.7,
+   "ar": "كان ما يتعلق بتوحيد العبادة في الكتب المصنفة",
+   "en": "so that what relates to the tawhid of worship in the compiled books"
+  },
+  {
+   "s": 1798.6,
+   "e": 1804.9,
+   "ar": "منثورا في أعطاف كتب أهل العلم",
+   "en": "was scattered in the folds of the books of the people of knowledge."
+  },
+  {
+   "s": 1804.9,
+   "e": 1810.7,
+   "ar": "أما أن يؤلف كتاب مفرد فيه جمع لجل مسائل توحيد العبادة",
+   "en": "But for a single book to be written that gathers most of the issues of the tawhid of worship"
+  },
+  {
+   "s": 1810.7,
+   "e": 1815.0,
+   "ar": "مع تضمين ذلك الأدلة والآثار",
+   "en": "together with the evidences and reports,"
+  },
+  {
+   "s": 1815.0,
+   "e": 1817.8,
+   "ar": "هذا ما حصل قبل الشيخ",
+   "en": "this did not happen before the Shaykh."
+  },
+  {
+   "s": 1817.8,
+   "e": 1819.8,
+   "ar": "يقول قائل",
+   "en": "Someone might say,"
+  },
+  {
+   "s": 1819.8,
+   "e": 1823.7,
+   "ar": "كلمة الإخلاس وتحقيق معناها",
+   "en": "\"Kalimat al-Ikhlas and the Verification of Its Meaning"
+  },
+  {
+   "s": 1824.3,
+   "e": 1826.0,
+   "ar": "لابن رجع",
+   "en": "by Ibn Rajab.\""
+  },
+  {
+   "s": 1826.0,
+   "e": 1827.3,
+   "ar": "قال",
+   "en": "He said,"
+  },
+  {
+   "s": 1827.3,
+   "e": 1829.7,
+   "ar": "هذه الرسالة",
+   "en": "this treatise"
+  },
+  {
+   "s": 1830.4,
+   "e": 1832.2,
+   "ar": "في جانب معين",
+   "en": "is on a particular aspect"
+  },
+  {
+   "s": 1832.2,
+   "e": 1833.7,
+   "ar": "وفي جزئية معينة",
+   "en": "and a particular part,"
+  },
+  {
+   "s": 1834.4,
+   "e": 1837.2,
+   "ar": "ولا يمكن أن تقارن بكتاب التوحيد",
+   "en": "and it cannot be compared with Kitab al-Tawhid."
+  },
+  {
+   "s": 1837.2,
+   "e": 1839.7,
+   "ar": "لما قد يقال",
+   "en": "And as might be said,"
+  },
+  {
+   "s": 1839.7,
+   "e": 1843.2,
+   "ar": "كتاب تجريد التوحيد المفيد للمقريزي",
+   "en": "\"Tajrid al-Tawhid al-Mufid\" by al-Maqrizi,"
+  },
+  {
+   "s": 1843.2,
+   "e": 1845.9,
+   "ar": "وتوفى سنة 45 و800",
+   "en": "who died in the year 845,"
+  },
+  {
+   "s": 1845.9,
+   "e": 1851.6,
+   "ar": "لكن أيضا هذا الكتاب لا يمكن أن يقارن بكتاب التوحيد للشيخ محمد",
+   "en": "but this book also cannot be compared with Shaykh Muhammad's Kitab al-Tawhid."
+  },
+  {
+   "s": 1851.6,
+   "e": 1855.3,
+   "ar": "كتاب التجريد التوحيد",
+   "en": "The book Tajrid al-Tawhid"
+  },
+  {
+   "s": 1855.3,
+   "e": 1858.7,
+   "ar": "لا شك أن فيه فوائد وفيه نفع",
+   "en": "undoubtedly has benefits and usefulness,"
+  },
+  {
+   "s": 1858.7,
+   "e": 1863.0,
+   "ar": "وفيه كلام حسن عن التوحيد وعما يضاد التوحيد",
+   "en": "and good discussion about tawhid and what contradicts tawhid,"
+  },
+  {
+   "s": 1863.0,
+   "e": 1866.3,
+   "ar": "لكن لا يمكن أن يقارن بكتاب التوحيد",
+   "en": "but it cannot be compared with Kitab al-Tawhid"
+  },
+  {
+   "s": 1866.3,
+   "e": 1869.0,
+   "ar": "من حيث المادة العلمية",
+   "en": "in terms of scholarly material,"
+  },
+  {
+   "s": 1869.0,
+   "e": 1869.9,
+   "ar": "من حيث الجمع",
+   "en": "in terms of gathering,"
+  },
+  {
+   "s": 1869.9,
+   "e": 1871.1,
+   "ar": "من حيث التقسيم",
+   "en": "in terms of division."
+  },
+  {
+   "s": 1871.1,
+   "e": 1875.3,
+   "ar": "وهذا الكتاب",
+   "en": "And this book,"
+  },
+  {
+   "s": 1875.3,
+   "e": 1877.5,
+   "ar": "كتاب التجريد في الحقيقة",
+   "en": "Tajrid, in reality"
+  },
+  {
+   "s": 1877.5,
+   "e": 1878.4,
+   "ar": "ما هو إلا",
+   "en": "is nothing but"
+  },
+  {
+   "s": 1878.4,
+   "e": 1881.5,
+   "ar": "مجموع من كلام ابن القيم",
+   "en": "a collection from the words of Ibn al-Qayyim."
+  },
+  {
+   "s": 1881.5,
+   "e": 1883.7,
+   "ar": "كان المقريز",
+   "en": "Al-Maqrizi,"
+  },
+  {
+   "s": 1883.7,
+   "e": 1885.4,
+   "ar": "رحمه الله يؤلف بين الكلام",
+   "en": "may Allah have mercy on him, was stringing the words together"
+  },
+  {
+   "s": 1885.4,
+   "e": 1886.8,
+   "ar": "ويربط بينه",
+   "en": "and linking them,"
+  },
+  {
+   "s": 1886.8,
+   "e": 1888.9,
+   "ar": "وإلاه فإنه في جملته",
+   "en": "otherwise, as a whole"
+  },
+  {
+   "s": 1888.9,
+   "e": 1890.8,
+   "ar": "ما أخوذ من كتب",
+   "en": "it is taken from the books"
+  },
+  {
+   "s": 1890.8,
+   "e": 1892.5,
+   "ar": "ابن القيم رحمه الله",
+   "en": "of Ibn al-Qayyim, may Allah have mercy on him;"
+  },
+  {
+   "s": 1892.5,
+   "e": 1896.1,
+   "ar": "ينقل الكلام بنصه",
+   "en": "he quotes the words verbatim,"
+  },
+  {
+   "s": 1896.1,
+   "e": 1896.9,
+   "ar": "رحمه الله",
+   "en": "may Allah have mercy on him."
+  },
+  {
+   "s": 1896.9,
+   "e": 1899.0,
+   "ar": "المقصود أن الكتاب",
+   "en": "The point is that the book,"
+  },
+  {
+   "s": 1899.0,
+   "e": 1900.8,
+   "ar": "كتاب",
+   "en": "the book"
+  },
+  {
+   "s": 1900.8,
+   "e": 1903.7,
+   "ar": "نفيج وحده",
+   "en": "is unique by itself;"
+  },
+  {
+   "s": 1903.7,
+   "e": 1905.8,
+   "ar": "لم يسبق إليه",
+   "en": "none preceded him to it"
+  },
+  {
+   "s": 1905.8,
+   "e": 1908.1,
+   "ar": "ولم يلحق فيه",
+   "en": "and none has caught up with him in it"
+  },
+  {
+   "s": 1908.1,
+   "e": 1908.9,
+   "ar": "البتة",
+   "en": "at all."
+  },
+  {
+   "s": 1908.9,
+   "e": 1911.7,
+   "ar": "وهذه كما ذكرت كلمة إجماع",
+   "en": "And this, as I mentioned, is a word of consensus"
+  },
+  {
+   "s": 1911.7,
+   "e": 1912.9,
+   "ar": "بين علماء التوفيط",
+   "en": "among the scholars of tawhid"
+  },
+  {
+   "s": 1912.9,
+   "e": 1915.4,
+   "ar": "الذين درسوا وعرفوا وكانوا",
+   "en": "who studied and knew and were"
+  },
+  {
+   "s": 1915.4,
+   "e": 1917.7,
+   "ar": "وكانوا أهل خبرة",
+   "en": "people of expertise"
+  },
+  {
+   "s": 1917.7,
+   "e": 1919.8,
+   "ar": "بهذا الكتاب العظيم",
+   "en": "in this great book."
+  },
+  {
+   "s": 1919.8,
+   "e": 1922.3,
+   "ar": "هذا الكتاب",
+   "en": "This book"
+  },
+  {
+   "s": 1922.3,
+   "e": 1925.0,
+   "ar": "جمع فيه الشيخ رحمه الله",
+   "en": "in which the Shaykh, may Allah have mercy on him, gathered,"
+  },
+  {
+   "s": 1925.0,
+   "e": 1927.2,
+   "ar": "وهذه مادة الكتاب",
+   "en": "and this is the material of the book:"
+  },
+  {
+   "s": 1927.2,
+   "e": 1933.2,
+   "ar": "جمع فيه الآيات والأحاديث",
+   "en": "he gathered in it the verses and hadiths"
+  },
+  {
+   "s": 1933.2,
+   "e": 1936.9,
+   "ar": "وجملة من الآثار",
+   "en": "and a number of reports"
+  },
+  {
+   "s": 1936.9,
+   "e": 1940.2,
+   "ar": "وشيئا من كلام أهل العلم",
+   "en": "and something of the words of the people of knowledge"
+  },
+  {
+   "s": 1940.2,
+   "e": 1944.7,
+   "ar": "المتعلق بتوحيد العبادة",
+   "en": "relating to the tawhid of worship,"
+  },
+  {
+   "s": 1945.5,
+   "e": 1950.0,
+   "ar": "من حيث بيان أهميته",
+   "en": "in terms of explaining its importance,"
+  },
+  {
+   "s": 1950.0,
+   "e": 1952.7,
+   "ar": "ومن حيث تفسيره وبيان معناه",
+   "en": "its explanation and the clarification of its meaning,"
+  },
+  {
+   "s": 1952.7,
+   "e": 1965.7,
+   "ar": "ومن حيث ذكر أفراده وأيضا من حيث ذكر ما يباده أو يقدح فيه",
+   "en": "and in terms of mentioning its parts, and also mentioning what contradicts or undermines it."
+  },
+  {
+   "s": 1965.7,
+   "e": 1975.1,
+   "ar": "وقد جمع فيه رحمه الله جملة من الآيات وجملة من الأحاديث",
+   "en": "And he gathered in it, may Allah have mercy on him, a number of verses and a number of hadiths;"
+  },
+  {
+   "s": 1975.1,
+   "e": 1984.3,
+   "ar": "تبلغ الأحاديث في الكتاب خمسا وعشرين ومئة",
+   "en": "the hadiths in the book number one hundred and twenty-five,"
+  },
+  {
+   "s": 1984.3,
+   "e": 1987.5,
+   "ar": "نصفها تقريبا",
+   "en": "about half of them"
+  },
+  {
+   "s": 1987.5,
+   "e": 1989.4,
+   "ar": "من الصحيحين",
+   "en": "from the two Sahihs"
+  },
+  {
+   "s": 1989.4,
+   "e": 1990.7,
+   "ar": "أو أحدهما",
+   "en": "or one of them."
+  },
+  {
+   "s": 1990.7,
+   "e": 1994.6,
+   "ar": "هذا يدلك على عناية الشيخ رحمه الله",
+   "en": "This shows you the care of the Shaykh, may Allah have mercy on him,"
+  },
+  {
+   "s": 1994.6,
+   "e": 1997.0,
+   "ar": "بأحديث كتاب التوحيد",
+   "en": "for the hadiths of Kitab al-Tawhid."
+  },
+  {
+   "s": 1997.0,
+   "e": 1998.9,
+   "ar": "الشيخ رحمه الله",
+   "en": "The Shaykh, may Allah have mercy on him,"
+  },
+  {
+   "s": 1998.9,
+   "e": 2001.7,
+   "ar": "اللامة المحدث",
+   "en": "was a great scholar of hadith,"
+  },
+  {
+   "s": 2001.7,
+   "e": 2003.5,
+   "ar": "وله عناية عظيمة",
+   "en": "and had great care"
+  },
+  {
+   "s": 2003.5,
+   "e": 2005.8,
+   "ar": "بحديث رسول الله صلى الله عليه وسلم",
+   "en": "for the hadith of the Messenger of Allah, peace and blessings be upon him."
+  },
+  {
+   "s": 2005.8,
+   "e": 2008.2,
+   "ar": "وله مجموع حديثي",
+   "en": "And he has a hadith collection"
+  },
+  {
+   "s": 2008.2,
+   "e": 2010.0,
+   "ar": "معروف عند أهل العلم",
+   "en": "known among the people of knowledge,"
+  },
+  {
+   "s": 2010.0,
+   "e": 2011.9,
+   "ar": "جمع فيه",
+   "en": "in which he gathered"
+  },
+  {
+   "s": 2011.9,
+   "e": 2014.8,
+   "ar": "أحاديث الأحكام",
+   "en": "the hadiths of legal rulings,"
+  },
+  {
+   "s": 2014.8,
+   "e": 2017.1,
+   "ar": "بوابها وبوابها على الأبواب",
+   "en": "arranged by chapters."
+  },
+  {
+   "s": 2017.1,
+   "e": 2019.4,
+   "ar": "وهذا الكتاب",
+   "en": "And this book"
+  },
+  {
+   "s": 2019.4,
+   "e": 2020.5,
+   "ar": "من أنفس الكتب",
+   "en": "is among the most precious books"
+  },
+  {
+   "s": 2020.5,
+   "e": 2023.0,
+   "ar": "ومن أوعبها لكتب",
+   "en": "and the most comprehensive of the books"
+  },
+  {
+   "s": 2023.0,
+   "e": 2025.0,
+   "ar": "لأحاديث الأحكام",
+   "en": "of the hadiths of rulings,"
+  },
+  {
+   "s": 2025.0,
+   "e": 2026.5,
+   "ar": "حتى إنه",
+   "en": "so much so that"
+  },
+  {
+   "s": 2026.5,
+   "e": 2029.2,
+   "ar": "يفوق في عدد أحاديثه",
+   "en": "in the number of its hadiths it exceeds"
+  },
+  {
+   "s": 2029.2,
+   "e": 2031.5,
+   "ar": "ما في المنطقة",
+   "en": "what is in al-Muntaqa"
+  },
+  {
+   "s": 2031.5,
+   "e": 2033.4,
+   "ar": "للمجد بن تيمية",
+   "en": "of Majd ibn Taymiyyah,"
+  },
+  {
+   "s": 2033.4,
+   "e": 2034.8,
+   "ar": "رحمه الله",
+   "en": "may Allah have mercy on him."
+  },
+  {
+   "s": 2034.8,
+   "e": 2037.4,
+   "ar": "هذا يدلك على عناية الشيخ",
+   "en": "This shows you the Shaykh's care,"
+  },
+  {
+   "s": 2037.4,
+   "e": 2038.0,
+   "ar": "رحمه الله",
+   "en": "may Allah have mercy on him,"
+  },
+  {
+   "s": 2038.0,
+   "e": 2041.7,
+   "ar": "بحديث رسول الله",
+   "en": "for the hadith of the Messenger of Allah,"
+  },
+  {
+   "s": 2041.7,
+   "e": 2042.9,
+   "ar": "صلى الله عليه وسلم",
+   "en": "peace and blessings be upon him."
+  },
+  {
+   "s": 2042.9,
+   "e": 2051.0,
+   "ar": "مقصود أن أحاديث كتاب التوحيد نصها تقريبا من الصحيحين",
+   "en": "The point is that the hadiths of Kitab al-Tawhid, about half of them, are from the two Sahihs,"
+  },
+  {
+   "s": 2051.0,
+   "e": 2055.8,
+   "ar": "وجلها لا تخرج عن الكتب الستة",
+   "en": "and most of them do not go beyond the six books,"
+  },
+  {
+   "s": 2055.8,
+   "e": 2063.6,
+   "ar": "وهي في مجملها أحاديث صحيحة",
+   "en": "and as a whole they are sound hadiths,"
+  },
+  {
+   "s": 2063.6,
+   "e": 2065.7,
+   "ar": "متفق على صحتها",
+   "en": "agreed upon as sound,"
+  },
+  {
+   "s": 2065.7,
+   "e": 2070.7,
+   "ar": "أو أحاديث صحيحة أو حسنة",
+   "en": "or sound or good hadiths."
+  },
+  {
+   "s": 2070.7,
+   "e": 2076.4,
+   "ar": "وفي بعض تلك الأحاديث وهي قلة قليلة منها",
+   "en": "And in some of those hadiths, a very small number of them,"
+  },
+  {
+   "s": 2076.4,
+   "e": 2082.0,
+   "ar": "ما انتقد في إسناده",
+   "en": "there is some criticism of the chain,"
+  },
+  {
+   "s": 2082.0,
+   "e": 2085.8,
+   "ar": "ومن ذلك ما له شواهد",
+   "en": "and among them are some with supporting narrations"
+  },
+  {
+   "s": 2085.8,
+   "e": 2091.6,
+   "ar": "يتقوى بها هذا الحديث أو ذاك",
+   "en": "that strengthen this hadith or that"
+  },
+  {
+   "s": 2091.6,
+   "e": 2093.7,
+   "ar": "حتى يصل إلى درجة الاحتجاج",
+   "en": "until it reaches the level of being used as evidence."
+  },
+  {
+   "s": 2094.2,
+   "e": 2100.9,
+   "ar": "ومنها ما هو ضعيف",
+   "en": "And among them are some that are weak,"
+  },
+  {
+   "s": 2100.9,
+   "e": 2104.8,
+   "ar": "ولكن تشهد له قواعد الشرعي ونصوصه",
+   "en": "but the principles and texts of the Shari'ah bear witness to them."
+  },
+  {
+   "s": 2104.8,
+   "e": 2109.6,
+   "ar": "لكن لم يبني الشيخ بابا من أبواب التوحيد قط على حديث ضعيف",
+   "en": "But the Shaykh never built a chapter of the chapters of tawhid on a weak hadith,"
+  },
+  {
+   "s": 2109.6,
+   "e": 2119.6,
+   "ar": "كذلك نزه الشيخ كتابه عن حديث موضوع أو حديث اتفق على ضعفه",
+   "en": "and likewise the Shaykh kept his book free of any fabricated hadith or hadith agreed to be weak."
+  },
+  {
+   "s": 2119.6,
+   "e": 2121.2,
+   "ar": "هذا غير موجود في كتاب التوحيد",
+   "en": "This does not exist in Kitab al-Tawhid."
+  },
+  {
+   "s": 2121.2,
+   "e": 2128.4,
+   "ar": "ومن تقضي على الشيخ من الحديث التي فيها كلام",
+   "en": "And whoever objects to the Shaykh about hadiths in which there is discussion,"
+  },
+  {
+   "s": 2128.4,
+   "e": 2134.2,
+   "ar": "فإن الشيخ قد سبقه إلى تصحيحها أو تحسينها",
+   "en": "some of the people of knowledge had preceded the Shaykh"
+  },
+  {
+   "s": 2134.2,
+   "e": 2136.5,
+   "ar": "بعض أهل العلم",
+   "en": "in grading them sound or good."
+  },
+  {
+   "s": 2136.5,
+   "e": 2140.4,
+   "ar": "ولا يوجد حديث التفق على ضعفه في هذا الكتاب",
+   "en": "And there is no hadith agreed to be weak in this book."
+  },
+  {
+   "s": 2140.4,
+   "e": 2147.3,
+   "ar": "وهذا ولا شك لا يقدح في إمامة هذا الشيخ",
+   "en": "And this, without doubt, does not detract from the leadership of this Shaykh"
+  },
+  {
+   "s": 2147.3,
+   "e": 2150.0,
+   "ar": "أو تضلعه في علم الحديث",
+   "en": "or his depth in the science of hadith."
+  },
+  {
+   "s": 2150.0,
+   "e": 2156.9,
+   "ar": "من الذي سلم من النقد في أحاديث أثبتها أو احتجدها",
+   "en": "Who has been spared criticism in the hadiths he affirmed or used as evidence?"
+  },
+  {
+   "s": 2156.9,
+   "e": 2164.7,
+   "ar": "أيضا للشيخ رحمه الله في هذا الكتاب",
+   "en": "And the Shaykh, may Allah have mercy on him, also has in this book"
+  },
+  {
+   "s": 2164.7,
+   "e": 2166.1,
+   "ar": "فقه نفيس جدا",
+   "en": "very precious jurisprudence,"
+  },
+  {
+   "s": 2166.1,
+   "e": 2169.7,
+   "ar": "ويظهر فقه الشيخ في هذا الكتاب",
+   "en": "and the Shaykh's jurisprudence in this book appears"
+  },
+  {
+   "s": 2169.7,
+   "e": 2171.6,
+   "ar": "من ثلاث جهات",
+   "en": "in three respects."
+  },
+  {
+   "s": 2171.6,
+   "e": 2176.0,
+   "ar": "أولا في تبويبه لأبواب الكتاب",
+   "en": "First, in his chapter headings for the book,"
+  },
+  {
+   "s": 2176.0,
+   "e": 2179.3,
+   "ar": "فيظهر في هذا فقه نفيس",
+   "en": "in which there appears precious jurisprudence"
+  },
+  {
+   "s": 2179.3,
+   "e": 2181.3,
+   "ar": "للشيخ رحمه الله",
+   "en": "of the Shaykh, may Allah have mercy on him,"
+  },
+  {
+   "s": 2181.3,
+   "e": 2184.0,
+   "ar": "يذكر بفقه الإمام البخاري",
+   "en": "reminiscent of the jurisprudence of Imam al-Bukhari,"
+  },
+  {
+   "s": 2184.0,
+   "e": 2185.9,
+   "ar": "فإن فقه في تبويبه",
+   "en": "for his jurisprudence is in his chapter headings."
+  },
+  {
+   "s": 2185.9,
+   "e": 2191.1,
+   "ar": "وثانيا فيما يورده",
+   "en": "Second, in what he cites"
+  },
+  {
+   "s": 2191.1,
+   "e": 2193.3,
+   "ar": "من نصوص رحمه الله",
+   "en": "of texts, may Allah have mercy on him,"
+  },
+  {
+   "s": 2193.3,
+   "e": 2194.8,
+   "ar": "فإنه كان ينتقي",
+   "en": "for he would select"
+  },
+  {
+   "s": 2194.8,
+   "e": 2196.8,
+   "ar": "فيما يورده",
+   "en": "in what he cites"
+  },
+  {
+   "s": 2196.8,
+   "e": 2198.8,
+   "ar": "مما هو أدل",
+   "en": "what is clearer"
+  },
+  {
+   "s": 2198.8,
+   "e": 2201.3,
+   "ar": "على المراد من غيره",
+   "en": "in indicating the intended meaning than others."
+  },
+  {
+   "s": 2201.3,
+   "e": 2204.6,
+   "ar": "وأمر ثالث",
+   "en": "And a third matter"
+  },
+  {
+   "s": 2204.6,
+   "e": 2207.1,
+   "ar": "يظهر به فقه الشيخ",
+   "en": "by which the Shaykh's jurisprudence appears"
+  },
+  {
+   "s": 2207.1,
+   "e": 2209.9,
+   "ar": "هو في المسائل",
+   "en": "is in the issues"
+  },
+  {
+   "s": 2209.9,
+   "e": 2213.2,
+   "ar": "التي كان يذيل بها الأبواب",
+   "en": "with which he would append the chapters,"
+  },
+  {
+   "s": 2213.2,
+   "e": 2217.2,
+   "ar": "فإن في هذه المسائل",
+   "en": "for in these issues"
+  },
+  {
+   "s": 2217.2,
+   "e": 2219.0,
+   "ar": "فقها نفيسا",
+   "en": "there is precious"
+  },
+  {
+   "s": 2219.0,
+   "e": 2220.6,
+   "ar": "وعظيما جدا",
+   "en": "and very great jurisprudence."
+  },
+  {
+   "s": 2220.6,
+   "e": 2222.2,
+   "ar": "الشيخ رحمه الله",
+   "en": "The Shaykh, may Allah have mercy on him,"
+  },
+  {
+   "s": 2222.2,
+   "e": 2224.8,
+   "ar": "ذكر ما يقرب من ستمائة",
+   "en": "mentioned nearly six hundred"
+  },
+  {
+   "s": 2224.8,
+   "e": 2226.5,
+   "ar": "من المسائل",
+   "en": "issues,"
+  },
+  {
+   "s": 2226.5,
+   "e": 2229.2,
+   "ar": "وعلى وجه التحديد جمعها",
+   "en": "and to be exact, some researchers gathered"
+  },
+  {
+   "s": 2229.2,
+   "e": 2231.3,
+   "ar": "أو عدها بعض الباحثين",
+   "en": "or counted them"
+  },
+  {
+   "s": 2231.3,
+   "e": 2233.6,
+   "ar": "خمسمائة وإحدى وتسعين",
+   "en": "as five hundred and ninety-one"
+  },
+  {
+   "s": 2233.6,
+   "e": 2234.1,
+   "ar": "مسألة",
+   "en": "issues,"
+  },
+  {
+   "s": 2234.1,
+   "e": 2236.5,
+   "ar": "وهي من أعظم",
+   "en": "and they are among the greatest"
+  },
+  {
+   "s": 2236.5,
+   "e": 2239.0,
+   "ar": "ما يكون من الفائدة",
+   "en": "of benefits"
+  },
+  {
+   "s": 2239.0,
+   "e": 2241.0,
+   "ar": "ينبغي على طالب العلم",
+   "en": "that the student of knowledge should"
+  },
+  {
+   "s": 2241.0,
+   "e": 2242.8,
+   "ar": "لأن يكون له عناية بها",
+   "en": "take care of."
+  },
+  {
+   "s": 2242.8,
+   "e": 2245.4,
+   "ar": "و",
+   "en": "And"
+  },
+  {
+   "s": 2245.4,
+   "e": 2248.2,
+   "ar": "كان للشيخ أيضا",
+   "en": "the Shaykh also had"
+  },
+  {
+   "s": 2248.2,
+   "e": 2251.4,
+   "ar": "عناية بكلام",
+   "en": "care for the words"
+  },
+  {
+   "s": 2251.4,
+   "e": 2253.3,
+   "ar": "أهل العلم",
+   "en": "of the people of knowledge,"
+  },
+  {
+   "s": 2253.3,
+   "e": 2258.5,
+   "ar": "ورأسهم أصحاب رسول الله صلى الله عليه وسلم",
+   "en": "headed by the Companions of the Messenger of Allah, peace and blessings be upon him,"
+  },
+  {
+   "s": 2258.5,
+   "e": 2264.4,
+   "ar": "فقد حل كتابه جملة من الأثار عن الصحابة",
+   "en": "so his book carries a number of reports from the Companions,"
+  },
+  {
+   "s": 2264.4,
+   "e": 2266.1,
+   "ar": "ثم عن التابعين",
+   "en": "then from the Successors,"
+  },
+  {
+   "s": 2266.1,
+   "e": 2271.1,
+   "ar": "وأيضا من بعدهم من أهل العلم",
+   "en": "and also from those after them among the people of knowledge."
+  },
+  {
+   "s": 2271.1,
+   "e": 2282.3,
+   "ar": "هذا الكتاب أثنى عليه أهل العلم سناء عظيمة",
+   "en": "The people of knowledge have praised this book with great praise."
+  },
+  {
+   "s": 2282.3,
+   "e": 2289.0,
+   "ar": "اجتمعت كلمتهم على أن الشيخ قد أحسن فيه وأجاد",
+   "en": "Their word agreed that the Shaykh did well and excelled in it,"
+  },
+  {
+   "s": 2289.0,
+   "e": 2291.6,
+   "ar": "وبلغ الغاية والمراد",
+   "en": "reached the goal and the aim,"
+  },
+  {
+   "s": 2291.6,
+   "e": 2296.2,
+   "ar": "وأنه لم ينسج على منوانه",
+   "en": "that nothing has been woven on its pattern,"
+  },
+  {
+   "s": 2296.2,
+   "e": 2302.9,
+   "ar": "وأنه لم يسبقه إليه سابق ولم يلحقه إليه لاحق",
+   "en": "that no predecessor preceded him to it and no one after has caught up with him,"
+  },
+  {
+   "s": 2302.9,
+   "e": 2308.6,
+   "ar": "وأنه كتاب عظيم النفعي بديع الوضع",
+   "en": "and that it is a book of great benefit and marvelous arrangement."
+  },
+  {
+   "s": 2308.6,
+   "e": 2313.7,
+   "ar": "أثنوا عليه كثيرا نثرا ونظما",
+   "en": "They praised it much, in prose and in verse,"
+  },
+  {
+   "s": 2313.7,
+   "e": 2317.9,
+   "ar": "وحثوا على حفظه والعناية بدراسته",
+   "en": "and urged memorizing it and caring about studying it,"
+  },
+  {
+   "s": 2317.9,
+   "e": 2321.5,
+   "ar": "أنه كتاب فريد في الحقيقة في بابه",
+   "en": "for it is in reality a unique book in its field,"
+  },
+  {
+   "s": 2321.5,
+   "e": 2325.9,
+   "ar": "حتى قال حسان الدعوة",
+   "en": "so that the one who gave the call a good name said,"
+  },
+  {
+   "s": 2325.9,
+   "e": 2328.0,
+   "ar": "الشيخ بن سحمن رحمه الله",
+   "en": "Shaykh Ibn Sahman, may Allah have mercy on him,"
+  },
+  {
+   "s": 2328.0,
+   "e": 2332.0,
+   "ar": "قد ألف الشيخ في التوحيد مختصرا",
+   "en": "\"The Shaykh wrote a concise work on tawhid,"
+  },
+  {
+   "s": 2332.0,
+   "e": 2336.3,
+   "ar": "يكفي أخى اللب إيضاحا وتبيانا",
+   "en": "enough, my intelligent brother, as clarification and explanation."
+  },
+  {
+   "s": 2336.3,
+   "e": 2340.3,
+   "ar": "فيه البيان لتوحيد الإله بما",
+   "en": "In it is the explanation of the tawhid of the Deity, through which"
+  },
+  {
+   "s": 2340.3,
+   "e": 2346.0,
+   "ar": "قد يفعل المرء للطاعات إيمانا",
+   "en": "a person does acts of obedience out of faith."
+  },
+  {
+   "s": 2346.0,
+   "e": 2356.4,
+   "ar": "فاشدد يديك بهذا الأصل معتمدا",
+   "en": "So tighten your hands upon this foundation, relying upon it;"
+  },
+  {
+   "s": 2356.4,
+   "e": 2361.8,
+   "ar": "يرثك فيما سواه الله عرفانا",
+   "en": "He will give you, in what is other than it, knowledge from Allah."
+  },
+  {
+   "s": 2361.8,
+   "e": 2366.7,
+   "ar": "وقل جزى الله شيخ المسلمين بما",
+   "en": "And say, 'May Allah reward the Shaykh of the Muslims for what"
+  },
+  {
+   "s": 2366.7,
+   "e": 2371.3,
+   "ar": "أشاد للتوحيد أركانه",
+   "en": "he raised of the pillars of tawhid.'\""
+  },
+  {
+   "s": 2371.3,
+   "e": 2376.0,
+   "ar": "رحمة الله على الشيخ وجزاه عنا خيرا",
+   "en": "May Allah's mercy be upon the Shaykh, and may He reward him well on our behalf."
+  },
+  {
+   "s": 2376.0,
+   "e": 2378.1,
+   "ar": "أما طبعات الكتاب",
+   "en": "As for the editions of the book,"
+  },
+  {
+   "s": 2378.1,
+   "e": 2384.5,
+   "ar": "فإن الكتاب طبعاته كثيرة",
+   "en": "the editions of the book are many,"
+  },
+  {
+   "s": 2384.5,
+   "e": 2389.6,
+   "ar": "ويصعب في الحقيقة حصرها وتعدادها",
+   "en": "and it is truly hard to list and count them,"
+  },
+  {
+   "s": 2389.6,
+   "e": 2395.7,
+   "ar": "كما أن للعلماء في هذا الكتاب",
+   "en": "just as the scholars have given this book,"
+  },
+  {
+   "s": 2395.7,
+   "e": 2400.3,
+   "ar": "أو لهم على هذا الكتاب",
+   "en": "or have devoted to this book,"
+  },
+  {
+   "s": 2400.3,
+   "e": 2403.3,
+   "ar": "جهود عظيمة",
+   "en": "great efforts."
+  },
+  {
+   "s": 2403.3,
+   "e": 2411.2,
+   "ar": "شرح هذا الكتاب شرحا كثيرا مختلفا",
+   "en": "This book has been explained in many different explanations,"
+  },
+  {
+   "s": 2411.2,
+   "e": 2413.1,
+   "ar": "منه الشرح الموجز",
+   "en": "among them the concise explanation,"
+  },
+  {
+   "s": 2413.1,
+   "e": 2419.1,
+   "ar": "الذي إنما هو عبارة عن تعليقات",
+   "en": "which is merely comments,"
+  },
+  {
+   "s": 2419.1,
+   "e": 2426.6,
+   "ar": "ومنه شرح متوسط ومنه شرح مبسوط وموسع",
+   "en": "and among them a medium explanation and a detailed, extensive explanation."
+  },
+  {
+   "s": 2426.6,
+   "e": 2430.8,
+   "ar": "أول الشروح المؤلفة على هذا الكتاب",
+   "en": "The first of the explanations written on this book"
+  },
+  {
+   "s": 2430.8,
+   "e": 2432.8,
+   "ar": "هو التيسير",
+   "en": "is al-Taysir,"
+  },
+  {
+   "s": 2432.8,
+   "e": 2435.6,
+   "ar": "تيسير عزيز الحميد للشيخ سليمان",
+   "en": "Taysir al-'Aziz al-Hamid, by Shaykh Sulayman,"
+  },
+  {
+   "s": 2435.6,
+   "e": 2437.1,
+   "ar": "من عبد الله",
+   "en": "son of 'Abdullah,"
+  },
+  {
+   "s": 2437.1,
+   "e": 2438.4,
+   "ar": "ابن محمد",
+   "en": "son of Muhammad,"
+  },
+  {
+   "s": 2438.4,
+   "e": 2440.5,
+   "ar": "ابن عبد الوهاب حفيد الإمام",
+   "en": "son of 'Abd al-Wahhab, the grandson of the Imam,"
+  },
+  {
+   "s": 2440.5,
+   "e": 2443.6,
+   "ar": "توفى سنة 1233",
+   "en": "who died in the year 1233."
+  },
+  {
+   "s": 2443.6,
+   "e": 2446.2,
+   "ar": "هذا الكتاب",
+   "en": "This book"
+  },
+  {
+   "s": 2446.2,
+   "e": 2447.3,
+   "ar": "هو",
+   "en": "is"
+  },
+  {
+   "s": 2447.3,
+   "e": 2449.7,
+   "ar": "أهم شروح الكتاب",
+   "en": "the most important of the explanations of the book"
+  },
+  {
+   "s": 2449.7,
+   "e": 2453.8,
+   "ar": "ومن أوسع هذه الشروح",
+   "en": "and one of the most extensive of these explanations"
+  },
+  {
+   "s": 2453.8,
+   "e": 2455.1,
+   "ar": "وأدقها",
+   "en": "and the most precise."
+  },
+  {
+   "s": 2455.1,
+   "e": 2460.8,
+   "ar": "والشيخ سليمان رحمه الله",
+   "en": "And Shaykh Sulayman, may Allah have mercy on him,"
+  },
+  {
+   "s": 2460.8,
+   "e": 2462.0,
+   "ar": "إمام منفذ",
+   "en": "was a leading, accomplished imam"
+  },
+  {
+   "s": 2462.0,
+   "e": 2465.8,
+   "ar": "على علم عظيم بالتوحيد",
+   "en": "with great knowledge of tawhid,"
+  },
+  {
+   "s": 2465.8,
+   "e": 2470.4,
+   "ar": "وبحديث رسول الله صلى الله عليه وسلم",
+   "en": "of the hadith of the Messenger of Allah, peace and blessings be upon him,"
+  },
+  {
+   "s": 2470.4,
+   "e": 2472.9,
+   "ar": "بالرجال والعلم",
+   "en": "of the narrators and of knowledge,"
+  },
+  {
+   "s": 2472.9,
+   "e": 2477.2,
+   "ar": "ولذلك كان ينبه تنبيهات مهمة",
+   "en": "and for that reason he made important notes,"
+  },
+  {
+   "s": 2477.2,
+   "e": 2479.2,
+   "ar": "لا فيما في مسألة الحديث",
+   "en": "especially in the matter of hadith,"
+  },
+  {
+   "s": 2479.2,
+   "e": 2481.4,
+   "ar": "فإن الشيخ رحمه الله فيما يظهر",
+   "en": "for the Shaykh, may Allah have mercy on him, as it appears,"
+  },
+  {
+   "s": 2481.4,
+   "e": 2483.5,
+   "ar": "قد كتب بعض الأحاديث من حفظه",
+   "en": "wrote some of the hadiths from memory,"
+  },
+  {
+   "s": 2483.5,
+   "e": 2488.7,
+   "ar": "ولذلك حصل عنده رواية بالمعنى له",
+   "en": "so he sometimes had narration by meaning,"
+  },
+  {
+   "s": 2488.7,
+   "e": 2490.8,
+   "ar": "وقد يحصل وهم في العزو",
+   "en": "and an error in attribution may occur,"
+  },
+  {
+   "s": 2490.8,
+   "e": 2492.5,
+   "ar": "وهو قليل",
+   "en": "which is rare,"
+  },
+  {
+   "s": 2492.5,
+   "e": 2496.5,
+   "ar": "كان يتتبعه وينبه عليه في ذلك",
+   "en": "and he used to track it down and point it out."
+  },
+  {
+   "s": 2496.5,
+   "e": 2500.9,
+   "ar": "الشيخ سليمان رحمه الله في التيسير",
+   "en": "This is Shaykh Sulayman, may Allah have mercy on him, in al-Taysir."
+  },
+  {
+   "s": 2500.9,
+   "e": 2504.8,
+   "ar": "توفي الشيخ رحمه الله قبل أن يتم الكتاب",
+   "en": "The Shaykh, may Allah have mercy on him, died before completing the book;"
+  },
+  {
+   "s": 2504.8,
+   "e": 2508.3,
+   "ar": "انتهت المسودة التي وجدت للشيخ رحمه الله",
+   "en": "the draft that was found of the Shaykh's, may Allah have mercy on him,"
+  },
+  {
+   "s": 2508.3,
+   "e": 2512.7,
+   "ar": "عند نهاية باب",
+   "en": "ended at the end of the chapter"
+  },
+  {
+   "s": 2512.7,
+   "e": 2515.6,
+   "ar": "ما جاء في المنكري القدر",
+   "en": "\"What Has Come Concerning Those Who Deny Divine Decree,\""
+  },
+  {
+   "s": 2515.6,
+   "e": 2517.0,
+   "ar": "بقي عليه سبعة أبواب",
+   "en": "leaving seven chapters remaining."
+  },
+  {
+   "s": 2517.0,
+   "e": 2524.2,
+   "ar": "ثم من حيث الترتيب",
+   "en": "Then, in terms of order,"
+  },
+  {
+   "s": 2524.2,
+   "e": 2526.0,
+   "ar": "يأتي بعد ذلك",
+   "en": "there comes after that"
+  },
+  {
+   "s": 2526.0,
+   "e": 2531.7,
+   "ar": "شرح الشيخ عبدالهادي العجيلي",
+   "en": "the explanation of Shaykh 'Abd al-Hadi al-'Ajili,"
+  },
+  {
+   "s": 2531.7,
+   "e": 2533.8,
+   "ar": "المسمى بالتجريد",
+   "en": "called al-Tajrid."
+  },
+  {
+   "s": 2533.8,
+   "e": 2539.7,
+   "ar": "والشيخ عبدالهادي من علماء المنطقة الجنوبية في المملكة",
+   "en": "And Shaykh 'Abd al-Hadi is among the scholars of the southern region of the Kingdom;"
+  },
+  {
+   "s": 2539.7,
+   "e": 2545.6,
+   "ar": "توفي سنة 226 و200 و1000",
+   "en": "he died in the year 1226."
+  },
+  {
+   "s": 2545.6,
+   "e": 2547.8,
+   "ar": "واعتبر من خيط التاريخ",
+   "en": "And he is considered, by the thread of history,"
+  },
+  {
+   "s": 2547.8,
+   "e": 2553.1,
+   "ar": "الشارح الثاني من الشروح الموجودة والمطبوعة",
+   "en": "the second commentator among the existing and printed explanations"
+  },
+  {
+   "s": 2553.1,
+   "e": 2554.6,
+   "ar": "لكتاب التوحيد",
+   "en": "of Kitab al-Tawhid."
+  },
+  {
+   "s": 2554.6,
+   "e": 2566.4,
+   "ar": "وفيه فوائد وعناية لا فيما في باب اللغة وتحرير المعاني التي أرادها الشيخ في الكتاب",
+   "en": "And it has benefits and care, especially in the area of language and the refining of the meanings the Shaykh intended in the book."
+  },
+  {
+   "s": 2566.4,
+   "e": 2573.1,
+   "ar": "يلي ذلك كتاب فتح الحميد شرح كتاب التوحيد",
+   "en": "After that comes the book Fath al-Hamid, an explanation of Kitab al-Tawhid"
+  },
+  {
+   "s": 2573.1,
+   "e": 2582.4,
+   "ar": "لعثمان بن منصور التميمي توفى سنة 280 و 200 و 1000",
+   "en": "by 'Uthman ibn Mansur al-Tamimi, who died in the year 1280."
+  },
+  {
+   "s": 2582.4,
+   "e": 2587.3,
+   "ar": "وهذا الكتاب أوسع شروح كتاب التوحيد",
+   "en": "And this book is the most extensive of the explanations of Kitab al-Tawhid,"
+  },
+  {
+   "s": 2587.3,
+   "e": 2592.5,
+   "ar": "لكن لم يحصل به علماء التوحيد",
+   "en": "but the scholars of tawhid did not take it up,"
+  },
+  {
+   "s": 2592.5,
+   "e": 2595.0,
+   "ar": "ولم يحصل له انتشار",
+   "en": "and it did not become widespread,"
+  },
+  {
+   "s": 2595.0,
+   "e": 2599.4,
+   "ar": "وما طبع إلا حديثا عن رسالتين علميتين",
+   "en": "and it was only printed recently, through two scholarly dissertations,"
+  },
+  {
+   "s": 2599.4,
+   "e": 2608.2,
+   "ar": "والكتاب مؤلفه معروف",
+   "en": "and the author of the book is known,"
+  },
+  {
+   "s": 2608.2,
+   "e": 2614.9,
+   "ar": "وله مواقف سلبية من دعوة الشيخ محمد رحمه الله",
+   "en": "and he had negative positions toward the call of Shaykh Muhammad, may Allah have mercy on him."
+  },
+  {
+   "s": 2614.9,
+   "e": 2626.6,
+   "ar": "وهذا الكتاب له فيه كلام حسن تحريرات جيدة وفيه أيضا سقطات وهفوات",
+   "en": "And this book has good discussion and good refinements in it, and also slips and errors."
+  },
+  {
+   "s": 2626.6,
+   "e": 2631.2,
+   "ar": "وقد حذر منه بعض أئمة التوحيد",
+   "en": "Some of the leading scholars of tawhid warned against it,"
+  },
+  {
+   "s": 2631.2,
+   "e": 2634.8,
+   "ar": "الشيخ عبداللطيس بن عبدالرحمن رحمه الله",
+   "en": "Shaykh 'Abd al-Latif ibn 'Abd al-Rahman, may Allah have mercy on him,"
+  },
+  {
+   "s": 2634.8,
+   "e": 2641.6,
+   "ar": "لأنه بيّن أن له في هذا الكتاب سقطات لا يحصيها إلا الله عز وجل",
+   "en": "because he showed that it has slips in this book that only Allah, Mighty and Majestic, can count."
+  },
+  {
+   "s": 2641.6,
+   "e": 2646.5,
+   "ar": "من ذلك أنه يولد أحيانا في هذا الكتاب",
+   "en": "Among that is that he sometimes mixes in this book"
+  },
+  {
+   "s": 2646.5,
+   "e": 2649.2,
+   "ar": "كلام أهل السنة وكلام المتكلمين",
+   "en": "the words of Ahl al-Sunnah and the words of the theologians,"
+  },
+  {
+   "s": 2649.2,
+   "e": 2655.5,
+   "ar": "وربما يرجح خلاف مذهب أهل السنة والجماعة",
+   "en": "and he may even prefer what contradicts the school of Ahl al-Sunnah wal-Jama'ah,"
+  },
+  {
+   "s": 2655.5,
+   "e": 2662.1,
+   "ar": "كما قد تجد في تحريري أو في تفسيري قول الله عز وجل",
+   "en": "as you may find in his treatment, or in his explanation, of the saying of Allah, Mighty and Majestic,"
+  },
+  {
+   "s": 2662.1,
+   "e": 2666.4,
+   "ar": "ما خلقت الجن والإنس إلا ليعبدوه",
+   "en": "\"I did not create the jinn and mankind except to worship Him\";"
+  },
+  {
+   "s": 2666.4,
+   "e": 2671.7,
+   "ar": "له فيها كلام نقله عن بعض المتكلمين",
+   "en": "he has a discussion there that he took from some of the theologians,"
+  },
+  {
+   "s": 2671.7,
+   "e": 2673.6,
+   "ar": "خلاف مذهب أهل السنة والجماعة",
+   "en": "contrary to the school of Ahl al-Sunnah wal-Jama'ah,"
+  },
+  {
+   "s": 2673.6,
+   "e": 2675.9,
+   "ar": "وله من هذا نظائر",
+   "en": "and he has parallels to this."
+  },
+  {
+   "s": 2675.9,
+   "e": 2679.6,
+   "ar": "مقصود أن هذا الكتاب ليس من الكتب التي",
+   "en": "The point is that this book is not among the books"
+  },
+  {
+   "s": 2679.6,
+   "e": 2684.5,
+   "ar": "قد حفل وافتم بها علماء التوحيد",
+   "en": "that the scholars of tawhid have celebrated and cared for."
+  },
+  {
+   "s": 2684.5,
+   "e": 2687.5,
+   "ar": "الشرح الذي يليه",
+   "en": "The explanation that follows"
+  },
+  {
+   "s": 2687.5,
+   "e": 2688.9,
+   "ar": "فتح المجيد",
+   "en": "is Fath al-Majid"
+  },
+  {
+   "s": 2688.9,
+   "e": 2693.2,
+   "ar": "بالشيخ الإمام المجدد الثاني",
+   "en": "by the Shaykh, the Imam, the second reviver,"
+  },
+  {
+   "s": 2693.2,
+   "e": 2695.6,
+   "ar": "حفيد المؤلف",
+   "en": "the grandson of the author,"
+  },
+  {
+   "s": 2695.6,
+   "e": 2697.8,
+   "ar": "الشيخ عبد الرحمن بن حسن",
+   "en": "Shaykh 'Abd al-Rahman ibn Hasan,"
+  },
+  {
+   "s": 2697.8,
+   "e": 2699.3,
+   "ar": "رحمه الله",
+   "en": "may Allah have mercy on him."
+  },
+  {
+   "s": 2699.3,
+   "e": 2710.6,
+   "ar": "وهذا الكتاب يقابل كتاب التيسير",
+   "en": "And this book is the counterpart of al-Taysir."
+  },
+  {
+   "s": 2710.6,
+   "e": 2719.5,
+   "ar": "فإذا كان كتاب التيسير له الأولوية أو له الأولية والسبق",
+   "en": "If al-Taysir has priority, the first place and precedence,"
+  },
+  {
+   "s": 2719.5,
+   "e": 2726.8,
+   "ar": "فإن لهذا الكتاب الشهرة والانتشار",
+   "en": "this book has fame and wide circulation,"
+  },
+  {
+   "s": 2726.8,
+   "e": 2730.3,
+   "ar": "وهو أشهر شروع كتاب التوحيد",
+   "en": "and it is the most famous of the explanations of Kitab al-Tawhid."
+  },
+  {
+   "s": 2730.3,
+   "e": 2734.4,
+   "ar": "والشيخ رحمه الله",
+   "en": "And the Shaykh, may Allah have mercy on him,"
+  },
+  {
+   "s": 2734.4,
+   "e": 2738.6,
+   "ar": "ألفه بعد وفاة ابن عمي",
+   "en": "wrote it after the death of his cousin,"
+  },
+  {
+   "s": 2738.6,
+   "e": 2740.3,
+   "ar": "الشيخ سليمان بن عبد الله",
+   "en": "Shaykh Sulayman ibn 'Abdullah."
+  },
+  {
+   "s": 2740.3,
+   "e": 2742.2,
+   "ar": "وقطال عمر الشيخ",
+   "en": "And the Shaykh lived long;"
+  },
+  {
+   "s": 2742.2,
+   "e": 2744.4,
+   "ar": "إنه توفي سنة",
+   "en": "he died in the year"
+  },
+  {
+   "s": 2744.4,
+   "e": 2746.1,
+   "ar": "85 ومعثين وألف",
+   "en": "1285."
+  },
+  {
+   "s": 2746.1,
+   "e": 2748.8,
+   "ar": "وكتابه",
+   "en": "And his book"
+  },
+  {
+   "s": 2748.8,
+   "e": 2749.7,
+   "ar": "تهذيب",
+   "en": "is a refinement"
+  },
+  {
+   "s": 2749.7,
+   "e": 2751.4,
+   "ar": "للتيسير",
+   "en": "of al-Taysir,"
+  },
+  {
+   "s": 2751.4,
+   "e": 2754.3,
+   "ar": "لكنه ضمنه",
+   "en": "but he included in it"
+  },
+  {
+   "s": 2754.3,
+   "e": 2756.8,
+   "ar": "فوائد حسنة",
+   "en": "good benefits"
+  },
+  {
+   "s": 2756.8,
+   "e": 2758.8,
+   "ar": "وزوائد على ما في شرح",
+   "en": "and additions to what is in the explanation"
+  },
+  {
+   "s": 2758.8,
+   "e": 2760.5,
+   "ar": "الشيخ سليمان في التيسير",
+   "en": "of Shaykh Sulayman in al-Taysir."
+  },
+  {
+   "s": 2760.5,
+   "e": 2765.0,
+   "ar": "وللشيخ عبد الرحمن أيضا",
+   "en": "And Shaykh 'Abd al-Rahman also has"
+  },
+  {
+   "s": 2765.0,
+   "e": 2767.6,
+   "ar": "اختصار للفتح",
+   "en": "an abridgment of al-Fath,"
+  },
+  {
+   "s": 2767.6,
+   "e": 2771.1,
+   "ar": "وضمنه أيضا على اختصاره",
+   "en": "and in his abridgment he also included"
+  },
+  {
+   "s": 2771.1,
+   "e": 2772.0,
+   "ar": "زوائد",
+   "en": "additions"
+  },
+  {
+   "s": 2772.0,
+   "e": 2773.8,
+   "ar": "على فتح المجيد",
+   "en": "to Fath al-Majid,"
+  },
+  {
+   "s": 2773.8,
+   "e": 2776.2,
+   "ar": "شرحه فتح المجيد",
+   "en": "his explanation Fath al-Majid."
+  },
+  {
+   "s": 2776.2,
+   "e": 2778.0,
+   "ar": "وهذا اختصار",
+   "en": "And this abridgment"
+  },
+  {
+   "s": 2778.0,
+   "e": 2780.0,
+   "ar": "ربما يسميها",
+   "en": "is something some of the people of knowledge"
+  },
+  {
+   "s": 2780.0,
+   "e": 2782.2,
+   "ar": "بعض أهل العلم حاشية",
+   "en": "may call a marginal commentary"
+  },
+  {
+   "s": 2782.2,
+   "e": 2784.1,
+   "ar": "على كتاب التوحيد",
+   "en": "on Kitab al-Tawhid,"
+  },
+  {
+   "s": 2784.1,
+   "e": 2786.6,
+   "ar": "وهي المشهورة",
+   "en": "and it is the one famous"
+  },
+  {
+   "s": 2786.6,
+   "e": 2788.9,
+   "ar": "بقرة عيون الموحدين",
+   "en": "as Qurrat 'Uyun al-Muwahhidin."
+  },
+  {
+   "s": 2788.9,
+   "e": 2791.3,
+   "ar": "وقد سماها بهذا",
+   "en": "And his son Shaykh 'Abd al-Latif"
+  },
+  {
+   "s": 2791.3,
+   "e": 2793.1,
+   "ar": "ابنه الشيخ عبداللطيف",
+   "en": "ibn 'Abd al-Rahman gave it this name;"
+  },
+  {
+   "s": 2793.1,
+   "e": 2795.3,
+   "ar": "بن عبد الرحمن لم يسميها بذلك",
+   "en": "Shaykh 'Abd al-Rahman did not name it that,"
+  },
+  {
+   "s": 2795.3,
+   "e": 2796.8,
+   "ar": "الشيخ عبد الرحمن وإنما",
+   "en": "rather"
+  },
+  {
+   "s": 2796.8,
+   "e": 2799.4,
+   "ar": "تلميذه الشيخ عبد اللطيف",
+   "en": "his student Shaykh 'Abd al-Latif,"
+  },
+  {
+   "s": 2799.4,
+   "e": 2800.9,
+   "ar": "رحمه الله",
+   "en": "may Allah have abundant mercy on him, did,"
+  },
+  {
+   "s": 2800.9,
+   "e": 2803.3,
+   "ar": "رحمة واسعة وهي حاشية",
+   "en": "and it is a commentary"
+  },
+  {
+   "s": 2803.3,
+   "e": 2804.0,
+   "ar": "من أنفسي",
+   "en": "among the most precious"
+  },
+  {
+   "s": 2804.0,
+   "e": 2806.3,
+   "ar": "الحواشي على كتاب التوحيد",
+   "en": "commentaries on Kitab al-Tawhid."
+  },
+  {
+   "s": 2806.3,
+   "e": 2808.2,
+   "ar": "أيضا",
+   "en": "Also"
+  },
+  {
+   "s": 2808.2,
+   "e": 2810.6,
+   "ar": "من الشروح المهمة",
+   "en": "among the important explanations"
+  },
+  {
+   "s": 2810.6,
+   "e": 2814.9,
+   "ar": "إبطال التنديد باختصار",
+   "en": "is Ibtal al-Tandid, an abridgment of"
+  },
+  {
+   "s": 2814.9,
+   "e": 2817.1,
+   "ar": "شرح كتاب التوحيد الشيخ حمد",
+   "en": "the explanation of Kitab al-Tawhid, by Shaykh Hamad"
+  },
+  {
+   "s": 2817.1,
+   "e": 2819.2,
+   "ar": "بن عتيق رحمه الله",
+   "en": "ibn 'Atiq, may Allah have mercy on him."
+  },
+  {
+   "s": 2819.2,
+   "e": 2823.6,
+   "ar": "والشيخ حمد",
+   "en": "And Shaykh Hamad,"
+  },
+  {
+   "s": 2823.6,
+   "e": 2824.2,
+   "ar": "رحمه الله",
+   "en": "may Allah have mercy on him,"
+  },
+  {
+   "s": 2824.2,
+   "e": 2827.0,
+   "ar": "من سلاميذ الشيخ عبد الرحمن",
+   "en": "was one of the students of Shaykh 'Abd al-Rahman;"
+  },
+  {
+   "s": 2827.0,
+   "e": 2829.0,
+   "ar": "توفي سنة",
+   "en": "he died in the year"
+  },
+  {
+   "s": 2829.0,
+   "e": 2831.5,
+   "ar": "1300",
+   "en": "1300"
+  },
+  {
+   "s": 2831.5,
+   "e": 2834.9,
+   "ar": "سنة",
+   "en": "and"
+  },
+  {
+   "s": 2834.9,
+   "e": 2836.5,
+   "ar": "31",
+   "en": "something"
+  },
+  {
+   "s": 2836.5,
+   "e": 2837.8,
+   "ar": "و3000",
+   "en": "[the rest of the date is unclear in the audio]."
+  },
+  {
+   "s": 2837.8,
+   "e": 2842.4,
+   "ar": "وكتابه هذا",
+   "en": "And this book of his"
+  },
+  {
+   "s": 2842.4,
+   "e": 2844.2,
+   "ar": "من الشروح الحسنة",
+   "en": "is among the good explanations;"
+  },
+  {
+   "s": 2844.2,
+   "e": 2846.8,
+   "ar": "اختفر فيه التسير",
+   "en": "he abridged al-Taysir in it"
+  },
+  {
+   "s": 2846.8,
+   "e": 2848.4,
+   "ar": "وزاد فيه",
+   "en": "and added to it"
+  },
+  {
+   "s": 2848.4,
+   "e": 2850.2,
+   "ar": "زوائد نفيسة",
+   "en": "precious additions."
+  },
+  {
+   "s": 2850.2,
+   "e": 2852.8,
+   "ar": "ايضا",
+   "en": "Also"
+  },
+  {
+   "s": 2852.8,
+   "e": 2854.2,
+   "ar": "من",
+   "en": "among"
+  },
+  {
+   "s": 2854.2,
+   "e": 2857.3,
+   "ar": "الجهود على هذا الكتاب",
+   "en": "the efforts on this book"
+  },
+  {
+   "s": 2857.3,
+   "e": 2860.5,
+   "ar": "حاشية مختصرة",
+   "en": "is a concise"
+  },
+  {
+   "s": 2860.5,
+   "e": 2862.7,
+   "ar": "ودقيقة جدا",
+   "en": "and very precise marginal commentary"
+  },
+  {
+   "s": 2862.7,
+   "e": 2864.6,
+   "ar": "للشيخ",
+   "en": "by Shaykh"
+  },
+  {
+   "s": 2864.6,
+   "e": 2866.3,
+   "ar": "الدرحمن بن سعدي رحمه الله",
+   "en": "'Abd al-Rahman ibn Sa'di, may Allah have mercy on him,"
+  },
+  {
+   "s": 2866.3,
+   "e": 2868.4,
+   "ar": "المتوسط",
+   "en": "who died"
+  },
+  {
+   "s": 2868.4,
+   "e": 2870.6,
+   "ar": "سنة ستين وسبعين وثاثمائة وألف",
+   "en": "in the year 1376."
+  },
+  {
+   "s": 2870.6,
+   "e": 2872.2,
+   "ar": "سماها",
+   "en": "He called it"
+  },
+  {
+   "s": 2872.2,
+   "e": 2874.5,
+   "ar": "القول السديد",
+   "en": "al-Qawl al-Sadid."
+  },
+  {
+   "s": 2874.5,
+   "e": 2878.3,
+   "ar": "ضمنها رحمه الله غررا",
+   "en": "He included in it, may Allah have mercy on him, gems"
+  },
+  {
+   "s": 2878.3,
+   "e": 2880.3,
+   "ar": "من القواعد",
+   "en": "of rules,"
+  },
+  {
+   "s": 2880.3,
+   "e": 2882.4,
+   "ar": "والأصول والضوابط",
+   "en": "principles and guidelines"
+  },
+  {
+   "s": 2882.4,
+   "e": 2884.7,
+   "ar": "في باب التوحيد",
+   "en": "in the chapter of tawhid."
+  },
+  {
+   "s": 2884.7,
+   "e": 2886.4,
+   "ar": "ولم يستوعب",
+   "en": "And he did not cover"
+  },
+  {
+   "s": 2886.4,
+   "e": 2888.0,
+   "ar": "الكلام على كتاب التوحيد",
+   "en": "the discussion of Kitab al-Tawhid"
+  },
+  {
+   "s": 2888.0,
+   "e": 2890.4,
+   "ar": "كله فربما أغفل الكلام",
+   "en": "entirely, so he may have omitted the discussion"
+  },
+  {
+   "s": 2890.4,
+   "e": 2891.7,
+   "ar": "على بعض",
+   "en": "of some"
+  },
+  {
+   "s": 2891.7,
+   "e": 2893.8,
+   "ar": "أبواب كتاب التوحيد",
+   "en": "chapters of Kitab al-Tawhid."
+  },
+  {
+   "s": 2893.8,
+   "e": 2900.5,
+   "ar": "أيضا من",
+   "en": "Also among"
+  },
+  {
+   "s": 2900.5,
+   "e": 2902.5,
+   "ar": "الشروح",
+   "en": "the explanations"
+  },
+  {
+   "s": 2902.5,
+   "e": 2904.6,
+   "ar": "والحواشي",
+   "en": "and commentaries"
+  },
+  {
+   "s": 2904.6,
+   "e": 2906.6,
+   "ar": "على هذا الكتاب حاشية",
+   "en": "on this book is a commentary,"
+  },
+  {
+   "s": 2906.6,
+   "e": 2907.5,
+   "ar": "نفيسة جدا",
+   "en": "very precious,"
+  },
+  {
+   "s": 2907.5,
+   "e": 2909.6,
+   "ar": "وهي من أهم",
+   "en": "and it is among the most important"
+  },
+  {
+   "s": 2909.6,
+   "e": 2912.1,
+   "ar": "الحواشي",
+   "en": "commentaries:"
+  },
+  {
+   "s": 2912.1,
+   "e": 2914.2,
+   "ar": "حاشية كتاب التوحيد",
+   "en": "the Hashiyah on Kitab al-Tawhid"
+  },
+  {
+   "s": 2914.2,
+   "e": 2916.3,
+   "ar": "للشيخ عبد الرحمن ابن قاسم رحمه الله",
+   "en": "by Shaykh 'Abd al-Rahman ibn Qasim, may Allah have mercy on him,"
+  },
+  {
+   "s": 2916.3,
+   "e": 2917.9,
+   "ar": "توفى سنة",
+   "en": "who died in the year"
+  },
+  {
+   "s": 2917.9,
+   "e": 2919.6,
+   "ar": "1392",
+   "en": "1392."
+  },
+  {
+   "s": 2919.6,
+   "e": 2928.0,
+   "ar": "حاشيته هذه ضمنها شوء ما في شرحي حفيديه",
+   "en": "In this commentary of his he included some of what is in the explanations of the Imam's two grandsons,"
+  },
+  {
+   "s": 2928.0,
+   "e": 2929.6,
+   "ar": "الشيخ سليمان والشيخ عبد الرحمن",
+   "en": "Shaykh Sulayman and Shaykh 'Abd al-Rahman,"
+  },
+  {
+   "s": 2929.6,
+   "e": 2935.6,
+   "ar": "وأيضاً مقتبسه من علم مشايخه",
+   "en": "and also what he drew from the knowledge of his own shaykhs,"
+  },
+  {
+   "s": 2935.6,
+   "e": 2937.5,
+   "ar": "الشيخ عبد الله بن عبد اللطيف",
+   "en": "Shaykh 'Abdullah ibn 'Abd al-Latif"
+  },
+  {
+   "s": 2937.5,
+   "e": 2942.0,
+   "ar": "والشيخ سعد بن حمد بن عتيق",
+   "en": "and Shaykh Sa'd ibn Hamad ibn 'Atiq,"
+  },
+  {
+   "s": 2942.0,
+   "e": 2945.6,
+   "ar": "وأيضاً الشيخ محمد بن إبراهيم",
+   "en": "and also Shaykh Muhammad ibn Ibrahim,"
+  },
+  {
+   "s": 2945.6,
+   "e": 2947.1,
+   "ar": "رحمهم الله",
+   "en": "may Allah have mercy on them,"
+  },
+  {
+   "s": 2947.1,
+   "e": 2949.1,
+   "ar": "وغيرهم من أهل العلم",
+   "en": "and others among the people of knowledge,"
+  },
+  {
+   "s": 2949.1,
+   "e": 2953.3,
+   "ar": "وذلك هذه الحاشية حاشية نفيسة جدا",
+   "en": "and for that reason this commentary is a very precious commentary."
+  },
+  {
+   "s": 2953.3,
+   "e": 2958.1,
+   "ar": "هناك شروح معاصرة",
+   "en": "There are contemporary explanations,"
+  },
+  {
+   "s": 2958.1,
+   "e": 2961.4,
+   "ar": "معناية أهل العلم بهذا الكتاب",
+   "en": "for the care of the people of knowledge for this book"
+  },
+  {
+   "s": 2961.4,
+   "e": 2965.1,
+   "ar": "لم تزل ولله الحمد",
+   "en": "has not ceased, and all praise is for Allah."
+  },
+  {
+   "s": 2965.1,
+   "e": 2968.0,
+   "ar": "من أشهر تلك الشروح المعاصرة",
+   "en": "Among the most famous of those contemporary explanations"
+  },
+  {
+   "s": 2968.0,
+   "e": 2969.9,
+   "ar": "القول المفيد",
+   "en": "is al-Qawl al-Mufid,"
+  },
+  {
+   "s": 2969.9,
+   "e": 2973.5,
+   "ar": "شرح الشيخ محمد بن عثيمين رحمه الله",
+   "en": "the explanation of Shaykh Muhammad ibn 'Uthaymin, may Allah have mercy on him,"
+  },
+  {
+   "s": 2973.5,
+   "e": 2975.5,
+   "ar": "وهو شرح نفيس",
+   "en": "which is a precious explanation"
+  },
+  {
+   "s": 2975.5,
+   "e": 2979.4,
+   "ar": "وفيه تحريرات نافعات",
+   "en": "with beneficial refinements."
+  },
+  {
+   "s": 2979.4,
+   "e": 2984.5,
+   "ar": "كذلك إعامة المستفيد الشيخ صالح",
+   "en": "Likewise I'anat al-Mustafid by Shaykh Salih"
+  },
+  {
+   "s": 2984.5,
+   "e": 2986.3,
+   "ar": "يفوزان حفظه الله",
+   "en": "al-Fawzan, may Allah preserve him,"
+  },
+  {
+   "s": 2986.3,
+   "e": 2990.0,
+   "ar": "وكذلك التمهيد الشيخ صالح",
+   "en": "and likewise al-Tamhid by Shaykh Salih"
+  },
+  {
+   "s": 2990.0,
+   "e": 2991.3,
+   "ar": "أهل الشيخ",
+   "en": "Al al-Shaykh,"
+  },
+  {
+   "s": 2991.3,
+   "e": 2993.7,
+   "ar": "وغيرهم من أهل العلم",
+   "en": "and others among the people of knowledge."
+  },
+  {
+   "s": 2993.7,
+   "e": 2999.8,
+   "ar": "مقصود أن الكتب والمؤلفات والحواشي والدراسات",
+   "en": "The point is that the books, writings, commentaries and studies"
+  },
+  {
+   "s": 2999.8,
+   "e": 3002.4,
+   "ar": "على هذا الكتاب كثيرة",
+   "en": "on this book are many,"
+  },
+  {
+   "s": 3002.4,
+   "e": 3007.9,
+   "ar": "وهي مما يطلعك على أهمية هذا الكتاب",
+   "en": "and they inform you of the importance of this book"
+  },
+  {
+   "s": 3007.9,
+   "e": 3012.5,
+   "ar": "وعلى عظيم النفع الذي حصل به",
+   "en": "and of the great benefit that came about through it."
+  },
+  {
+   "s": 3012.5,
+   "e": 3015.8,
+   "ar": "وقد نفع الله عز وجل بهذا الكتاب",
+   "en": "And Allah, Mighty and Majestic, has benefited many through this book"
+  },
+  {
+   "s": 3015.8,
+   "e": 3018.2,
+   "ar": "وحصل به خير عظيم",
+   "en": "and great good has come about through it."
+  },
+  {
+   "s": 3018.2,
+   "e": 3024.7,
+   "ar": "ومما يستملح ويحسن أن يذكر في هذا المقام",
+   "en": "And among what is pleasant and good to mention on this occasion"
+  },
+  {
+   "s": 3024.7,
+   "e": 3030.3,
+   "ar": "قصة حكاها الشيخ محمد بن إبراهيم رحمه الله",
+   "en": "is a story related by Shaykh Muhammad ibn Ibrahim, may Allah have mercy on him,"
+  },
+  {
+   "s": 3030.3,
+   "e": 3032.4,
+   "ar": "وهي موجودة في فتاوي الشيخ",
+   "en": "and it is found in the Shaykh's fatwas,"
+  },
+  {
+   "s": 3032.4,
+   "e": 3036.3,
+   "ar": "الجزء الأول في صحيفة 75 من فتاوي",
+   "en": "volume one, page 75 of the fatwas."
+  },
+  {
+   "s": 3036.3,
+   "e": 3050.9,
+   "ar": "قصة حكاها الشيخ عن أحد أهل العلم",
+   "en": "A story the Shaykh related about one of the people of knowledge"
+  },
+  {
+   "s": 3050.9,
+   "e": 3055.7,
+   "ar": "من أهل نجد واسمه عبد الرحمن البكري",
+   "en": "from the people of Najd, whose name was 'Abd al-Rahman al-Bakri."
+  },
+  {
+   "s": 3055.7,
+   "e": 3058.7,
+   "ar": "ذكر الشيخ أنه من تلاميذ عمه",
+   "en": "The Shaykh mentioned that he was one of the students of his uncle,"
+  },
+  {
+   "s": 3058.7,
+   "e": 3060.2,
+   "ar": "الشيخ عبد الله بن عبد اللطيف",
+   "en": "Shaykh 'Abdullah ibn 'Abd al-Latif,"
+  },
+  {
+   "s": 3060.2,
+   "e": 3064.9,
+   "ar": "وهو أنه كان يطلب العلم في نجد",
+   "en": "and that he was seeking knowledge in Najd,"
+  },
+  {
+   "s": 3064.9,
+   "e": 3068.7,
+   "ar": "ثم رأى أن يدعو إلى التوحيد في عمان",
+   "en": "then he saw fit to call to tawhid in Oman,"
+  },
+  {
+   "s": 3068.7,
+   "e": 3073.0,
+   "ar": "فذهب إلى هناك وفتتح مدرسة يعلم فيها التوحيد",
+   "en": "so he went there and opened a school in which he taught tawhid."
+  },
+  {
+   "s": 3073.0,
+   "e": 3078.2,
+   "ar": "كما أن له تجارة كان إذا قل المال في يده",
+   "en": "He also had a trade, and whenever the money in his hand ran low,"
+  },
+  {
+   "s": 3078.2,
+   "e": 3087.3,
+   "ar": "أخذ تجارة أو بضائع من بعض أهل تلك المناطق",
+   "en": "he would take goods or merchandise from some of the people of those areas"
+  },
+  {
+   "s": 3087.3,
+   "e": 3094.3,
+   "ar": "ورحل إلى الهند لكي يحصل مالا ثم يعود ربما جرسا نصف سنة هناك",
+   "en": "and travel to India to earn money and then return, perhaps staying there half a year."
+  },
+  {
+   "s": 3094.3,
+   "e": 3096.4,
+   "ar": "المقصود يقول",
+   "en": "The point is, he says,"
+  },
+  {
+   "s": 3096.4,
+   "e": 3099.0,
+   "ar": "كان بجوار الدكان",
+   "en": "that next to the shop"
+  },
+  {
+   "s": 3099.0,
+   "e": 3100.7,
+   "ar": "الذي كان يتاجر فيه",
+   "en": "in which he traded"
+  },
+  {
+   "s": 3100.7,
+   "e": 3103.7,
+   "ar": "عالم هندي",
+   "en": "there was an Indian scholar"
+  },
+  {
+   "s": 3103.7,
+   "e": 3105.5,
+   "ar": "له تلاميذ",
+   "en": "who had students,"
+  },
+  {
+   "s": 3105.5,
+   "e": 3109.0,
+   "ar": "وكان كلما ختم الدرس",
+   "en": "and whenever he finished a lesson,"
+  },
+  {
+   "s": 3109.0,
+   "e": 3110.9,
+   "ar": "دعا",
+   "en": "he would pray"
+  },
+  {
+   "s": 3110.9,
+   "e": 3114.0,
+   "ar": "على محمد بن عبد الوحاب",
+   "en": "against Muhammad ibn 'Abd al-Wahhab,"
+  },
+  {
+   "s": 3114.0,
+   "e": 3115.8,
+   "ar": "وسبه ولعنه",
+   "en": "insult him and curse him,"
+  },
+  {
+   "s": 3115.8,
+   "e": 3117.0,
+   "ar": "وهم يؤمنون",
+   "en": "and they would say amen."
+  },
+  {
+   "s": 3117.0,
+   "e": 3119.2,
+   "ar": "يقول فأهم",
+   "en": "He says that this"
+  },
+  {
+   "s": 3119.2,
+   "e": 3120.6,
+   "ar": "هذا الشيخ",
+   "en": "Shaykh,"
+  },
+  {
+   "s": 3120.6,
+   "e": 3122.0,
+   "ar": "الشيخ عبد الرحمن البكري",
+   "en": "Shaykh 'Abd al-Rahman al-Bakri,"
+  },
+  {
+   "s": 3122.0,
+   "e": 3123.3,
+   "ar": "أهمه ذلك",
+   "en": "was troubled by that."
+  },
+  {
+   "s": 3123.3,
+   "e": 3128.6,
+   "ar": "وكان هذا الشيش يمر به إذا انتهى من الدرس",
+   "en": "And this scholar would pass by him when he finished the lesson"
+  },
+  {
+   "s": 3128.6,
+   "e": 3130.9,
+   "ar": "ويقول له أن أعرف العربية",
+   "en": "and say to him, \"I know Arabic"
+  },
+  {
+   "s": 3130.9,
+   "e": 3133.5,
+   "ar": "وأحب أن أسمعها من أهلها",
+   "en": "and I like to hear it from its people.\""
+  },
+  {
+   "s": 3133.5,
+   "e": 3136.9,
+   "ar": "يقول فكنت أضيفه وأعطيه ماء باردة",
+   "en": "He says, \"So I would host him and give him cold water.\""
+  },
+  {
+   "s": 3136.9,
+   "e": 3142.7,
+   "ar": "فاهتدى إلى أن أخذ كتاب التوحيد",
+   "en": "Then he thought of taking a copy of Kitab al-Tawhid"
+  },
+  {
+   "s": 3142.7,
+   "e": 3147.2,
+   "ar": "وأزال غلافه عنه حتى لا يعرف المؤلف",
+   "en": "and removing its cover so the author would not be known,"
+  },
+  {
+   "s": 3147.2,
+   "e": 3150.4,
+   "ar": "ووضعه على رفع عنده",
+   "en": "and put it on a shelf of his."
+  },
+  {
+   "s": 3150.4,
+   "e": 3156.9,
+   "ar": "ثم لما جاءه هذا الشيخ استأذنه في أن يحضر له بطيخة",
+   "en": "Then when this scholar came to him, he asked his permission to bring him a watermelon,"
+  },
+  {
+   "s": 3156.9,
+   "e": 3165.7,
+   "ar": "فتركه ولما عاد إليه وجد أن هذا الشيخ قد مد يده إلى هذا الكتاب",
+   "en": "and he left him, and when he came back he found that this scholar had reached out his hand to this book"
+  },
+  {
+   "s": 3165.7,
+   "e": 3167.1,
+   "ar": "وآخذ ينظر فيه",
+   "en": "and was looking through it."
+  },
+  {
+   "s": 3167.1,
+   "e": 3172.1,
+   "ar": "فلما رجع سأله قال لمن هذا الكتاب",
+   "en": "When he returned he asked him, \"Whose is this book?"
+  },
+  {
+   "s": 3172.1,
+   "e": 3175.4,
+   "ar": "فإن فيه نفس البخاري",
+   "en": "For in it is the style of al-Bukhari"
+  },
+  {
+   "s": 3175.4,
+   "e": 3178.7,
+   "ar": "والصدق رحمه الله",
+   "en": "and the truthful, may Allah have mercy on him."
+  },
+  {
+   "s": 3178.7,
+   "e": 3180.5,
+   "ar": "هذا الكتاب فيه شبه كبير",
+   "en": "This book has a great resemblance"
+  },
+  {
+   "s": 3180.5,
+   "e": 3186.8,
+   "ar": "بما بوابه البخاري رحمه الله في صحيح",
+   "en": "to the chapter headings of al-Bukhari, may Allah have mercy on him, in the Sahih.\""
+  },
+  {
+   "s": 3186.8,
+   "e": 3194.8,
+   "ar": "المقصود أن الشيخ عبد الرحمن أظهر جهله بهذا المؤلف",
+   "en": "The point is that Shaykh 'Abd al-Rahman pretended ignorance of this author"
+  },
+  {
+   "s": 3194.8,
+   "e": 3199.8,
+   "ar": "ودعاه إلى أن يذهب إلى أحد الأشخاص",
+   "en": "and invited him to go to one of the people,"
+  },
+  {
+   "s": 3199.8,
+   "e": 3203.6,
+   "ar": "يبدو أنه من أهل التوخيد عنده مكتبة",
+   "en": "who it seems was one of the people of tawhid and had a library."
+  },
+  {
+   "s": 3203.6,
+   "e": 3211.2,
+   "ar": "وذكر الشيخ المحمد أنهما ذهب إلى هذا الرجل",
+   "en": "And Shaykh Muhammad mentioned that the two went to this man,"
+  },
+  {
+   "s": 3211.2,
+   "e": 3216.3,
+   "ar": "وأعطاه الكتاب وقال لمن هذا الكتاب فإن الشيخ يسأل عن مؤلفه",
+   "en": "and he gave him the book and said, \"Whose is this book? The Shaykh is asking about its author.\""
+  },
+  {
+   "s": 3216.3,
+   "e": 3221.5,
+   "ar": "ففهم صاحب المكتبة الأمر ودعا بمجموعة التوحيد",
+   "en": "So the owner of the library understood the matter and called for the collection of tawhid works,"
+  },
+  {
+   "s": 3221.5,
+   "e": 3228.6,
+   "ar": "وقارن بين الكتابين وقال هذا هو كتاب التوحيد للشيخ محمد بن عبد الوهاب",
+   "en": "compared between the two books and said, \"This is Kitab al-Tawhid by Shaykh Muhammad ibn 'Abd al-Wahhab.\""
+  },
+  {
+   "s": 3228.6,
+   "e": 3232.9,
+   "ar": "يقول الشيخ فصرخ الرجل مغضبا",
+   "en": "The Shaykh says that the man cried out in anger,"
+  },
+  {
+   "s": 3232.9,
+   "e": 3235.3,
+   "ar": "فقال محمد بن عبد الوهاب الكافر",
+   "en": "saying, \"Muhammad ibn 'Abd al-Wahhab, the disbeliever!\""
+  },
+  {
+   "s": 3235.3,
+   "e": 3238.6,
+   "ar": "ثم إنه",
+   "en": "Then"
+  },
+  {
+   "s": 3238.6,
+   "e": 3241.3,
+   "ar": "توقف وقفة",
+   "en": "he paused for a moment"
+  },
+  {
+   "s": 3241.3,
+   "e": 3243.9,
+   "ar": "وتأمل",
+   "en": "and reflected"
+  },
+  {
+   "s": 3243.9,
+   "e": 3245.6,
+   "ar": "في شأنه",
+   "en": "on his case,"
+  },
+  {
+   "s": 3245.6,
+   "e": 3247.3,
+   "ar": "ثم قال إن كان هذا الكتاب",
+   "en": "then said, \"If this book"
+  },
+  {
+   "s": 3247.3,
+   "e": 3249.0,
+   "ar": "لمحمد بن عبد الوهاب",
+   "en": "is by Muhammad ibn 'Abd al-Wahhab,"
+  },
+  {
+   "s": 3249.0,
+   "e": 3250.3,
+   "ar": "فقد ظلمناه",
+   "en": "then we have wronged him.\""
+  },
+  {
+   "s": 3250.3,
+   "e": 3253.8,
+   "ar": "وكان أنهد الله",
+   "en": "And Allah guided"
+  },
+  {
+   "s": 3253.8,
+   "e": 3255.8,
+   "ar": "هذا الشيخ إلى دعوة التوحيد",
+   "en": "this Shaykh to the call of tawhid"
+  },
+  {
+   "s": 3255.8,
+   "e": 3256.5,
+   "ar": "بعد ذلك",
+   "en": "after that,"
+  },
+  {
+   "s": 3256.5,
+   "e": 3260.2,
+   "ar": "وأصبح كما يذكر الشيخ محمد بن ابراهيم",
+   "en": "and he became, as Shaykh Muhammad ibn Ibrahim"
+  },
+  {
+   "s": 3260.2,
+   "e": 3260.8,
+   "ar": "رحمه الله",
+   "en": "may Allah have mercy on him, mentions,"
+  },
+  {
+   "s": 3260.8,
+   "e": 3263.9,
+   "ar": "أنه يدعو للشيخ محمد",
+   "en": "someone who prays for Shaykh Muhammad"
+  },
+  {
+   "s": 3263.9,
+   "e": 3265.7,
+   "ar": "بعد أن يفرغ",
+   "en": "after finishing"
+  },
+  {
+   "s": 3265.7,
+   "e": 3268.1,
+   "ar": "من درسه",
+   "en": "his lesson,"
+  },
+  {
+   "s": 3268.1,
+   "e": 3269.9,
+   "ar": "بعد أن كان يدعو على الشيخ",
+   "en": "after he used to pray against the Shaykh."
+  },
+  {
+   "s": 3269.9,
+   "e": 3271.3,
+   "ar": "وصار",
+   "en": "And the students of this Shaykh"
+  },
+  {
+   "s": 3271.3,
+   "e": 3273.5,
+   "ar": "تلاميذ هذا الشيخ",
+   "en": "became"
+  },
+  {
+   "s": 3273.5,
+   "e": 3275.2,
+   "ar": "دعاة إلى التوحيد",
+   "en": "callers to tawhid"
+  },
+  {
+   "s": 3275.2,
+   "e": 3277.6,
+   "ar": "في نواحي الهند",
+   "en": "in the regions of India."
+  },
+  {
+   "s": 3277.6,
+   "e": 3279.2,
+   "ar": "وهذا",
+   "en": "And this"
+  },
+  {
+   "s": 3279.2,
+   "e": 3281.7,
+   "ar": "من توفيق الله",
+   "en": "is from the success granted by Allah,"
+  },
+  {
+   "s": 3281.7,
+   "e": 3282.4,
+   "ar": "عز وجل",
+   "en": "Mighty and Majestic,"
+  },
+  {
+   "s": 3282.4,
+   "e": 3284.5,
+   "ar": "وإنعامه",
+   "en": "and His favor"
+  },
+  {
+   "s": 3284.5,
+   "e": 3286.5,
+   "ar": "على هذا الإمام",
+   "en": "upon this Imam"
+  },
+  {
+   "s": 3286.5,
+   "e": 3289.4,
+   "ar": "وعلى دعوة التوحيد",
+   "en": "and upon the call of tawhid."
+  },
+  {
+   "s": 3289.4,
+   "e": 3292.0,
+   "ar": "لعلنا نكتفي بهذا القدر",
+   "en": "Perhaps we can suffice with this much,"
+  },
+  {
+   "s": 3292.0,
+   "e": 3295.6,
+   "ar": "ولنا موعد إن شاء الله في الدرس القادم",
+   "en": "and we have an appointment, Allah willing, at the next lesson"
+  },
+  {
+   "s": 3295.6,
+   "e": 3300.3,
+   "ar": "لنبدأ دراسة الباب الأول من أبواب هذا الكتاب",
+   "en": "to begin studying the first chapter of the chapters of this book."
+  },
+  {
+   "s": 3300.3,
+   "e": 3301.9,
+   "ar": "فقن الله وإياكم",
+   "en": "So may Allah grant success to us and you,"
+  },
+  {
+   "s": 3301.9,
+   "e": 3303.5,
+   "ar": "يسدد خطايا وخطاكم",
+   "en": "set right our words and our steps,"
+  },
+  {
+   "s": 3303.5,
+   "e": 3306.9,
+   "ar": "وصلى الله وسلم ومبارك العبده ورسوله نبينا محمد",
+   "en": "and may Allah send blessings and peace upon His servant and Messenger, our Prophet Muhammad."
+  }
+ ]
+}
