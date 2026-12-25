@@ -1,0 +1,4440 @@
+{
+ "id": "98oQbZUiTts",
+ "title": "Kitab al-Tawhid – Lesson 2 – Sh. Salih Sindi",
+ "segments": [
+  {
+   "s": 0.1,
+   "e": 35.1,
+   "ar": "الحمد لله رب العالمين. وصلى الله وسلم وبرك على عده ورسوله نبينا محمد وعلى آله وأصحابه وأتباعه بإحسان. وبعد فقد قال الإمام المجدد الشيخ محمد بن عبد الوهب رحمه الله في اكتاح كتابه الذي نحن بصدد مدارسته. قال رحمه الله بسم الله",
+   "en": "All praise is for Allah, Lord of the worlds. May Allah send blessings, peace and grace upon His servant and Messenger, our Prophet Muhammad, and upon his family, his companions and those who follow them in excellence. To proceed: the Imam, the reviver, Shaykh Muhammad ibn 'Abd al-Wahhab, may Allah have mercy on him, said at the opening of his book that we are in the course of studying. He, may Allah have mercy on him, said: \"In the name of Allah,"
+  },
+  {
+   "s": 35.1,
+   "e": 36.2,
+   "ar": "الله الرحمن الرحيم",
+   "en": "the Most Gracious, the Most Merciful.\""
+  },
+  {
+   "s": 36.2,
+   "e": 38.2,
+   "ar": "كتاب التوحيد",
+   "en": "Kitab al-Tawhid."
+  },
+  {
+   "s": 38.2,
+   "e": 42.1,
+   "ar": "بدأ المصنف رحمه الله",
+   "en": "The author, may Allah have mercy on him,"
+  },
+  {
+   "s": 42.1,
+   "e": 44.1,
+   "ar": "كتابه",
+   "en": "began his book"
+  },
+  {
+   "s": 44.1,
+   "e": 45.4,
+   "ar": "بالبسملة",
+   "en": "with the basmalah,"
+  },
+  {
+   "s": 45.4,
+   "e": 47.7,
+   "ar": "جريا",
+   "en": "following"
+  },
+  {
+   "s": 47.7,
+   "e": 49.8,
+   "ar": "على عادة",
+   "en": "the custom"
+  },
+  {
+   "s": 49.8,
+   "e": 52.7,
+   "ar": "أهل العلم في افتتاح",
+   "en": "of the people of knowledge in opening"
+  },
+  {
+   "s": 52.7,
+   "e": 53.6,
+   "ar": "التصنيف",
+   "en": "written works"
+  },
+  {
+   "s": 53.6,
+   "e": 55.5,
+   "ar": "بالبسملة",
+   "en": "with the basmalah."
+  },
+  {
+   "s": 55.5,
+   "e": 58.6,
+   "ar": "قد قال الحافظ ابن حجر",
+   "en": "Al-Hafiz Ibn Hajar,"
+  },
+  {
+   "s": 58.6,
+   "e": 59.4,
+   "ar": "رحمه الله",
+   "en": "may Allah have mercy on him,"
+  },
+  {
+   "s": 59.4,
+   "e": 62.7,
+   "ar": "في أوائل فتح الباري",
+   "en": "said at the beginning of Fath al-Bari:"
+  },
+  {
+   "s": 62.7,
+   "e": 65.2,
+   "ar": "وقد استقر",
+   "en": "\"The practice of authors"
+  },
+  {
+   "s": 65.2,
+   "e": 66.6,
+   "ar": "عمل المصنفين",
+   "en": "has become established"
+  },
+  {
+   "s": 66.6,
+   "e": 71.4,
+   "ar": "على افتتاح كتب العلم بالبسملة",
+   "en": "of opening books of knowledge with the basmalah.\""
+  },
+  {
+   "s": 71.4,
+   "e": 78.3,
+   "ar": "وهذا عمل كثير من المتقدمين",
+   "en": "And this is the practice of many of the earlier scholars,"
+  },
+  {
+   "s": 78.3,
+   "e": 84.1,
+   "ar": "وربما أقول جميع المتأخرين",
+   "en": "and perhaps I could say all of the later ones,"
+  },
+  {
+   "s": 84.1,
+   "e": 90.0,
+   "ar": "كما تلحظه في موطأ مالك",
+   "en": "as you notice in the Muwatta' of Malik,"
+  },
+  {
+   "s": 90.0,
+   "e": 91.4,
+   "ar": "مصنف عبد الرزاق",
+   "en": "the Musannaf of 'Abd al-Razzaq,"
+  },
+  {
+   "s": 91.4,
+   "e": 93.2,
+   "ar": "بصريغي البخاري",
+   "en": "the Sahih of al-Bukhari,"
+  },
+  {
+   "s": 93.2,
+   "e": 94.8,
+   "ar": "مصند أحمد",
+   "en": "the Musnad of Ahmad,"
+  },
+  {
+   "s": 94.8,
+   "e": 96.3,
+   "ar": "أبي داود",
+   "en": "Abu Dawud,"
+  },
+  {
+   "s": 96.3,
+   "e": 99.0,
+   "ar": "وغيرهم كثير من أهل العلم",
+   "en": "and many others among the people of knowledge:"
+  },
+  {
+   "s": 99.0,
+   "e": 103.2,
+   "ar": "افتتخوا كتبهم المصنفة في العلم",
+   "en": "they opened their works compiled in knowledge"
+  },
+  {
+   "s": 103.2,
+   "e": 104.5,
+   "ar": "بالبسملة",
+   "en": "with the basmalah."
+  },
+  {
+   "s": 104.5,
+   "e": 110.8,
+   "ar": "وهذا منهم تأثن بكتاب الله العزيز",
+   "en": "And in this they were following the example of the Book of Allah, the Mighty,"
+  },
+  {
+   "s": 110.8,
+   "e": 116.0,
+   "ar": "ثم بسنة رسول الله صلى الله عليه وسلم",
+   "en": "and then the Sunnah of the Messenger of Allah, peace and blessings be upon him,"
+  },
+  {
+   "s": 116.0,
+   "e": 119.3,
+   "ar": "فإنه عليه الصلاة والسلام",
+   "en": "for he, upon him be blessings and peace,"
+  },
+  {
+   "s": 119.3,
+   "e": 125.3,
+   "ar": "كان يفتتف رسائله بالبسملة",
+   "en": "used to open his letters with the basmalah,"
+  },
+  {
+   "s": 125.3,
+   "e": 128.5,
+   "ar": "كما ثبت هذا في الصحيحين",
+   "en": "as is established in the two Sahihs,"
+  },
+  {
+   "s": 128.5,
+   "e": 131.0,
+   "ar": "الحديث ابن عباس عن أبي سفيان",
+   "en": "in the hadith of Ibn 'Abbas from Abu Sufyan,"
+  },
+  {
+   "s": 131.0,
+   "e": 133.1,
+   "ar": "رضي الله عنهم",
+   "en": "may Allah be pleased with them,"
+  },
+  {
+   "s": 133.1,
+   "e": 136.3,
+   "ar": "في كتابه عليه الصلاة والسلام",
+   "en": "in his letter, upon him be blessings and peace,"
+  },
+  {
+   "s": 136.3,
+   "e": 137.6,
+   "ar": "إله رقل",
+   "en": "to Heraclius."
+  },
+  {
+   "s": 137.6,
+   "e": 141.9,
+   "ar": "وكما ثبت في الصحيحين أيضا من حديث البراء",
+   "en": "And as is also established in the two Sahihs from the hadith of al-Bara',"
+  },
+  {
+   "s": 141.9,
+   "e": 148.3,
+   "ar": "في كتابة العقد",
+   "en": "in the writing of the treaty"
+  },
+  {
+   "s": 148.3,
+   "e": 150.6,
+   "ar": "الذي كان يوم الحديبية",
+   "en": "that took place on the day of al-Hudaybiyyah."
+  },
+  {
+   "s": 150.6,
+   "e": 154.1,
+   "ar": "فدل هذا على أن الأمور المهمة",
+   "en": "So this indicates that important matters,"
+  },
+  {
+   "s": 154.1,
+   "e": 154.7,
+   "ar": "كالعقود",
+   "en": "such as contracts,"
+  },
+  {
+   "s": 154.7,
+   "e": 158.2,
+   "ar": "تفتتح بالبسملة",
+   "en": "are opened with the basmalah,"
+  },
+  {
+   "s": 158.2,
+   "e": 161.0,
+   "ar": "أيضا كما",
+   "en": "also, as"
+  },
+  {
+   "s": 161.0,
+   "e": 163.1,
+   "ar": "ثبت في البخاري وغيره",
+   "en": "is established in al-Bukhari and elsewhere"
+  },
+  {
+   "s": 163.1,
+   "e": 167.7,
+   "ar": "أن أبا بكر",
+   "en": "that Abu Bakr,"
+  },
+  {
+   "s": 167.7,
+   "e": 169.7,
+   "ar": "رضي الله عنه",
+   "en": "may Allah be pleased with him,"
+  },
+  {
+   "s": 169.7,
+   "e": 171.2,
+   "ar": "أرسل أو بعث",
+   "en": "sent"
+  },
+  {
+   "s": 171.2,
+   "e": 173.0,
+   "ar": "أنسا إلى البحرين",
+   "en": "Anas to Bahrain"
+  },
+  {
+   "s": 173.0,
+   "e": 177.7,
+   "ar": "وبعث معه",
+   "en": "and sent with him"
+  },
+  {
+   "s": 177.7,
+   "e": 179.2,
+   "ar": "كتاب",
+   "en": "the document"
+  },
+  {
+   "s": 179.2,
+   "e": 180.9,
+   "ar": "الصدقات",
+   "en": "of the zakah regulations,"
+  },
+  {
+   "s": 180.9,
+   "e": 184.1,
+   "ar": "وافتتحه بالبسملة",
+   "en": "and opened it with the basmalah."
+  },
+  {
+   "s": 184.1,
+   "e": 186.2,
+   "ar": "ذل هذا أيضا",
+   "en": "This also indicates"
+  },
+  {
+   "s": 186.2,
+   "e": 187.3,
+   "ar": "على أن كتب العلم",
+   "en": "that books of knowledge"
+  },
+  {
+   "s": 187.3,
+   "e": 189.8,
+   "ar": "تفتتح بالبسملة",
+   "en": "are opened with the basmalah."
+  },
+  {
+   "s": 189.8,
+   "e": 192.7,
+   "ar": "وقد يقال أيضا",
+   "en": "And it may also be said"
+  },
+  {
+   "s": 192.7,
+   "e": 195.6,
+   "ar": "إن هذا من سنة الأنبياء",
+   "en": "that this is from the practice of the prophets,"
+  },
+  {
+   "s": 195.6,
+   "e": 200.7,
+   "ar": "فسليمان عليه الصلاة والسلام",
+   "en": "for Sulayman, upon him be blessings and peace,"
+  },
+  {
+   "s": 200.7,
+   "e": 204.6,
+   "ar": "افتتح كتابه إلى بلقيس بالبسملة",
+   "en": "opened his letter to Bilqis with the basmalah:"
+  },
+  {
+   "s": 204.6,
+   "e": 206.6,
+   "ar": "إنه من سليمان",
+   "en": "\"Indeed, it is from Sulayman,"
+  },
+  {
+   "s": 206.6,
+   "e": 209.5,
+   "ar": "وإنه بسم الله الرحمن الرحيم",
+   "en": "and indeed, it is: 'In the name of Allah, the Most Gracious, the Most Merciful."
+  },
+  {
+   "s": 209.5,
+   "e": 210.8,
+   "ar": "ألا تعلوا عليه",
+   "en": "Do not be haughty toward me.'\""
+  },
+  {
+   "s": 210.8,
+   "e": 216.3,
+   "ar": "المقصود أن المؤلف رحمه الله",
+   "en": "The point is that the author, may Allah have mercy on him,"
+  },
+  {
+   "s": 216.3,
+   "e": 221.7,
+   "ar": "افتتع كتابه بما جرى عليه أهل العلم",
+   "en": "opened his book with what the people of knowledge have practiced,"
+  },
+  {
+   "s": 221.7,
+   "e": 225.4,
+   "ar": "وللأسباب التي ذكرت",
+   "en": "and for the reasons mentioned."
+  },
+  {
+   "s": 225.4,
+   "e": 231.5,
+   "ar": "البسملة بسم الله الرحمن الرحيم",
+   "en": "The basmalah, \"In the name of Allah, the Most Gracious, the Most Merciful.\""
+  },
+  {
+   "s": 231.5,
+   "e": 239.9,
+   "ar": "اتفق أهل العلم على أن الجارة والمجرورة ها هنا",
+   "en": "The people of knowledge agree that the preposition and its object here,"
+  },
+  {
+   "s": 239.9,
+   "e": 244.1,
+   "ar": "بسم الله متعلق بمحذوف",
+   "en": "\"in the name of Allah,\" are connected to an omitted word,"
+  },
+  {
+   "s": 244.1,
+   "e": 249.9,
+   "ar": "واختلفوا اختلافا طويلا في هذا المحذوف",
+   "en": "and they differ at length over this omitted word:"
+  },
+  {
+   "s": 249.9,
+   "e": 253.2,
+   "ar": "أهو اسم أو فعل",
+   "en": "is it a noun or a verb,"
+  },
+  {
+   "s": 253.2,
+   "e": 257.6,
+   "ar": "وهل هو متقدم أو متأخر",
+   "en": "and is it placed before or after?"
+  },
+  {
+   "s": 257.6,
+   "e": 261.3,
+   "ar": "خلاف طويل في هذا الباب والأمر فيه قريب",
+   "en": "There is a long disagreement on this subject, and the matter is close."
+  },
+  {
+   "s": 261.3,
+   "e": 271.2,
+   "ar": "وبالاسم والفعل جاء كتاب الله عز وجل",
+   "en": "And the Book of Allah, Mighty and Majestic, has come with both noun and verb."
+  },
+  {
+   "s": 271.2,
+   "e": 275.5,
+   "ar": "فقال الله سبحانه اقرأ باسم ربك",
+   "en": "Allah, Glorified, said: \"Recite in the name of your Lord,\""
+  },
+  {
+   "s": 275.5,
+   "e": 279.0,
+   "ar": "وقال سبحانه باسم الله نجريها",
+   "en": "and He, Glorified, said: \"In the name of Allah is its course.\""
+  },
+  {
+   "s": 279.0,
+   "e": 282.3,
+   "ar": "وأكثر المتأخرين",
+   "en": "And most of the later scholars,"
+  },
+  {
+   "s": 282.3,
+   "e": 284.1,
+   "ar": "ولعله الأقرب",
+   "en": "and it may be the closer view,"
+  },
+  {
+   "s": 284.1,
+   "e": 285.1,
+   "ar": "والله أعلم",
+   "en": "and Allah knows best,"
+  },
+  {
+   "s": 285.1,
+   "e": 288.0,
+   "ar": "أنه يقدر المحذوف",
+   "en": "hold that the omitted word is estimated"
+  },
+  {
+   "s": 288.0,
+   "e": 289.6,
+   "ar": "فعلا",
+   "en": "as a verb,"
+  },
+  {
+   "s": 289.6,
+   "e": 292.4,
+   "ar": "خاصا متأخرا",
+   "en": "specific and placed after."
+  },
+  {
+   "s": 292.4,
+   "e": 295.4,
+   "ar": "أما كونه فعلا",
+   "en": "As for its being a verb,"
+  },
+  {
+   "s": 295.4,
+   "e": 297.1,
+   "ar": "فلأن",
+   "en": "it is because"
+  },
+  {
+   "s": 297.1,
+   "e": 299.6,
+   "ar": "الأصل في العمل",
+   "en": "the basic principle in governing"
+  },
+  {
+   "s": 299.6,
+   "e": 301.2,
+   "ar": "للأفعال",
+   "en": "belongs to verbs."
+  },
+  {
+   "s": 301.2,
+   "e": 305.4,
+   "ar": "وأما كونه",
+   "en": "And as for its being"
+  },
+  {
+   "s": 305.4,
+   "e": 306.3,
+   "ar": "خاصا",
+   "en": "specific,"
+  },
+  {
+   "s": 306.3,
+   "e": 308.6,
+   "ar": "وليس كما يقول",
+   "en": "and not as"
+  },
+  {
+   "s": 308.6,
+   "e": 310.0,
+   "ar": "بعض أهل العلم",
+   "en": "some of the people of knowledge say,"
+  },
+  {
+   "s": 310.0,
+   "e": 312.2,
+   "ar": "بسم الله أبتدئ",
+   "en": "\"In the name of Allah I begin,\""
+  },
+  {
+   "s": 312.2,
+   "e": 316.8,
+   "ar": "الأولى أن يكون فعلا خاصا",
+   "en": "it is better that it be a specific verb:"
+  },
+  {
+   "s": 316.8,
+   "e": 319.1,
+   "ar": "بسم الله أقرأ",
+   "en": "\"In the name of Allah I read,\""
+  },
+  {
+   "s": 319.1,
+   "e": 320.6,
+   "ar": "بسم الله آكل",
+   "en": "\"In the name of Allah I eat,\""
+  },
+  {
+   "s": 320.6,
+   "e": 322.1,
+   "ar": "بسم الله أشرب",
+   "en": "\"In the name of Allah I drink.\""
+  },
+  {
+   "s": 322.1,
+   "e": 325.1,
+   "ar": "ونبى على لطيفة هنا",
+   "en": "And here Shaykh al-Islam Ibn Taymiyyah, may Allah have mercy on him,"
+  },
+  {
+   "s": 325.1,
+   "e": 328.5,
+   "ar": "شيخ الإسلام ابن تيمير رحمه الله",
+   "en": "pointed out a subtle point,"
+  },
+  {
+   "s": 328.5,
+   "e": 334.5,
+   "ar": "وهي أن هذا المستعين",
+   "en": "which is that this person seeking help"
+  },
+  {
+   "s": 334.5,
+   "e": 337.1,
+   "ar": "وهذا الذاكر بسم الله",
+   "en": "and this person mentioning \"in the name of Allah\""
+  },
+  {
+   "s": 337.1,
+   "e": 344.8,
+   "ar": "يتبرك باسم الله في عمله كله لا في ابتداء الفعل فقط",
+   "en": "seeks blessing by the name of Allah in the whole of his action, not only at the start of the act."
+  },
+  {
+   "s": 344.8,
+   "e": 347.0,
+   "ar": "لاحظت معي",
+   "en": "Notice with me:"
+  },
+  {
+   "s": 347.0,
+   "e": 350.2,
+   "ar": "لما تقول باسم الله آكل",
+   "en": "when you say \"In the name of Allah I eat,\""
+  },
+  {
+   "s": 350.2,
+   "e": 357.9,
+   "ar": "يعني أسبعين بالله وأتبرك باسمه في أكل كله وليس في الابتداء فقط",
+   "en": "it means: I seek Allah's help and seek blessing through His name in all of my eating, not only at the beginning."
+  },
+  {
+   "s": 357.9,
+   "e": 361.2,
+   "ar": "وأما كونه متأخرا",
+   "en": "As for its being placed after,"
+  },
+  {
+   "s": 361.2,
+   "e": 370.9,
+   "ar": "فقد ذكر كثير من أهل العلم أن في هذا مراعاة للأدب مع الله عز وجل",
+   "en": "many of the people of knowledge mentioned that in this there is observance of proper manners with Allah, Mighty and Majestic,"
+  },
+  {
+   "s": 370.9,
+   "e": 380.8,
+   "ar": "لا سيما والإنسان راغب إليه جل وعلا أن يعينه وأن يبارك له في فعله",
+   "en": "especially as the person is turning in desire to Him, Majestic and Exalted, that He help him and bless his action,"
+  },
+  {
+   "s": 380.8,
+   "e": 384.0,
+   "ar": "فناسب أن يكون التقديم له",
+   "en": "so it is fitting that precedence be given to Him."
+  },
+  {
+   "s": 384.0,
+   "e": 392.2,
+   "ar": "والباءها هنا اختلف فيها",
+   "en": "And the \"bi\" here is disputed."
+  },
+  {
+   "s": 392.2,
+   "e": 394.7,
+   "ar": "فقيل هي للمصاحبة",
+   "en": "It is said that it is for accompaniment,"
+  },
+  {
+   "s": 394.7,
+   "e": 397.5,
+   "ar": "فقيل هي للاستعانة",
+   "en": "and it is said that it is for seeking help,"
+  },
+  {
+   "s": 397.5,
+   "e": 402.4,
+   "ar": "وقيل غير ذلك والأقرب أنها للاستعانة",
+   "en": "and other views are said, and the closer one is that it is for seeking help."
+  },
+  {
+   "s": 402.4,
+   "e": 408.0,
+   "ar": "وعليه فيكون التقدير في كلام المؤلف",
+   "en": "On that basis the estimate in the author's words is:"
+  },
+  {
+   "s": 408.0,
+   "e": 414.9,
+   "ar": "بسم الله أؤلف هذا الكتاب",
+   "en": "\"In the name of Allah I write this book,"
+  },
+  {
+   "s": 414.9,
+   "e": 418.4,
+   "ar": "حال كوني مستعينا به",
+   "en": "while seeking His help"
+  },
+  {
+   "s": 418.4,
+   "e": 421.2,
+   "ar": "متبركا بذكر اسمه",
+   "en": "and seeking blessing by mentioning His name.\""
+  },
+  {
+   "s": 421.2,
+   "e": 427.3,
+   "ar": "وها هنا قد يقول قائل",
+   "en": "And here someone may say:"
+  },
+  {
+   "s": 427.3,
+   "e": 431.5,
+   "ar": "بدأ المؤلف رحمه الله بالبسملة",
+   "en": "the author, may Allah have mercy on him, began with the basmalah"
+  },
+  {
+   "s": 431.5,
+   "e": 436.1,
+   "ar": "وأخلى كتابه من أمرين",
+   "en": "and left his book without two things"
+  },
+  {
+   "s": 436.1,
+   "e": 440.9,
+   "ar": "جرت عادة المؤلفين على ذكرهما",
+   "en": "that authors have customarily mentioned."
+  },
+  {
+   "s": 440.9,
+   "e": 445.9,
+   "ar": "أما الأمر الأول فهو الحمد له",
+   "en": "The first is praise of Allah"
+  },
+  {
+   "s": 445.9,
+   "e": 450.2,
+   "ar": "والصلاة والسلام على الرسول صلى الله عليه وسلم",
+   "en": "and blessings and peace upon the Messenger, peace and blessings be upon him."
+  },
+  {
+   "s": 450.2,
+   "e": 454.8,
+   "ar": "وأما الأمر الثاني فهو المقدمة",
+   "en": "And the second is the introduction"
+  },
+  {
+   "s": 454.8,
+   "e": 461.6,
+   "ar": "التي تبين موضوع الكتاب والمقصود من تأليفه",
+   "en": "that explains the subject of the book and the purpose of writing it."
+  },
+  {
+   "s": 461.6,
+   "e": 465.0,
+   "ar": "أما عن الحمد لله",
+   "en": "As for the praise of Allah,"
+  },
+  {
+   "s": 465.0,
+   "e": 469.2,
+   "ar": "فإن الجواب عن ذلك أن يقال",
+   "en": "the answer to that is to say:"
+  },
+  {
+   "s": 469.2,
+   "e": 472.4,
+   "ar": "قد يكون مراد المؤلف",
+   "en": "the author's intention may have been"
+  },
+  {
+   "s": 472.4,
+   "e": 479.3,
+   "ar": "موافقة ما جرى عليه كثير من المتقدمين",
+   "en": "to agree with what many of the earlier scholars practiced,"
+  },
+  {
+   "s": 479.3,
+   "e": 481.4,
+   "ar": "كما أسلفت",
+   "en": "as I mentioned,"
+  },
+  {
+   "s": 482.2,
+   "e": 486.7,
+   "ar": "وهو أنهم يستفحون بالبسملة فقط",
+   "en": "which is that they opened with the basmalah only."
+  },
+  {
+   "s": 486.7,
+   "e": 490.3,
+   "ar": "نعم قلة من المتأخرين",
+   "en": "Yes, a few of the later scholars,"
+  },
+  {
+   "s": 490.3,
+   "e": 494.3,
+   "ar": "عفوا قلة من المتقدمين",
+   "en": "pardon me, a few of the earlier scholars"
+  },
+  {
+   "s": 494.3,
+   "e": 497.0,
+   "ar": "وجل المتأخرين",
+   "en": "and most of the later ones"
+  },
+  {
+   "s": 497.0,
+   "e": 502.4,
+   "ar": "على ذكر الحمد لله والصلاة والسلام على رسول الله صلى الله عليه وسلم",
+   "en": "mention praise of Allah and blessings and peace upon the Messenger of Allah, peace and blessings be upon him."
+  },
+  {
+   "s": 502.4,
+   "e": 506.6,
+   "ar": "ومن المتقدمين من فعل هذا كمسلم رحمه الله",
+   "en": "And some of the earlier scholars did this, such as Muslim, may Allah have mercy on him,"
+  },
+  {
+   "s": 506.6,
+   "e": 509.4,
+   "ar": "لا سيما وأنه قد جعل صطبة لكتابه",
+   "en": "especially since he made it a preface to his book."
+  },
+  {
+   "s": 510.0,
+   "e": 517.4,
+   "ar": "لكن يقال قد يكون مراد المؤلف موافقة ما عليه المتقدمون",
+   "en": "But it may be said that the author's intention was to agree with what the earlier scholars did,"
+  },
+  {
+   "s": 518.4,
+   "e": 520.9,
+   "ar": "لا سيما والمؤلف رحمه الله",
+   "en": "especially since the author, may Allah have mercy on him,"
+  },
+  {
+   "s": 520.9,
+   "e": 527.4,
+   "ar": "متابع في كثير من خصائص هذا الكتاب",
+   "en": "follows in many of the distinctive features of this book"
+  },
+  {
+   "s": 527.4,
+   "e": 530.1,
+   "ar": "للإمام البخاري رحمه الله في صحيحه",
+   "en": "the Imam al-Bukhari, may Allah have mercy on him, in his Sahih,"
+  },
+  {
+   "s": 530.1,
+   "e": 530.7,
+   "ar": "صحيحة",
+   "en": "his Sahih,"
+  },
+  {
+   "s": 530.7,
+   "e": 534.2,
+   "ar": "والبخاري رحمه الله",
+   "en": "and al-Bukhari, may Allah have mercy on him,"
+  },
+  {
+   "s": 534.2,
+   "e": 537.0,
+   "ar": "إنما افتتع كتابه بالبسملة",
+   "en": "only opened his book with the basmalah"
+  },
+  {
+   "s": 537.0,
+   "e": 538.9,
+   "ar": "دون الحمد له",
+   "en": "without praise of Allah"
+  },
+  {
+   "s": 538.9,
+   "e": 542.4,
+   "ar": "والصلاة على الرسول صلى الله عليه وسلم",
+   "en": "and blessings upon the Messenger, peace and blessings be upon him."
+  },
+  {
+   "s": 542.4,
+   "e": 544.4,
+   "ar": "هذا جواب",
+   "en": "This is one answer."
+  },
+  {
+   "s": 544.4,
+   "e": 546.8,
+   "ar": "وجواب ثاني",
+   "en": "And a second answer"
+  },
+  {
+   "s": 546.8,
+   "e": 548.2,
+   "ar": "أن يقال",
+   "en": "is to say"
+  },
+  {
+   "s": 548.2,
+   "e": 550.8,
+   "ar": "إن المؤلف رحمه الله",
+   "en": "that the author, may Allah have mercy on him,"
+  },
+  {
+   "s": 550.8,
+   "e": 553.3,
+   "ar": "وهكذا من تقدم",
+   "en": "and likewise those before him,"
+  },
+  {
+   "s": 553.3,
+   "e": 555.1,
+   "ar": "أجروا",
+   "en": "treated"
+  },
+  {
+   "s": 555.1,
+   "e": 557.2,
+   "ar": "هذه الكتب",
+   "en": "these books"
+  },
+  {
+   "s": 557.2,
+   "e": 559.1,
+   "ar": "مجرى",
+   "en": "in the manner"
+  },
+  {
+   "s": 559.1,
+   "e": 560.5,
+   "ar": "الرسائل",
+   "en": "of letters,"
+  },
+  {
+   "s": 560.5,
+   "e": 565.1,
+   "ar": "التي تفتتح بالبسملة",
+   "en": "which open with the basmalah,"
+  },
+  {
+   "s": 565.1,
+   "e": 569.2,
+   "ar": "وليس مجرى الخطب",
+   "en": "and not in the manner of sermons,"
+  },
+  {
+   "s": 569.2,
+   "e": 572.4,
+   "ar": "التي يناسبها الحمد لله",
+   "en": "for which \"All praise is for Allah\" is suitable."
+  },
+  {
+   "s": 572.4,
+   "e": 576.7,
+   "ar": "فكأنه رسالة يكتبها الشيخ",
+   "en": "It is as if it were a letter the Shaykh writes"
+  },
+  {
+   "s": 576.7,
+   "e": 579.8,
+   "ar": "لأهل العلم والمسلمين",
+   "en": "to the people of knowledge and the Muslims"
+  },
+  {
+   "s": 579.8,
+   "e": 581.0,
+   "ar": "لكي ينتفعوا بها",
+   "en": "so that they may benefit from it."
+  },
+  {
+   "s": 581.0,
+   "e": 584.4,
+   "ar": "وجواب ثالث",
+   "en": "And a third answer"
+  },
+  {
+   "s": 584.4,
+   "e": 586.3,
+   "ar": "أن يقال",
+   "en": "is to say"
+  },
+  {
+   "s": 586.3,
+   "e": 590.6,
+   "ar": "إن المقصود هو ذكر الله عز وجل",
+   "en": "that the aim is the mention of Allah, Mighty and Majestic,"
+  },
+  {
+   "s": 590.6,
+   "e": 599.4,
+   "ar": "سواء بسملة أو حمد الله أو صلى على النبي صلى الله عليه وسلم",
+   "en": "whether by basmalah, or praising Allah, or sending blessings on the Prophet, peace and blessings be upon him."
+  },
+  {
+   "s": 599.4,
+   "e": 603.8,
+   "ar": "المقصود أن يذكر الله لتحصل البركة بذلك",
+   "en": "The aim is that Allah be mentioned so that blessing results from it,"
+  },
+  {
+   "s": 603.8,
+   "e": 614.1,
+   "ar": "وهذا قد حصل بالبسملة لا سيما وهي مجتملة على ثناء بليغ على الله عز وجل",
+   "en": "and this has been achieved by the basmalah, especially as it contains eloquent praise of Allah, Mighty and Majestic."
+  },
+  {
+   "s": 614.1,
+   "e": 628.4,
+   "ar": "وجواب الرابع أن يقال لعل المؤلف بحمه الله حمد الله وصلى على النبي صلى الله عليه وسلم بلسانه",
+   "en": "And the fourth answer is to say that perhaps the author, may Allah have mercy on him, praised Allah and sent blessings on the Prophet, peace and blessings be upon him, with his tongue,"
+  },
+  {
+   "s": 628.4,
+   "e": 632.9,
+   "ar": "ولا يلزم أن يذكر هذا بقلمه",
+   "en": "and it is not necessary that he mention it with his pen."
+  },
+  {
+   "s": 632.9,
+   "e": 645.0,
+   "ar": "وجواب الخامس أن يقال إنه قد جاء في بعض النسخ نسخ كتاب التوحيد",
+   "en": "And the fifth answer is to say that in some copies of Kitab al-Tawhid"
+  },
+  {
+   "s": 645.0,
+   "e": 651.0,
+   "ar": "أن المؤلف استتحى بعد قوله بسم الله الرحمن الرحيم",
+   "en": "it has come that the author continued after his saying \"In the name of Allah, the Most Gracious, the Most Merciful\""
+  },
+  {
+   "s": 651.0,
+   "e": 662.0,
+   "ar": "بقوله الحمد لله والصلاة والسلام على محمد أو قال وأصلي وأسلم على محمد وآله وصحبه",
+   "en": "with the words \"All praise is for Allah, and blessings and peace upon Muhammad,\" or he said \"I send blessings and peace upon Muhammad and his family and companions.\""
+  },
+  {
+   "s": 662.0,
+   "e": 662.5,
+   "ar": "وصحبه",
+   "en": "and his companions."
+  },
+  {
+   "s": 662.5,
+   "e": 666.1,
+   "ar": "وذكر هذا",
+   "en": "And this was mentioned by"
+  },
+  {
+   "s": 666.1,
+   "e": 668.2,
+   "ar": "الشيخ عبد الرحمن بن حسن",
+   "en": "Shaykh 'Abd al-Rahman ibn Hasan"
+  },
+  {
+   "s": 668.2,
+   "e": 669.8,
+   "ar": "في فتح المجيد",
+   "en": "in Fath al-Majid."
+  },
+  {
+   "s": 669.8,
+   "e": 672.1,
+   "ar": "قال وقد وقع لي نسخة",
+   "en": "He said, \"I came across a copy"
+  },
+  {
+   "s": 672.1,
+   "e": 673.3,
+   "ar": "بخط المؤلف",
+   "en": "in the author's handwriting"
+  },
+  {
+   "s": 673.3,
+   "e": 675.2,
+   "ar": "فيها كذا وكذا",
+   "en": "that has such and such,\""
+  },
+  {
+   "s": 675.2,
+   "e": 677.1,
+   "ar": "وهي التي اعتمدها",
+   "en": "and it is the one he relied on"
+  },
+  {
+   "s": 677.1,
+   "e": 678.6,
+   "ar": "في فتح المجيد",
+   "en": "in Fath al-Majid,"
+  },
+  {
+   "s": 678.6,
+   "e": 682.5,
+   "ar": "فإنه ذكر هذه النسخة",
+   "en": "for he mentioned this copy"
+  },
+  {
+   "s": 682.5,
+   "e": 684.2,
+   "ar": "التي فيها البسملة والحمد لله",
+   "en": "in which are the basmalah and \"All praise is for Allah\""
+  },
+  {
+   "s": 684.2,
+   "e": 684.8,
+   "ar": "إلى آخره",
+   "en": "to the end."
+  },
+  {
+   "s": 684.8,
+   "e": 689.2,
+   "ar": "وأما طبعا هذه الأجوبة",
+   "en": "And as for these answers,"
+  },
+  {
+   "s": 690.0,
+   "e": 692.0,
+   "ar": "قد أجاب بها",
+   "en": "Ibn Hajar, may Allah have mercy on him, also gave them"
+  },
+  {
+   "s": 692.0,
+   "e": 695.9,
+   "ar": "أيضا ابن حجر رحمه الله في الفتح",
+   "en": "in al-Fath;"
+  },
+  {
+   "s": 695.9,
+   "e": 699.6,
+   "ar": "جل هذه الأجوبة",
+   "en": "most of these answers"
+  },
+  {
+   "s": 699.6,
+   "e": 702.5,
+   "ar": "أجاب بها ابن حجر رحمه الله",
+   "en": "were given by Ibn Hajar, may Allah have mercy on him,"
+  },
+  {
+   "s": 702.5,
+   "e": 705.2,
+   "ar": "عن عدم استفاح البخاري رحمه الله",
+   "en": "about al-Bukhari's, may Allah have mercy on him, not opening"
+  },
+  {
+   "s": 705.2,
+   "e": 706.4,
+   "ar": "بصحيحه",
+   "en": "his Sahih"
+  },
+  {
+   "s": 706.4,
+   "e": 710.7,
+   "ar": "بالحمد الله والصلاة والسلام على رسول الله صلى الله عليه وسلم",
+   "en": "with praise of Allah and blessings and peace upon the Messenger of Allah, peace and blessings be upon him."
+  },
+  {
+   "s": 710.7,
+   "e": 712.7,
+   "ar": "أما المقدمة",
+   "en": "As for the introduction,"
+  },
+  {
+   "s": 712.7,
+   "e": 714.9,
+   "ar": "وهو كونه",
+   "en": "that is, that he"
+  },
+  {
+   "s": 714.9,
+   "e": 717.2,
+   "ar": "جعل الكتاب خاليا",
+   "en": "left the book free"
+  },
+  {
+   "s": 717.2,
+   "e": 719.2,
+   "ar": "من ذكر المقدمة",
+   "en": "of any introduction,"
+  },
+  {
+   "s": 719.2,
+   "e": 721.4,
+   "ar": "كما هي عادة أهل العلم",
+   "en": "as is the custom of the people of knowledge,"
+  },
+  {
+   "s": 721.4,
+   "e": 724.6,
+   "ar": "فإن الجواب عن هذا أن يقال",
+   "en": "the answer to this is to say"
+  },
+  {
+   "s": 724.6,
+   "e": 727.8,
+   "ar": "إن الغرض من المقدمة",
+   "en": "that the purpose of an introduction"
+  },
+  {
+   "s": 727.8,
+   "e": 733.7,
+   "ar": "هو بيان حد موضوع الكتاب",
+   "en": "is to define the subject of the book"
+  },
+  {
+   "s": 733.7,
+   "e": 737.4,
+   "ar": "وبيان الغرض من تأليفه",
+   "en": "and explain the purpose of writing it,"
+  },
+  {
+   "s": 737.4,
+   "e": 743.4,
+   "ar": "وهذا قد حصل بقوله كتاب التوحيد",
+   "en": "and this has been achieved by his saying \"Kitab al-Tawhid,\""
+  },
+  {
+   "s": 743.4,
+   "e": 749.8,
+   "ar": "فكل من يقرأ هذه الكلمة كتاب التوحيد",
+   "en": "for everyone who reads this phrase, \"Kitab al-Tawhid,\""
+  },
+  {
+   "s": 749.8,
+   "e": 752.8,
+   "ar": "فإنه يعلم موضوع الكتاب",
+   "en": "knows the subject of the book,"
+  },
+  {
+   "s": 752.8,
+   "e": 758.8,
+   "ar": "وأنه مختص ببيان متعلقات التوحيد",
+   "en": "and that it is devoted to explaining the matters relating to tawhid,"
+  },
+  {
+   "s": 758.8,
+   "e": 763.8,
+   "ar": "وبيان حده وأنواعه ومكملاته",
+   "en": "its definition, its types, its complements,"
+  },
+  {
+   "s": 764.4,
+   "e": 766.8,
+   "ar": "وما يقدح فيه إلى آخره",
+   "en": "what undermines it, and so on."
+  },
+  {
+   "s": 766.8,
+   "e": 770.3,
+   "ar": "فاستغنى بهذا رحمه الله",
+   "en": "So he, may Allah have mercy on him, did without it,"
+  },
+  {
+   "s": 770.3,
+   "e": 775.4,
+   "ar": "تغليبا لجانب الإيجاز على جانب الإطماق",
+   "en": "giving priority to conciseness over lengthiness."
+  },
+  {
+   "s": 775.4,
+   "e": 779.9,
+   "ar": "وأجاب بعض أهل العلم بجواب ثاني",
+   "en": "And some of the people of knowledge gave a second answer,"
+  },
+  {
+   "s": 779.9,
+   "e": 785.0,
+   "ar": "وهو أنه رحمه الله إنما أراد",
+   "en": "which is that he, may Allah have mercy on him, only wanted"
+  },
+  {
+   "s": 785.0,
+   "e": 791.5,
+   "ar": "أن لا يتقدم بين يدي الله ورسوله صلى الله عليه وسلم",
+   "en": "not to put anything ahead of Allah and His Messenger, peace and blessings be upon him,"
+  },
+  {
+   "s": 791.5,
+   "e": 794.7,
+   "ar": "لا فيما والكتاب كتاب توحيد",
+   "en": "especially as the book is a book of tawhid."
+  },
+  {
+   "s": 794.7,
+   "e": 800.4,
+   "ar": "فمن تعظيم الله ومراعاة الأدب معه",
+   "en": "For part of magnifying Allah and observing proper manners with Him"
+  },
+  {
+   "s": 800.4,
+   "e": 803.1,
+   "ar": "ومع رسوله عليه الصلاة والسلام",
+   "en": "and with His Messenger, upon him be blessings and peace,"
+  },
+  {
+   "s": 803.1,
+   "e": 805.5,
+   "ar": "أن يجعل الافتتاح",
+   "en": "is to make the opening"
+  },
+  {
+   "s": 805.5,
+   "e": 807.2,
+   "ar": "بكلام الله",
+   "en": "with the words of Allah,"
+  },
+  {
+   "s": 807.2,
+   "e": 808.9,
+   "ar": "كما فعل",
+   "en": "as he did."
+  },
+  {
+   "s": 808.9,
+   "e": 810.9,
+   "ar": "قال كتاب التوحيد",
+   "en": "He said, \"Kitab al-Tawhid,\""
+  },
+  {
+   "s": 810.9,
+   "e": 814.2,
+   "ar": "ثم عقب على هذا بقوله",
+   "en": "then followed this with his saying,"
+  },
+  {
+   "s": 814.2,
+   "e": 816.3,
+   "ar": "وقول الله تعالى",
+   "en": "\"And the saying of Allah the Exalted:"
+  },
+  {
+   "s": 816.3,
+   "e": 817.1,
+   "ar": "وقضى ربك",
+   "en": "'And your Lord has decreed,'\""
+  },
+  {
+   "s": 817.1,
+   "e": 818.9,
+   "ar": "وذكر خمسة آيات",
+   "en": "and he mentioned five verses,"
+  },
+  {
+   "s": 818.9,
+   "e": 821.2,
+   "ar": "وذكر حديثا عن رسول الله",
+   "en": "and mentioned a hadith from the Messenger of Allah,"
+  },
+  {
+   "s": 821.2,
+   "e": 822.4,
+   "ar": "صلى الله عليه وسلم",
+   "en": "peace and blessings be upon him,"
+  },
+  {
+   "s": 822.4,
+   "e": 823.2,
+   "ar": "وذكر أثره",
+   "en": "and mentioned a report."
+  },
+  {
+   "s": 823.2,
+   "e": 826.4,
+   "ar": "وهذا الجواب لطيف",
+   "en": "And this answer is subtle,"
+  },
+  {
+   "s": 826.4,
+   "e": 828.7,
+   "ar": "و",
+   "en": "and"
+  },
+  {
+   "s": 828.7,
+   "e": 831.7,
+   "ar": "أجاب به بعض أهل العلم",
+   "en": "some of the people of knowledge gave it"
+  },
+  {
+   "s": 831.7,
+   "e": 835.6,
+   "ar": "عن صنيع الإمام البخاري رحمه الله",
+   "en": "about the practice of Imam al-Bukhari, may Allah have mercy on him,"
+  },
+  {
+   "s": 835.6,
+   "e": 842.0,
+   "ar": "بكونه لم يجعل حمدلة لكتابه الصحيح",
+   "en": "in that he did not put a praise of Allah at the start of his Sahih,"
+  },
+  {
+   "s": 842.0,
+   "e": 847.4,
+   "ar": "وإن كان الحافظ رحمه الله قد تعقب ذلك ونظر فيه",
+   "en": "although al-Hafiz, may Allah have mercy on him, objected to that and examined it,"
+  },
+  {
+   "s": 847.4,
+   "e": 850.2,
+   "ar": "كما تجده في أول الفتح",
+   "en": "as you find at the beginning of al-Fath."
+  },
+  {
+   "s": 850.2,
+   "e": 859.0,
+   "ar": "قال المؤلف رحمه الله كتاب التوحيد",
+   "en": "The author, may Allah have mercy on him, said, \"Kitab al-Tawhid.\""
+  },
+  {
+   "s": 859.0,
+   "e": 867.5,
+   "ar": "كتاب خبر لمبتدى",
+   "en": "\"Kitab\" is the predicate of a subject"
+  },
+  {
+   "s": 867.5,
+   "e": 870.4,
+   "ar": "محذوف تقديره هذا كتاب التوحيد",
+   "en": "that is omitted, whose estimate is \"This is Kitab al-Tawhid.\""
+  },
+  {
+   "s": 870.4,
+   "e": 877.1,
+   "ar": "والكتاب مصدر كتب يكتب",
+   "en": "And \"al-kitab\" is the verbal noun of kataba, yaktubu,"
+  },
+  {
+   "s": 877.1,
+   "e": 885.1,
+   "ar": "وهذه المادة يدور معناها على الجمع",
+   "en": "and the meaning of this root revolves around gathering."
+  },
+  {
+   "s": 885.1,
+   "e": 891.8,
+   "ar": "ومنه قول العرب تكتب بنو فلان إذا اجتمعوا",
+   "en": "From it is the saying of the Arabs, \"The sons of so-and-so have gathered\" (takattabu) when they come together,"
+  },
+  {
+   "s": 891.8,
+   "e": 899.0,
+   "ar": "ومنه الكتابة لأن فيها اجتماع الحروف والكلمات",
+   "en": "and from it comes writing (kitabah), because in it letters and words come together."
+  },
+  {
+   "s": 899.0,
+   "e": 908.3,
+   "ar": "والمقصود أن الكتاب الذي هو على زنة فعال",
+   "en": "The point is that \"kitab,\" which is on the pattern fi'al,"
+  },
+  {
+   "s": 908.3,
+   "e": 910.3,
+   "ar": "بمعنى مفعول",
+   "en": "is in the sense of the passive participle,"
+  },
+  {
+   "s": 910.3,
+   "e": 915.9,
+   "ar": "يعني كتاب مكتوب بساط مبسوط فراش مفروش",
+   "en": "meaning \"a written thing,\" like bisat meaning \"spread out\" and firash meaning \"laid out,\""
+  },
+  {
+   "s": 915.9,
+   "e": 922.5,
+   "ar": "أنه مكتوب فيه التوحيد",
+   "en": "that is, tawhid is written in it,"
+  },
+  {
+   "s": 922.5,
+   "e": 928.7,
+   "ar": "وبيانه وما يتعلق به وما يتعلق بضده",
+   "en": "along with its explanation, what relates to it and what relates to its opposite."
+  },
+  {
+   "s": 928.7,
+   "e": 933.0,
+   "ar": "هذا مراده رحمه الله بقوله كتاب",
+   "en": "This is what he, may Allah have mercy on him, meant by his word \"kitab.\""
+  },
+  {
+   "s": 933.0,
+   "e": 942.7,
+   "ar": "وأما التوحيد فإنه مصدر وحد يوحد",
+   "en": "As for \"tawhid,\" it is the verbal noun of wahhada, yuwahhidu,"
+  },
+  {
+   "s": 942.7,
+   "e": 950.5,
+   "ar": "وهذه المادة مدارها على الوحدة والانفراط",
+   "en": "and the meaning of this root revolves around oneness and singularity."
+  },
+  {
+   "s": 950.5,
+   "e": 959.9,
+   "ar": "التوحيد مدار هذه المادة على الوحدة والانفراط",
+   "en": "Tawhid: the meaning of this root revolves around oneness and singularity."
+  },
+  {
+   "s": 959.9,
+   "e": 964.4,
+   "ar": "والمقصود بالتوحيد من جهة اللغة",
+   "en": "And what is meant by tawhid in the language"
+  },
+  {
+   "s": 964.4,
+   "e": 967.3,
+   "ar": "جعلك الشيء واحدا",
+   "en": "is your making a thing one,"
+  },
+  {
+   "s": 967.3,
+   "e": 972.7,
+   "ar": "أو حكمك على الشيء بأنه واحد",
+   "en": "or your judging a thing to be one,"
+  },
+  {
+   "s": 972.7,
+   "e": 977.5,
+   "ar": "أو نسبة الشيء إلى الوحدانية",
+   "en": "or attributing oneness to a thing,"
+  },
+  {
+   "s": 977.5,
+   "e": 981.2,
+   "ar": "بكل عبر أهل العلم",
+   "en": "in all of what the people of knowledge expressed."
+  },
+  {
+   "s": 981.2,
+   "e": 992.4,
+   "ar": "وبعضهم ذكر أنه لا يصلح أن يقال في التوحيد",
+   "en": "And some of them mentioned that it is not suitable to say about tawhid,"
+  },
+  {
+   "s": 992.4,
+   "e": 995.1,
+   "ar": "إذا نسب إلى الله عز وجل",
+   "en": "when it is attributed to Allah, Mighty and Majestic,"
+  },
+  {
+   "s": 995.1,
+   "e": 997.7,
+   "ar": "جعلك الشيء واحدا",
+   "en": "\"your making a thing one,\""
+  },
+  {
+   "s": 997.7,
+   "e": 1000.5,
+   "ar": "كما ذكر هذا السفاريني",
+   "en": "as al-Saffarini mentioned"
+  },
+  {
+   "s": 1000.5,
+   "e": 1002.0,
+   "ar": "في اللوامع",
+   "en": "in al-Lawami',"
+  },
+  {
+   "s": 1002.0,
+   "e": 1004.2,
+   "ar": "فإنه ذكر",
+   "en": "for he mentioned"
+  },
+  {
+   "s": 1004.2,
+   "e": 1006.9,
+   "ar": "أن هذا لا يصلح",
+   "en": "that this is not suitable"
+  },
+  {
+   "s": 1006.9,
+   "e": 1009.2,
+   "ar": "لأن الله عز وجل",
+   "en": "because Allah, Mighty and Majestic,"
+  },
+  {
+   "s": 1009.2,
+   "e": 1012.5,
+   "ar": "واحد بالذات",
+   "en": "is one in His essence,"
+  },
+  {
+   "s": 1012.5,
+   "e": 1015.8,
+   "ar": "لا بجعل العباد له واحدة",
+   "en": "not by the servants' making Him one."
+  },
+  {
+   "s": 1015.8,
+   "e": 1020.1,
+   "ar": "وما ذكره رحمه الله",
+   "en": "And what he, may Allah have mercy on him, mentioned"
+  },
+  {
+   "s": 1020.1,
+   "e": 1022.5,
+   "ar": "ليس بوجيه",
+   "en": "is not sound,"
+  },
+  {
+   "s": 1022.5,
+   "e": 1031.0,
+   "ar": "لأن الجعل يأتي ويراد به الخلق والتصير",
+   "en": "because ja'l (\"making\") comes and is meant for creating and bringing about,"
+  },
+  {
+   "s": 1031.0,
+   "e": 1036.0,
+   "ar": "الذي جعل لكم الأرض فراشة",
+   "en": "\"He who made for you the earth a bed,\""
+  },
+  {
+   "s": 1036.0,
+   "e": 1041.5,
+   "ar": "ويأتي كما يقول الراغب الأصفهاني في المفردات",
+   "en": "and it comes, as al-Raghib al-Isfahani says in al-Mufradat,"
+  },
+  {
+   "s": 1041.5,
+   "e": 1047.0,
+   "ar": "بالحكم بالشيء على الشيء",
+   "en": "with the sense of judging one thing to be another."
+  },
+  {
+   "s": 1047.0,
+   "e": 1053.7,
+   "ar": "تأتي جعل بمعنى الحكم بالشيء على الشيء",
+   "en": "Ja'ala comes with the meaning of judging something to be something."
+  },
+  {
+   "s": 1054.3,
+   "e": 1058.7,
+   "ar": "وجعل الملائكة الذين هم عباد الرحمن إناثة",
+   "en": "\"And they made the angels, who are servants of the Most Merciful, females,\""
+  },
+  {
+   "s": 1059.3,
+   "e": 1063.0,
+   "ar": "الذين جعلوا القرآن عظيم",
+   "en": "\"those who made the Qur'an [into parts].\""
+  },
+  {
+   "s": 1063.0,
+   "e": 1066.5,
+   "ar": "وليس المقصود هنا أنهم صيروهم أو خلقوهم",
+   "en": "And what is meant here is not that they turned them into or created them,"
+  },
+  {
+   "s": 1066.5,
+   "e": 1069.7,
+   "ar": "وإنما المقصود أنهم حكموا على الملائكة",
+   "en": "but what is meant is that they judged the angels"
+  },
+  {
+   "s": 1070.8,
+   "e": 1072.9,
+   "ar": "بأنهم إناثة إلى آخره",
+   "en": "to be females, and so on."
+  },
+  {
+   "s": 1072.9,
+   "e": 1080.3,
+   "ar": "أما التوحيد في الشرع",
+   "en": "As for tawhid in the Shari'ah,"
+  },
+  {
+   "s": 1080.3,
+   "e": 1086.1,
+   "ar": "فإنه إفراد الله عز وجل",
+   "en": "it is singling out Allah, Mighty and Majestic,"
+  },
+  {
+   "s": 1086.1,
+   "e": 1092.5,
+   "ar": "بالربوبية والألوهية والأسماء والصفات",
+   "en": "in lordship, worship and the names and attributes."
+  },
+  {
+   "s": 1092.5,
+   "e": 1101.3,
+   "ar": "إفراد الله عز وجل بالربوبية والألوهية والأسماء والصفات",
+   "en": "Singling out Allah, Mighty and Majestic, in lordship, worship and the names and attributes."
+  },
+  {
+   "s": 1101.3,
+   "e": 1108.0,
+   "ar": "وعبر شيخ الإسلام رحمه الله في موضع في الفتاوى",
+   "en": "And Shaykh al-Islam, may Allah have mercy on him, expressed it in one place in the Fatawa"
+  },
+  {
+   "s": 1108.0,
+   "e": 1110.8,
+   "ar": "بعبارة لطيفة",
+   "en": "with a fine phrase,"
+  },
+  {
+   "s": 1110.8,
+   "e": 1120.4,
+   "ar": "فقال هو أن لا يشركه شيء من الأشياء فيما هو من خصائصه",
+   "en": "saying, \"It is that nothing shares with Him in what is among His exclusive attributes.\""
+  },
+  {
+   "s": 1120.4,
+   "e": 1128.7,
+   "ar": "أن لا يشركه شيء من الأشياء فيما هو من خصائصه",
+   "en": "That nothing shares with Him in what is among His exclusive attributes."
+  },
+  {
+   "s": 1128.7,
+   "e": 1133.9,
+   "ar": "وهذا اللفظ التوحيد",
+   "en": "And this word, tawhid,"
+  },
+  {
+   "s": 1133.9,
+   "e": 1137.9,
+   "ar": "قد جاء في النصوص",
+   "en": "has come in the texts,"
+  },
+  {
+   "s": 1137.9,
+   "e": 1141.5,
+   "ar": "في أحاديث رسول الله صلى الله عليه وسلم",
+   "en": "in the hadiths of the Messenger of Allah, peace and blessings be upon him,"
+  },
+  {
+   "s": 1141.5,
+   "e": 1142.6,
+   "ar": "في مواضع",
+   "en": "in several places."
+  },
+  {
+   "s": 1142.6,
+   "e": 1148.4,
+   "ar": "ومن ذلك ما خرجه الإمام أحمد",
+   "en": "Among them is what Imam Ahmad reported"
+  },
+  {
+   "s": 1148.4,
+   "e": 1150.4,
+   "ar": "من خديث عمر بن شعيب",
+   "en": "from the hadith of 'Amr ibn Shu'ayb"
+  },
+  {
+   "s": 1150.4,
+   "e": 1152.0,
+   "ar": "عن أبيه عن جده",
+   "en": "from his father from his grandfather"
+  },
+  {
+   "s": 1152.0,
+   "e": 1155.0,
+   "ar": "أن النبي صلى الله عليه وسلم",
+   "en": "that the Prophet, peace and blessings be upon him,"
+  },
+  {
+   "s": 1155.0,
+   "e": 1157.5,
+   "ar": "قال لعمر بن العاخ",
+   "en": "said to 'Amr ibn al-'As:"
+  },
+  {
+   "s": 1157.5,
+   "e": 1159.7,
+   "ar": "أما أبوك",
+   "en": "\"As for your father,"
+  },
+  {
+   "s": 1159.7,
+   "e": 1163.0,
+   "ar": "فلو كان أقر بالتوحيد",
+   "en": "had he affirmed tawhid"
+  },
+  {
+   "s": 1163.0,
+   "e": 1166.0,
+   "ar": "فتصدقت عنه",
+   "en": "and you had given charity on his behalf"
+  },
+  {
+   "s": 1166.0,
+   "e": 1168.2,
+   "ar": "وصمت عنه",
+   "en": "and fasted on his behalf,"
+  },
+  {
+   "s": 1168.2,
+   "e": 1169.9,
+   "ar": "نفعه ذلك",
+   "en": "that would have benefited him.\""
+  },
+  {
+   "s": 1169.9,
+   "e": 1172.8,
+   "ar": "وهذا الحديث",
+   "en": "And this hadith"
+  },
+  {
+   "s": 1172.8,
+   "e": 1175.0,
+   "ar": "حسنه الشيخ ناصر رحمه الله",
+   "en": "was graded hasan by Shaykh Nasir, may Allah have mercy on him,"
+  },
+  {
+   "s": 1175.0,
+   "e": 1175.7,
+   "ar": "وصححه",
+   "en": "and graded sound"
+  },
+  {
+   "s": 1175.7,
+   "e": 1177.8,
+   "ar": "الشيخ أحمد شاكر",
+   "en": "by Shaykh Ahmad Shakir."
+  },
+  {
+   "s": 1177.8,
+   "e": 1181.1,
+   "ar": "ومن المواضع أيضا",
+   "en": "And among the places also"
+  },
+  {
+   "s": 1181.1,
+   "e": 1183.1,
+   "ar": "مخرجه الترمذي",
+   "en": "is what al-Tirmidhi reported"
+  },
+  {
+   "s": 1183.1,
+   "e": 1185.8,
+   "ar": "من قوله صلى الله عليه وسلم",
+   "en": "from his saying, peace and blessings be upon him:"
+  },
+  {
+   "s": 1185.8,
+   "e": 1190.5,
+   "ar": "يدخل قوم من أهل التوحيد",
+   "en": "\"A people from the people of tawhid will enter"
+  },
+  {
+   "s": 1190.5,
+   "e": 1191.2,
+   "ar": "النار",
+   "en": "the Fire,\""
+  },
+  {
+   "s": 1191.2,
+   "e": 1195.2,
+   "ar": "من أهل التوحيد ويدخلون النار",
+   "en": "from the people of tawhid, and they enter the Fire."
+  },
+  {
+   "s": 1195.2,
+   "e": 1197.9,
+   "ar": "هذا يدلك على خطر المعاصر",
+   "en": "This shows you the danger of sins."
+  },
+  {
+   "s": 1197.9,
+   "e": 1202.5,
+   "ar": "يدخل قوم من أهل التوحيد النار",
+   "en": "A people of the people of tawhid enter the Fire,"
+  },
+  {
+   "s": 1202.5,
+   "e": 1205.2,
+   "ar": "ثم تدركهم الرحمة",
+   "en": "then mercy reaches them,"
+  },
+  {
+   "s": 1206.0,
+   "e": 1210.2,
+   "ar": "فيخرجون ويلقون على أبواب الجنة",
+   "en": "so they come out and are laid at the doors of Paradise,"
+  },
+  {
+   "s": 1210.7,
+   "e": 1214.2,
+   "ar": "فيفيد عليهم أهل الجنة الماء",
+   "en": "and the people of Paradise pour water over them."
+  },
+  {
+   "s": 1214.2,
+   "e": 1215.3,
+   "ar": "الحديث",
+   "en": "The hadith."
+  },
+  {
+   "s": 1215.3,
+   "e": 1218.4,
+   "ar": "ومن ذلك أيضا",
+   "en": "And among that also"
+  },
+  {
+   "s": 1218.4,
+   "e": 1223.9,
+   "ar": "ما ثبت في الصحيحين",
+   "en": "is what is established in the two Sahihs,"
+  },
+  {
+   "s": 1223.9,
+   "e": 1224.8,
+   "ar": "الحديث ابن عمر",
+   "en": "the hadith of Ibn 'Umar:"
+  },
+  {
+   "s": 1224.8,
+   "e": 1226.5,
+   "ar": "بنية الإسلام على خمس",
+   "en": "\"Islam is built on five.\""
+  },
+  {
+   "s": 1226.5,
+   "e": 1229.7,
+   "ar": "جاء في رواية عند البخاري",
+   "en": "It has come in a narration in al-Bukhari:"
+  },
+  {
+   "s": 1229.7,
+   "e": 1232.8,
+   "ar": "على أن يوحد الله",
+   "en": "\"That Allah be affirmed as One.\""
+  },
+  {
+   "s": 1232.8,
+   "e": 1238.1,
+   "ar": "كذلك ما ثبت في الصحيحين",
+   "en": "Likewise what is established in the two Sahihs,"
+  },
+  {
+   "s": 1238.1,
+   "e": 1239.6,
+   "ar": "الحديث ابن عباس",
+   "en": "the hadith of Ibn 'Abbas"
+  },
+  {
+   "s": 1239.6,
+   "e": 1241.9,
+   "ar": "في بعث النبي صلى الله عليه وسلم",
+   "en": "about the Prophet's, peace and blessings be upon him, sending"
+  },
+  {
+   "s": 1241.9,
+   "e": 1243.7,
+   "ar": "معاذا إلى اليمن",
+   "en": "Mu'adh to Yemen."
+  },
+  {
+   "s": 1243.7,
+   "e": 1245.8,
+   "ar": "جاء في رواية",
+   "en": "It has come in a narration"
+  },
+  {
+   "s": 1245.8,
+   "e": 1248.3,
+   "ar": "عند مسلم",
+   "en": "in Muslim"
+  },
+  {
+   "s": 1248.3,
+   "e": 1251.2,
+   "ar": "قوله صلى الله عليه وسلم",
+   "en": "in his saying, peace and blessings be upon him:"
+  },
+  {
+   "s": 1251.2,
+   "e": 1254.9,
+   "ar": "إنك تأتي قوما من أهل الكتاب",
+   "en": "\"You are going to a people from the People of the Book,"
+  },
+  {
+   "s": 1254.9,
+   "e": 1258.7,
+   "ar": "فليكن أول ما تدعوهم إليه",
+   "en": "so let the first thing you call them to"
+  },
+  {
+   "s": 1258.7,
+   "e": 1263.5,
+   "ar": "فليكن أول ما تدعوهم إلى أن يوحدوا الله",
+   "en": "be that they affirm Allah as One.\""
+  },
+  {
+   "s": 1263.5,
+   "e": 1270.6,
+   "ar": "ومن ذلك أيضا ما ثبت في صحيح مسلم من حديث جابر",
+   "en": "And among that also is what is established in Sahih Muslim from the hadith of Jabir"
+  },
+  {
+   "s": 1270.6,
+   "e": 1273.8,
+   "ar": "في قصة حجة النبي صلى الله عليه وسلم",
+   "en": "in the story of the Prophet's, peace and blessings be upon him, Hajj."
+  },
+  {
+   "s": 1273.8,
+   "e": 1278.0,
+   "ar": "قال فأهل النبي صلى الله عليه وسلم بالتوحيد",
+   "en": "He said, \"The Prophet, peace and blessings be upon him, pronounced the talbiyah with tawhid:"
+  },
+  {
+   "s": 1278.0,
+   "e": 1281.7,
+   "ar": "لبيك اللهم لبيك لبيك لا شريك لك لبيك",
+   "en": "'Here I am, O Allah, here I am; here I am, You have no partner; here I am.'\""
+  },
+  {
+   "s": 1281.7,
+   "e": 1285.5,
+   "ar": "وأيضا جاء من خديث جابر عند أبي داود",
+   "en": "And also there came from the hadith of Jabir in Abu Dawud"
+  },
+  {
+   "s": 1285.5,
+   "e": 1288.5,
+   "ar": "أن النبي صلى الله عليه وسلم",
+   "en": "that the Prophet, peace and blessings be upon him,"
+  },
+  {
+   "s": 1288.5,
+   "e": 1292.8,
+   "ar": "لما طاف وأثى المقام وقالت",
+   "en": "when he circled the House and came to the Station, recited:"
+  },
+  {
+   "s": 1292.8,
+   "e": 1294.8,
+   "ar": "واتخذ من مقام إبراهيم مصلى",
+   "en": "\"And take the Station of Ibrahim as a place of prayer.\""
+  },
+  {
+   "s": 1294.8,
+   "e": 1297.7,
+   "ar": "يقول جابر فقرأ بالتوحيد",
+   "en": "Jabir says, \"So he recited the two suras of tawhid:"
+  },
+  {
+   "s": 1297.7,
+   "e": 1299.4,
+   "ar": "وقل يا أيها الكافرون",
+   "en": "'Say: O disbelievers' [and]\""
+  },
+  {
+   "s": 1299.4,
+   "e": 1302.8,
+   "ar": "أراد بذلك سورة الإخلاص",
+   "en": "by that he meant Surat al-Ikhlas."
+  },
+  {
+   "s": 1302.8,
+   "e": 1308.7,
+   "ar": "وأيضا من المواضع ما ثبت عند ابن ماجة",
+   "en": "And also among the places is what is established in Ibn Majah"
+  },
+  {
+   "s": 1308.7,
+   "e": 1311.3,
+   "ar": "من حديث أبي هريرة ومن حديث عائشة",
+   "en": "from the hadith of Abu Hurayrah and from the hadith of 'A'ishah"
+  },
+  {
+   "s": 1311.3,
+   "e": 1314.5,
+   "ar": "أن النبي صلى الله عليه وسلم",
+   "en": "that the Prophet, peace and blessings be upon him,"
+  },
+  {
+   "s": 1314.5,
+   "e": 1317.2,
+   "ar": "كان إذا أراد أن يضحي",
+   "en": "when he wanted to sacrifice,"
+  },
+  {
+   "s": 1317.2,
+   "e": 1320.8,
+   "ar": "اشترى كبشين عظيمين",
+   "en": "would buy two large rams,"
+  },
+  {
+   "s": 1320.8,
+   "e": 1323.2,
+   "ar": "فذبح أحدهما",
+   "en": "and slaughter one of them"
+  },
+  {
+   "s": 1323.2,
+   "e": 1326.8,
+   "ar": "عمن شهد لله بالتوحيد",
+   "en": "on behalf of whoever bore witness to Allah with tawhid"
+  },
+  {
+   "s": 1326.8,
+   "e": 1329.7,
+   "ar": "ولنبيه بالبلاغة",
+   "en": "and to His Prophet with the delivery of the message"
+  },
+  {
+   "s": 1329.7,
+   "e": 1331.8,
+   "ar": "ممن لم يضحي",
+   "en": "from among those who did not sacrifice,"
+  },
+  {
+   "s": 1331.8,
+   "e": 1337.7,
+   "ar": "وذبح الآخر عن محمد وآل محمد صلى الله عليه وسلم",
+   "en": "and slaughter the other on behalf of Muhammad and the family of Muhammad, peace and blessings be upon him."
+  },
+  {
+   "s": 1337.7,
+   "e": 1344.8,
+   "ar": "المقصود أن هذه جملة من المواضع التي جاء فيها لفظ التوحيد",
+   "en": "The point is that these are a number of the places in which the word tawhid has come."
+  },
+  {
+   "s": 1344.8,
+   "e": 1353.4,
+   "ar": "ذكرتها لأنه قد يقول بعض الجهال وقد قيل",
+   "en": "I mentioned them because some ignorant people might say, and it has been said,"
+  },
+  {
+   "s": 1353.4,
+   "e": 1357.7,
+   "ar": "إن هذا اللفظ لفظ محدث غير مأثور",
+   "en": "that this word is a newly invented word, not transmitted."
+  },
+  {
+   "s": 1357.7,
+   "e": 1360.8,
+   "ar": "وهذا دليل على جهل قائده",
+   "en": "And this is evidence of the ignorance of whoever says it."
+  },
+  {
+   "s": 1360.8,
+   "e": 1376.0,
+   "ar": "هذا التوحيد قد دل استقراء كتاب الله وسنة رسوله صلى الله عليه وسلم",
+   "en": "This tawhid: the survey of the Book of Allah and the Sunnah of His Messenger, peace and blessings be upon him, shows"
+  },
+  {
+   "s": 1376.0,
+   "e": 1380.8,
+   "ar": "أنه ينقسم إلى قسمين",
+   "en": "that it divides into two categories:"
+  },
+  {
+   "s": 1380.8,
+   "e": 1385.3,
+   "ar": "إلى توحيد المعرفة والإثبات",
+   "en": "the tawhid of knowledge and affirmation,"
+  },
+  {
+   "s": 1385.3,
+   "e": 1388.9,
+   "ar": "وإلى توحيد القصد والطلب",
+   "en": "and the tawhid of intention and seeking."
+  },
+  {
+   "s": 1388.9,
+   "e": 1392.3,
+   "ar": "هكذا ذكر كثير من أهل العلم",
+   "en": "This is how many of the people of knowledge mentioned it."
+  },
+  {
+   "s": 1392.3,
+   "e": 1402.3,
+   "ar": "وبعضهم عبر كابن القيم في المدارج وفي اجتماع الجيوش الإسلامية وفي غيرهما",
+   "en": "And some of them, such as Ibn al-Qayyim in al-Madarij and in Ijtima' al-Juyush al-Islamiyyah and other works,"
+  },
+  {
+   "s": 1402.3,
+   "e": 1409.0,
+   "ar": "عبر بالتوحيد العلمي الخبري الاعتقادي",
+   "en": "expressed it as the tawhid of knowledge, of information and of belief,"
+  },
+  {
+   "s": 1409.0,
+   "e": 1416.3,
+   "ar": "والتوحيد القصبي العملي الطلبي الإرادي",
+   "en": "and the tawhid of intention, of action, of seeking and of will."
+  },
+  {
+   "s": 1416.3,
+   "e": 1426.3,
+   "ar": "وبعضهم عبر بتعبير ثالث وهو التوحيد العلمي والتوحيد العملي",
+   "en": "And some expressed it in a third way, which is the tawhid of knowledge and the tawhid of action."
+  },
+  {
+   "s": 1427.0,
+   "e": 1437.3,
+   "ar": "وكل هذه المسميات وكل هذه المصطلحات تعود على معنى واحد",
+   "en": "And all these names and all these terms go back to one meaning."
+  },
+  {
+   "s": 1438.0,
+   "e": 1443.5,
+   "ar": "ومن أهل العلم من جعل القسمة ثلاثية",
+   "en": "And some of the people of knowledge made the division threefold,"
+  },
+  {
+   "s": 1443.5,
+   "e": 1452.3,
+   "ar": "فقال توحيد الربوبية وتوحيد الألوهية وتوحيد الأسماء والصفات",
+   "en": "saying: the tawhid of lordship, the tawhid of worship and the tawhid of the names and attributes."
+  },
+  {
+   "s": 1452.3,
+   "e": 1458.1,
+   "ar": "والتقسيمان بمعنى واحد متفقان",
+   "en": "And the two divisions are in agreement, with one meaning."
+  },
+  {
+   "s": 1458.1,
+   "e": 1466.5,
+   "ar": "توحيد المعرفة والإثبات هو توحيد الربوبية وتوحيد الأسماء والصفات",
+   "en": "The tawhid of knowledge and affirmation is the tawhid of lordship and the tawhid of the names and attributes,"
+  },
+  {
+   "s": 1466.5,
+   "e": 1473.6,
+   "ar": "وتوحيد القصد والطلب هو توحيد الألوهية",
+   "en": "and the tawhid of intention and seeking is the tawhid of worship."
+  },
+  {
+   "s": 1473.6,
+   "e": 1498.2,
+   "ar": "وهنا يحسن أن يشار إلى أن بعض أهل البدع لم يزالوا يثيرون قضية وهي أن هذا التقسيم محدث مبتدع",
+   "en": "And here it is good to point out that some people of innovation still raise the issue that this division is a newly invented innovation,"
+  },
+  {
+   "s": 1498.2,
+   "e": 1504.2,
+   "ar": "تدع من ابن تيمية",
+   "en": "invented by Ibn Taymiyyah,"
+  },
+  {
+   "s": 1504.2,
+   "e": 1508.2,
+   "ar": "وتابعه عليه من بعده إلى محمد بن عبد الوهاب",
+   "en": "and followed in it by those after him, down to Muhammad ibn 'Abd al-Wahhab"
+  },
+  {
+   "s": 1508.2,
+   "e": 1510.7,
+   "ar": "وإلى تلاميذه",
+   "en": "and his students,"
+  },
+  {
+   "s": 1510.7,
+   "e": 1514.7,
+   "ar": "ومنهم على مدرسته إلى يوم",
+   "en": "and those on their school up to this day."
+  },
+  {
+   "s": 1514.7,
+   "e": 1518.7,
+   "ar": "وهذا الإنكار",
+   "en": "And this denial"
+  },
+  {
+   "s": 1518.7,
+   "e": 1523.0,
+   "ar": "دال على جهل قائلة",
+   "en": "indicates the ignorance of whoever says it."
+  },
+  {
+   "s": 1523.0,
+   "e": 1527.3,
+   "ar": "وقد نوقشت هذه المسألة من عدد من أهل العلم",
+   "en": "And this issue has been discussed by a number of the people of knowledge,"
+  },
+  {
+   "s": 1527.3,
+   "e": 1535.3,
+   "ar": "وأنا أذكر فيها قولا مختصرا لعله يكفي في الرد على هؤلاء",
+   "en": "and I will mention a brief statement on it that may suffice in answering these people."
+  },
+  {
+   "s": 1535.3,
+   "e": 1540.6,
+   "ar": "يقال لهذا المنكر أنت بين أمري",
+   "en": "It is said to this objector: you are between two options."
+  },
+  {
+   "s": 1540.6,
+   "e": 1552.3,
+   "ar": "إما أن تقول إنه لا يوجد شيء اسمه توحيد الله بالربوبية وتوحيده بالألوهية مثلا",
+   "en": "Either you say that there is nothing called, for example, singling out Allah in lordship and singling Him out in worship,"
+  },
+  {
+   "s": 1552.3,
+   "e": 1559.0,
+   "ar": "يعني ليس هناك شيء اسمه أن تفرد الله بالربوبية وأن تفرده بالألوهية",
+   "en": "that is, there is no such thing as singling out Allah in lordship and singling Him out in worship."
+  },
+  {
+   "s": 1559.0,
+   "e": 1566.8,
+   "ar": "وقائل ذلك إما لا عقل له ولا يدري ما يخرج من رأسه",
+   "en": "And whoever says that either has no mind and does not know what comes out of his head,"
+  },
+  {
+   "s": 1566.8,
+   "e": 1569.6,
+   "ar": "أو أنه ملحد كافر",
+   "en": "or he is an atheist disbeliever"
+  },
+  {
+   "s": 1569.6,
+   "e": 1575.2,
+   "ar": "لا يثبت انفرادا لله عز وجل بالخلق والملك والتدبير",
+   "en": "who does not affirm Allah's, Mighty and Majestic, uniqueness in creation, dominion and management,"
+  },
+  {
+   "s": 1575.2,
+   "e": 1582.1,
+   "ar": "ولا يؤمن باستحقاق الله عز وجل بالعبادة ولا يؤديها له",
+   "en": "and does not believe in Allah's, Mighty and Majestic, right to be worshipped and does not perform it for Him."
+  },
+  {
+   "s": 1582.1,
+   "e": 1588.5,
+   "ar": "وهذا لا كلام لنا معه",
+   "en": "And we have no discussion with such a person."
+  },
+  {
+   "s": 1588.5,
+   "e": 1594.5,
+   "ar": "أو هو قائل إنه لا فرق بين التوحيدين",
+   "en": "Or he says that there is no difference between the two kinds of tawhid,"
+  },
+  {
+   "s": 1594.5,
+   "e": 1598.5,
+   "ar": "توحيد الربوبية مثلا هو توحيد الألوهية",
+   "en": "that the tawhid of lordship, for example, is the tawhid of worship,"
+  },
+  {
+   "s": 1598.5,
+   "e": 1600.8,
+   "ar": "والتفريق باطل",
+   "en": "and that the distinction is false."
+  },
+  {
+   "s": 1600.8,
+   "e": 1604.3,
+   "ar": "إذن هو يناقش في التفريق",
+   "en": "Then he is disputing the distinction,"
+  },
+  {
+   "s": 1604.3,
+   "e": 1607.8,
+   "ar": "وأن هذا شيء وهذا شيء",
+   "en": "and that this is one thing and that is another."
+  },
+  {
+   "s": 1607.8,
+   "e": 1611.0,
+   "ar": "ومثل هذا يقال له",
+   "en": "And to someone like this it is said:"
+  },
+  {
+   "s": 1611.0,
+   "e": 1622.9,
+   "ar": "ماذا تقول في رجل يؤمن بأن الله عز وجل وحده هو الخالق الرازق المدبر",
+   "en": "what do you say about a man who believes that Allah, Mighty and Majestic, alone is the Creator, Provider and Manager,"
+  },
+  {
+   "s": 1622.9,
+   "e": 1629.6,
+   "ar": "لكنه يسجد للأصنام ويتعبد لها",
+   "en": "but he prostrates to idols and worships them?"
+  },
+  {
+   "s": 1630.5,
+   "e": 1636.0,
+   "ar": "إن قلت هو مسلم فقد خالفت إجماع المسلمين",
+   "en": "If you say he is a Muslim, you have contradicted the consensus of the Muslims,"
+  },
+  {
+   "s": 1636.0,
+   "e": 1638.2,
+   "ar": "بل قد كفرت بالله",
+   "en": "rather you have disbelieved in Allah."
+  },
+  {
+   "s": 1638.2,
+   "e": 1647.2,
+   "ar": "وإن قلت هو مشرك فيقال له",
+   "en": "And if you say he is a polytheist, then it is said to you:"
+  },
+  {
+   "s": 1647.2,
+   "e": 1658.5,
+   "ar": "ماذا تسمي اعتقاده بأن الله وحده الخالق الرازق المدبر",
+   "en": "what do you call his belief that Allah alone is the Creator, Provider and Manager?"
+  },
+  {
+   "s": 1658.5,
+   "e": 1663.3,
+   "ar": "إن قلت أسميه توحيدا",
+   "en": "If you say, \"I call it tawhid,\""
+  },
+  {
+   "s": 1663.3,
+   "e": 1670.3,
+   "ar": "فيقال لك ومن أين إذن جاءه الشرك",
+   "en": "then it is said to you: from where then did shirk come to him,"
+  },
+  {
+   "s": 1670.3,
+   "e": 1673.7,
+   "ar": "وقد جاء بالتوحيد",
+   "en": "when he came with tawhid?"
+  },
+  {
+   "s": 1673.7,
+   "e": 1676.3,
+   "ar": "إن قلت مشرك",
+   "en": "If you say, \"A polytheist,\""
+  },
+  {
+   "s": 1676.3,
+   "e": 1680.7,
+   "ar": "يقال لك ماذا تسمي هذا الاعتقاد",
+   "en": "it is said to you: what do you call this belief?"
+  },
+  {
+   "s": 1680.7,
+   "e": 1683.5,
+   "ar": "إن قلت أسميه توحيدا",
+   "en": "If you say, \"I call it tawhid,\""
+  },
+  {
+   "s": 1683.5,
+   "e": 1690.0,
+   "ar": "يقال كيف تصفه بالشرك وقد جاء بالتوحيد",
+   "en": "it is said: how can you describe him as a polytheist when he came with tawhid?"
+  },
+  {
+   "s": 1690.0,
+   "e": 1696.1,
+   "ar": "وإن قلت هو جاء بجزء من التوحيد",
+   "en": "And if you say, \"He came with part of tawhid"
+  },
+  {
+   "s": 1696.1,
+   "e": 1698.7,
+   "ar": "وخالف في جزء آخر",
+   "en": "and contradicted in another part,\""
+  },
+  {
+   "s": 1698.7,
+   "e": 1704.4,
+   "ar": "فيقال قد فرقت وهدمت قولك",
+   "en": "then it is said: you have made a distinction and demolished your own claim."
+  },
+  {
+   "s": 1704.4,
+   "e": 1709.2,
+   "ar": "ونحن لا ننازعك في ألفاظ",
+   "en": "And we are not disputing with you over words:"
+  },
+  {
+   "s": 1709.2,
+   "e": 1714.0,
+   "ar": "سمي هذين النوعين جزئين أو سميهما ما شئت",
+   "en": "call these two types two parts, or call them whatever you like."
+  },
+  {
+   "s": 1714.0,
+   "e": 1718.8,
+   "ar": "فالنزاع لك معك ليس في الألفاظ وإنما في المعاني",
+   "en": "The dispute with you is not about the words but about the meanings,"
+  },
+  {
+   "s": 1718.8,
+   "e": 1723.9,
+   "ar": "فأنت قد قلت بالتفريق بين هذين الأمرين ولابد",
+   "en": "and you have necessarily said there is a distinction between these two matters."
+  },
+  {
+   "s": 1723.9,
+   "e": 1733.6,
+   "ar": "ويقال له ثانيا",
+   "en": "And it is said to him, secondly:"
+  },
+  {
+   "s": 1733.6,
+   "e": 1743.4,
+   "ar": "إن عدم تفريقك بين توحيد الربوبية وتوحيد الألوهية",
+   "en": "your not distinguishing between the tawhid of lordship and the tawhid of worship"
+  },
+  {
+   "s": 1743.4,
+   "e": 1749.9,
+   "ar": "جهل منك بلغة العرب وبكتاب الله عز وجل",
+   "en": "is ignorance on your part of the language of the Arabs and of the Book of Allah, Mighty and Majestic."
+  },
+  {
+   "s": 1749.9,
+   "e": 1753.7,
+   "ar": "أما من جهة اللغة",
+   "en": "As for the language,"
+  },
+  {
+   "s": 1754.3,
+   "e": 1760.6,
+   "ar": "أدري صاحب الجوال هذا يغلقه",
+   "en": "I don't know whose phone this is, please turn it off."
+  },
+  {
+   "s": 1760.6,
+   "e": 1765.7,
+   "ar": "أما جهلك باللغة",
+   "en": "As for your ignorance of the language,"
+  },
+  {
+   "s": 1765.7,
+   "e": 1775.2,
+   "ar": "فإن كلمة رب وكلمة إله مختلفتان مبنى ومعنى",
+   "en": "the word \"rabb\" and the word \"ilah\" differ in form and in meaning."
+  },
+  {
+   "s": 1775.2,
+   "e": 1782.6,
+   "ar": "أما المبنى فإن إله الذي تنسب إليه الألوهية",
+   "en": "As for the form, \"ilah,\" to which divinity is attributed,"
+  },
+  {
+   "s": 1782.6,
+   "e": 1787.2,
+   "ar": "فعال بمعنى مفعول",
+   "en": "is on the pattern fi'al in the sense of the passive participle,"
+  },
+  {
+   "s": 1787.2,
+   "e": 1789.6,
+   "ar": "كتاب بمعنى مكتوب",
+   "en": "like kitab in the sense of \"written,\""
+  },
+  {
+   "s": 1789.6,
+   "e": 1791.6,
+   "ar": "بساط بمعنى مبسوط",
+   "en": "bisat in the sense of \"spread out,\""
+  },
+  {
+   "s": 1791.6,
+   "e": 1793.8,
+   "ar": "فراش بمعنى مفروش",
+   "en": "firash in the sense of \"laid out.\""
+  },
+  {
+   "s": 1793.8,
+   "e": 1798.2,
+   "ar": "فإله إذن على زنة ماذا",
+   "en": "So \"ilah\" is on the pattern of what?"
+  },
+  {
+   "s": 1798.2,
+   "e": 1800.1,
+   "ar": "اسم المفعول",
+   "en": "The passive participle."
+  },
+  {
+   "s": 1800.1,
+   "e": 1802.6,
+   "ar": "وأما رب",
+   "en": "And as for \"rabb,\""
+  },
+  {
+   "s": 1802.6,
+   "e": 1804.8,
+   "ar": "فأصلها راب",
+   "en": "its origin is \"raab,\""
+  },
+  {
+   "s": 1804.8,
+   "e": 1809.0,
+   "ar": "وهي على زنة اسم الفاعل",
+   "en": "and it is on the pattern of the active participle."
+  },
+  {
+   "s": 1809.0,
+   "e": 1814.5,
+   "ar": "ويا جهل من لا يفرق بين اسم المفعول",
+   "en": "And how ignorant is the one who does not distinguish between the passive participle"
+  },
+  {
+   "s": 1814.5,
+   "e": 1816.3,
+   "ar": "واسم الفاعل",
+   "en": "and the active participle."
+  },
+  {
+   "s": 1816.3,
+   "e": 1819.5,
+   "ar": "وأما من جهة المعنى",
+   "en": "And as for the meaning,"
+  },
+  {
+   "s": 1819.5,
+   "e": 1822.3,
+   "ar": "فإن الألوهية",
+   "en": "\"uluhiyyah\" (divinity),"
+  },
+  {
+   "s": 1822.3,
+   "e": 1825.0,
+   "ar": "التي هي المصدر",
+   "en": "which is the verbal noun"
+  },
+  {
+   "s": 1825.0,
+   "e": 1830.9,
+   "ar": "أليها يأله إلهة وألوهية",
+   "en": "of alaha, ya'lahu, ilahah and uluhiyyah,"
+  },
+  {
+   "s": 1830.9,
+   "e": 1834.9,
+   "ar": "ليست هي الربوبية",
+   "en": "is not the same as lordship."
+  },
+  {
+   "s": 1834.9,
+   "e": 1855.1,
+   "ar": "فالألوهية بمعنى العبادة والتذلل باتفاق أهل اللغة",
+   "en": "Divinity is in the sense of worship and humble submission, by agreement of the people of the language."
+  },
+  {
+   "s": 1855.1,
+   "e": 1859.3,
+   "ar": "ألها يأله إذا ذل وتعبد",
+   "en": "Alaha, ya'lahu, when he humbled himself and worshipped."
+  },
+  {
+   "s": 1859.3,
+   "e": 1868.7,
+   "ar": "وأما الربوبية فإن الرب هو المالك السيد",
+   "en": "And as for lordship, the rabb is the owner and master,"
+  },
+  {
+   "s": 1868.7,
+   "e": 1876.4,
+   "ar": "كما جاء في الحديث في ضالة الإبل حتى يلقاها ربها",
+   "en": "as in the hadith about the stray camel: \"until its rabb (owner) finds it,\""
+  },
+  {
+   "s": 1876.4,
+   "e": 1879.8,
+   "ar": "أن تلد الأمة ربتها",
+   "en": "and \"that the slave woman gives birth to her rabbah (mistress).\""
+  },
+  {
+   "s": 1879.8,
+   "e": 1888.2,
+   "ar": "فأين معنى المعبود من معنى المالك السيد",
+   "en": "So where is the meaning of \"the one worshipped\" from the meaning of \"the owner and master\"?"
+  },
+  {
+   "s": 1888.2,
+   "e": 1894.0,
+   "ar": "فكيف يجعلهما كلمتين في معنى واحد",
+   "en": "How can he make them two words with one meaning?"
+  },
+  {
+   "s": 1894.0,
+   "e": 1896.9,
+   "ar": "هذا جهل منه باللغة",
+   "en": "This is ignorance of the language on his part."
+  },
+  {
+   "s": 1896.9,
+   "e": 1899.9,
+   "ar": "وأما الجهل بكتاب الله",
+   "en": "And as for ignorance of the Book of Allah,"
+  },
+  {
+   "s": 1899.9,
+   "e": 1905.2,
+   "ar": "فإنه يلزم منه أن قول المسلم",
+   "en": "it would follow from it that the Muslim's saying"
+  },
+  {
+   "s": 1905.2,
+   "e": 1908.5,
+   "ar": "الله رب الناس",
+   "en": "\"Allah is the Lord of mankind\""
+  },
+  {
+   "s": 1908.5,
+   "e": 1913.7,
+   "ar": "والله أن الله رب الناس",
+   "en": "by Allah, that Allah is the Lord of mankind"
+  },
+  {
+   "s": 1913.7,
+   "e": 1916.1,
+   "ar": "وأن الله إله الناس",
+   "en": "and that Allah is the God of mankind"
+  },
+  {
+   "s": 1916.1,
+   "e": 1919.0,
+   "ar": "شيء واحد لا فرق بينهما",
+   "en": "are one thing with no difference between them."
+  },
+  {
+   "s": 1919.0,
+   "e": 1921.9,
+   "ar": "وهذا جهل بكتاب الله",
+   "en": "And this is ignorance of the Book of Allah,"
+  },
+  {
+   "s": 1921.9,
+   "e": 1925.8,
+   "ar": "لأن الله عز وجل قال",
+   "en": "because Allah, Mighty and Majestic, said:"
+  },
+  {
+   "s": 1925.8,
+   "e": 1928.0,
+   "ar": "قل أعوذ برب الناس",
+   "en": "\"Say, 'I seek refuge in the Lord of mankind,"
+  },
+  {
+   "s": 1928.0,
+   "e": 1929.6,
+   "ar": "ملك الناس",
+   "en": "the Sovereign of mankind,"
+  },
+  {
+   "s": 1929.6,
+   "e": 1931.5,
+   "ar": "ماذا؟",
+   "en": "the what?"
+  },
+  {
+   "s": 1931.5,
+   "e": 1932.5,
+   "ar": "إله الناس",
+   "en": "the God of mankind.'\""
+  },
+  {
+   "s": 1932.5,
+   "e": 1934.3,
+   "ar": "وعلى قولك",
+   "en": "And by your claim"
+  },
+  {
+   "s": 1934.3,
+   "e": 1936.9,
+   "ar": "يكون هذا تكرارا",
+   "en": "this would be a repetition"
+  },
+  {
+   "s": 1936.9,
+   "e": 1939.7,
+   "ar": "لا فائدة منه",
+   "en": "with no benefit."
+  },
+  {
+   "s": 1939.7,
+   "e": 1942.2,
+   "ar": "أليس كذلك؟",
+   "en": "Is it not so?"
+  },
+  {
+   "s": 1942.2,
+   "e": 1945.3,
+   "ar": "وكلام الله ينزه عن التكرار",
+   "en": "And the speech of Allah is above repetition"
+  },
+  {
+   "s": 1945.3,
+   "e": 1947.3,
+   "ar": "الذي لا فائدة فيه",
+   "en": "that has no benefit."
+  },
+  {
+   "s": 1947.3,
+   "e": 1949.8,
+   "ar": "كما أن في قولك",
+   "en": "And likewise in your claim"
+  },
+  {
+   "s": 1949.8,
+   "e": 1953.9,
+   "ar": "نفيا لبلاغة القرآن",
+   "en": "there is a denial of the eloquence of the Qur'an,"
+  },
+  {
+   "s": 1953.9,
+   "e": 1958.3,
+   "ar": "لأن قولك يقتضي",
+   "en": "because your claim implies"
+  },
+  {
+   "s": 1959.2,
+   "e": 1963.3,
+   "ar": "أنه يمكن أن يكون معنى السورة",
+   "en": "that the meaning of the sura could be that"
+  },
+  {
+   "s": 1963.9,
+   "e": 1965.0,
+   "ar": "يمكن أن تقول",
+   "en": "you could say,"
+  },
+  {
+   "s": 1965.0,
+   "e": 1967.6,
+   "ar": "قل أعوذ برب الناس",
+   "en": "\"Say, 'I seek refuge in the Lord of mankind,"
+  },
+  {
+   "s": 1967.6,
+   "e": 1969.1,
+   "ar": "ملك الناس",
+   "en": "the Sovereign of mankind,"
+  },
+  {
+   "s": 1969.1,
+   "e": 1970.2,
+   "ar": "رب الناس",
+   "en": "the Lord of mankind.'\""
+  },
+  {
+   "s": 1970.2,
+   "e": 1972.9,
+   "ar": "وهذه",
+   "en": "And this"
+  },
+  {
+   "s": 1972.9,
+   "e": 1978.1,
+   "ar": "لغة لا يقع فيها",
+   "en": "is a language that not even"
+  },
+  {
+   "s": 1978.1,
+   "e": 1979.2,
+   "ar": "أبلد الناس",
+   "en": "the dullest of people would fall into,"
+  },
+  {
+   "s": 1979.2,
+   "e": 1982.3,
+   "ar": "فكيف بأفصح الكلام وأبلغه",
+   "en": "so how about the most eloquent and finest speech,"
+  },
+  {
+   "s": 1982.3,
+   "e": 1984.3,
+   "ar": "وهو كلام الله عز وجل",
+   "en": "which is the speech of Allah, Mighty and Majestic?"
+  },
+  {
+   "s": 1984.3,
+   "e": 1987.4,
+   "ar": "فاتضح بهذا أن التسوية",
+   "en": "So it is clear by this that equating"
+  },
+  {
+   "s": 1987.4,
+   "e": 1990.8,
+   "ar": "بين الربوبية والألوهية",
+   "en": "lordship and worship"
+  },
+  {
+   "s": 1990.8,
+   "e": 1993.4,
+   "ar": "جهل من قائلها",
+   "en": "is ignorance on the part of whoever says it"
+  },
+  {
+   "s": 1993.4,
+   "e": 1994.6,
+   "ar": "وخطأ عظيم",
+   "en": "and a great error."
+  },
+  {
+   "s": 1994.6,
+   "e": 1999.2,
+   "ar": "ويقال أيضا",
+   "en": "And it is also said"
+  },
+  {
+   "s": 1999.2,
+   "e": 2000.8,
+   "ar": "في الرد",
+   "en": "in reply"
+  },
+  {
+   "s": 2000.8,
+   "e": 2003.1,
+   "ar": "على هذا الشخص",
+   "en": "to this person,"
+  },
+  {
+   "s": 2003.1,
+   "e": 2008.0,
+   "ar": "إذا قال وما أكثر ما قالوا",
+   "en": "if he says (and how often they have said it),"
+  },
+  {
+   "s": 2008.7,
+   "e": 2013.7,
+   "ar": "يقولون إن النبي صلى الله عليه وسلم",
+   "en": "they say that the Prophet, peace and blessings be upon him,"
+  },
+  {
+   "s": 2013.7,
+   "e": 2017.0,
+   "ar": "لم يكن يقول لأصحابه",
+   "en": "never said to his Companions,"
+  },
+  {
+   "s": 2017.5,
+   "e": 2021.8,
+   "ar": "اعلموا أن التوحيد ثلاثة أقسام",
+   "en": "\"Know that tawhid has three categories.\""
+  },
+  {
+   "s": 2021.8,
+   "e": 2024.6,
+   "ar": "هكذا يقولون",
+   "en": "This is what they say."
+  },
+  {
+   "s": 2025.4,
+   "e": 2027.7,
+   "ar": "يقال في الرد عليهم",
+   "en": "It is said in reply to them:"
+  },
+  {
+   "s": 2027.7,
+   "e": 2031.6,
+   "ar": "وكذلك لم يكن النبي صلى الله عليه وسلم",
+   "en": "and likewise the Prophet, peace and blessings be upon him, never"
+  },
+  {
+   "s": 2031.6,
+   "e": 2033.7,
+   "ar": "يقول لأصحابه",
+   "en": "said to his Companions,"
+  },
+  {
+   "s": 2033.7,
+   "e": 2037.5,
+   "ar": "اعلموا أن التوحيد نوع واحد",
+   "en": "\"Know that tawhid is one single type"
+  },
+  {
+   "s": 2037.5,
+   "e": 2041.3,
+   "ar": "وأنه لا فرق بين الربوبية والألوهية",
+   "en": "and that there is no difference between lordship and worship.\""
+  },
+  {
+   "s": 2041.3,
+   "e": 2044.8,
+   "ar": "هذا جواب متجه ولا لا",
+   "en": "Is this a fitting answer or not?"
+  },
+  {
+   "s": 2044.8,
+   "e": 2047.2,
+   "ar": "جواب متجه",
+   "en": "A fitting answer."
+  },
+  {
+   "s": 2047.2,
+   "e": 2051.0,
+   "ar": "وكل جواب لهم على ما أوردناه",
+   "en": "And every answer of theirs to what we have presented"
+  },
+  {
+   "s": 2051.6,
+   "e": 2054.3,
+   "ar": "هو جوابنا عليهم في قولهم",
+   "en": "is our answer to them in what they say."
+  },
+  {
+   "s": 2054.3,
+   "e": 2056.9,
+   "ar": "ويقال ثانيا",
+   "en": "And it is said, secondly:"
+  },
+  {
+   "s": 2056.9,
+   "e": 2062.3,
+   "ar": "ومن قال لك إن النبي صلى الله عليه وسلم لم يقل ذلك",
+   "en": "who told you that the Prophet, peace and blessings be upon him, did not say that?"
+  },
+  {
+   "s": 2062.3,
+   "e": 2069.2,
+   "ar": "نعم لم يقله بهذا اللفظ لكنه قاله بالمعنى",
+   "en": "Yes, he did not say it in this wording, but he said it in meaning,"
+  },
+  {
+   "s": 2069.2,
+   "e": 2077.3,
+   "ar": "والعبرة إنما هي بالحقائق والمعاني لا بالألفاظ والمباني",
+   "en": "and what counts is realities and meanings, not words and forms."
+  },
+  {
+   "s": 2077.3,
+   "e": 2081.3,
+   "ar": "وأدلتنا على ذلك لا تحصى",
+   "en": "And our evidences for that are countless."
+  },
+  {
+   "s": 2081.3,
+   "e": 2083.9,
+   "ar": "ويقال ثالثا",
+   "en": "And it is said, thirdly:"
+  },
+  {
+   "s": 2083.9,
+   "e": 2091.8,
+   "ar": "إن قولك يقتضي أن جميع التقسيمات الاستقرائية الشرعية",
+   "en": "your statement implies that all the Shari'ah divisions drawn from survey of the texts"
+  },
+  {
+   "s": 2091.8,
+   "e": 2096.7,
+   "ar": "غلط وباطل وضلال",
+   "en": "are wrong, false and misguidance,"
+  },
+  {
+   "s": 2096.7,
+   "e": 2100.4,
+   "ar": "وبالتالي فكتب الفقه",
+   "en": "and consequently the books of jurisprudence,"
+  },
+  {
+   "s": 2100.4,
+   "e": 2102.3,
+   "ar": "كتب الاعتقاد",
+   "en": "the books of creed"
+  },
+  {
+   "s": 2102.3,
+   "e": 2105.7,
+   "ar": "وغيرها من كتب العلم",
+   "en": "and other books of knowledge"
+  },
+  {
+   "s": 2105.7,
+   "e": 2110.8,
+   "ar": "التي تقفح بالتقسيمات الشرعية الاستقرائية",
+   "en": "that are full of Shari'ah divisions drawn from survey,"
+  },
+  {
+   "s": 2110.8,
+   "e": 2114.6,
+   "ar": "كلها غلط وانحراف وضلال",
+   "en": "are all wrong, deviant and misguided,"
+  },
+  {
+   "s": 2114.6,
+   "e": 2119.7,
+   "ar": "لأنها جميعا لم يأتي فيها حديث واحد",
+   "en": "because in none of them has there come a single hadith"
+  },
+  {
+   "s": 2119.7,
+   "e": 2124.8,
+   "ar": "يقسم فيها النبي صلى الله عليه وسلم المسألة إلى أقسام",
+   "en": "in which the Prophet, peace and blessings be upon him, divided the issue into categories"
+  },
+  {
+   "s": 2124.8,
+   "e": 2128.9,
+   "ar": "أو يعدد شروطا أو يذكر أركانا إلى غير ذلك",
+   "en": "or listed conditions or mentioned pillars and so on."
+  },
+  {
+   "s": 2128.9,
+   "e": 2132.3,
+   "ar": "فكما تقولها هنا قل هناك",
+   "en": "So as you say it here, say it there."
+  },
+  {
+   "s": 2132.3,
+   "e": 2134.6,
+   "ar": "ويقال رابعا",
+   "en": "And it is said, fourthly:"
+  },
+  {
+   "s": 2134.6,
+   "e": 2139.7,
+   "ar": "إن هذا النقد المتوجه من هذا الإنسان",
+   "en": "this criticism directed by this person"
+  },
+  {
+   "s": 2139.7,
+   "e": 2144.7,
+   "ar": "في قضية التقسيم الاستقرائي",
+   "en": "at the issue of the division based on survey"
+  },
+  {
+   "s": 2144.7,
+   "e": 2149.8,
+   "ar": "دليل على قلة علم هذا القائد",
+   "en": "is evidence of the little knowledge of whoever says it,"
+  },
+  {
+   "s": 2149.8,
+   "e": 2159.0,
+   "ar": "وذلك أن الاستقراء ليس مثبتا شيئا جديدا",
+   "en": "because survey does not establish anything new"
+  },
+  {
+   "s": 2159.0,
+   "e": 2162.8,
+   "ar": "حتى يقال ما الدليل عليه",
+   "en": "such that it would be said, \"What is the evidence for it?"
+  },
+  {
+   "s": 2162.8,
+   "e": 2165.9,
+   "ar": "وهل قال هذا النبي صلى الله عليه وسلم",
+   "en": "Did the Prophet, peace and blessings be upon him, say this?"
+  },
+  {
+   "s": 2165.9,
+   "e": 2168.0,
+   "ar": "ومن سبق هذا من أهل العلم",
+   "en": "Did any of the people of knowledge say it before?\""
+  },
+  {
+   "s": 2168.0,
+   "e": 2169.4,
+   "ar": "هذا لا يقال",
+   "en": "This is not to be said,"
+  },
+  {
+   "s": 2169.4,
+   "e": 2173.4,
+   "ar": "لأن الاستقراء لا يثبت شيئا جديدا",
+   "en": "because survey does not establish anything new,"
+  },
+  {
+   "s": 2173.4,
+   "e": 2177.1,
+   "ar": "وإنما يبرز شيئا موجودا",
+   "en": "it only brings out something that exists."
+  },
+  {
+   "s": 2177.1,
+   "e": 2182.7,
+   "ar": "الاستقرار لا يوجد شيئا جديدا",
+   "en": "Survey does not create anything new,"
+  },
+  {
+   "s": 2182.7,
+   "e": 2186.7,
+   "ar": "وإنما يبرز شيئا موجودا",
+   "en": "it only brings out something that exists."
+  },
+  {
+   "s": 2186.7,
+   "e": 2191.3,
+   "ar": "وبالتالي فالسؤال ينبغي أن يكون",
+   "en": "And consequently the question should be:"
+  },
+  {
+   "s": 2191.3,
+   "e": 2193.7,
+   "ar": "هل هذا الاستقرار صحيح؟",
+   "en": "is this survey sound?"
+  },
+  {
+   "s": 2194.5,
+   "e": 2198.9,
+   "ar": "هل دلت الأدلة على مضمون ما ذكر أم لا؟",
+   "en": "Do the evidences point to the substance of what was mentioned or not?"
+  },
+  {
+   "s": 2198.9,
+   "e": 2202.1,
+   "ar": "أما أن يقال إن النبي صلى الله عليه وسلم",
+   "en": "As for saying that the Prophet, peace and blessings be upon him,"
+  },
+  {
+   "s": 2202.1,
+   "e": 2204.3,
+   "ar": "نص على هذا أو لم ينص عليه",
+   "en": "stated this or did not state it,"
+  },
+  {
+   "s": 2204.3,
+   "e": 2206.2,
+   "ar": "وهل سبق إلى هذا سابق",
+   "en": "and whether anyone preceded in this"
+  },
+  {
+   "s": 2206.2,
+   "e": 2207.0,
+   "ar": "أو لم يسبق",
+   "en": "or did not,"
+  },
+  {
+   "s": 2207.0,
+   "e": 2209.4,
+   "ar": "هذا في الحقيقة غير وارد",
+   "en": "this is really not relevant."
+  },
+  {
+   "s": 2209.4,
+   "e": 2212.6,
+   "ar": "هذا لا يتجه ولا يوجه هذا السؤال",
+   "en": "This question is not directed, and should not be directed,"
+  },
+  {
+   "s": 2212.6,
+   "e": 2216.2,
+   "ar": "في قضية استقرائية شرعية",
+   "en": "at a Shari'ah issue based on survey."
+  },
+  {
+   "s": 2216.2,
+   "e": 2221.7,
+   "ar": "فاتضح إذن بهذا الجواب المختصر",
+   "en": "So it becomes clear through this brief answer"
+  },
+  {
+   "s": 2221.7,
+   "e": 2224.8,
+   "ar": "أن هذا المنكر",
+   "en": "that this objector"
+  },
+  {
+   "s": 2224.8,
+   "e": 2234.6,
+   "ar": "لا يعرف حقائق ما جاء في كتاب الله",
+   "en": "does not know the realities of what has come in the Book of Allah"
+  },
+  {
+   "s": 2234.6,
+   "e": 2238.3,
+   "ar": "وفي سنة رسول الله صلى الله عليه وسلم",
+   "en": "and in the Sunnah of the Messenger of Allah, peace and blessings be upon him,"
+  },
+  {
+   "s": 2238.3,
+   "e": 2241.6,
+   "ar": "أو أنه معاند مكاذر",
+   "en": "or he is stubborn and arrogant."
+  },
+  {
+   "s": 2241.6,
+   "e": 2246.7,
+   "ar": "نعود إلى أقسام التوحيد",
+   "en": "Let us return to the divisions of tawhid."
+  },
+  {
+   "s": 2246.7,
+   "e": 2258.1,
+   "ar": "كما أسلفت ينقسم التوحيد إلى تقسيم ثنائي أو تقسيم ثلاثي",
+   "en": "As I mentioned, tawhid is divided into a twofold division or a threefold division."
+  },
+  {
+   "s": 2258.1,
+   "e": 2260.8,
+   "ar": "أما توحيد الألوهية",
+   "en": "As for the tawhid of worship,"
+  },
+  {
+   "s": 2260.8,
+   "e": 2267.0,
+   "ar": "فإنه سيأتي البحث فيه إن شاء الله تفصيلا",
+   "en": "it will be discussed in detail, Allah willing,"
+  },
+  {
+   "s": 2267.0,
+   "e": 2275.7,
+   "ar": "وجل كتاب التوحيد إنما تناول هذا النوع",
+   "en": "and most of Kitab al-Tawhid deals with this type."
+  },
+  {
+   "s": 2275.7,
+   "e": 2285.8,
+   "ar": "وتوحيد الأسماء والصفات الذي يعنى به",
+   "en": "And the tawhid of the names and attributes, which means"
+  },
+  {
+   "s": 2285.8,
+   "e": 2289.4,
+   "ar": "الإيمان بما وصف الله به نفسه",
+   "en": "belief in what Allah has described Himself with"
+  },
+  {
+   "s": 2289.4,
+   "e": 2295.2,
+   "ar": "وبما وصفه به رسوله صلى الله عليه وسلم",
+   "en": "and what His Messenger, peace and blessings be upon him, described Him with,"
+  },
+  {
+   "s": 2295.2,
+   "e": 2300.1,
+   "ar": "من غير تكييف ولا تمثيل",
+   "en": "without asking how and without likening,"
+  },
+  {
+   "s": 2300.1,
+   "e": 2304.1,
+   "ar": "ومن غير تحريف ولا تعطيل",
+   "en": "and without distortion and without denial."
+  },
+  {
+   "s": 2304.1,
+   "e": 2310.0,
+   "ar": "هذا النوع سيأتي عنه طرف من الكلام",
+   "en": "A part of the discussion on this type will come,"
+  },
+  {
+   "s": 2310.0,
+   "e": 2313.2,
+   "ar": "إن شاء الله في باب مستقل",
+   "en": "Allah willing, in a separate chapter."
+  },
+  {
+   "s": 2313.2,
+   "e": 2316.2,
+   "ar": "وتوحيد الألوهية",
+   "en": "And the tawhid of worship,"
+  },
+  {
+   "s": 2316.2,
+   "e": 2318.0,
+   "ar": "كما أسلف",
+   "en": "as I mentioned,"
+  },
+  {
+   "s": 2318.0,
+   "e": 2323.2,
+   "ar": "الذي يراد به إفراد الله بالعبادة",
+   "en": "which means singling out Allah in worship,"
+  },
+  {
+   "s": 2323.2,
+   "e": 2327.3,
+   "ar": "سيأتي عنه بحث تفصيلي إن شاء الله",
+   "en": "will be discussed in detail, Allah willing."
+  },
+  {
+   "s": 2327.3,
+   "e": 2329.8,
+   "ar": "أما تنفيد الربوبية",
+   "en": "As for the tawhid of lordship,"
+  },
+  {
+   "s": 2329.8,
+   "e": 2339.3,
+   "ar": "فإنه يعرف بأنه إفراد الله بأفعاله",
+   "en": "it is defined as singling out Allah in His acts."
+  },
+  {
+   "s": 2339.3,
+   "e": 2342.0,
+   "ar": "وبعض أهل العلم",
+   "en": "And some of the people of knowledge"
+  },
+  {
+   "s": 2342.0,
+   "e": 2345.3,
+   "ar": "يعبر بعبارة أخرى فيقول",
+   "en": "express it in another way, saying,"
+  },
+  {
+   "s": 2345.3,
+   "e": 2353.4,
+   "ar": "إفراد الله بالملك والخلق والرزق والتدبير",
+   "en": "singling out Allah in dominion, creation, provision and management."
+  },
+  {
+   "s": 2354.4,
+   "e": 2358.5,
+   "ar": "وهذه الأمور هي أصول أفعال الله عز وجل",
+   "en": "And these matters are the foundations of Allah's, Mighty and Majestic, acts."
+  },
+  {
+   "s": 2358.5,
+   "e": 2363.1,
+   "ar": "وهذا النوع من التوحيد",
+   "en": "And this type of tawhid"
+  },
+  {
+   "s": 2363.1,
+   "e": 2372.9,
+   "ar": "قد دل عليه الفطرة والعقل والنقل والحس",
+   "en": "is indicated by the natural disposition, reason, transmitted texts and the senses."
+  },
+  {
+   "s": 2372.9,
+   "e": 2382.0,
+   "ar": "وهو أول الأنواع التي تصل إلى القلوب",
+   "en": "And it is the first type that reaches the hearts."
+  },
+  {
+   "s": 2382.0,
+   "e": 2384.7,
+   "ar": "فأول ما يقع في القلب",
+   "en": "The first thing that occurs in the heart"
+  },
+  {
+   "s": 2384.7,
+   "e": 2388.6,
+   "ar": "إفراد الله عز وجل بالربوبية",
+   "en": "is singling out Allah, Mighty and Majestic, in lordship,"
+  },
+  {
+   "s": 2388.6,
+   "e": 2398.7,
+   "ar": "وأنه الخالق المحي المميث المعطي المانع المدبر وحده لا شريك له",
+   "en": "and that He alone is the Creator, Giver of life, Taker of life, Giver, Withholder and Manager, with no partner."
+  },
+  {
+   "s": 2398.7,
+   "e": 2405.1,
+   "ar": "ثم يرتقي بعد ذلك إلى توحيد الألوهية",
+   "en": "Then one rises after that to the tawhid of worship,"
+  },
+  {
+   "s": 2405.1,
+   "e": 2413.0,
+   "ar": "فيتوجه بقفده وطلبه وتذلله وعبادته لله عز وجل",
+   "en": "so he turns with his intention, his seeking, his humility and his worship to Allah, Mighty and Majestic."
+  },
+  {
+   "s": 2413.0,
+   "e": 2416.0,
+   "ar": "ولذلك يقول ابن القيم رحمه الله",
+   "en": "And for that reason Ibn al-Qayyim, may Allah have mercy on him, says"
+  },
+  {
+   "s": 2416.0,
+   "e": 2421.2,
+   "ar": "فباب توحيد الألوهية توحيد الربوبية",
+   "en": "that the gate to the tawhid of worship is the tawhid of lordship,"
+  },
+  {
+   "s": 2421.2,
+   "e": 2427.6,
+   "ar": "الباب الذي يولج منه أو من الأبواب التي يولج منها",
+   "en": "the gate through which one enters, or one of the gates through which one enters"
+  },
+  {
+   "s": 2427.6,
+   "e": 2431.8,
+   "ar": "إلى توحيد الألوهية توحيد الربوبية",
+   "en": "to the tawhid of worship is the tawhid of lordship."
+  },
+  {
+   "s": 2431.8,
+   "e": 2442.2,
+   "ar": "هذا النوع كما قال الإمام المجدد محمد بن عبدالوهاب رحمه الله",
+   "en": "This type, as the Imam, the reviver Muhammad ibn 'Abd al-Wahhab, may Allah have mercy on him, said"
+  },
+  {
+   "s": 2442.2,
+   "e": 2444.7,
+   "ar": "مبينا أهمية",
+   "en": "in explaining its importance,"
+  },
+  {
+   "s": 2444.7,
+   "e": 2449.4,
+   "ar": "قال وأما توحيد ربوبية فهو الأصل",
+   "en": "he said, \"And as for the tawhid of lordship, it is the foundation,"
+  },
+  {
+   "s": 2449.4,
+   "e": 2456.9,
+   "ar": "ولا يغلط في الألوهية إلا من لم يعطه حقه",
+   "en": "and no one errs in worship except one who has not given it its due,"
+  },
+  {
+   "s": 2456.9,
+   "e": 2462.3,
+   "ar": "ولا يغلط في الألوهية إلا لمن لم يعطه حقه",
+   "en": "no one errs in worship except one who has not given it its due,"
+  },
+  {
+   "s": 2462.3,
+   "e": 2469.9,
+   "ar": "وإلا فإن من تحقق بتوحيد الربوبية على وجه الكمال",
+   "en": "otherwise, whoever has realized the tawhid of lordship in the perfect way"
+  },
+  {
+   "s": 2469.9,
+   "e": 2477.3,
+   "ar": "فإنه سيعظم الله وحده وسيتوجه له بالقصد والعبادة",
+   "en": "will magnify Allah alone and will turn to Him with intention and worship.\""
+  },
+  {
+   "s": 2477.3,
+   "e": 2481.3,
+   "ar": "ولن ينصرف في هذا إلى غيره",
+   "en": "and will not turn in this to anyone other than Him."
+  },
+  {
+   "s": 2481.3,
+   "e": 2493.9,
+   "ar": "هذا التوحيد قد أقر به المشركون على وجه الإجمال",
+   "en": "The polytheists acknowledged this tawhid in a general way,"
+  },
+  {
+   "s": 2493.9,
+   "e": 2498.6,
+   "ar": "لا على وجه الدقة والتفصيل والكمال",
+   "en": "not with precision, detail and completeness."
+  },
+  {
+   "s": 2498.6,
+   "e": 2502.2,
+   "ar": "وهذا موضع مهم تنبه له",
+   "en": "And this is an important point, so pay attention to it."
+  },
+  {
+   "s": 2502.2,
+   "e": 2514.5,
+   "ar": "أقول هذا النوع قد دلت الأدلة والواقع",
+   "en": "I say: the evidences and reality show regarding this type"
+  },
+  {
+   "s": 2514.5,
+   "e": 2521.0,
+   "ar": "على أن المشركين قد أقروا به على وجه الإجمال",
+   "en": "that the polytheists acknowledged it in a general way,"
+  },
+  {
+   "s": 2521.0,
+   "e": 2525.4,
+   "ar": "لا على وجه الدقة والتفصيل والكمال",
+   "en": "not with precision, detail and completeness."
+  },
+  {
+   "s": 2525.4,
+   "e": 2535.4,
+   "ar": "ودل على إقرارهم به جملة أنواع من النصوص",
+   "en": "And several kinds of texts indicate their acknowledgment of it."
+  },
+  {
+   "s": 2535.4,
+   "e": 2546.6,
+   "ar": "منها تفريفهم بأن الله هو الخالق الرازق المدبر وحده",
+   "en": "Among them is their admission that Allah alone is the Creator, Provider and Manager:"
+  },
+  {
+   "s": 2547.5,
+   "e": 2552.6,
+   "ar": "ولئن سألتهم من خلقهم ليقولن الله",
+   "en": "\"And if you asked them who created them, they would surely say, 'Allah.'\""
+  },
+  {
+   "s": 2552.6,
+   "e": 2565.3,
+   "ar": "ونوع ثاني من الأدلة وهو كونهم في الشدائب يلجأون إلى الله عز وجل وحده",
+   "en": "And a second kind of evidence is that in times of hardship they would turn to Allah, Mighty and Majestic, alone."
+  },
+  {
+   "s": 2565.3,
+   "e": 2574.0,
+   "ar": "فهذا دليل على أنهم يعتقدون أن مصاريف الأمور بيد الله عز وجل",
+   "en": "This is evidence that they believed the control of affairs is in the hand of Allah, Mighty and Majestic."
+  },
+  {
+   "s": 2574.0,
+   "e": 2581.0,
+   "ar": "قال الله سبحانه فإذا ركبوا في الفلك دعوا الله مخلصين له الدين",
+   "en": "Allah, Glorified, said: \"And when they board a ship, they call upon Allah, sincere to Him in religion.\""
+  },
+  {
+   "s": 2581.0,
+   "e": 2596.7,
+   "ar": "ونوع ثابت من الأدلة وهي الأدلة التي تدل على أن المشركين إنما كانوا يتوجهون بالعبادة لآلهتهم",
+   "en": "And a third kind of evidence is the evidence that shows the polytheists only directed worship to their gods"
+  },
+  {
+   "s": 2597.7,
+   "e": 2607.8,
+   "ar": "لاعتقادهم أنها تقربهم إلى الله وأنها شافعة لهم عند الله عز وجل",
+   "en": "because they believed that they brought them closer to Allah and would intercede for them with Allah, Mighty and Majestic:"
+  },
+  {
+   "s": 2607.8,
+   "e": 2613.7,
+   "ar": "ما نعبدهم إلا ليقربون إلى الله زلفة",
+   "en": "\"We only worship them that they may bring us nearer to Allah in position.\""
+  },
+  {
+   "s": 2613.7,
+   "e": 2618.9,
+   "ar": "وما كانوا يعتقدون أنها هي التي تخلق",
+   "en": "They did not believe that those gods are the ones who create,"
+  },
+  {
+   "s": 2618.9,
+   "e": 2622.1,
+   "ar": "وهي التي تحيي وهي التي تميت",
+   "en": "give life or cause death."
+  },
+  {
+   "s": 2622.1,
+   "e": 2625.4,
+   "ar": "ولوع رابع من الأدلة",
+   "en": "And a fourth kind of evidence"
+  },
+  {
+   "s": 2625.4,
+   "e": 2627.8,
+   "ar": "وهو قوله سبحانه",
+   "en": "is His, Glorified, saying:"
+  },
+  {
+   "s": 2628.8,
+   "e": 2633.5,
+   "ar": "وما يؤمن أكثرهم بالله إلا وهم مشركون",
+   "en": "\"And most of them do not believe in Allah except while associating others with Him.\""
+  },
+  {
+   "s": 2633.5,
+   "e": 2638.0,
+   "ar": "جاء عن ابن عباس رضي الله عنهما",
+   "en": "It is reported from Ibn 'Abbas, may Allah be pleased with them both,"
+  },
+  {
+   "s": 2638.0,
+   "e": 2641.2,
+   "ar": "فيما خرجه ابن جرير في تفسيره",
+   "en": "in what Ibn Jarir reported in his tafsir,"
+  },
+  {
+   "s": 2641.2,
+   "e": 2643.6,
+   "ar": "قال رضي الله عنه",
+   "en": "that he, may Allah be pleased with him, said:"
+  },
+  {
+   "s": 2643.6,
+   "e": 2647.0,
+   "ar": "من إيمانهم إذا قيل لهم",
+   "en": "\"Part of their faith is that when it is said to them,"
+  },
+  {
+   "s": 2647.0,
+   "e": 2651.4,
+   "ar": "من خلق السماوات ومن خلق الأرض",
+   "en": "'Who created the heavens and who created the earth?'"
+  },
+  {
+   "s": 2651.4,
+   "e": 2654.6,
+   "ar": "قالوا الله وهم يشركون",
+   "en": "they say, 'Allah,' while they associate others with Him.\""
+  },
+  {
+   "s": 2654.6,
+   "e": 2659.5,
+   "ar": "ومن أنواع تلك الأدلة وهو النوع الخامس",
+   "en": "And among the kinds of such evidence, the fifth kind,"
+  },
+  {
+   "s": 2659.5,
+   "e": 2662.1,
+   "ar": "أن الناظر في كتاب الله",
+   "en": "is that whoever looks into the Book of Allah"
+  },
+  {
+   "s": 2662.1,
+   "e": 2669.6,
+   "ar": "يجد أنه قد جاء فيه الأمر بعبادة الله عز وجل",
+   "en": "finds that it contains the command to worship Allah, Mighty and Majestic:"
+  },
+  {
+   "s": 2669.6,
+   "e": 2672.7,
+   "ar": "يا أيها الناس اعبدوا ربكم",
+   "en": "\"O mankind, worship your Lord,\""
+  },
+  {
+   "s": 2672.7,
+   "e": 2679.6,
+   "ar": "ولم يأتي فيه يا أيها الناس وحدوا الله في ربوبيته",
+   "en": "and it does not say, \"O mankind, affirm Allah as One in His lordship,\""
+  },
+  {
+   "s": 2679.6,
+   "e": 2685.5,
+   "ar": "أو اعتقدوا أن الله هو الذي يخي ويميت وحده",
+   "en": "or \"Believe that Allah alone gives life and causes death.\""
+  },
+  {
+   "s": 2685.5,
+   "e": 2693.4,
+   "ar": "فدل هذا على أن هذا الأمر محل تسليم وإقرار من المشركين",
+   "en": "This shows that this matter was something accepted and acknowledged by the polytheists."
+  },
+  {
+   "s": 2693.4,
+   "e": 2701.7,
+   "ar": "هذه جملة من الأدلة التي تدل على موقف المشركين من توحيد الربوبية",
+   "en": "These are a number of the evidences that show the position of the polytheists on the tawhid of lordship."
+  },
+  {
+   "s": 2701.7,
+   "e": 2709.6,
+   "ar": "وكما أسلفت لا يظن أنهم مؤمنون بهذا التوحيد",
+   "en": "And as I mentioned, it should not be thought that they believed in this tawhid"
+  },
+  {
+   "s": 2709.6,
+   "e": 2711.8,
+   "ar": "كما عليه أهل الإسلام",
+   "en": "as the people of Islam do."
+  },
+  {
+   "s": 2711.8,
+   "e": 2713.9,
+   "ar": "ليس المراد ذلك",
+   "en": "That is not what is meant."
+  },
+  {
+   "s": 2713.9,
+   "e": 2717.1,
+   "ar": "إنما هم في الجملة مقرون بهذا التوحيد",
+   "en": "Rather, they were on the whole acknowledging this tawhid,"
+  },
+  {
+   "s": 2717.1,
+   "e": 2722.4,
+   "ar": "وإلا فهم كما يقول شيخ الإسلام رحمه الله في موضع",
+   "en": "otherwise, as Shaykh al-Islam, may Allah have mercy on him, says in one place,"
+  },
+  {
+   "s": 2722.4,
+   "e": 2725.3,
+   "ar": "مشركون في بعض الربوبية",
+   "en": "they were polytheists in some matters of lordship,"
+  },
+  {
+   "s": 2725.3,
+   "e": 2731.4,
+   "ar": "يعني عندهم خلل في بعض تفاصيل الربوبية",
+   "en": "meaning they had a defect in some details of lordship."
+  },
+  {
+   "s": 2731.4,
+   "e": 2733.2,
+   "ar": "من ذلك مثلا",
+   "en": "Among that, for example,"
+  },
+  {
+   "s": 2733.2,
+   "e": 2738.3,
+   "ar": "أنهم يعتقدون أن تم تتصرفا للآلهة",
+   "en": "is that they believed that the gods have some power to act:"
+  },
+  {
+   "s": 2738.3,
+   "e": 2743.3,
+   "ar": "إن نقول إلا اعتراك بعض آلهتنا بسوء",
+   "en": "\"We only say that some of our gods have afflicted you with evil.\""
+  },
+  {
+   "s": 2744.1,
+   "e": 2751.1,
+   "ar": "ومن ذلك أيضا أنهم كانوا يستطون بالأزلام",
+   "en": "And among that also is that they used to seek divination with the divining arrows,"
+  },
+  {
+   "s": 2751.1,
+   "e": 2765.3,
+   "ar": "وهذا منهم صرف لنوع من أنواع التصرف في هذا الكون لغير الله عز وجل",
+   "en": "and this is on their part directing one kind of control in this universe to other than Allah, Mighty and Majestic."
+  },
+  {
+   "s": 2765.3,
+   "e": 2771.1,
+   "ar": "أيضا انخرافهم في باب القدر",
+   "en": "Also their deviation in the chapter of divine decree:"
+  },
+  {
+   "s": 2771.1,
+   "e": 2776.1,
+   "ar": "لو شاء الله ما أشركنا ولا آباؤنا ولا حرمنا من شيء",
+   "en": "\"If Allah had willed, we would not have associated anything, nor would our fathers, nor would we have forbidden anything.\""
+  },
+  {
+   "s": 2776.1,
+   "e": 2779.0,
+   "ar": "لا شك أنه خلل منهم في توحيد الربوبية",
+   "en": "There is no doubt that this was a defect on their part in the tawhid of lordship,"
+  },
+  {
+   "s": 2779.0,
+   "e": 2786.7,
+   "ar": "فإن باب القدر كما هو معلوم فرع من فروع الربوبية",
+   "en": "for the chapter of divine decree, as is known, is a branch of lordship."
+  },
+  {
+   "s": 2786.7,
+   "e": 2795.1,
+   "ar": "هذه الأوجه تدلك على أنهم لم يكونوا مقرين على وجه الكمال بتوحيد الربوبية",
+   "en": "These aspects show you that they did not acknowledge the tawhid of lordship in the perfect way."
+  },
+  {
+   "s": 2795.1,
+   "e": 2803.7,
+   "ar": "لكن القدر الذي أقر به وهو أنهم يقرون بالإجمال",
+   "en": "But the measure that they did acknowledge is that they acknowledged in general"
+  },
+  {
+   "s": 2803.7,
+   "e": 2808.6,
+   "ar": "بربوبية الله عز وجل وانفراده بذلك",
+   "en": "the lordship of Allah, Mighty and Majestic, and His uniqueness in it,"
+  },
+  {
+   "s": 2808.6,
+   "e": 2812.9,
+   "ar": "لا فيما في أصول الربوبية",
+   "en": "especially in the foundations of lordship,"
+  },
+  {
+   "s": 2812.9,
+   "e": 2819.4,
+   "ar": "كالخلق والرزق والإحياء والإماتة إلى آخره",
+   "en": "such as creation, provision, giving life, causing death and so on."
+  },
+  {
+   "s": 2819.4,
+   "e": 2827.1,
+   "ar": "هذا كاف في إلزامهم بتوحيد الألوهية",
+   "en": "And this is enough to hold them bound to the tawhid of worship."
+  },
+  {
+   "s": 2827.1,
+   "e": 2830.8,
+   "ar": "وهكذا كانت طريقة القرآن",
+   "en": "And this is how the Qur'an proceeded:"
+  },
+  {
+   "s": 2830.8,
+   "e": 2835.4,
+   "ar": "طريقة القرآن في عرض توحيد الربوبية",
+   "en": "the Qur'an's way in presenting the tawhid of lordship"
+  },
+  {
+   "s": 2835.4,
+   "e": 2843.8,
+   "ar": "هي أنه يجعل توحيد الربوبية دليلا على توحيد الألوهية",
+   "en": "is that it makes the tawhid of lordship an evidence for the tawhid of worship."
+  },
+  {
+   "s": 2843.8,
+   "e": 2851.1,
+   "ar": "وهذا له نظائر كثيرة في كتاب الله عز وجل",
+   "en": "And this has many parallels in the Book of Allah, Mighty and Majestic."
+  },
+  {
+   "s": 2851.1,
+   "e": 2853.3,
+   "ar": "فقوله تعالى",
+   "en": "His saying, the Exalted:"
+  },
+  {
+   "s": 2853.3,
+   "e": 2859.4,
+   "ar": "إن إلهكم لواحد رب السماوات والأرض وما بينهما ورب المشارق",
+   "en": "\"Indeed, your God is One, Lord of the heavens and the earth and what is between them and Lord of the sunrises.\""
+  },
+  {
+   "s": 2859.4,
+   "e": 2862.5,
+   "ar": "لما كان الإله واحد الجواب",
+   "en": "When the God is One, the reason is"
+  },
+  {
+   "s": 2862.5,
+   "e": 2867.9,
+   "ar": "لأنه رب السماوات والأرض وما بينهما ورب المشارق",
+   "en": "that He is \"Lord of the heavens and the earth and what is between them and Lord of the sunrises.\""
+  },
+  {
+   "s": 2867.9,
+   "e": 2870.5,
+   "ar": "ومن ذلك أيضا قوله تعالى",
+   "en": "And among that also is His saying, the Exalted:"
+  },
+  {
+   "s": 2870.5,
+   "e": 2873.4,
+   "ar": "يا أيها الناس عبدوا ربكم",
+   "en": "\"O mankind, worship your Lord.\""
+  },
+  {
+   "s": 2873.4,
+   "e": 2878.2,
+   "ar": "لما كأن هناك الكفاتا وسؤالا لما",
+   "en": "As if there were an address and a question: why?"
+  },
+  {
+   "s": 2878.2,
+   "e": 2888.2,
+   "ar": "الجواب أن العلة في ذلك أنه الذي خلقكم والذين من قبلكم لعلكم تتقون",
+   "en": "The answer is that the reason for that is that He is the one \"who created you and those before you, that you may become righteous.\""
+  },
+  {
+   "s": 2888.2,
+   "e": 2895.1,
+   "ar": "ثم قال في ختام السياق فلا تجعلوا لله أندادا وأنتم تعلمون",
+   "en": "Then He said at the close of the passage: \"So do not attribute to Allah equals while you know.\""
+  },
+  {
+   "s": 2895.1,
+   "e": 2901.7,
+   "ar": "إذن الأدلة كثيرة في كتاب الله",
+   "en": "So the evidences in the Book of Allah are many,"
+  },
+  {
+   "s": 2901.7,
+   "e": 2907.9,
+   "ar": "دالة على أن توحيد الربوبية",
+   "en": "showing that the tawhid of lordship"
+  },
+  {
+   "s": 2907.9,
+   "e": 2911.9,
+   "ar": "دليل على توحيد الألوهية",
+   "en": "is evidence for the tawhid of worship."
+  },
+  {
+   "s": 2911.9,
+   "e": 2919.5,
+   "ar": "وهذه مسألة ينبغي أن يتلبها إليها طالب العلم",
+   "en": "And this is an issue the student of knowledge should pay attention to,"
+  },
+  {
+   "s": 2919.5,
+   "e": 2937.6,
+   "ar": "وهي أن القبوريين المشركين حريصون على أن ينفوا عن المشركين إقرارهم بتوحيد الربوبية",
+   "en": "which is that the grave-worshipping polytheists are keen to deny that the polytheists acknowledged the tawhid of lordship,"
+  },
+  {
+   "s": 2937.6,
+   "e": 2946.5,
+   "ar": "وأن شركهم يعني يريدون أن يثبتوا أن شركهم إنما تعلق بماذا",
+   "en": "and that their shirk, that is, they want to establish that their shirk was connected with what?"
+  },
+  {
+   "s": 2946.5,
+   "e": 2949.6,
+   "ar": "بتوحيد الربوبية",
+   "en": "With the tawhid of lordship."
+  },
+  {
+   "s": 2949.6,
+   "e": 2951.7,
+   "ar": "ولمه هذا",
+   "en": "And why this?"
+  },
+  {
+   "s": 2951.7,
+   "e": 2953.5,
+   "ar": "حتى",
+   "en": "So that"
+  },
+  {
+   "s": 2953.5,
+   "e": 2955.7,
+   "ar": "لا يقال لهم",
+   "en": "it would not be said to them"
+  },
+  {
+   "s": 2955.7,
+   "e": 2958.6,
+   "ar": "إن النصوص المتعلقة بالتوحيد",
+   "en": "that the texts relating to tawhid,"
+  },
+  {
+   "s": 2958.6,
+   "e": 2961.4,
+   "ar": "وإن النبي صلى الله عليه وسلم",
+   "en": "and that the Prophet, peace and blessings be upon him,"
+  },
+  {
+   "s": 2961.4,
+   "e": 2963.7,
+   "ar": "إنما جاء",
+   "en": "came"
+  },
+  {
+   "s": 2963.7,
+   "e": 2965.5,
+   "ar": "أول ما جاء",
+   "en": "first of all"
+  },
+  {
+   "s": 2965.5,
+   "e": 2967.2,
+   "ar": "وفي أهم ما جاء به",
+   "en": "and in the most important of what he came with"
+  },
+  {
+   "s": 2967.2,
+   "e": 2968.8,
+   "ar": "لتقرير توحيد",
+   "en": "to establish the tawhid"
+  },
+  {
+   "s": 2968.8,
+   "e": 2970.4,
+   "ar": "الألوهية",
+   "en": "of worship."
+  },
+  {
+   "s": 2970.4,
+   "e": 2974.2,
+   "ar": "ولذلك يريدون أن يصرف النصوص",
+   "en": "And therefore they want to redirect the texts"
+  },
+  {
+   "s": 2974.2,
+   "e": 2975.7,
+   "ar": "المتعلقة",
+   "en": "relating"
+  },
+  {
+   "s": 2975.7,
+   "e": 2977.8,
+   "ar": "بإثبات الشرك",
+   "en": "to establishing shirk"
+  },
+  {
+   "s": 2977.8,
+   "e": 2980.0,
+   "ar": "لمن دعا غير الله",
+   "en": "for whoever calls upon other than Allah"
+  },
+  {
+   "s": 2980.0,
+   "e": 2982.7,
+   "ar": "ولمن توجه بالعبادة لغير الله",
+   "en": "and whoever directs worship to other than Allah,"
+  },
+  {
+   "s": 2982.7,
+   "e": 2984.6,
+   "ar": "يصرفونها إلى",
+   "en": "they redirect them to"
+  },
+  {
+   "s": 2984.6,
+   "e": 2986.2,
+   "ar": "اعتقاد",
+   "en": "a belief"
+  },
+  {
+   "s": 2986.2,
+   "e": 2988.9,
+   "ar": "الإشراك مع الله في الربوبية",
+   "en": "of associating partners with Allah in lordship,"
+  },
+  {
+   "s": 2988.9,
+   "e": 2990.0,
+   "ar": "وأن",
+   "en": "and that"
+  },
+  {
+   "s": 2990.0,
+   "e": 2992.8,
+   "ar": "صرف العبادة وحده",
+   "en": "directing worship alone"
+  },
+  {
+   "s": 2992.8,
+   "e": 2994.9,
+   "ar": "لغير الله ليس شركة",
+   "en": "to other than Allah is not shirk."
+  },
+  {
+   "s": 2994.9,
+   "e": 2997.6,
+   "ar": "هذا الذي يريدون الوصول إليه",
+   "en": "This is what they want to arrive at,"
+  },
+  {
+   "s": 2997.6,
+   "e": 2998.4,
+   "ar": "ولذلك",
+   "en": "and for that reason"
+  },
+  {
+   "s": 2998.4,
+   "e": 3000.1,
+   "ar": "يركزون كثيرا",
+   "en": "they focus a great deal"
+  },
+  {
+   "s": 3000.1,
+   "e": 3003.0,
+   "ar": "على أن المشركين لم يكونوا مقررين",
+   "en": "on the claim that the polytheists were not acknowledging"
+  },
+  {
+   "s": 3003.0,
+   "e": 3003.6,
+   "ar": "بماذا",
+   "en": "what?"
+  },
+  {
+   "s": 3003.6,
+   "e": 3005.8,
+   "ar": "بتوحيد الربوبية",
+   "en": "The tawhid of lordship."
+  },
+  {
+   "s": 3005.8,
+   "e": 3007.4,
+   "ar": "اتضح لكم المقام",
+   "en": "The point is clear to you."
+  },
+  {
+   "s": 3007.4,
+   "e": 3011.0,
+   "ar": "وهذه قضية ينبغي أن تتنبه لها",
+   "en": "And this is an issue you should pay attention to"
+  },
+  {
+   "s": 3011.0,
+   "e": 3012.1,
+   "ar": "وأن تعرف",
+   "en": "and know"
+  },
+  {
+   "s": 3012.1,
+   "e": 3014.9,
+   "ar": "أن النصوص",
+   "en": "that the texts"
+  },
+  {
+   "s": 3014.9,
+   "e": 3015.8,
+   "ar": "متكافرة",
+   "en": "are abundant,"
+  },
+  {
+   "s": 3015.8,
+   "e": 3018.1,
+   "ar": "إنما تحصى",
+   "en": "and can only be counted"
+  },
+  {
+   "s": 3018.1,
+   "e": 3019.6,
+   "ar": "بنوع صعوبة",
+   "en": "with some difficulty,"
+  },
+  {
+   "s": 3019.6,
+   "e": 3021.7,
+   "ar": "التي تدل على أن",
+   "en": "which show that"
+  },
+  {
+   "s": 3021.7,
+   "e": 3024.6,
+   "ar": "المشركين مقرون",
+   "en": "the polytheists acknowledged"
+  },
+  {
+   "s": 3024.6,
+   "e": 3026.1,
+   "ar": "بتوحيد الربوبية",
+   "en": "the tawhid of lordship,"
+  },
+  {
+   "s": 3026.1,
+   "e": 3027.4,
+   "ar": "ولذلك",
+   "en": "and for that reason"
+  },
+  {
+   "s": 3027.4,
+   "e": 3029.8,
+   "ar": "كان الذي",
+   "en": "what"
+  },
+  {
+   "s": 3029.8,
+   "e": 3031.6,
+   "ar": "يوجه إليهم من الأمر",
+   "en": "was directed to them in the command"
+  },
+  {
+   "s": 3031.6,
+   "e": 3036.1,
+   "ar": "إنما تعلق بالعبادة ليس بتوحيد الربوبية",
+   "en": "related only to worship, not to the tawhid of lordship,"
+  },
+  {
+   "s": 3036.1,
+   "e": 3039.8,
+   "ar": "وأنه جعل إقرارهم بتوحيد الربوبية",
+   "en": "and their acknowledgment of the tawhid of lordship was made"
+  },
+  {
+   "s": 3039.8,
+   "e": 3041.6,
+   "ar": "دليلا عليهم في ماذا",
+   "en": "an evidence against them in what?"
+  },
+  {
+   "s": 3041.6,
+   "e": 3046.0,
+   "ar": "في إشراكهم في توحيد الألوهية",
+   "en": "In their shirk in the tawhid of worship."
+  },
+  {
+   "s": 3046.0,
+   "e": 3049.6,
+   "ar": "على كل حال هذا المقام",
+   "en": "At any rate, this topic"
+  },
+  {
+   "s": 3049.6,
+   "e": 3054.5,
+   "ar": "يتعلق بموقف المشركين",
+   "en": "relating to the position of the polytheists"
+  },
+  {
+   "s": 3054.5,
+   "e": 3056.7,
+   "ar": "يحتاج إلى تفصيل ولعله يأتي له",
+   "en": "needs detail, and perhaps it will come"
+  },
+  {
+   "s": 3056.7,
+   "e": 3060.0,
+   "ar": "موضع قادم إن شاء الله",
+   "en": "in a later place, Allah willing."
+  },
+  {
+   "s": 3060.0,
+   "e": 3070.5,
+   "ar": "المقصود أن النصوص قد دلت على أن التوفيد ينقسم إلى هذين القسمين",
+   "en": "The point is that the texts show that tawhid is divided into these two categories,"
+  },
+  {
+   "s": 3070.5,
+   "e": 3073.9,
+   "ar": "المعرفة والإثبات والقصد والطلب",
+   "en": "knowledge and affirmation, and intention and seeking,"
+  },
+  {
+   "s": 3073.9,
+   "e": 3076.5,
+   "ar": "أو إلى التقسيم الثلاث الذي أسلفت",
+   "en": "or into the threefold division I mentioned."
+  },
+  {
+   "s": 3076.5,
+   "e": 3079.2,
+   "ar": "وهذه الأدلة جاءت على نوعين",
+   "en": "And these evidences came in two kinds:"
+  },
+  {
+   "s": 3079.2,
+   "e": 3085.5,
+   "ar": "جاءت بإثبات كل نوع على حدة",
+   "en": "they came affirming each type separately,"
+  },
+  {
+   "s": 3085.5,
+   "e": 3089.6,
+   "ar": "فأدلة دلت على انفراد الله بالربوبية",
+   "en": "so there are evidences that show Allah's uniqueness in lordship,"
+  },
+  {
+   "s": 3089.6,
+   "e": 3095.4,
+   "ar": "وأدلة دلت على انفراد الله بالألوهية",
+   "en": "evidences that show Allah's uniqueness in worship,"
+  },
+  {
+   "s": 3095.4,
+   "e": 3098.9,
+   "ar": "وأدلة دلت على انفراد الله بالأسماء والصفات",
+   "en": "and evidences that show Allah's uniqueness in the names and attributes."
+  },
+  {
+   "s": 3098.9,
+   "e": 3108.9,
+   "ar": "وجاءت أدلة بجمع هذه الأنواع في سياق واحد",
+   "en": "And there came evidences gathering these types in one passage:"
+  },
+  {
+   "s": 3108.9,
+   "e": 3113.6,
+   "ar": "رب السماوات والأرض وما بينهما",
+   "en": "\"Lord of the heavens and the earth and what is between them,"
+  },
+  {
+   "s": 3113.6,
+   "e": 3116.6,
+   "ar": "فاعبده واصطبر لعبادته",
+   "en": "so worship Him and be steadfast in His worship."
+  },
+  {
+   "s": 3116.6,
+   "e": 3120.4,
+   "ar": "هل تعلم له سمية أنواع التوحيد",
+   "en": "Do you know of any namesake for Him? The types of tawhid"
+  },
+  {
+   "s": 3120.4,
+   "e": 3124.0,
+   "ar": "الثلاثة في هذا السياق",
+   "en": "the three, are present in this passage."
+  },
+  {
+   "s": 3124.0,
+   "e": 3126.3,
+   "ar": "كذلك في قول الله جل وعلا",
+   "en": "Likewise in the saying of Allah, Majestic and Exalted:"
+  },
+  {
+   "s": 3126.3,
+   "e": 3128.1,
+   "ar": "يا أيها الناس عبدوا ربكم",
+   "en": "\"O mankind, worship your Lord,"
+  },
+  {
+   "s": 3128.1,
+   "e": 3131.0,
+   "ar": "الذي خلقكم والذين من قبلكم",
+   "en": "who created you and those before you,"
+  },
+  {
+   "s": 3131.0,
+   "e": 3132.5,
+   "ar": "لعلكم تتقون",
+   "en": "that you may become righteous,\""
+  },
+  {
+   "s": 3132.5,
+   "e": 3136.6,
+   "ar": "إلى أن قال فلا تجعلوا لله أندادا وأنتم تعلمون",
+   "en": "until He said, \"So do not attribute to Allah equals while you know.\""
+  },
+  {
+   "s": 3136.6,
+   "e": 3139.1,
+   "ar": "بل في فاتحة القرآن",
+   "en": "Rather, in the opening of the Qur'an"
+  },
+  {
+   "s": 3139.1,
+   "e": 3142.5,
+   "ar": "وفي خاتم القرآن",
+   "en": "and in the closing of the Qur'an,"
+  },
+  {
+   "s": 3142.5,
+   "e": 3144.7,
+   "ar": "وهو سورة الناس",
+   "en": "which is Surat al-Nas,"
+  },
+  {
+   "s": 3144.7,
+   "e": 3148.4,
+   "ar": "ما يشير إلى هذا التقسيم",
+   "en": "there is what points to this division."
+  },
+  {
+   "s": 3148.4,
+   "e": 3152.8,
+   "ar": "إذن الأدلة في هذا الموضوع متكاثرة",
+   "en": "So the evidences on this subject are abundant."
+  },
+  {
+   "s": 3152.8,
+   "e": 3160.0,
+   "ar": "وفي الجملة توحيد المعرفة والإثبات وتوحيد القصد والطلب",
+   "en": "And in general, the tawhid of knowledge and affirmation and the tawhid of intention and seeking:"
+  },
+  {
+   "s": 3160.0,
+   "e": 3169.8,
+   "ar": "العلاقة بينهما أن توحيد المعرفة والإثبات يلزم منه توحيد القصد والطلب",
+   "en": "the relationship between them is that the tawhid of knowledge and affirmation necessitates the tawhid of intention and seeking,"
+  },
+  {
+   "s": 3169.8,
+   "e": 3177.7,
+   "ar": "وتوحيد القصد والطلب يتضمن توحيد المعرفة والإثبات",
+   "en": "and the tawhid of intention and seeking includes the tawhid of knowledge and affirmation."
+  },
+  {
+   "s": 3178.4,
+   "e": 3186.2,
+   "ar": "إذن توخيد المعرفة والإثبات يلزم منه توخيد القصد والطلب",
+   "en": "So the tawhid of knowledge and affirmation necessitates the tawhid of intention and seeking."
+  },
+  {
+   "s": 3186.2,
+   "e": 3191.6,
+   "ar": "فمن أقر بانفراد الله عز وجل في الربوبية",
+   "en": "Whoever acknowledges Allah's, Mighty and Majestic, uniqueness in lordship"
+  },
+  {
+   "s": 3191.6,
+   "e": 3197.3,
+   "ar": "فإنه يلزمه أن يفرد الله عز وجل بالألوهية",
+   "en": "is bound to single out Allah, Mighty and Majestic, in worship,"
+  },
+  {
+   "s": 3197.3,
+   "e": 3201.5,
+   "ar": "ومن أفرد الله عز وجل بالألوهية",
+   "en": "and whoever singles out Allah, Mighty and Majestic, in worship,"
+  },
+  {
+   "s": 3201.5,
+   "e": 3209.1,
+   "ar": "فإن ذلك منه يقتضي أنه قد أفرد الله عز وجل في الربوبية",
+   "en": "that implies that he has singled out Allah, Mighty and Majestic, in lordship."
+  },
+  {
+   "s": 3209.1,
+   "e": 3217.6,
+   "ar": "لعلنا نكتفي بهذا القدر ويتمم إن شاء الله",
+   "en": "Perhaps we can suffice with this much, and the discussion will be completed, Allah willing,"
+  },
+  {
+   "s": 3217.6,
+   "e": 3225.6,
+   "ar": "أو يبتدأ الكلام عن الباب الأول في هذا الكتاب العظيم من الدرس القادم",
+   "en": "or the discussion of the first chapter of this great book will begin from the next lesson."
+  },
+  {
+   "s": 3225.6,
+   "e": 3229.8,
+   "ar": "والله عز وجل أعلم وصلى الله على محمد وآله وصحبه",
+   "en": "And Allah, Mighty and Majestic, knows best, and may Allah send blessings on Muhammad and on his family and companions."
+  }
+ ]
+}
