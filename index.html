@@ -151,9 +151,7 @@ kbd{background:var(--line);border-radius:4px;padding:0 5px;font-size:11px}
     <h1>جسر العلم</h1>
     <p>Listen to classical Arabic lectures with the English beside every line. Tap any Arabic word to see what it means.</p>
   </div>
-  <div class="course" id="course"></div>
-  <div class="secT">Lessons</div>
-  <div class="grid" id="grid"></div>
+  <div id="courses"></div>
   <div id="extraWrap"><div class="secT">Other talks</div><div class="grid" id="extra"></div></div>
 </div>
 
@@ -189,7 +187,7 @@ kbd{background:var(--line);border-radius:4px;padding:0 5px;font-size:11px}
 
 <script>
 const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
-let player, data, segs=[], cur=-1, timer, playlist=[], ready=new Map(), loopLine=false, dur=0, glossary={}, popSeg=-1, popWord=null;
+let player, data, segs=[], cur=-1, timer, playlist=[], plMap=new Map(), ready=new Map(), loopLine=false, dur=0, glossary={}, popSeg=-1, popWord=null;
 const fmt=t=>{t=Math.floor(t);const h=Math.floor(t/3600),m=Math.floor(t%3600/60),s=t%60;return(h?h+':'+String(m).padStart(2,'0'):m)+':'+String(s).padStart(2,'0')};
 const store={get:(k,d)=>{try{return JSON.parse(localStorage.getItem(k))??d}catch{return d}},set:(k,v)=>localStorage.setItem(k,JSON.stringify(v))};
 const toast=m=>{const t=$('#toast');t.textContent=m;t.classList.add('show');clearTimeout(toast.h);toast.h=setTimeout(()=>t.classList.remove('show'),1500)};
@@ -209,9 +207,9 @@ const wrapWords=(t,f)=>(t||'').split(/(\s+)/).map(p=>/\S/.test(p)&&norm(p)?`<spa
 async function init(){
   const [idx,pl,gl]=await Promise.all([
     fetch('lectures/index.json',{cache:'no-store'}).then(r=>r.json()),
-    fetch('lectures/playlist.json',{cache:'no-store'}).then(r=>r.json()).catch(()=>[]),
+    Promise.all(COURSES.map(c=>fetch('lectures/'+c.file,{cache:'no-store'}).then(r=>r.json()).catch(()=>[]))),
     fetch('lectures/glossary.json',{cache:'no-store'}).then(r=>r.json()).catch(()=>({}))]);
-  glossary=gl; playlist=pl; idx.forEach(x=>ready.set(x.id,x));
+  glossary=gl; COURSES.forEach((c,k)=>{c.list=pl[k].map(p=>({...p,label:c.label?c.label(p):p.n}));c.list.forEach(p=>plMap.set(p.id,c))}); playlist=COURSES.flatMap(c=>c.list); idx.forEach(x=>ready.set(x.id,x));
   applyPrefs(); updateVocabCount();
   const tag=document.createElement('script');tag.src='https://www.youtube.com/iframe_api';document.head.appendChild(tag);
   window.onYouTubeIframeAPIReady=()=>{window.ytReady=true;route()};
@@ -223,25 +221,30 @@ function route(){
   if(h&&ready.has(h)){ if(!data||data.id!==h)load(h); document.body.classList.add('inplayer'); $('#playerOnly').style.display='flex'; }
   else{ document.body.classList.remove('inplayer'); $('#playerOnly').style.display='none'; $('#ttl').textContent=''; renderHome(); if(player&&player.pauseVideo)try{player.pauseVideo()}catch{} }
 }
-const cleanTitle=t=>t.replace(/^Al-Aqidah al-Wasitiyyah\s*[–-]\s*/,'');
+const COURSES=[
+ {file:'playlist.json',en:'Explanation of al-ʿAqīdah al-Wāsiṭiyyah',ar:'شرح العقيدة الواسطية',by:'Shaykh Dr. Sulayman al-Ruhayli'},
+ {file:'playlist_tawhid.json',en:'Explanation of Kitāb al-Tawḥīd',ar:'شرح كتاب التوحيد',by:'Shaykh Dr. Salih Sindi',
+  label:p=>{const m=p.title.match(/\[(\d+)\]/)||p.title.match(/(\d+\S*)\s*$/);return m?m[1]:p.n}}];
+const cleanTitle=t=>t.replace(/^(Al-Aqidah al-Wasitiyyah|Kitab al-Tawhid)\s*[–-]\s*/,'');
 function renderHome(){
-  const lessons=playlist.map(p=>({...p,r:ready.get(p.id)}));
-  const done=lessons.filter(l=>l.r).length, total=lessons.length||0;
   const last=store.get('last',null);
-  $('#course').innerHTML=`<div><small>COURSE · Shaykh Dr. Sulayman al-Ruhayli</small><h2>Explanation of al-ʿAqīdah al-Wāsiṭiyyah</h2>
-    <div class="meter"><i style="width:${total?done/total*100:0}%"></i></div><small>${done} of ${total} lessons translated</small></div>
-    <div style="text-align:right"><div class="ar">شرح العقيدة الواسطية</div>${last&&ready.has(last)?`<button class="chip primary" style="margin-top:10px" onclick="location.hash='${last}'">▶ Continue</button>`:''}</div>`;
-  const card=l=>{const pos=store.get('pos:'+l.id,0),pct=l.duration?Math.min(100,pos/l.duration*100):0;
-    return `<div class="lc ${l.r?'':'soon'}" ${l.r?`onclick="location.hash='${l.id}'"`:''}>
-      <span class="st">${l.r?'Ready':'Soon'}</span><div class="n">${l.n}</div>
-      <b>Lesson ${l.n}</b><small>${l.duration?fmt(l.duration):''}${l.r?' · English ready':' · translation pending'}</small>
+  const card=l=>{const r=ready.get(l.id),pos=store.get('pos:'+l.id,0),pct=l.duration?Math.min(100,pos/l.duration*100):0;
+    return `<div class="lc ${r?'':'soon'}" ${r?`onclick="location.hash='${l.id}'"`:''}>
+      <span class="st">${r?'Ready':'Soon'}</span><div class="n">${l.label}</div>
+      <b>Lesson ${l.label}</b><small>${l.duration?fmt(l.duration):''}${r?' · English ready':' · translation pending'}</small>
       ${pct?`<div class="bar"><i style="width:${pct}%"></i></div>`:''}</div>`};
-  $('#grid').innerHTML=lessons.map(card).join('');
-  const extras=[...ready.values()].filter(x=>!playlist.find(p=>p.id===x.id));
+  $('#courses').innerHTML=COURSES.map(c=>{
+    const done=c.list.filter(l=>ready.has(l.id)).length,total=c.list.length;
+    return `<div class="course"><div><small>COURSE · ${c.by}</small><h2>${c.en}</h2>
+    <div class="meter"><i style="width:${total?done/total*100:0}%"></i></div><small>${done} of ${total} lessons translated</small></div>
+    <div style="text-align:right"><div class="ar">${c.ar}</div>${last&&plMap.get(last)===c?`<button class="chip primary" style="margin-top:10px" onclick="location.hash='${last}'">▶ Continue</button>`:''}</div></div>
+    <div class="secT">Lessons</div><div class="grid">${c.list.map(card).join('')}</div>`}).join('');
+  const extras=[...ready.values()].filter(x=>!plMap.has(x.id));
   $('#extraWrap').style.display=extras.length?'block':'none';
   $('#extra').innerHTML=extras.map(x=>`<div class="lc" onclick="location.hash='${x.id}'"><span class="st">Ready</span><div class="n">★</div><b>${esc(x.title)}</b></div>`).join('');
-  $('#lessons').innerHTML=lessons.map(l=>`<div class="les ${l.r?'ready':'soon'} ${data&&data.id===l.id?'act':''}" ${l.r?`onclick="location.hash='${l.id}'"`:''}><div class="n">${l.n}</div><div class="t">Lesson ${l.n}<small>${l.duration?fmt(l.duration):''}</small></div></div>`).join('')
-   +[...ready.values()].filter(x=>!playlist.find(p=>p.id===x.id)).map(x=>`<div class="les ready ${data&&data.id===x.id?'act':''}" onclick="location.hash='${x.id}'"><div class="n">★</div><div class="t">${esc(x.title.slice(0,40))}</div></div>`).join('');
+  const cc=(data&&plMap.get(data.id))||COURSES[0];
+  $('#lessons').innerHTML=cc.list.map(l=>{const r=ready.has(l.id);return `<div class="les ${r?'ready':'soon'} ${data&&data.id===l.id?'act':''}" ${r?`onclick="location.hash='${l.id}'"`:''}><div class="n">${l.label}</div><div class="t">Lesson ${l.label}<small>${l.duration?fmt(l.duration):''}</small></div></div>`}).join('')
+   +extras.map(x=>`<div class="les ready ${data&&data.id===x.id?'act':''}" onclick="location.hash='${x.id}'"><div class="n">★</div><div class="t">${esc(x.title.slice(0,40))}</div></div>`).join('');
 }
 async function load(id){
   store.set('last',id);
