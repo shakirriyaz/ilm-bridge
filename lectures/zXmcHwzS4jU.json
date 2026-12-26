@@ -1,0 +1,4362 @@
+{
+ "id": "zXmcHwzS4jU",
+ "title": "Kitab al-Tawhid – Lesson 21 – Sh. Salih Sindi",
+ "segments": [
+  {
+   "s": 0.3,
+   "e": 32.4,
+   "ar": "بسم الله الرحمن الرحيم الحمد لله رب العالمين والصلاة والسلام على أشرف الأنبياء والمرسلين نبينا محمد وعلى آله وصحبه أجمعين اللهم اغفر لنا ولشيخنا وللحاضرين ومسلمين قال الإمام شيخ للإسلام محمد بن عبد الوهاب رحمه الله تعالى باب ما جاء في السحل الحمد لله رب العالمين وصلى الله وسلم واربارك على عبده ورسوله نبينا محمد وعلى آله وأصحابه وأتباعه بإحسان أما بعد",
+   "en": "In the name of Allah, the Most Gracious, the Most Merciful. Praise be to Allah, Lord of the worlds, and peace and blessings be upon the noblest of the prophets and messengers, our Prophet Muhammad, and upon all his family and Companions. O Allah, forgive us, our Shaykh, those present and the Muslims. The Imam, Shaykh al-Islam Muhammad ibn 'Abd al-Wahhab, may Allah the Exalted have mercy on him, said: Chapter: What Has Come About Magic. Praise be to Allah, Lord of the worlds, and may Allah send peace and blessings upon His servant and messenger, our Prophet Muhammad, and upon his family, his Companions and those who follow them in goodness. To proceed:"
+  },
+  {
+   "s": 32.8,
+   "e": 37.9,
+   "ar": "قال المؤلف رحمه الله باب ما جاء في السحر",
+   "en": "The author, may Allah have mercy on him, said: Chapter: What Has Come About Magic."
+  },
+  {
+   "s": 37.9,
+   "e": 49.5,
+   "ar": "هذا الباب انتداد لما سار عليه المؤلف رحمه الله في هذا الباب",
+   "en": "This chapter is a continuation of the course the author, may Allah have mercy on him, followed in this section"
+  },
+  {
+   "s": 49.5,
+   "e": 56.7,
+   "ar": "من بيان نواقض وقواد في التوحيد",
+   "en": "in explaining the things that nullify and contradict tawhid."
+  },
+  {
+   "s": 56.7,
+   "e": 67.8,
+   "ar": "السحر في اللغة هو ما خفي ولقف ودق سببه",
+   "en": "Magic (sihr) in the language is what is hidden, subtle, and whose cause is fine."
+  },
+  {
+   "s": 67.8,
+   "e": 75.1,
+   "ar": "ولأجل هذا تقول العرب في الشيء الخفي",
+   "en": "And for this reason the Arabs say of a hidden thing:"
+  },
+  {
+   "s": 75.1,
+   "e": 84.9,
+   "ar": "أفقى من السحر ويقولون عن آخر الليل سحر",
+   "en": "\"It is subtler than magic,\" and they call the end of the night \"sahar,\""
+  },
+  {
+   "s": 84.9,
+   "e": 89.2,
+   "ar": "لأن الأمور فيه تكون خفية",
+   "en": "because things are hidden in it."
+  },
+  {
+   "s": 89.2,
+   "e": 95.2,
+   "ar": "وأما السحر في الاستلاح",
+   "en": "And as for magic in the technical sense,"
+  },
+  {
+   "s": 95.2,
+   "e": 100.0,
+   "ar": "فإن النظر في كلام أهل العلم فيه",
+   "en": "whoever looks at the words of the people of knowledge about it"
+  },
+  {
+   "s": 100.0,
+   "e": 105.1,
+   "ar": "يجد بينهم اختلافا بينا في حده وتعريفه",
+   "en": "finds a clear disagreement among them about its limit and definition."
+  },
+  {
+   "s": 105.1,
+   "e": 118.7,
+   "ar": "والذين عرفوا السحر لهم في الجملة ثلاث طرائب",
+   "en": "Those who defined magic have, in general, three ways."
+  },
+  {
+   "s": 118.7,
+   "e": 132.1,
+   "ar": "ثارثا يتوقفون عن حجه نظرا لكثرة الأنواع التي تدخل تحته",
+   "en": "Some refrain from defining it, because of the many kinds that fall under it,"
+  },
+  {
+   "s": 132.1,
+   "e": 141.1,
+   "ar": "وليس بينها قدر يشترك أو تشترك فيه هذه الأنواع",
+   "en": "and there is no common measure shared by these kinds"
+  },
+  {
+   "s": 141.1,
+   "e": 145.1,
+   "ar": "في حيث يكون التعريف جامعاً مانعاً",
+   "en": "so that the definition would be comprehensive and exclusive."
+  },
+  {
+   "s": 148.0,
+   "e": 152.2,
+   "ar": "ومن هؤلاء الشافعي رحمه الله في كتابه الأم",
+   "en": "Among these is al-Shafi'i, may Allah have mercy on him, in his book al-Umm,"
+  },
+  {
+   "s": 152.2,
+   "e": 164.3,
+   "ar": "فإنه عرف السحرة بأنه اسم جامع لأنواع متنوعة",
+   "en": "for he defined magic as a general name for varied kinds."
+  },
+  {
+   "s": 164.3,
+   "e": 179.9,
+   "ar": "وصف من أهل العلم عرف السحرة بتعريف عام",
+   "en": "A group of the people of knowledge defined magic with a general definition,"
+  },
+  {
+   "s": 179.9,
+   "e": 198.0,
+   "ar": "فقال هو مزاولة النفس الخبيثة لأقوال وأفعال يترتب عليها أحوال خارقة للعادة",
+   "en": "so he said: it is the practice by an evil soul of sayings and acts from which extraordinary conditions result."
+  },
+  {
+   "s": 198.0,
+   "e": 216.4,
+   "ar": "وصنف ثالث من أهل العلم من عرف السحرة بذكر الأمثلة الشائعة أو المشتهرة له",
+   "en": "And a third group of the people of knowledge defined magic by mentioning its common or well-known examples,"
+  },
+  {
+   "s": 216.4,
+   "e": 231.8,
+   "ar": "فيقولون هو عزائم وعقد ورقى تؤثر في القلوب والأبدان",
+   "en": "so they say: it is spells, knots and incantations that affect hearts and bodies,"
+  },
+  {
+   "s": 231.8,
+   "e": 241.9,
+   "ar": "فيمرض ويقتل ويفرق بين المرء وزوجه",
+   "en": "so he falls ill, is killed, and a man is separated from his wife."
+  },
+  {
+   "s": 241.9,
+   "e": 254.7,
+   "ar": "فهذه في الجملة مسالف أهل العلم في تعريف السفر",
+   "en": "So these, in general, are the ways of the people of knowledge in defining magic."
+  },
+  {
+   "s": 254.7,
+   "e": 261.9,
+   "ar": "وقد ذهبت المعتزلة",
+   "en": "The Mu'tazilah went"
+  },
+  {
+   "s": 261.9,
+   "e": 267.4,
+   "ar": "ووفقهم على هذا قلة من أهل العلم",
+   "en": "and a few of the people of knowledge agreed with them in this,"
+  },
+  {
+   "s": 267.4,
+   "e": 272.9,
+   "ar": "كابن حزم والجصاص الحنقي",
+   "en": "such as Ibn Hazm and al-Jassas the Hanafi"
+  },
+  {
+   "s": 272.9,
+   "e": 277.4,
+   "ar": "وغيرهم من أهل العلم",
+   "en": "and others of the people of knowledge,"
+  },
+  {
+   "s": 277.4,
+   "e": 283.0,
+   "ar": "ذهبوا إلى أن السحر لا حقيقة له",
+   "en": "to the view that magic has no reality,"
+  },
+  {
+   "s": 283.0,
+   "e": 285.6,
+   "ar": "وإنما هو تخيل",
+   "en": "and it is only imagination (takhyil)."
+  },
+  {
+   "s": 285.6,
+   "e": 288.6,
+   "ar": "ومعنى تخيل",
+   "en": "And the meaning of takhyil"
+  },
+  {
+   "s": 288.6,
+   "e": 291.4,
+   "ar": "أي أن السحر",
+   "en": "is that magic"
+  },
+  {
+   "s": 291.4,
+   "e": 293.8,
+   "ar": "يؤثر",
+   "en": "affects"
+  },
+  {
+   "s": 293.8,
+   "e": 295.7,
+   "ar": "في الأبصار",
+   "en": "the eyes,"
+  },
+  {
+   "s": 295.7,
+   "e": 297.7,
+   "ar": "فتر الأشياء",
+   "en": "so they see things"
+  },
+  {
+   "s": 297.7,
+   "e": 299.2,
+   "ar": "على غير حقيقتها",
+   "en": "other than as they really are."
+  },
+  {
+   "s": 299.2,
+   "e": 304.6,
+   "ar": "والذي عليه",
+   "en": "And what is held"
+  },
+  {
+   "s": 304.6,
+   "e": 307.0,
+   "ar": "أهل السنة والجماعة",
+   "en": "by Ahl al-Sunnah wa al-Jama'ah,"
+  },
+  {
+   "s": 307.0,
+   "e": 310.2,
+   "ar": "بل الذي عليه عامة الأمم",
+   "en": "indeed what the general run of nations hold,"
+  },
+  {
+   "s": 310.2,
+   "e": 312.6,
+   "ar": "أن",
+   "en": "is that"
+  },
+  {
+   "s": 312.6,
+   "e": 314.9,
+   "ar": "السحر",
+   "en": "magic"
+  },
+  {
+   "s": 314.9,
+   "e": 316.8,
+   "ar": "منهما",
+   "en": "of it"
+  },
+  {
+   "s": 316.8,
+   "e": 318.4,
+   "ar": "يكون حقيقة",
+   "en": "is real,"
+  },
+  {
+   "s": 318.4,
+   "e": 321.0,
+   "ar": "فيؤثر حقيقة",
+   "en": "so it really affects"
+  },
+  {
+   "s": 321.0,
+   "e": 324.2,
+   "ar": "على النفوس",
+   "en": "souls,"
+  },
+  {
+   "s": 324.2,
+   "e": 326.6,
+   "ar": "تصاب بالضيق",
+   "en": "which are struck by distress"
+  },
+  {
+   "s": 326.6,
+   "e": 328.7,
+   "ar": "أو الحزن",
+   "en": "or grief,"
+  },
+  {
+   "s": 328.7,
+   "e": 332.7,
+   "ar": "أو على العقول",
+   "en": "or affects minds,"
+  },
+  {
+   "s": 332.7,
+   "e": 335.3,
+   "ar": "حتى إن",
+   "en": "so that"
+  },
+  {
+   "s": 335.3,
+   "e": 338.0,
+   "ar": "هذا التأثير قد يصل إلى الجنون",
+   "en": "this effect may reach madness,"
+  },
+  {
+   "s": 338.0,
+   "e": 342.1,
+   "ar": "أو يكون التأثير على الأبدان",
+   "en": "or the effect may be on bodies,"
+  },
+  {
+   "s": 342.1,
+   "e": 344.9,
+   "ar": "ويصاب الإنسان",
+   "en": "and a person is struck"
+  },
+  {
+   "s": 344.9,
+   "e": 346.8,
+   "ar": "بالأمراض",
+   "en": "by diseases,"
+  },
+  {
+   "s": 346.8,
+   "e": 349.7,
+   "ar": "حتى إنه قد يموت",
+   "en": "so that he may even die"
+  },
+  {
+   "s": 349.7,
+   "e": 350.9,
+   "ar": "بسبب ذلك",
+   "en": "because of that."
+  },
+  {
+   "s": 350.9,
+   "e": 354.3,
+   "ar": "وكل ذلك واقع",
+   "en": "And all of that occurs"
+  },
+  {
+   "s": 354.3,
+   "e": 357.2,
+   "ar": "بإذن الله عز وجل",
+   "en": "by the cosmic permission"
+  },
+  {
+   "s": 357.2,
+   "e": 357.8,
+   "ar": "الكوني",
+   "en": "of Allah, Mighty and Majestic:"
+  },
+  {
+   "s": 357.8,
+   "e": 361.2,
+   "ar": "وما هم بضارين به من أحد",
+   "en": "\"And they do not harm anyone by it"
+  },
+  {
+   "s": 361.2,
+   "e": 362.6,
+   "ar": "إلا بإذن الله",
+   "en": "except by permission of Allah,\""
+  },
+  {
+   "s": 362.6,
+   "e": 364.8,
+   "ar": "وهذا هو",
+   "en": "and this is"
+  },
+  {
+   "s": 364.8,
+   "e": 366.5,
+   "ar": "الإذن الكوني",
+   "en": "the cosmic permission."
+  },
+  {
+   "s": 366.5,
+   "e": 371.1,
+   "ar": "ودلتهم",
+   "en": "And their evidences"
+  },
+  {
+   "s": 371.1,
+   "e": 372.9,
+   "ar": "على",
+   "en": "that"
+  },
+  {
+   "s": 372.9,
+   "e": 376.7,
+   "ar": "أن من السحر ما يكون حقيقة كثيرة",
+   "en": "some magic is real are many;"
+  },
+  {
+   "s": 376.7,
+   "e": 380.0,
+   "ar": "من ذلك قول الله",
+   "en": "among them is the saying of Allah,"
+  },
+  {
+   "s": 380.0,
+   "e": 380.6,
+   "ar": "عز وجل",
+   "en": "Mighty and Majestic:"
+  },
+  {
+   "s": 380.6,
+   "e": 384.2,
+   "ar": "فيتعلمون منهما ما يفرقون",
+   "en": "\"And they learn from them that by which they cause separation"
+  },
+  {
+   "s": 384.2,
+   "e": 385.9,
+   "ar": "به بين المرء وزوجه",
+   "en": "between a man and his wife.\""
+  },
+  {
+   "s": 385.9,
+   "e": 388.5,
+   "ar": "إذن السحر",
+   "en": "So magic"
+  },
+  {
+   "s": 388.5,
+   "e": 390.9,
+   "ar": "حقيقة",
+   "en": "is a reality"
+  },
+  {
+   "s": 390.9,
+   "e": 392.6,
+   "ar": "موجودة",
+   "en": "that exists"
+  },
+  {
+   "s": 392.6,
+   "e": 394.7,
+   "ar": "تؤدي إلى هذا التأثير",
+   "en": "and leads to this effect,"
+  },
+  {
+   "s": 394.7,
+   "e": 396.4,
+   "ar": "وهو",
+   "en": "which is"
+  },
+  {
+   "s": 396.4,
+   "e": 398.6,
+   "ar": "أن يفرق بين الرجل",
+   "en": "to separate between the man"
+  },
+  {
+   "s": 398.6,
+   "e": 400.3,
+   "ar": "وزوجه",
+   "en": "and his wife."
+  },
+  {
+   "s": 400.3,
+   "e": 403.6,
+   "ar": "ومن ذلك قول ماهو",
+   "en": "And among them is His saying"
+  },
+  {
+   "s": 403.6,
+   "e": 407.2,
+   "ar": "من شر النفاتات في العقد",
+   "en": "\"from the evil of the blowers on knots.\""
+  },
+  {
+   "s": 407.2,
+   "e": 410.9,
+   "ar": "فلم يأمر الله عز وجل",
+   "en": "Allah, Mighty and Majestic, would not have commanded"
+  },
+  {
+   "s": 410.9,
+   "e": 414.7,
+   "ar": "بالاستعاذة",
+   "en": "seeking refuge"
+  },
+  {
+   "s": 414.7,
+   "e": 417.2,
+   "ar": "من شر النفاتات في العقد",
+   "en": "from the evil of the blowers on knots"
+  },
+  {
+   "s": 417.2,
+   "e": 419.2,
+   "ar": "إلا",
+   "en": "unless"
+  },
+  {
+   "s": 419.2,
+   "e": 421.6,
+   "ar": "والسحر",
+   "en": "magic"
+  },
+  {
+   "s": 421.6,
+   "e": 423.6,
+   "ar": "له حقيقة",
+   "en": "had a reality,"
+  },
+  {
+   "s": 423.6,
+   "e": 426.4,
+   "ar": "وأن الفاتات في العقد",
+   "en": "and the blowers on knots"
+  },
+  {
+   "s": 426.4,
+   "e": 428.6,
+   "ar": "هن السواحر",
+   "en": "are the women magicians"
+  },
+  {
+   "s": 428.6,
+   "e": 430.4,
+   "ar": "التي",
+   "en": "who"
+  },
+  {
+   "s": 430.4,
+   "e": 432.7,
+   "ar": "يسحرن",
+   "en": "perform magic"
+  },
+  {
+   "s": 432.7,
+   "e": 436.0,
+   "ar": "ويأتنى",
+   "en": "and tie"
+  },
+  {
+   "s": 436.0,
+   "e": 436.8,
+   "ar": "العقد",
+   "en": "knots,"
+  },
+  {
+   "s": 436.8,
+   "e": 439.9,
+   "ar": "فيحصل السحر",
+   "en": "so the magic occurs"
+  },
+  {
+   "s": 439.9,
+   "e": 440.7,
+   "ar": "بسبب ذلك",
+   "en": "because of that"
+  },
+  {
+   "s": 440.7,
+   "e": 443.7,
+   "ar": "بإذن الله عز وجل الكوني",
+   "en": "by the cosmic permission of Allah, Mighty and Majestic."
+  },
+  {
+   "s": 443.7,
+   "e": 448.3,
+   "ar": "ومن تلك الأدلة أيضا",
+   "en": "And among those evidences also"
+  },
+  {
+   "s": 448.3,
+   "e": 451.8,
+   "ar": "ما ثبت في الصحيحين",
+   "en": "is what is established in the two Sahihs"
+  },
+  {
+   "s": 451.8,
+   "e": 455.9,
+   "ar": "من أن النبي صلى الله عليه وسلم",
+   "en": "that the Prophet, peace and blessings be upon him,"
+  },
+  {
+   "s": 455.9,
+   "e": 457.4,
+   "ar": "سحر",
+   "en": "was bewitched,"
+  },
+  {
+   "s": 457.4,
+   "e": 464.1,
+   "ar": "حتى إنه كان يخيل إليه أنه يأتي الشيء ولا يأتيه",
+   "en": "so that it was made to appear to him that he did a thing when he had not done it."
+  },
+  {
+   "s": 464.1,
+   "e": 469.6,
+   "ar": "وكان هذا في شيء مخصوص",
+   "en": "And this was in a specific matter,"
+  },
+  {
+   "s": 469.6,
+   "e": 472.9,
+   "ar": "كما دل على هذا رواية في الصحيح",
+   "en": "as a narration in the Sahih shows,"
+  },
+  {
+   "s": 472.9,
+   "e": 476.2,
+   "ar": "وهو ما يتعلق بأمر النساء",
+   "en": "which is what relates to the matter of women,"
+  },
+  {
+   "s": 476.2,
+   "e": 480.6,
+   "ar": "يعني يخيل إليه أنه قد أتى أهله",
+   "en": "meaning it appeared to him that he had come to his wife,"
+  },
+  {
+   "s": 480.6,
+   "e": 483.8,
+   "ar": "والواقع أنه ما أتاهم",
+   "en": "and in reality he had not come to them."
+  },
+  {
+   "s": 483.8,
+   "e": 496.9,
+   "ar": "فهذا الحديث فيه وصول ضرر على النبي عليه الصلاة والسلام",
+   "en": "So this hadith contains harm reaching the Prophet, peace and blessings be upon him,"
+  },
+  {
+   "s": 496.9,
+   "e": 501.4,
+   "ar": "فهو إذن شيء له حقيقة",
+   "en": "so it is a thing that has a reality."
+  },
+  {
+   "s": 501.4,
+   "e": 505.2,
+   "ar": "واستخرج هذا السحر",
+   "en": "And this magic was extracted,"
+  },
+  {
+   "s": 505.2,
+   "e": 513.0,
+   "ar": "الذي كان في مشطر ومشاطة في جفط طلعة ذكر",
+   "en": "which was in a comb and the hair combed from it, in the covering of a palm spathe, a male one,"
+  },
+  {
+   "s": 513.0,
+   "e": 516.8,
+   "ar": "في بئر ذروان أو ذي أروان",
+   "en": "in the well of Dharwan or Dhi Arwan,"
+  },
+  {
+   "s": 516.8,
+   "e": 518.8,
+   "ar": "فاستخرج",
+   "en": "so it was extracted."
+  },
+  {
+   "s": 518.8,
+   "e": 521.5,
+   "ar": "إذن هو شيء له حقيقة",
+   "en": "So it is a thing that has a reality,"
+  },
+  {
+   "s": 521.5,
+   "e": 524.0,
+   "ar": "ودخن",
+   "en": "and was fumigated,"
+  },
+  {
+   "s": 524.0,
+   "e": 528.3,
+   "ar": "فرجع النبي عليه الصلاة والسلام",
+   "en": "and the Prophet, peace and blessings be upon him, returned"
+  },
+  {
+   "s": 528.3,
+   "e": 532.1,
+   "ar": "كما كان عليه السابق من نشاط",
+   "en": "to the vigor he had before."
+  },
+  {
+   "s": 532.1,
+   "e": 536.5,
+   "ar": "إذن هو شيء حقيقي",
+   "en": "So it is a real thing"
+  },
+  {
+   "s": 536.5,
+   "e": 538.2,
+   "ar": "موجود",
+   "en": "that exists."
+  },
+  {
+   "s": 538.2,
+   "e": 543.1,
+   "ar": "ومن الأدلة على ذلك أيضا",
+   "en": "And among the evidences for that also"
+  },
+  {
+   "s": 543.1,
+   "e": 544.8,
+   "ar": "ما ثبت الصحيحين",
+   "en": "is what is established in the two Sahihs"
+  },
+  {
+   "s": 544.8,
+   "e": 548.0,
+   "ar": "من قوله صلى الله عليه وسلم",
+   "en": "of his saying, peace and blessings be upon him:"
+  },
+  {
+   "s": 548.0,
+   "e": 553.8,
+   "ar": "من تصبح بسبع ثمرات عجوة",
+   "en": "\"Whoever eats seven 'ajwah dates in the morning"
+  },
+  {
+   "s": 553.8,
+   "e": 559.7,
+   "ar": "لم يضره في ذلك اليوم سحر ولا سم",
+   "en": "will not be harmed that day by magic or poison.\""
+  },
+  {
+   "s": 559.7,
+   "e": 564.9,
+   "ar": "فأثبت النبي صلى الله عليه وسلم أولا",
+   "en": "So the Prophet, peace and blessings be upon him, affirmed first"
+  },
+  {
+   "s": 564.9,
+   "e": 568.3,
+   "ar": "أن للسحر ضرر",
+   "en": "that magic has harm,"
+  },
+  {
+   "s": 568.3,
+   "e": 574.5,
+   "ar": "وثانيا حتى على الوقاية منه",
+   "en": "and second, protection from it,"
+  },
+  {
+   "s": 574.5,
+   "e": 580.2,
+   "ar": "وثالثا قرنه بالسم",
+   "en": "and third, he paired it with poison,"
+  },
+  {
+   "s": 580.2,
+   "e": 584.7,
+   "ar": "الذي له ضرر حقيقي لا ينكر",
+   "en": "whose harm is real and not denied."
+  },
+  {
+   "s": 584.7,
+   "e": 589.5,
+   "ar": "إذن السحر له حقيقة وله وجود",
+   "en": "So magic has a reality and has existence."
+  },
+  {
+   "s": 589.5,
+   "e": 594.1,
+   "ar": "ومن الأدلة أيضا",
+   "en": "And among the evidences also"
+  },
+  {
+   "s": 594.1,
+   "e": 598.8,
+   "ar": "الأمر الواقع المشاهد الذي لا يمكن جحده",
+   "en": "is the actual observed matter that cannot be denied,"
+  },
+  {
+   "s": 598.8,
+   "e": 605.9,
+   "ar": "فقد تواثر واستفاض جدا",
+   "en": "for it has been mass-transmitted and widespread"
+  },
+  {
+   "s": 605.9,
+   "e": 612.7,
+   "ar": "حتى إن هذا الأمر لا يجحده إلا مكابل",
+   "en": "so much that no one denies this matter except an obstinate person:"
+  },
+  {
+   "s": 612.7,
+   "e": 615.1,
+   "ar": "أن أصيب أناس",
+   "en": "that people are struck"
+  },
+  {
+   "s": 615.1,
+   "e": 617.0,
+   "ar": "بالسفر",
+   "en": "by magic,"
+  },
+  {
+   "s": 617.0,
+   "e": 619.8,
+   "ar": "حتى إن أحدهم",
+   "en": "so that one of them"
+  },
+  {
+   "s": 619.8,
+   "e": 623.6,
+   "ar": "لا يستطيع أن ياتي أهله مثلا",
+   "en": "cannot come to his wife, for example,"
+  },
+  {
+   "s": 623.6,
+   "e": 625.8,
+   "ar": "فإذا",
+   "en": "and when"
+  },
+  {
+   "s": 625.8,
+   "e": 628.1,
+   "ar": "أتلف",
+   "en": "what the magic occurred in"
+  },
+  {
+   "s": 628.1,
+   "e": 631.7,
+   "ar": "ما حصل فيه السفر",
+   "en": "is destroyed,"
+  },
+  {
+   "s": 631.7,
+   "e": 635.6,
+   "ar": "عاد هذا الإنسان إلى ما كان عليه",
+   "en": "this person returns to what he was"
+  },
+  {
+   "s": 635.6,
+   "e": 638.4,
+   "ar": "وقدر على ما عجز عنه",
+   "en": "and becomes able to do what he was unable to do."
+  },
+  {
+   "s": 638.4,
+   "e": 643.0,
+   "ar": "فهذا دليل على أن السفر موجود",
+   "en": "So this is evidence that magic exists"
+  },
+  {
+   "s": 643.0,
+   "e": 644.3,
+   "ar": "وله حقيقة",
+   "en": "and has a reality."
+  },
+  {
+   "s": 644.3,
+   "e": 650.3,
+   "ar": "وصدق الخطابي رحمه الله حينما قال",
+   "en": "And al-Khattabi, may Allah have mercy on him, spoke truly when he said:"
+  },
+  {
+   "s": 650.3,
+   "e": 654.8,
+   "ar": "إن نفي حقيقة السحر جهل",
+   "en": "\"Denying the reality of magic is ignorance,"
+  },
+  {
+   "s": 654.8,
+   "e": 659.9,
+   "ar": "نفي حقيقة السحر جهل",
+   "en": "denying the reality of magic is ignorance,"
+  },
+  {
+   "s": 659.9,
+   "e": 664.9,
+   "ar": "لأن فيه مكابرة للأدلة",
+   "en": "because in it is obstinate opposition to the evidences"
+  },
+  {
+   "s": 664.9,
+   "e": 671.5,
+   "ar": "وللأمر الواقع المشاهد في دنيا الناس",
+   "en": "and to the observed reality in people's world.\""
+  },
+  {
+   "s": 671.5,
+   "e": 677.3,
+   "ar": "أما ما استدل به المعتزلة",
+   "en": "As for what the Mu'tazilah used as evidence"
+  },
+  {
+   "s": 677.3,
+   "e": 679.1,
+   "ar": "ومن وافقهم",
+   "en": "and those who agreed with them,"
+  },
+  {
+   "s": 679.1,
+   "e": 686.8,
+   "ar": "فهو ما أخبر الله عز وجل عن سحرة فرعون",
+   "en": "it is what Allah, Mighty and Majestic, informed about the magicians of Pharaoh,"
+  },
+  {
+   "s": 686.8,
+   "e": 691.7,
+   "ar": "حيث قال الله عز وجل عنهم",
+   "en": "where Allah, Mighty and Majestic, said about them:"
+  },
+  {
+   "s": 691.7,
+   "e": 693.9,
+   "ar": "سحروا أعين الناس",
+   "en": "\"They bewitched the eyes of the people,\""
+  },
+  {
+   "s": 693.9,
+   "e": 699.9,
+   "ar": "وقال تعالى يخيل إليه من سحرهم أنها تسعر",
+   "en": "and He said, the Exalted: \"It appeared to him from their magic that they were moving.\""
+  },
+  {
+   "s": 699.9,
+   "e": 709.6,
+   "ar": "والجواب عن ذلك أن يقال",
+   "en": "And the answer to that is to say"
+  },
+  {
+   "s": 709.6,
+   "e": 714.3,
+   "ar": "إن هذه الآيات التي استدل بها",
+   "en": "that these verses they used as evidence"
+  },
+  {
+   "s": 714.3,
+   "e": 720.7,
+   "ar": "ليست فيها حصر لأنواع السحر",
+   "en": "do not restrict the kinds of magic,"
+  },
+  {
+   "s": 720.7,
+   "e": 731.6,
+   "ar": "وإنما فيها بيان أن سحرة فرعون كان تخليلا",
+   "en": "rather they only show that the magic of Pharaoh's magicians was an illusion,"
+  },
+  {
+   "s": 731.6,
+   "e": 743.2,
+   "ar": "ولا يمنع ذلك أن يكون هناك نوع آخر",
+   "en": "and this does not prevent there being another kind,"
+  },
+  {
+   "s": 743.2,
+   "e": 749.7,
+   "ar": "كما دل على ذلك النصوص الأخرى والواقع المشاهد",
+   "en": "as the other texts show, and observed reality."
+  },
+  {
+   "s": 749.7,
+   "e": 754.8,
+   "ar": "ثم يقال ثانيا",
+   "en": "Then it is said second:"
+  },
+  {
+   "s": 754.8,
+   "e": 761.7,
+   "ar": "إذا ثبت أن للسحر تأثيرا على العين",
+   "en": "if it is established that magic has an effect on the eye,"
+  },
+  {
+   "s": 761.7,
+   "e": 767.9,
+   "ar": "فما المانع أن يكون له تأثير على الأعضاء الأخرى",
+   "en": "what prevents it from having an effect on the other organs?"
+  },
+  {
+   "s": 767.9,
+   "e": 772.8,
+   "ar": "لما لا يكون له تأثير على الدماغ",
+   "en": "Why would it not have an effect on the brain"
+  },
+  {
+   "s": 772.8,
+   "e": 774.8,
+   "ar": "أو على القلب",
+   "en": "or on the heart"
+  },
+  {
+   "s": 774.8,
+   "e": 777.6,
+   "ar": "أو على الأعضاء الأخرى",
+   "en": "or on the other organs,"
+  },
+  {
+   "s": 777.6,
+   "e": 781.7,
+   "ar": "بما أنه قد ثبت أن له تأثيرا على العين",
+   "en": "since it is established that it has an effect on the eye?"
+  },
+  {
+   "s": 781.7,
+   "e": 787.2,
+   "ar": "وقد بحث أهل العلم",
+   "en": "And the people of knowledge have investigated,"
+  },
+  {
+   "s": 787.2,
+   "e": 789.9,
+   "ar": "وطال البحث",
+   "en": "and the investigation has been long,"
+  },
+  {
+   "s": 789.9,
+   "e": 792.4,
+   "ar": "في مسألة",
+   "en": "in the question"
+  },
+  {
+   "s": 792.4,
+   "e": 794.4,
+   "ar": "حكم السحر",
+   "en": "of the ruling on magic,"
+  },
+  {
+   "s": 794.4,
+   "e": 798.4,
+   "ar": "والنظر في كلام أهل العلم",
+   "en": "and whoever looks at the words of the people of knowledge"
+  },
+  {
+   "s": 798.4,
+   "e": 799.7,
+   "ar": "في هذه المسألة",
+   "en": "in this question"
+  },
+  {
+   "s": 799.7,
+   "e": 802.2,
+   "ar": "يجدوا",
+   "en": "finds"
+  },
+  {
+   "s": 802.2,
+   "e": 804.3,
+   "ar": "أنهم على ضربين",
+   "en": "that they are of two kinds:"
+  },
+  {
+   "s": 804.3,
+   "e": 807.0,
+   "ar": "فمنهم",
+   "en": "among them"
+  },
+  {
+   "s": 807.0,
+   "e": 810.0,
+   "ar": "من يطلق أن السحر",
+   "en": "are those who state absolutely that magic"
+  },
+  {
+   "s": 810.0,
+   "e": 810.4,
+   "ar": "كفر",
+   "en": "is disbelief,"
+  },
+  {
+   "s": 810.4,
+   "e": 813.7,
+   "ar": "وهؤلاء همور أهل العلم",
+   "en": "and these are the majority of the people of knowledge,"
+  },
+  {
+   "s": 813.7,
+   "e": 816.0,
+   "ar": "يقولون",
+   "en": "they say"
+  },
+  {
+   "s": 816.0,
+   "e": 817.9,
+   "ar": "إن السحر كفر بالله",
+   "en": "that magic is disbelief in Allah,"
+  },
+  {
+   "s": 817.9,
+   "e": 819.0,
+   "ar": "تبارك وتعالى",
+   "en": "Blessed and Exalted."
+  },
+  {
+   "s": 819.0,
+   "e": 824.0,
+   "ar": "والصنف الآخر من يفصي",
+   "en": "And the other group are those who give detail,"
+  },
+  {
+   "s": 824.0,
+   "e": 828.5,
+   "ar": "فيقول من السحر ما هو كفر",
+   "en": "saying some magic is disbelief"
+  },
+  {
+   "s": 828.5,
+   "e": 833.8,
+   "ar": "ومنه ما هو معصية وفسق وظلم",
+   "en": "and some is disobedience, immorality and wrongdoing"
+  },
+  {
+   "s": 833.8,
+   "e": 835.2,
+   "ar": "ولا يصل إلى حد الكفر",
+   "en": "that does not reach the limit of disbelief."
+  },
+  {
+   "s": 835.2,
+   "e": 843.9,
+   "ar": "والواقع أنه لا خلاف بين هذين الرأيين",
+   "en": "And in reality there is no disagreement between these two opinions:"
+  },
+  {
+   "s": 843.9,
+   "e": 848.0,
+   "ar": "فأما الذين أطلقوا أن السحر كفر",
+   "en": "as for those who stated absolutely that magic is disbelief,"
+  },
+  {
+   "s": 848.0,
+   "e": 861.0,
+   "ar": "فمرادهم السحر الذي جاءت فيه جملة النصوص في الكتاب والسنة",
+   "en": "they mean the magic about which a group of texts came in the Book and the Sunnah,"
+  },
+  {
+   "s": 861.0,
+   "e": 865.4,
+   "ar": "كما سياتي في الأدلة إن شاء الله",
+   "en": "as will come in the evidences, God willing,"
+  },
+  {
+   "s": 865.4,
+   "e": 871.3,
+   "ar": "فهذا السحر لا يكون إلا كفرا",
+   "en": "so this magic is nothing but disbelief."
+  },
+  {
+   "s": 871.3,
+   "e": 875.5,
+   "ar": "وأما الذين فرقوا",
+   "en": "And as for those who distinguished,"
+  },
+  {
+   "s": 875.5,
+   "e": 880.4,
+   "ar": "فقالوا منهما يكون كفرا ومنهما لا يكون كفرا",
+   "en": "they said some of it is disbelief and some is not disbelief,"
+  },
+  {
+   "s": 880.4,
+   "e": 884.4,
+   "ar": "فإنهم نظروا إلى الواقع",
+   "en": "they looked at the reality,"
+  },
+  {
+   "s": 884.4,
+   "e": 891.2,
+   "ar": "أي إلى واقع من يتعاطى السحر",
+   "en": "that is, at the reality of those who practice magic,"
+  },
+  {
+   "s": 891.2,
+   "e": 899.6,
+   "ar": "فإن منهم من يكون سحره عن طريق الشياطين",
+   "en": "for among them are those whose magic is by way of the devils,"
+  },
+  {
+   "s": 899.6,
+   "e": 903.3,
+   "ar": "وهذا لا يكون إلا كفرا",
+   "en": "and this is nothing but disbelief,"
+  },
+  {
+   "s": 903.3,
+   "e": 908.1,
+   "ar": "ومنهما لا علاقة له بالشياطين",
+   "en": "and among them are those who have no relation to the devils,"
+  },
+  {
+   "s": 908.1,
+   "e": 913.5,
+   "ar": "وإنما يكون عن طريق استعمال الأدوية",
+   "en": "rather it is by way of using medicines,"
+  },
+  {
+   "s": 913.5,
+   "e": 914.5,
+   "ar": "والعقاطير",
+   "en": "perfumes,"
+  },
+  {
+   "s": 914.5,
+   "e": 917.0,
+   "ar": "أو خواص الأشياء",
+   "en": "or the properties of things,"
+  },
+  {
+   "s": 917.0,
+   "e": 919.6,
+   "ar": "كالأدخنة والجهانات",
+   "en": "such as fumigations and the like,"
+  },
+  {
+   "s": 919.6,
+   "e": 921.6,
+   "ar": "وما شاكل ذلك",
+   "en": "and the like of that."
+  },
+  {
+   "s": 921.6,
+   "e": 924.6,
+   "ar": "فهذا لا يصل",
+   "en": "so this does not reach"
+  },
+  {
+   "s": 924.6,
+   "e": 926.6,
+   "ar": "إلى حد الكفر",
+   "en": "the limit of disbelief,"
+  },
+  {
+   "s": 926.6,
+   "e": 928.5,
+   "ar": "وهذا النوع",
+   "en": "and this kind"
+  },
+  {
+   "s": 928.5,
+   "e": 930.9,
+   "ar": "لا ينكر الأولون",
+   "en": "the first group do not deny"
+  },
+  {
+   "s": 930.9,
+   "e": 933.7,
+   "ar": "أنه ليس بكفر",
+   "en": "is not disbelief,"
+  },
+  {
+   "s": 933.7,
+   "e": 935.2,
+   "ar": "لكنهم يقولون",
+   "en": "but they say"
+  },
+  {
+   "s": 935.2,
+   "e": 936.2,
+   "ar": "إن استعماله",
+   "en": "that its use,"
+  },
+  {
+   "s": 936.2,
+   "e": 938.3,
+   "ar": "أو إن استعمال",
+   "en": "or that the use"
+  },
+  {
+   "s": 938.3,
+   "e": 941.7,
+   "ar": "اسم السحري",
+   "en": "of the name \"magic\" for it,"
+  },
+  {
+   "s": 941.7,
+   "e": 942.6,
+   "ar": "فيه",
+   "en": "is"
+  },
+  {
+   "s": 942.6,
+   "e": 945.1,
+   "ar": "إنما هو على سبيل التجوز",
+   "en": "only in a figurative sense."
+  },
+  {
+   "s": 945.1,
+   "e": 947.7,
+   "ar": "إذن",
+   "en": "So,"
+  },
+  {
+   "s": 947.7,
+   "e": 949.3,
+   "ar": "الخلاصة",
+   "en": "the summary"
+  },
+  {
+   "s": 949.3,
+   "e": 952.0,
+   "ar": "أن السحر الذي هو سحر",
+   "en": "is that the magic that is truly magic,"
+  },
+  {
+   "s": 952.0,
+   "e": 954.9,
+   "ar": "وجاءت",
+   "en": "about which"
+  },
+  {
+   "s": 954.9,
+   "e": 957.5,
+   "ar": "فيه غالب الأدلة",
+   "en": "most of the evidences"
+  },
+  {
+   "s": 957.5,
+   "e": 959.7,
+   "ar": "وهو الذي",
+   "en": "came,"
+  },
+  {
+   "s": 959.7,
+   "e": 961.5,
+   "ar": "إنما يكون عن طريق",
+   "en": "and which"
+  },
+  {
+   "s": 961.5,
+   "e": 963.2,
+   "ar": "الشياطين",
+   "en": "is only by way of"
+  },
+  {
+   "s": 963.2,
+   "e": 966.0,
+   "ar": "فهذا لا يكون",
+   "en": "the devils,"
+  },
+  {
+   "s": 966.0,
+   "e": 966.9,
+   "ar": "إلا كفاء",
+   "en": "this is nothing"
+  },
+  {
+   "s": 966.9,
+   "e": 969.9,
+   "ar": "وأما ما سواه",
+   "en": "but disbelief,"
+  },
+  {
+   "s": 969.9,
+   "e": 972.1,
+   "ar": "مما يسمى سحرا",
+   "en": "and as for what is other than it"
+  },
+  {
+   "s": 972.1,
+   "e": 975.7,
+   "ar": "فإنه لا يصل إلى حد الكفر",
+   "en": "that is called magic,"
+  },
+  {
+   "s": 975.7,
+   "e": 979.7,
+   "ar": "أما",
+   "en": "it does not reach the limit of disbelief."
+  },
+  {
+   "s": 979.7,
+   "e": 982.4,
+   "ar": "لما كان",
+   "en": "As for"
+  },
+  {
+   "s": 982.4,
+   "e": 984.3,
+   "ar": "السحر كفرا",
+   "en": "why"
+  },
+  {
+   "s": 984.3,
+   "e": 986.5,
+   "ar": "في هذا النوع",
+   "en": "magic is disbelief"
+  },
+  {
+   "s": 986.5,
+   "e": 989.4,
+   "ar": "الذي ذكرته قبل قليل",
+   "en": "in this kind"
+  },
+  {
+   "s": 989.4,
+   "e": 992.0,
+   "ar": "فالجواب",
+   "en": "that I mentioned a little earlier,"
+  },
+  {
+   "s": 992.0,
+   "e": 994.1,
+   "ar": "يتضح",
+   "en": "the answer"
+  },
+  {
+   "s": 994.1,
+   "e": 996.7,
+   "ar": "من خلال مقدمتين",
+   "en": "becomes clear"
+  },
+  {
+   "s": 996.7,
+   "e": 1000.0,
+   "ar": "المقدمة الأولى",
+   "en": "through two premises."
+  },
+  {
+   "s": 1000.0,
+   "e": 1002.5,
+   "ar": "أن السحر",
+   "en": "The first premise"
+  },
+  {
+   "s": 1002.5,
+   "e": 1004.5,
+   "ar": "لا يكون",
+   "en": "is that magic"
+  },
+  {
+   "s": 1004.5,
+   "e": 1006.1,
+   "ar": "إلا عن طريق الشياطين",
+   "en": "is not"
+  },
+  {
+   "s": 1006.1,
+   "e": 1017.9,
+   "ar": "فالشيطان يخدم الساحر ويعينه ويساعده",
+   "en": "except by way of the devils,"
+  },
+  {
+   "s": 1017.9,
+   "e": 1027.7,
+   "ar": "نظرا لأن نفس الساحر نفسه خبيثة",
+   "en": "for the devil serves the magician, helps him and assists him,"
+  },
+  {
+   "s": 1027.7,
+   "e": 1032.5,
+   "ar": "تناسف نفس الشيطان الخبيثة",
+   "en": "since the soul of the magician himself is evil,"
+  },
+  {
+   "s": 1032.5,
+   "e": 1038.1,
+   "ar": "فيحصل بينهما تعاون وتضام",
+   "en": "matching the evil soul of the devil,"
+  },
+  {
+   "s": 1038.1,
+   "e": 1053.7,
+   "ar": "والمقدمة الثانية أن الشيطان لا يعين الساخر ولا يخدمه إلا إذا كفر بالله تبارك وتعالى",
+   "en": "so cooperation and alliance occur between them."
+  },
+  {
+   "s": 1053.7,
+   "e": 1069.1,
+   "ar": "فلم يكن الشيطان الملعون ليخدم الساخر إلا لأجل أنه يشرك بالله تبارك وتعالى",
+   "en": "And the second premise is that the devil does not help the magician or serve him unless he disbelieves in Allah, Blessed and Exalted,"
+  },
+  {
+   "s": 1069.1,
+   "e": 1073.1,
+   "ar": "وهذه هي الغاية التي يسعى لها الشيطان",
+   "en": "for the accursed devil would not serve the magician except because he associates partners with Allah, Blessed and Exalted,"
+  },
+  {
+   "s": 1073.1,
+   "e": 1076.5,
+   "ar": "إغواء بني آدم وإضلاله",
+   "en": "and this is the goal the devil strives for:"
+  },
+  {
+   "s": 1076.5,
+   "e": 1082.3,
+   "ar": "فإذن يتحصل من هذا وذاك",
+   "en": "misleading and leading astray the children of Adam."
+  },
+  {
+   "s": 1082.3,
+   "e": 1088.5,
+   "ar": "أن السحر لا يكون إلا بالكفر بالله تبارك وتعالى",
+   "en": "So what results from this and that"
+  },
+  {
+   "s": 1088.5,
+   "e": 1092.0,
+   "ar": "لأنه لا يكون إلا عن طريق الشياطين",
+   "en": "is that magic is only through disbelief in Allah, Blessed and Exalted,"
+  },
+  {
+   "s": 1092.0,
+   "e": 1095.7,
+   "ar": "والشياطين لا تعين ولا تخدم",
+   "en": "because it is only by way of the devils,"
+  },
+  {
+   "s": 1095.7,
+   "e": 1099.0,
+   "ar": "إلا إذا حصل الكفر بالله تبارك وتعالى",
+   "en": "and the devils neither help nor serve"
+  },
+  {
+   "s": 1099.0,
+   "e": 1109.0,
+   "ar": "وهذا الكفر يكون كفراً اعتقادياً وكفراً قولياً وكفراً عملياً",
+   "en": "except when disbelief in Allah, Blessed and Exalted, occurs,"
+  },
+  {
+   "s": 1110.4,
+   "e": 1120.3,
+   "ar": "أما بالاعتقاد فبأن يعتقد الساحر أن للشياطين أو للكواكب",
+   "en": "and this disbelief is disbelief in belief, disbelief in speech and disbelief in action."
+  },
+  {
+   "s": 1120.3,
+   "e": 1129.2,
+   "ar": "وهذا ما يسميه السحرة الأرواح الأرضية والأرواح العلوية",
+   "en": "As for belief, it is that the magician believes that the devils or the planets"
+  },
+  {
+   "s": 1129.2,
+   "e": 1133.7,
+   "ar": "يريدون بالأرواح العلوية أرواح الكواكب",
+   "en": "and this is what the magicians call the earthly spirits and the heavenly spirits,"
+  },
+  {
+   "s": 1133.7,
+   "e": 1137.9,
+   "ar": "وأنها تأثيرا على مجريات الكون",
+   "en": "by the heavenly spirits they mean the spirits of the planets"
+  },
+  {
+   "s": 1137.9,
+   "e": 1144.0,
+   "ar": "والأرواح الأرضية هي الشياطين",
+   "en": "and that they have an influence on the course of the universe,"
+  },
+  {
+   "s": 1144.0,
+   "e": 1149.3,
+   "ar": "والواقع أن كل ذلك راجع إلى الشياطين",
+   "en": "and the earthly spirits are the devils,"
+  },
+  {
+   "s": 1149.3,
+   "e": 1153.5,
+   "ar": "فليس للكواكب أي علاقة بهذا الأمر",
+   "en": "and in reality all of that goes back to the devils,"
+  },
+  {
+   "s": 1153.5,
+   "e": 1157.6,
+   "ar": "إنما هو شيء يتوهمه السحرة",
+   "en": "for the planets have no relation at all to this matter,"
+  },
+  {
+   "s": 1157.6,
+   "e": 1163.7,
+   "ar": "فلم يجعل الله عز وجل لهذه الكواكب تأثيرا",
+   "en": "it is only something the magicians imagine,"
+  },
+  {
+   "s": 1163.7,
+   "e": 1167.1,
+   "ar": "على شيء في هذه الأرض",
+   "en": "for Allah, Mighty and Majestic, did not give these planets an influence"
+  },
+  {
+   "s": 1167.1,
+   "e": 1175.6,
+   "ar": "بحيث يحصل نفع وإضرار ذاتي منها",
+   "en": "over anything on this earth"
+  },
+  {
+   "s": 1175.6,
+   "e": 1184.6,
+   "ar": "والمقصود أن الساحر يشرك بالله تبارك وتعالى في اعتقاده",
+   "en": "such that benefit and harm occur from them in themselves."
+  },
+  {
+   "s": 1184.6,
+   "e": 1189.0,
+   "ar": "فيعتقد أن لهذه الشياطين أو للكواكب",
+   "en": "And what is meant is that the magician associates partners with Allah, Blessed and Exalted, in his belief,"
+  },
+  {
+   "s": 1189.0,
+   "e": 1195.4,
+   "ar": "تأثيرا مستقلا دون الله عز وجل",
+   "en": "so he believes that these devils or the planets have"
+  },
+  {
+   "s": 1195.4,
+   "e": 1200.5,
+   "ar": "أو أن يكون الشرك عن طريق القول",
+   "en": "an independent influence apart from Allah, Mighty and Majestic,"
+  },
+  {
+   "s": 1200.5,
+   "e": 1207.0,
+   "ar": "بأن استغيف الساحر بالشياطين",
+   "en": "or the shirk is by way of speech,"
+  },
+  {
+   "s": 1207.0,
+   "e": 1211.8,
+   "ar": "ويلجأ إليها ويدعوها",
+   "en": "in that the magician seeks help from the devils,"
+  },
+  {
+   "s": 1211.8,
+   "e": 1218.5,
+   "ar": "أو يقع منه أنواع من الكفر أخرى",
+   "en": "and turns to them and calls on them,"
+  },
+  {
+   "s": 1219.3,
+   "e": 1221.2,
+   "ar": "كسب الله عز وجل",
+   "en": "or other kinds of disbelief occur from him,"
+  },
+  {
+   "s": 1221.2,
+   "e": 1224.4,
+   "ar": "أو سب رسوله صلى الله عليه وسلم",
+   "en": "such as insulting Allah, Mighty and Majestic,"
+  },
+  {
+   "s": 1224.4,
+   "e": 1228.0,
+   "ar": "أو سب دينه أو ما إلى ذلك",
+   "en": "or insulting His Messenger, peace and blessings be upon him,"
+  },
+  {
+   "s": 1228.0,
+   "e": 1234.1,
+   "ar": "أو يقع منه الشرك الفعلي",
+   "en": "or insulting His religion and the like,"
+  },
+  {
+   "s": 1234.1,
+   "e": 1237.3,
+   "ar": "كان من المصحف",
+   "en": "or practical shirk occurs from him,"
+  },
+  {
+   "s": 1237.3,
+   "e": 1240.2,
+   "ar": "أو يكتبه بالدم",
+   "en": "such as [defiling] the Mushaf,"
+  },
+  {
+   "s": 1240.2,
+   "e": 1243.2,
+   "ar": "وما شاكل ذلك",
+   "en": "or writing it with blood,"
+  },
+  {
+   "s": 1243.2,
+   "e": 1248.2,
+   "ar": "وهذا أمر معروف",
+   "en": "and the like."
+  },
+  {
+   "s": 1248.2,
+   "e": 1256.6,
+   "ar": "ولا يجحده عالم بواقع السحرة",
+   "en": "And this is a known matter,"
+  },
+  {
+   "s": 1256.6,
+   "e": 1261.8,
+   "ar": "والخلاصة أن السحر كفر",
+   "en": "and no one who knows the reality of magicians denies it."
+  },
+  {
+   "s": 1261.8,
+   "e": 1265.4,
+   "ar": "لأنه لا يكون إلا بالكفر",
+   "en": "And the summary is that magic is disbelief"
+  },
+  {
+   "s": 1265.4,
+   "e": 1275.9,
+   "ar": "والأدلة على أن السحر كفر بالله عز وجل",
+   "en": "because it is only through disbelief."
+  },
+  {
+   "s": 1275.9,
+   "e": 1281.9,
+   "ar": "إذا كان عن طريق الشياطين عدة",
+   "en": "And the evidences that magic is disbelief in Allah, Mighty and Majestic,"
+  },
+  {
+   "s": 1281.9,
+   "e": 1292.2,
+   "ar": "من ذلك ما جاء في سورة البقرة",
+   "en": "if it is by way of the devils, are several;"
+  },
+  {
+   "s": 1292.2,
+   "e": 1293.5,
+   "ar": "وقال لله جل وعلا",
+   "en": "among them is what came in Surat al-Baqarah."
+  },
+  {
+   "s": 1293.5,
+   "e": 1296.0,
+   "ar": "واتبعوا ما تتل الشياطين على ملك سليمان",
+   "en": "And Allah, Majestic and Exalted, said:"
+  },
+  {
+   "s": 1296.0,
+   "e": 1299.6,
+   "ar": "وما كفر سليمان ولكن الشياطين كفروا",
+   "en": "\"And they followed what the devils recited over the kingdom of Solomon."
+  },
+  {
+   "s": 1299.6,
+   "e": 1301.1,
+   "ar": "يعلمون الناس السحر",
+   "en": "Solomon did not disbelieve, but the devils disbelieved,"
+  },
+  {
+   "s": 1301.1,
+   "e": 1304.6,
+   "ar": "إلى آخر ما جاء في هذا السيار",
+   "en": "teaching the people magic,\""
+  },
+  {
+   "s": 1304.6,
+   "e": 1310.7,
+   "ar": "ووجه الاستدلال من ذلك بما يأتي",
+   "en": "to the end of what came in this context."
+  },
+  {
+   "s": 1310.7,
+   "e": 1316.9,
+   "ar": "أولا في قول الله عز وجل وما كفر سليمان",
+   "en": "And the aspects of the proof from that are as follows:"
+  },
+  {
+   "s": 1316.9,
+   "e": 1327.7,
+   "ar": "ووجه الدلالة أن اليهود نسبوا سليمان عليه السلام للسحر",
+   "en": "First, in the saying of Allah, Mighty and Majestic, \"Solomon did not disbelieve,\""
+  },
+  {
+   "s": 1327.7,
+   "e": 1333.7,
+   "ar": "فنفى الله عز وجل عنه الكفر",
+   "en": "the aspect of the indication is that the Jews ascribed magic to Solomon, peace be upon him,"
+  },
+  {
+   "s": 1333.7,
+   "e": 1340.8,
+   "ar": "لأن نسبة السحر إليه تعني نسبة الكفر إليه",
+   "en": "so Allah, Mighty and Majestic, denied disbelief from him,"
+  },
+  {
+   "s": 1340.8,
+   "e": 1345.2,
+   "ar": "فقال الله عز وجل وما كفر سليمان",
+   "en": "because ascribing magic to him means ascribing disbelief to him,"
+  },
+  {
+   "s": 1345.2,
+   "e": 1349.8,
+   "ar": "يعني وما سحر سليمان",
+   "en": "so Allah, Mighty and Majestic, said, \"Solomon did not disbelieve,\""
+  },
+  {
+   "s": 1349.8,
+   "e": 1355.1,
+   "ar": "فدل هذا على أن السحر كفر",
+   "en": "meaning \"Solomon did not practice magic,\""
+  },
+  {
+   "s": 1355.1,
+   "e": 1362.8,
+   "ar": "والوجه الثاني في قول الله عز وجل",
+   "en": "so this shows that magic is disbelief."
+  },
+  {
+   "s": 1362.8,
+   "e": 1367.9,
+   "ar": "ولكن الشياطين كفروا يعلمون الناس السحر",
+   "en": "And the second aspect is in the saying of Allah, Mighty and Majestic:"
+  },
+  {
+   "s": 1367.9,
+   "e": 1373.3,
+   "ar": "فكفر الله عز وجل الشياطين",
+   "en": "\"But the devils disbelieved, teaching the people magic,\""
+  },
+  {
+   "s": 1373.3,
+   "e": 1376.9,
+   "ar": "وذكر علة تكفيرهم",
+   "en": "so Allah, Mighty and Majestic, declared the devils disbelievers"
+  },
+  {
+   "s": 1376.9,
+   "e": 1380.8,
+   "ar": "وهي أنهم يعلمون الناس السحر",
+   "en": "and mentioned the reason for declaring them disbelievers,"
+  },
+  {
+   "s": 1380.8,
+   "e": 1383.8,
+   "ar": "والقاعدة عند أهل العلم",
+   "en": "which is that they teach the people magic."
+  },
+  {
+   "s": 1383.8,
+   "e": 1392.3,
+   "ar": "أن ذكر الوسط بعد الحكم",
+   "en": "And the rule with the people of knowledge"
+  },
+  {
+   "s": 1392.3,
+   "e": 1394.3,
+   "ar": "يشعر بالعلية",
+   "en": "is that mentioning a descriptive attribute after a ruling"
+  },
+  {
+   "s": 1394.3,
+   "e": 1397.3,
+   "ar": "يعني أن الوصف المذكور",
+   "en": "indicates causation,"
+  },
+  {
+   "s": 1397.3,
+   "e": 1398.0,
+   "ar": "بعد الحكم",
+   "en": "meaning that the attribute mentioned"
+  },
+  {
+   "s": 1398.0,
+   "e": 1400.4,
+   "ar": "هو علة هذا الحكم",
+   "en": "after the ruling"
+  },
+  {
+   "s": 1400.4,
+   "e": 1403.4,
+   "ar": "فهم إنما كفروا",
+   "en": "is the reason for this ruling."
+  },
+  {
+   "s": 1403.4,
+   "e": 1405.2,
+   "ar": "لأنهم يعلمون",
+   "en": "So they disbelieved"
+  },
+  {
+   "s": 1405.2,
+   "e": 1405.9,
+   "ar": "الناس السحر",
+   "en": "only because they teach"
+  },
+  {
+   "s": 1405.9,
+   "e": 1410.2,
+   "ar": "ولا يكون تعليم",
+   "en": "the people magic,"
+  },
+  {
+   "s": 1410.2,
+   "e": 1412.4,
+   "ar": "الشيء كفرا إلا إذا كان",
+   "en": "and teaching"
+  },
+  {
+   "s": 1412.4,
+   "e": 1413.4,
+   "ar": "هذا الشيء كفرا",
+   "en": "a thing is not disbelief unless"
+  },
+  {
+   "s": 1413.4,
+   "e": 1416.0,
+   "ar": "وهذا من أوضح ما يكون",
+   "en": "that thing is disbelief,"
+  },
+  {
+   "s": 1416.0,
+   "e": 1419.1,
+   "ar": "الوجه الثالث",
+   "en": "and this is among the clearest there can be."
+  },
+  {
+   "s": 1419.1,
+   "e": 1421.7,
+   "ar": "في قوله جل وعلا",
+   "en": "The third aspect"
+  },
+  {
+   "s": 1421.7,
+   "e": 1424.2,
+   "ar": "وما يعلمان من أحد",
+   "en": "is in His saying, Majestic and Exalted:"
+  },
+  {
+   "s": 1424.2,
+   "e": 1426.7,
+   "ar": "حتى يقول إنما نحن فتنة",
+   "en": "\"And neither of them teaches anyone"
+  },
+  {
+   "s": 1426.7,
+   "e": 1428.3,
+   "ar": "فلا تكفر",
+   "en": "until he says: We are only a trial, so do not disbelieve.\""
+  },
+  {
+   "s": 1428.3,
+   "e": 1433.2,
+   "ar": "فهذان الملكان",
+   "en": "These two angels"
+  },
+  {
+   "s": 1433.2,
+   "e": 1435.2,
+   "ar": "لم يكون",
+   "en": "would not"
+  },
+  {
+   "s": 1435.2,
+   "e": 1440.1,
+   "ar": "يعلمان أحدا هذا السحر",
+   "en": "teach anyone this magic"
+  },
+  {
+   "s": 1440.1,
+   "e": 1443.3,
+   "ar": "حتى يحذران وينذران",
+   "en": "until they warn and caution"
+  },
+  {
+   "s": 1443.3,
+   "e": 1445.8,
+   "ar": "هذا الفعل",
+   "en": "against this act"
+  },
+  {
+   "s": 1445.8,
+   "e": 1447.7,
+   "ar": "الذي هو سحر",
+   "en": "which is magic,"
+  },
+  {
+   "s": 1447.7,
+   "e": 1450.2,
+   "ar": "من فعله فقد كفر",
+   "en": "that whoever does it has disbelieved:"
+  },
+  {
+   "s": 1450.2,
+   "e": 1452.8,
+   "ar": "إنما نحن فتنة",
+   "en": "\"We are only a trial,"
+  },
+  {
+   "s": 1452.8,
+   "e": 1453.9,
+   "ar": "فلا تكفر",
+   "en": "so do not disbelieve.\""
+  },
+  {
+   "s": 1453.9,
+   "e": 1463.5,
+   "ar": "فدل هذا على أن مزاولة السحر وتعطيه كفر بالله عز وجل",
+   "en": "So this shows that practicing magic and dealing in it is disbelief in Allah, Mighty and Majestic,"
+  },
+  {
+   "s": 1463.5,
+   "e": 1467.8,
+   "ar": "كما هو نص هذه الآية",
+   "en": "as is the text of this verse."
+  },
+  {
+   "s": 1467.8,
+   "e": 1476.7,
+   "ar": "ولذلك روى ابن جريب بإسناد صحيح عن ابن جريج عند هذه الآية",
+   "en": "And for this reason Ibn Jarir narrated with a sound chain from Ibn Jurayj at this verse"
+  },
+  {
+   "s": 1476.7,
+   "e": 1481.3,
+   "ar": "أنه قال لا يشتري على السحر إلا كافر",
+   "en": "that he said: \"No one buys magic except a disbeliever,\""
+  },
+  {
+   "s": 1481.3,
+   "e": 1484.3,
+   "ar": "لا يشتري على السحر",
+   "en": "no one buys magic"
+  },
+  {
+   "s": 1484.3,
+   "e": 1486.0,
+   "ar": "إلا كافر",
+   "en": "except a disbeliever,"
+  },
+  {
+   "s": 1486.0,
+   "e": 1488.4,
+   "ar": "إنما نحن هدنة فلا تكفر",
+   "en": "\"We are only a trial, so do not disbelieve.\""
+  },
+  {
+   "s": 1488.4,
+   "e": 1492.1,
+   "ar": "ووجه الرابع",
+   "en": "And the fourth aspect"
+  },
+  {
+   "s": 1492.1,
+   "e": 1495.5,
+   "ar": "يؤيد ما سبق",
+   "en": "supports what preceded,"
+  },
+  {
+   "s": 1495.5,
+   "e": 1498.7,
+   "ar": "ويؤيده ما سبق",
+   "en": "and what preceded supports it,"
+  },
+  {
+   "s": 1498.7,
+   "e": 1502.3,
+   "ar": "وهو في قول الله جل وعلا",
+   "en": "and it is in the saying of Allah, Majestic and Exalted:"
+  },
+  {
+   "s": 1502.3,
+   "e": 1505.7,
+   "ar": "ولقد علموا لمن اشتراه",
+   "en": "\"And they certainly knew that whoever buys it"
+  },
+  {
+   "s": 1505.7,
+   "e": 1507.6,
+   "ar": "ما له في الآخرة من خلاق",
+   "en": "will have no share in the Hereafter,\""
+  },
+  {
+   "s": 1507.6,
+   "e": 1511.8,
+   "ar": "أي حظ",
+   "en": "meaning no portion"
+  },
+  {
+   "s": 1511.8,
+   "e": 1513.6,
+   "ar": "ونصيب",
+   "en": "and lot."
+  },
+  {
+   "s": 1513.6,
+   "e": 1516.1,
+   "ar": "وهذا وعيد",
+   "en": "And this is a threat"
+  },
+  {
+   "s": 1516.1,
+   "e": 1518.0,
+   "ar": "يدل على أن",
+   "en": "that shows that"
+  },
+  {
+   "s": 1518.0,
+   "e": 1520.0,
+   "ar": "السحر كفر",
+   "en": "magic is disbelief."
+  },
+  {
+   "s": 1520.0,
+   "e": 1524.0,
+   "ar": "ووجه خامس",
+   "en": "And a fifth aspect"
+  },
+  {
+   "s": 1524.0,
+   "e": 1526.1,
+   "ar": "يؤيد أيضا ما مضى",
+   "en": "also supports what has passed"
+  },
+  {
+   "s": 1526.1,
+   "e": 1527.6,
+   "ar": "ويؤيد أيضا ما سبق",
+   "en": "and also supports what preceded,"
+  },
+  {
+   "s": 1527.6,
+   "e": 1530.8,
+   "ar": "وهو في قول الله جل وعلا",
+   "en": "and it is in the saying of Allah, Majestic and Exalted:"
+  },
+  {
+   "s": 1530.8,
+   "e": 1532.8,
+   "ar": "ولو أنهم آمنوا واتقوا",
+   "en": "\"And if they had believed and been mindful of Allah,"
+  },
+  {
+   "s": 1532.8,
+   "e": 1535.0,
+   "ar": "لمثوبة من عند الله",
+   "en": "a reward from Allah"
+  },
+  {
+   "s": 1535.0,
+   "e": 1536.3,
+   "ar": "خير",
+   "en": "would be better.\""
+  },
+  {
+   "s": 1536.3,
+   "e": 1539.5,
+   "ar": "وهذا الاستعمال",
+   "en": "And this usage"
+  },
+  {
+   "s": 1539.5,
+   "e": 1542.5,
+   "ar": "لا يقال في حق",
+   "en": "is not said about"
+  },
+  {
+   "s": 1542.5,
+   "e": 1544.5,
+   "ar": "من هو مسلم",
+   "en": "one who is a Muslim,"
+  },
+  {
+   "s": 1544.5,
+   "e": 1546.8,
+   "ar": "لو أنه آمن واتقى",
+   "en": "\"if he had believed and been mindful,\""
+  },
+  {
+   "s": 1546.8,
+   "e": 1548.7,
+   "ar": "إنما يقال",
+   "en": "it is only said"
+  },
+  {
+   "s": 1548.7,
+   "e": 1550.6,
+   "ar": "في حق",
+   "en": "about"
+  },
+  {
+   "s": 1550.6,
+   "e": 1553.2,
+   "ar": "من كفر بالله عز وجل",
+   "en": "one who disbelieved in Allah, Mighty and Majestic,"
+  },
+  {
+   "s": 1553.2,
+   "e": 1555.8,
+   "ar": "يقال في حقي ولو أنه آمن واتق",
+   "en": "it is said about him \"if he had believed and been mindful"
+  },
+  {
+   "s": 1555.8,
+   "e": 1559.0,
+   "ar": "لكان خيرا له",
+   "en": "it would have been better for him.\""
+  },
+  {
+   "s": 1559.0,
+   "e": 1562.3,
+   "ar": "تحصل إذن",
+   "en": "So the result is"
+  },
+  {
+   "s": 1562.3,
+   "e": 1564.2,
+   "ar": "أن",
+   "en": "that"
+  },
+  {
+   "s": 1564.2,
+   "e": 1566.2,
+   "ar": "هذه الآية",
+   "en": "this verse"
+  },
+  {
+   "s": 1566.2,
+   "e": 1567.9,
+   "ar": "فيها",
+   "en": "has in it,"
+  },
+  {
+   "s": 1567.9,
+   "e": 1570.7,
+   "ar": "أو أن هذا السياق فيه",
+   "en": "or this context has in it,"
+  },
+  {
+   "s": 1570.7,
+   "e": 1574.0,
+   "ar": "ثلاثة أوجه",
+   "en": "three explicit"
+  },
+  {
+   "s": 1574.0,
+   "e": 1576.2,
+   "ar": "صريحة",
+   "en": "aspects"
+  },
+  {
+   "s": 1576.2,
+   "e": 1577.6,
+   "ar": "في",
+   "en": "in"
+  },
+  {
+   "s": 1577.6,
+   "e": 1579.6,
+   "ar": "بيان أن السحر كفر",
+   "en": "showing that magic is disbelief"
+  },
+  {
+   "s": 1579.6,
+   "e": 1581.6,
+   "ar": "وأن الساحر كافر",
+   "en": "and that the magician is a disbeliever,"
+  },
+  {
+   "s": 1581.6,
+   "e": 1587.9,
+   "ar": "ووجهان الظاهر منهما ذلك أيضا",
+   "en": "and two aspects in which that is apparent as well,"
+  },
+  {
+   "s": 1587.9,
+   "e": 1592.8,
+   "ar": "فهي إذن خمسة أوجه",
+   "en": "so they are five aspects."
+  },
+  {
+   "s": 1592.8,
+   "e": 1599.2,
+   "ar": "الدليل الثاني قول الله عز وجل",
+   "en": "The second evidence is the saying of Allah, Mighty and Majestic:"
+  },
+  {
+   "s": 1599.2,
+   "e": 1601.6,
+   "ar": "ولا يخلق السافر حيث أتا",
+   "en": "\"And the magician does not succeed wherever he comes.\""
+  },
+  {
+   "s": 1601.6,
+   "e": 1608.5,
+   "ar": "والغالب استعمال القرآن",
+   "en": "And the usual use of the Qur'an"
+  },
+  {
+   "s": 1608.5,
+   "e": 1612.5,
+   "ar": "أن نفي الفلاح",
+   "en": "is that the negation of success"
+  },
+  {
+   "s": 1612.5,
+   "e": 1615.8,
+   "ar": "إنما يكون فيما هو كفر",
+   "en": "is only about what is disbelief,"
+  },
+  {
+   "s": 1615.8,
+   "e": 1619.2,
+   "ar": "كما قال الله جل وعلا",
+   "en": "as Allah, Majestic and Exalted, said:"
+  },
+  {
+   "s": 1619.2,
+   "e": 1623.5,
+   "ar": "قل إن الذين يفترون على الله الكذب لا يفلحون",
+   "en": "\"Say: Those who fabricate lies against Allah will not succeed."
+  },
+  {
+   "s": 1623.5,
+   "e": 1625.6,
+   "ar": "متاع في الدنيا",
+   "en": "A brief enjoyment in this world,"
+  },
+  {
+   "s": 1625.6,
+   "e": 1627.6,
+   "ar": "ثم إلينا مرجعهم",
+   "en": "then to Us is their return,"
+  },
+  {
+   "s": 1627.6,
+   "e": 1632.0,
+   "ar": "ثم نذيطهم العذاب الشديد بما كانوا يكفرون",
+   "en": "then We will make them taste the severe punishment because they used to disbelieve.\""
+  },
+  {
+   "s": 1632.0,
+   "e": 1638.1,
+   "ar": "ويؤيد أن نفي الفلاحي",
+   "en": "And that the negation of success"
+  },
+  {
+   "s": 1638.1,
+   "e": 1644.2,
+   "ar": "هاهنا هو دليل على الكفر",
+   "en": "here is evidence of disbelief"
+  },
+  {
+   "s": 1644.2,
+   "e": 1648.9,
+   "ar": "ما سبق من الأوجه الماضية",
+   "en": "is supported by the aspects mentioned before,"
+  },
+  {
+   "s": 1648.9,
+   "e": 1652.4,
+   "ar": "لا سيما وأن الله عز وجل",
+   "en": "especially since Allah, Mighty and Majestic,"
+  },
+  {
+   "s": 1652.4,
+   "e": 1657.2,
+   "ar": "قد أكد نفي الفلاح بتعميم الأمكنة",
+   "en": "emphasized the negation of success by generalizing the places:"
+  },
+  {
+   "s": 1657.2,
+   "e": 1661.1,
+   "ar": "ولا يفلح الساحر حيث أتى حيث كان",
+   "en": "\"and the magician does not succeed wherever he comes,\" wherever he is."
+  },
+  {
+   "s": 1661.1,
+   "e": 1668.4,
+   "ar": "ويؤيد هذا الحكم أيضا",
+   "en": "And this ruling is also supported"
+  },
+  {
+   "s": 1669.1,
+   "e": 1675.0,
+   "ar": "ما ثبت عن ابن مسعود رضي الله عنه",
+   "en": "by what is established from Ibn Mas'ud, may Allah be pleased with him,"
+  },
+  {
+   "s": 1675.0,
+   "e": 1675.8,
+   "ar": "أنه قال",
+   "en": "that he said:"
+  },
+  {
+   "s": 1675.8,
+   "e": 1682.1,
+   "ar": "من أتى كاهنا أو ساخرا أو عرافا",
+   "en": "\"Whoever comes to a soothsayer, a magician or a diviner"
+  },
+  {
+   "s": 1682.1,
+   "e": 1685.1,
+   "ar": "فصدقه بما يقول",
+   "en": "and believes what he says"
+  },
+  {
+   "s": 1685.1,
+   "e": 1689.5,
+   "ar": "فقد كفر بما أنزل على محمد صلى الله عليه وسلم",
+   "en": "has disbelieved in what was sent down to Muhammad, peace and blessings be upon him.\""
+  },
+  {
+   "s": 1689.5,
+   "e": 1692.5,
+   "ar": "وهذا الأثر",
+   "en": "And this report,"
+  },
+  {
+   "s": 1692.5,
+   "e": 1702.2,
+   "ar": "جود إسناده المندري والحافظ بن حجر",
+   "en": "its chain was declared excellent by al-Mundhiri and al-Hafiz Ibn Hajar,"
+  },
+  {
+   "s": 1702.2,
+   "e": 1705.3,
+   "ar": "وقال ومثله لا يقال بالرأي",
+   "en": "and he said: \"The like of it is not said by opinion,\""
+  },
+  {
+   "s": 1705.3,
+   "e": 1707.7,
+   "ar": "وقال فيه ابن كثير",
+   "en": "and Ibn Kathir said about it:"
+  },
+  {
+   "s": 1707.7,
+   "e": 1708.6,
+   "ar": "اسناده الصحيف",
+   "en": "its chain is sound."
+  },
+  {
+   "s": 1708.6,
+   "e": 1712.3,
+   "ar": "ويكفي",
+   "en": "And it is enough"
+  },
+  {
+   "s": 1712.3,
+   "e": 1715.0,
+   "ar": "في هذا الحكم",
+   "en": "for this ruling"
+  },
+  {
+   "s": 1715.0,
+   "e": 1717.8,
+   "ar": "أن يعلم",
+   "en": "to know"
+  },
+  {
+   "s": 1717.8,
+   "e": 1720.3,
+   "ar": "حقيقة السحر",
+   "en": "the reality of magic:"
+  },
+  {
+   "s": 1720.3,
+   "e": 1723.1,
+   "ar": "فإذا كان السحر",
+   "en": "if magic"
+  },
+  {
+   "s": 1723.1,
+   "e": 1725.9,
+   "ar": "لا يكون إلا بالكفر بالله عز وجل",
+   "en": "is only through disbelief in Allah, Mighty and Majestic,"
+  },
+  {
+   "s": 1725.9,
+   "e": 1728.2,
+   "ar": "فهو بالضرورة",
+   "en": "then it is necessarily"
+  },
+  {
+   "s": 1728.2,
+   "e": 1729.6,
+   "ar": "كفر",
+   "en": "disbelief,"
+  },
+  {
+   "s": 1729.6,
+   "e": 1731.7,
+   "ar": "وهذا بيّن",
+   "en": "and this is clear,"
+  },
+  {
+   "s": 1731.7,
+   "e": 1733.7,
+   "ar": "لا إشكال فيه",
+   "en": "there is no problem in it."
+  },
+  {
+   "s": 1733.7,
+   "e": 1739.6,
+   "ar": "ويتعلق",
+   "en": "And connected"
+  },
+  {
+   "s": 1739.6,
+   "e": 1741.1,
+   "ar": "بموضوع السحر",
+   "en": "to the topic of magic"
+  },
+  {
+   "s": 1741.1,
+   "e": 1743.4,
+   "ar": "تفاصيل كثيرة",
+   "en": "are many details"
+  },
+  {
+   "s": 1743.4,
+   "e": 1745.3,
+   "ar": "ومباحث شتى",
+   "en": "and various discussions,"
+  },
+  {
+   "s": 1745.3,
+   "e": 1748.2,
+   "ar": "ولعله ينشار إلى بعضها",
+   "en": "and perhaps some of them will be pointed to"
+  },
+  {
+   "s": 1748.2,
+   "e": 1750.1,
+   "ar": "فيما يأتي إن شاء الله",
+   "en": "in what comes, God willing,"
+  },
+  {
+   "s": 1750.1,
+   "e": 1751.0,
+   "ar": "من كلام المؤلف",
+   "en": "from the words of the author"
+  },
+  {
+   "s": 1751.0,
+   "e": 1753.1,
+   "ar": "أو فيما ساقه المؤلف رحمه الله",
+   "en": "or in what the author, may Allah have mercy on him, brought."
+  },
+  {
+   "s": 1753.1,
+   "e": 1756.1,
+   "ar": "قال المؤلف رحمه الله تعالى",
+   "en": "The author, may Allah the Exalted have mercy on him, said:"
+  },
+  {
+   "s": 1756.6,
+   "e": 1759.2,
+   "ar": "وقول الله تعالى",
+   "en": "And the saying of Allah, the Exalted:"
+  },
+  {
+   "s": 1759.2,
+   "e": 1761.4,
+   "ar": "ولقد علموا لمن اشتراه",
+   "en": "\"And they certainly knew that whoever buys it"
+  },
+  {
+   "s": 1761.4,
+   "e": 1763.9,
+   "ar": "ما له في الآخرة من خلاقه",
+   "en": "will have no share in the Hereafter.\""
+  },
+  {
+   "s": 1763.9,
+   "e": 1766.7,
+   "ar": "هذه الآية",
+   "en": "This verse"
+  },
+  {
+   "s": 1766.7,
+   "e": 1768.5,
+   "ar": "في اليهود",
+   "en": "is about the Jews:"
+  },
+  {
+   "s": 1768.5,
+   "e": 1773.9,
+   "ar": "ولقد علموا",
+   "en": "\"And they certainly knew,\""
+  },
+  {
+   "s": 1773.9,
+   "e": 1785.4,
+   "ar": "أي الذين استبدلوا بالسحر عن الإيمان بالنبي صلى الله عليه وسلم",
+   "en": "that is, those who exchanged belief in the Prophet, peace and blessings be upon him, for magic"
+  },
+  {
+   "s": 1785.4,
+   "e": 1790.4,
+   "ar": "واتباعه ما له في الآخرة من خلاقه",
+   "en": "and following him: \"will have no share in the Hereafter,\""
+  },
+  {
+   "s": 1790.4,
+   "e": 1792.2,
+   "ar": "أي حظ ونصيب",
+   "en": "that is, no portion and lot."
+  },
+  {
+   "s": 1792.2,
+   "e": 1799.1,
+   "ar": "وقد سبق أنه قد استدل بهذه الآية",
+   "en": "And it has already passed that this verse was used as evidence"
+  },
+  {
+   "s": 1799.1,
+   "e": 1804.0,
+   "ar": "على أن السحر كفر لله تبارك وتعالى",
+   "en": "that magic is disbelief in Allah, Blessed and Exalted."
+  },
+  {
+   "s": 1804.0,
+   "e": 1811.9,
+   "ar": "في هذا أبلغ زاجر ومحذر عن هذا الفعل القبيح",
+   "en": "In this is the strongest deterrent and warning against this ugly act."
+  },
+  {
+   "s": 1811.9,
+   "e": 1812.9,
+   "ar": "نعم",
+   "en": "Yes."
+  },
+  {
+   "s": 1812.9,
+   "e": 1817.9,
+   "ar": "وقوله يؤمنون بالجبت والطاغوت",
+   "en": "And His saying: \"They believe in Jibt and Taghut,\""
+  },
+  {
+   "s": 1817.9,
+   "e": 1823.0,
+   "ar": "يؤمنون بالجبت والطاغوت",
+   "en": "\"they believe in Jibt and Taghut,\""
+  },
+  {
+   "s": 1823.0,
+   "e": 1831.2,
+   "ar": "هذا قد مضى معنا في الدرس الماضي",
+   "en": "this passed with us in the previous lesson,"
+  },
+  {
+   "s": 1831.2,
+   "e": 1837.4,
+   "ar": "وأن هؤلاء الذين أوتوا نصيفا من الكتاب",
+   "en": "and that these who were given a portion of the Book"
+  },
+  {
+   "s": 1837.4,
+   "e": 1843.7,
+   "ar": "وهم بعض اليهود كما مر شرقه في الدرس الماضي",
+   "en": "are some of the Jews, as its explanation passed in the previous lesson,"
+  },
+  {
+   "s": 1843.7,
+   "e": 1846.5,
+   "ar": "يؤمنون بالجبت والطاغوت",
+   "en": "\"they believe in Jibt and Taghut,\""
+  },
+  {
+   "s": 1846.5,
+   "e": 1851.2,
+   "ar": "كما قال عمر رضي الله عنه وجمع من السلف",
+   "en": "as 'Umar, may Allah be pleased with him, and a group of the Salaf said."
+  },
+  {
+   "s": 1851.2,
+   "e": 1856.0,
+   "ar": "قد مضى معنا عمر رضي الله عنه يقول",
+   "en": "It has passed with us that 'Umar, may Allah be pleased with him, says"
+  },
+  {
+   "s": 1856.0,
+   "e": 1863.1,
+   "ar": "إما علقه البخارك صحيحه ووصله غيره بإسناد قوي",
+   "en": "what al-Bukhari narrated in a suspended form in his Sahih and others connected with a strong chain,"
+  },
+  {
+   "s": 1863.1,
+   "e": 1867.2,
+   "ar": "كما قال ابن حجر الجبت هو السحر",
+   "en": "as Ibn Hajar said: the Jibt is magic"
+  },
+  {
+   "s": 1867.2,
+   "e": 1871.3,
+   "ar": "والطاغوت هو الشيطان",
+   "en": "and the Taghut is Satan,"
+  },
+  {
+   "s": 1871.3,
+   "e": 1876.9,
+   "ar": "وهذا ماض على طريقة السلف",
+   "en": "and this is in line with the way of the Salaf"
+  },
+  {
+   "s": 1876.9,
+   "e": 1880.1,
+   "ar": "في تعريف الشيء بمثال له",
+   "en": "in defining a thing by an example of it."
+  },
+  {
+   "s": 1880.1,
+   "e": 1890.5,
+   "ar": "المقصود أن السحرة من شأن اليهود",
+   "en": "The point is that magicians are of the affair of the Jews,"
+  },
+  {
+   "s": 1890.5,
+   "e": 1896.9,
+   "ar": "فهم أكثر الناس ولوعا به",
+   "en": "for they are the people most fond of it"
+  },
+  {
+   "s": 1896.9,
+   "e": 1899.9,
+   "ar": "وحرصا عليه",
+   "en": "and keenest on it,"
+  },
+  {
+   "s": 1899.9,
+   "e": 1902.9,
+   "ar": "يؤمنون بالجبت والطاغوت",
+   "en": "\"they believe in Jibt and Taghut,\""
+  },
+  {
+   "s": 1902.9,
+   "e": 1904.9,
+   "ar": "وليس ذلك",
+   "en": "and that is not"
+  },
+  {
+   "s": 1904.9,
+   "e": 1908.0,
+   "ar": "من شان أهل الإسلام والتوحيد",
+   "en": "of the affair of the people of Islam and tawhid."
+  },
+  {
+   "s": 1908.0,
+   "e": 1910.0,
+   "ar": "نعم",
+   "en": "Yes."
+  },
+  {
+   "s": 1910.0,
+   "e": 1913.4,
+   "ar": "قال عمر رضي الله عنه",
+   "en": "'Umar, may Allah be pleased with him, said:"
+  },
+  {
+   "s": 1913.4,
+   "e": 1915.8,
+   "ar": "الجبت السحر والطاغوت الشيطان",
+   "en": "\"The Jibt is magic and the Taghut is Satan.\""
+  },
+  {
+   "s": 1915.8,
+   "e": 1916.8,
+   "ar": "نعم",
+   "en": "Yes."
+  },
+  {
+   "s": 1916.8,
+   "e": 1920.3,
+   "ar": "وقال جابر رضي الله عنهما",
+   "en": "And Jabir, may Allah be pleased with them both, said:"
+  },
+  {
+   "s": 1920.3,
+   "e": 1925.0,
+   "ar": "الطواغيت كهان كان ينزل عليهم الشيطان في كل حي واحد",
+   "en": "\"The taghuts were soothsayers upon whom the devil used to descend, one in each tribe.\""
+  },
+  {
+   "s": 1925.0,
+   "e": 1932.5,
+   "ar": "هذا أيضا تفسير للشيء بمثال له",
+   "en": "This is also an explanation of a thing by an example of it,"
+  },
+  {
+   "s": 1932.5,
+   "e": 1936.2,
+   "ar": "وما يتعلق بالكفهان",
+   "en": "and what relates to the soothsayers,"
+  },
+  {
+   "s": 1936.2,
+   "e": 1941.0,
+   "ar": "سيأتي الحديث عنه إن شاء الله في الباب بعد القادم",
+   "en": "its discussion will come, God willing, in the chapter after the next."
+  },
+  {
+   "s": 1941.0,
+   "e": 1948.0,
+   "ar": "وعن بهريرة رضي الله تعالى عنه أن رسول الله صلى الله عليه وسلم قال",
+   "en": "And from Abu Hurayrah, may Allah the Exalted be pleased with him, that the Messenger of Allah, peace and blessings be upon him, said:"
+  },
+  {
+   "s": 1948.0,
+   "e": 1950.6,
+   "ar": "اجتنبوا السبع الموبقات",
+   "en": "\"Avoid the seven destructive sins.\""
+  },
+  {
+   "s": 1950.6,
+   "e": 1953.2,
+   "ar": "قالوا يا رسول الله وما هم",
+   "en": "They said: \"O Messenger of Allah, what are they?\""
+  },
+  {
+   "s": 1953.2,
+   "e": 1955.8,
+   "ar": "قال الشرك بالله والسحر",
+   "en": "He said: \"Associating partners with Allah, magic,"
+  },
+  {
+   "s": 1955.8,
+   "e": 1958.1,
+   "ar": "وقتل النفس التي حرم الله",
+   "en": "killing the soul that Allah has forbidden"
+  },
+  {
+   "s": 1958.1,
+   "e": 1959.2,
+   "ar": "الا بالحق",
+   "en": "except by right,"
+  },
+  {
+   "s": 1959.2,
+   "e": 1962.0,
+   "ar": "واكل الربا واكل مال اليتيم",
+   "en": "consuming usury, consuming the wealth of the orphan,"
+  },
+  {
+   "s": 1962.0,
+   "e": 1963.6,
+   "ar": "والتولي يوم الزحف",
+   "en": "turning back on the day of battle,"
+  },
+  {
+   "s": 1963.6,
+   "e": 1966.2,
+   "ar": "وقذف المحصنات الغافلات",
+   "en": "and slandering chaste, unaware"
+  },
+  {
+   "s": 1966.2,
+   "e": 1967.0,
+   "ar": "المؤمنات",
+   "en": "believing women.\""
+  },
+  {
+   "s": 1967.0,
+   "e": 1970.8,
+   "ar": "هذا الحديث",
+   "en": "This hadith"
+  },
+  {
+   "s": 1970.8,
+   "e": 1974.0,
+   "ar": "المخرج في الصحيحين",
+   "en": "is reported in the two Sahihs"
+  },
+  {
+   "s": 1974.0,
+   "e": 1977.1,
+   "ar": "عنه صلى الله عليه وسلم",
+   "en": "from him, peace and blessings be upon him."
+  },
+  {
+   "s": 1977.1,
+   "e": 1980.2,
+   "ar": "الشاهد فيه قوله",
+   "en": "The proof-text in it is his saying,"
+  },
+  {
+   "s": 1980.2,
+   "e": 1981.2,
+   "ar": "عليه الصلاة والسلام",
+   "en": "peace and blessings be upon him:"
+  },
+  {
+   "s": 1981.2,
+   "e": 1983.2,
+   "ar": "اجتنبوا السبع الموبقات",
+   "en": "\"Avoid the seven destructive sins:"
+  },
+  {
+   "s": 1983.2,
+   "e": 1986.7,
+   "ar": "الشرك بالله والسحرة",
+   "en": "associating partners with Allah and magic.\""
+  },
+  {
+   "s": 1986.7,
+   "e": 1990.3,
+   "ar": "ويجوز أن تقول الشرك بالله والسحر",
+   "en": "And it is permissible to say \"shirk with Allah and magic\""
+  },
+  {
+   "s": 1990.3,
+   "e": 1995.8,
+   "ar": "إما على تقدير هن الشرك بالله والسحر",
+   "en": "either on the estimate \"they are: shirk with Allah and magic,\""
+  },
+  {
+   "s": 1995.8,
+   "e": 1999.2,
+   "ar": "أو اجتنب السبع الموبقات",
+   "en": "or \"avoid the seven destructive sins:"
+  },
+  {
+   "s": 1999.2,
+   "e": 2001.7,
+   "ar": "الشرك بالله والسحر",
+   "en": "shirk with Allah and magic.\""
+  },
+  {
+   "s": 2001.7,
+   "e": 2010.8,
+   "ar": "والصواب كما اتضح لك من البيان السابق",
+   "en": "And the correct view, as is clear to you from the previous explanation,"
+  },
+  {
+   "s": 2010.8,
+   "e": 2015.2,
+   "ar": "أن عطف السحر على الشرك",
+   "en": "is that attaching magic to shirk"
+  },
+  {
+   "s": 2015.2,
+   "e": 2020.0,
+   "ar": "هو من باب عطف الخاص على العام",
+   "en": "is from the type of attaching the specific to the general,"
+  },
+  {
+   "s": 2020.0,
+   "e": 2027.4,
+   "ar": "فالسحر نوع من أنواع الشرك بالله عز وجل",
+   "en": "for magic is a kind of shirk with Allah, Mighty and Majestic."
+  },
+  {
+   "s": 2027.4,
+   "e": 2036.1,
+   "ar": "وهذا الحديث أخرجه البخاري رحمه الله في موضع في الصحيح",
+   "en": "And this hadith was reported by al-Bukhari, may Allah have mercy on him, in one place in the Sahih"
+  },
+  {
+   "s": 2036.1,
+   "e": 2040.6,
+   "ar": "بلقض اجتنب الموبقات",
+   "en": "with the wording \"avoid the destructive sins.\""
+  },
+  {
+   "s": 2040.6,
+   "e": 2042.9,
+   "ar": "الموبقات يعني المهلكات",
+   "en": "\"Al-Mubiqat\" means the ruinous ones."
+  },
+  {
+   "s": 2042.9,
+   "e": 2044.8,
+   "ar": "قال",
+   "en": "He said:"
+  },
+  {
+   "s": 2044.8,
+   "e": 2049.1,
+   "ar": "ساق بإسناده عن النبي عليه الصلاة والسلام",
+   "en": "he brought with his chain from the Prophet, peace and blessings be upon him,"
+  },
+  {
+   "s": 2049.1,
+   "e": 2051.3,
+   "ar": "أنه قال اجتنبوا الموبقات",
+   "en": "that he said: \"Avoid the destructive sins:"
+  },
+  {
+   "s": 2051.3,
+   "e": 2053.6,
+   "ar": "الشركة بالله والسخر",
+   "en": "shirk with Allah and magic,\""
+  },
+  {
+   "s": 2053.6,
+   "e": 2055.2,
+   "ar": "فقط",
+   "en": "only,"
+  },
+  {
+   "s": 2055.2,
+   "e": 2056.9,
+   "ar": "لم يذكر",
+   "en": "he did not mention"
+  },
+  {
+   "s": 2056.9,
+   "e": 2058.6,
+   "ar": "إلا هذين",
+   "en": "except these two."
+  },
+  {
+   "s": 2058.6,
+   "e": 2061.2,
+   "ar": "وهل هذا",
+   "en": "And is this"
+  },
+  {
+   "s": 2061.2,
+   "e": 2064.2,
+   "ar": "هو لفظ النبي صلى الله عليه وسلم",
+   "en": "the wording of the Prophet, peace and blessings be upon him,"
+  },
+  {
+   "s": 2064.2,
+   "e": 2066.7,
+   "ar": "ليكون لفظا آخر",
+   "en": "so that it be another wording,"
+  },
+  {
+   "s": 2066.7,
+   "e": 2068.5,
+   "ar": "أو هو",
+   "en": "or is it"
+  },
+  {
+   "s": 2068.5,
+   "e": 2071.2,
+   "ar": "اختصار من بخار رحمه الله",
+   "en": "an abridgment by al-Bukhari, may Allah have mercy on him,"
+  },
+  {
+   "s": 2071.2,
+   "e": 2073.0,
+   "ar": "اختصر به",
+   "en": "abridging"
+  },
+  {
+   "s": 2073.0,
+   "e": 2075.2,
+   "ar": "اللقظة",
+   "en": "the wording"
+  },
+  {
+   "s": 2075.2,
+   "e": 2076.2,
+   "ar": "الذي جاء",
+   "en": "in which"
+  },
+  {
+   "s": 2076.2,
+   "e": 2080.1,
+   "ar": "فيه سياق هذه الموبقات السبع",
+   "en": "the context of these seven destructive sins came?"
+  },
+  {
+   "s": 2080.1,
+   "e": 2081.9,
+   "ar": "استظهر الحافظ",
+   "en": "Al-Hafiz,"
+  },
+  {
+   "s": 2081.9,
+   "e": 2083.1,
+   "ar": "رحمه الله في الفتح",
+   "en": "may Allah have mercy on him, in al-Fath, thought it apparent"
+  },
+  {
+   "s": 2083.1,
+   "e": 2085.4,
+   "ar": "أن هذا",
+   "en": "that this is"
+  },
+  {
+   "s": 2085.4,
+   "e": 2086.3,
+   "ar": "اختصار",
+   "en": "an abridgment"
+  },
+  {
+   "s": 2086.3,
+   "e": 2088.3,
+   "ar": "من المؤلف",
+   "en": "by the author,"
+  },
+  {
+   "s": 2088.3,
+   "e": 2089.1,
+   "ar": "رحمه الله",
+   "en": "may Allah have mercy on him,"
+  },
+  {
+   "s": 2089.1,
+   "e": 2092.1,
+   "ar": "وهذا الاختصار",
+   "en": "and this abridgment"
+  },
+  {
+   "s": 2092.1,
+   "e": 2097.0,
+   "ar": "بيّن الشراح",
+   "en": "the commentators made clear"
+  },
+  {
+   "s": 2097.0,
+   "e": 2098.5,
+   "ar": "أن",
+   "en": "that"
+  },
+  {
+   "s": 2098.5,
+   "e": 2101.1,
+   "ar": "مراده منه رحمه الله",
+   "en": "what he, may Allah have mercy on him, meant by it"
+  },
+  {
+   "s": 2101.1,
+   "e": 2103.7,
+   "ar": "أنها لين",
+   "en": "is that they are"
+  },
+  {
+   "s": 2103.7,
+   "e": 2107.0,
+   "ar": "اكد تلك الموبقات",
+   "en": "the most emphatic of those destructive sins,"
+  },
+  {
+   "s": 2107.0,
+   "e": 2110.3,
+   "ar": "الشرك والسحر",
+   "en": "shirk and magic,"
+  },
+  {
+   "s": 2110.3,
+   "e": 2112.8,
+   "ar": "اكد تلك الموبقات",
+   "en": "the most emphatic of those destructive sins,"
+  },
+  {
+   "s": 2112.8,
+   "e": 2116.1,
+   "ar": "وقد بوب على هذه الرواية",
+   "en": "and he gave a chapter title to this narration"
+  },
+  {
+   "s": 2116.1,
+   "e": 2117.7,
+   "ar": "بقوله",
+   "en": "with his words:"
+  },
+  {
+   "s": 2117.7,
+   "e": 2123.6,
+   "ar": "باب من الموبقات الشرك والسحر",
+   "en": "\"Chapter: Among the destructive sins are shirk and magic.\""
+  },
+  {
+   "s": 2123.6,
+   "e": 2129.6,
+   "ar": "فالمقصود ان هذا الحديث",
+   "en": "So what is meant is that this hadith"
+  },
+  {
+   "s": 2129.6,
+   "e": 2135.0,
+   "ar": "فيه بيان شناعة شأن السحر",
+   "en": "shows the ugliness of the matter of magic"
+  },
+  {
+   "s": 2135.0,
+   "e": 2137.8,
+   "ar": "وأنه من الأمور العظيمة",
+   "en": "and that it is among the great matters"
+  },
+  {
+   "s": 2137.8,
+   "e": 2142.0,
+   "ar": "التي تهلك الإنسان والعياذ بالله",
+   "en": "that destroy a person, and we seek refuge in Allah,"
+  },
+  {
+   "s": 2142.0,
+   "e": 2148.1,
+   "ar": "ففيه إنذار وتحذير شديد عن هذا الفعل القبيح",
+   "en": "so in it is a severe warning and caution against this ugly act."
+  },
+  {
+   "s": 2148.1,
+   "e": 2149.0,
+   "ar": "نعم",
+   "en": "Yes."
+  },
+  {
+   "s": 2149.0,
+   "e": 2152.8,
+   "ar": "وعن جندب رضي الله عنه مرفوعا",
+   "en": "And from Jundab, may Allah be pleased with him, as a raised report:"
+  },
+  {
+   "s": 2152.8,
+   "e": 2155.3,
+   "ar": "حد الساحر ضربة بالسيف",
+   "en": "\"The punishment (hadd) of the magician is a stroke of the sword.\""
+  },
+  {
+   "s": 2155.3,
+   "e": 2158.8,
+   "ar": "فواه الترمدي وقال الصحيح أنه موقوف",
+   "en": "Al-Tirmidhi reported it and said the correct view is that it is stopped at the Companion."
+  },
+  {
+   "s": 2158.8,
+   "e": 2159.9,
+   "ar": "نعم",
+   "en": "Yes."
+  },
+  {
+   "s": 2159.9,
+   "e": 2163.7,
+   "ar": "حد الساحر ضربة بالسيف",
+   "en": "\"The hadd of the magician is a stroke of the sword.\""
+  },
+  {
+   "s": 2163.7,
+   "e": 2167.5,
+   "ar": "جندب",
+   "en": "Jundab,"
+  },
+  {
+   "s": 2167.5,
+   "e": 2171.3,
+   "ar": "رضي الله عنه",
+   "en": "may Allah be pleased with him,"
+  },
+  {
+   "s": 2171.3,
+   "e": 2172.2,
+   "ar": "الوارد",
+   "en": "mentioned"
+  },
+  {
+   "s": 2172.2,
+   "e": 2175.0,
+   "ar": "في هذا الحديث",
+   "en": "in this hadith,"
+  },
+  {
+   "s": 2175.0,
+   "e": 2178.0,
+   "ar": "والصحيح أنه موقوف عليه",
+   "en": "and the correct view is that it is stopped at him"
+  },
+  {
+   "s": 2178.0,
+   "e": 2179.6,
+   "ar": "وليس مرفوعا",
+   "en": "and not raised"
+  },
+  {
+   "s": 2179.6,
+   "e": 2182.0,
+   "ar": "إلى النبي صلى الله عليه وسلم",
+   "en": "to the Prophet, peace and blessings be upon him,"
+  },
+  {
+   "s": 2182.0,
+   "e": 2183.9,
+   "ar": "هو",
+   "en": "is"
+  },
+  {
+   "s": 2183.9,
+   "e": 2186.0,
+   "ar": "جندب الخير",
+   "en": "Jundab al-Khayr,"
+  },
+  {
+   "s": 2186.0,
+   "e": 2188.3,
+   "ar": "وهو جندب",
+   "en": "and he is Jundab"
+  },
+  {
+   "s": 2188.3,
+   "e": 2189.7,
+   "ar": "ابن كعب",
+   "en": "ibn Ka'b,"
+  },
+  {
+   "s": 2189.7,
+   "e": 2191.8,
+   "ar": "وقيل ابن زهير",
+   "en": "and it was said ibn Zuhayr"
+  },
+  {
+   "s": 2191.8,
+   "e": 2193.9,
+   "ar": "ابن عبد الله",
+   "en": "ibn 'Abd Allah,"
+  },
+  {
+   "s": 2193.9,
+   "e": 2195.5,
+   "ar": "ابو عبد الله",
+   "en": "Abu 'Abd Allah"
+  },
+  {
+   "s": 2195.5,
+   "e": 2198.3,
+   "ar": "الغامدي الأزدي",
+   "en": "al-Ghamidi al-Azdi,"
+  },
+  {
+   "s": 2198.3,
+   "e": 2201.2,
+   "ar": "صحابي جليل",
+   "en": "a noble Companion,"
+  },
+  {
+   "s": 2201.2,
+   "e": 2202.5,
+   "ar": "رضي الله عنه",
+   "en": "may Allah be pleased with him."
+  },
+  {
+   "s": 2202.5,
+   "e": 2205.6,
+   "ar": "وقد",
+   "en": "And"
+  },
+  {
+   "s": 2205.6,
+   "e": 2208.4,
+   "ar": "وهم بعضهم",
+   "en": "some people erred,"
+  },
+  {
+   "s": 2208.4,
+   "e": 2210.7,
+   "ar": "فظنه",
+   "en": "so they thought him"
+  },
+  {
+   "s": 2210.7,
+   "e": 2213.7,
+   "ar": "جندب ابن عبد الله",
+   "en": "Jundab ibn 'Abd Allah"
+  },
+  {
+   "s": 2213.7,
+   "e": 2214.3,
+   "ar": "البجري",
+   "en": "al-Bajali,"
+  },
+  {
+   "s": 2214.3,
+   "e": 2218.8,
+   "ar": "والصواب أنه جندب",
+   "en": "and the correct view is that he is Jundab"
+  },
+  {
+   "s": 2218.8,
+   "e": 2220.4,
+   "ar": "جنب ابن كعب",
+   "en": "ibn Ka'b"
+  },
+  {
+   "s": 2220.4,
+   "e": 2221.2,
+   "ar": "أو جنب زهير",
+   "en": "or Jundab ibn Zuhayr"
+  },
+  {
+   "s": 2221.2,
+   "e": 2224.2,
+   "ar": "الأزدي رضي الله عن الجميع",
+   "en": "al-Azdi, may Allah be pleased with them all."
+  },
+  {
+   "s": 2224.2,
+   "e": 2231.7,
+   "ar": "ولهذا الأثر",
+   "en": "And for this report"
+  },
+  {
+   "s": 2231.7,
+   "e": 2232.6,
+   "ar": "قصة",
+   "en": "there is a story,"
+  },
+  {
+   "s": 2232.6,
+   "e": 2236.1,
+   "ar": "وهي أن جندبا",
+   "en": "which is that Jundab"
+  },
+  {
+   "s": 2236.1,
+   "e": 2240.4,
+   "ar": "وقف على رجل من السحرة",
+   "en": "stood over a man of the magicians"
+  },
+  {
+   "s": 2240.4,
+   "e": 2243.3,
+   "ar": "يقطع رأس رجل",
+   "en": "who would cut off a man's head"
+  },
+  {
+   "s": 2243.3,
+   "e": 2246.1,
+   "ar": "ثم يعيده إليه",
+   "en": "then return it to him,"
+  },
+  {
+   "s": 2246.1,
+   "e": 2249.6,
+   "ar": "وكان يفعل هذا أمام بعض الأمراء",
+   "en": "and he used to do this before some of the rulers,"
+  },
+  {
+   "s": 2249.6,
+   "e": 2255.6,
+   "ar": "فاخترط سيفه رضي الله عنه",
+   "en": "so he drew his sword, may Allah be pleased with him,"
+  },
+  {
+   "s": 2255.6,
+   "e": 2257.0,
+   "ar": "فقتله",
+   "en": "and killed him."
+  },
+  {
+   "s": 2257.0,
+   "e": 2262.2,
+   "ar": "وهذا الحديث",
+   "en": "And this hadith"
+  },
+  {
+   "s": 2262.2,
+   "e": 2267.6,
+   "ar": "فيه بحث من جهة قوله",
+   "en": "has a discussion regarding his saying:"
+  },
+  {
+   "s": 2267.6,
+   "e": 2273.8,
+   "ar": "حد الساحري ضربة بالسيف أو ضربه بالسيف",
+   "en": "\"The hadd of the magician is a stroke (darbah) of the sword\" or \"a stroke (darbat) of the sword,\""
+  },
+  {
+   "s": 2273.8,
+   "e": 2276.6,
+   "ar": "بكل قرية الحديث",
+   "en": "in every narration of the hadith:"
+  },
+  {
+   "s": 2276.6,
+   "e": 2282.1,
+   "ar": "حد الساحري ضربة بالسيف أو حد الساحري ضربه بالسيف",
+   "en": "\"The hadd of the magician is a darbah of the sword\" or \"the hadd of the magician is a darbat of the sword,\""
+  },
+  {
+   "s": 2282.1,
+   "e": 2283.3,
+   "ar": "يعني بالتاء أو بالهاء",
+   "en": "that is, with ta or with ha."
+  },
+  {
+   "s": 2283.3,
+   "e": 2297.3,
+   "ar": "إذا كان السحر ليس عن طريق الشياطين",
+   "en": "If the magic is not by way of the devils,"
+  },
+  {
+   "s": 2297.3,
+   "e": 2298.8,
+   "ar": "أي لم يكن كفرا",
+   "en": "that is, it was not disbelief,"
+  },
+  {
+   "s": 2298.8,
+   "e": 2309.5,
+   "ar": "فلا إشكال في كون حده هو القتل",
+   "en": "there is no problem that its hadd is killing,"
+  },
+  {
+   "s": 2309.5,
+   "e": 2313.4,
+   "ar": "لأن الساحرة",
+   "en": "because the magician"
+  },
+  {
+   "s": 2313.4,
+   "e": 2315.4,
+   "ar": "الذي يؤذي",
+   "en": "harms"
+  },
+  {
+   "s": 2315.4,
+   "e": 2317.5,
+   "ar": "وقد يقتل",
+   "en": "and may kill"
+  },
+  {
+   "s": 2317.5,
+   "e": 2321.9,
+   "ar": "وقد يفرق بين المرء وزوجه",
+   "en": "and may separate a man from his wife"
+  },
+  {
+   "s": 2321.9,
+   "e": 2325.6,
+   "ar": "وقد يصيب الإنسان في مدنك بالوهن والمرض",
+   "en": "and may afflict a person in his body with weakness and illness."
+  },
+  {
+   "s": 2325.6,
+   "e": 2329.5,
+   "ar": "هذا في حكم الصائل",
+   "en": "This is in the ruling of the assailant"
+  },
+  {
+   "s": 2329.5,
+   "e": 2332.9,
+   "ar": "وفي حكم الباغي",
+   "en": "and in the ruling of the transgressor"
+  },
+  {
+   "s": 2332.9,
+   "e": 2337.5,
+   "ar": "الذي يدفع ضرره عن المجتمع لقتله",
+   "en": "whose harm is repelled from society by killing him."
+  },
+  {
+   "s": 2337.5,
+   "e": 2345.4,
+   "ar": "أما إذا كان السحر عن طريق الشياطين",
+   "en": "But if the magic is by way of the devils,"
+  },
+  {
+   "s": 2345.4,
+   "e": 2354.7,
+   "ar": "فإن الذي يوجه به قوله حد الساحر",
+   "en": "then the way to understand his saying \"the hadd of the magician\""
+  },
+  {
+   "s": 2354.7,
+   "e": 2361.6,
+   "ar": "أن يقال إن الحد هاهنا ليس بمعنى الحد الاستلاحي",
+   "en": "is to say that the hadd here does not mean the technical hadd,"
+  },
+  {
+   "s": 2361.6,
+   "e": 2369.8,
+   "ar": "لأن الحد الاستلاحي إنما هو في شأن بعض الكبائر",
+   "en": "because the technical hadd is only regarding some major sins,"
+  },
+  {
+   "s": 2369.8,
+   "e": 2374.1,
+   "ar": "ويترتب على ذلك أمور",
+   "en": "and matters follow from that,"
+  },
+  {
+   "s": 2374.1,
+   "e": 2378.4,
+   "ar": "منها أن الحدود كفارات لأصحابه",
+   "en": "among them that hadd punishments are expiations for their people,"
+  },
+  {
+   "s": 2378.4,
+   "e": 2383.1,
+   "ar": "لكن هذا في هذا الموضع غير مراد",
+   "en": "but this is not intended in this place,"
+  },
+  {
+   "s": 2383.1,
+   "e": 2387.4,
+   "ar": "وإنما يكون الحد هاهنا بمعنى العقوبة",
+   "en": "rather the hadd here is in the sense of punishment,"
+  },
+  {
+   "s": 2387.4,
+   "e": 2395.0,
+   "ar": "يعني عقوبة الساخر ضربة بالسيد",
+   "en": "meaning the punishment of the magician is a stroke of the sword,"
+  },
+  {
+   "s": 2395.0,
+   "e": 2397.1,
+   "ar": "فيكون قتله",
+   "en": "so his killing"
+  },
+  {
+   "s": 2397.1,
+   "e": 2399.4,
+   "ar": "عن الردة",
+   "en": "is for apostasy,"
+  },
+  {
+   "s": 2399.4,
+   "e": 2401.1,
+   "ar": "مرتد",
+   "en": "an apostate,"
+  },
+  {
+   "s": 2401.1,
+   "e": 2403.8,
+   "ar": "ويقتل ردة",
+   "en": "and he is killed for apostasy,"
+  },
+  {
+   "s": 2403.8,
+   "e": 2406.5,
+   "ar": "وهذا ظاهر",
+   "en": "and this is apparent"
+  },
+  {
+   "s": 2406.5,
+   "e": 2409.6,
+   "ar": "فعل الصحابة رضي الله عنهم",
+   "en": "in the act of the Companions, may Allah be pleased with them,"
+  },
+  {
+   "s": 2409.6,
+   "e": 2411.3,
+   "ar": "كما سيأتي",
+   "en": "as will come."
+  },
+  {
+   "s": 2411.3,
+   "e": 2412.5,
+   "ar": "الله عنه",
+   "en": "May Allah be pleased with him."
+  },
+  {
+   "s": 2412.5,
+   "e": 2416.1,
+   "ar": "قال رحمه الله تعالى",
+   "en": "He, may Allah the Exalted have mercy on him, said:"
+  },
+  {
+   "s": 2416.1,
+   "e": 2418.5,
+   "ar": "في صحيح البخاري",
+   "en": "In Sahih al-Bukhari,"
+  },
+  {
+   "s": 2418.5,
+   "e": 2420.2,
+   "ar": "عن بجالة ابن عبدت",
+   "en": "from Bajalah ibn 'Abadah,"
+  },
+  {
+   "s": 2420.2,
+   "e": 2421.0,
+   "ar": "أنه قال",
+   "en": "that he said:"
+  },
+  {
+   "s": 2421.0,
+   "e": 2424.2,
+   "ar": "كتب عمر بن الخطاب رضي الله عنه",
+   "en": "'Umar ibn al-Khattab, may Allah be pleased with him, wrote"
+  },
+  {
+   "s": 2424.2,
+   "e": 2426.8,
+   "ar": "أن يقتلوا كل ساحر وساحرة",
+   "en": "that every male and female magician be killed."
+  },
+  {
+   "s": 2426.8,
+   "e": 2429.5,
+   "ar": "قال فقتلنا ثلاث سواحر",
+   "en": "He said: \"So we killed three female magicians.\""
+  },
+  {
+   "s": 2429.5,
+   "e": 2434.5,
+   "ar": "هذا الأثر عن عمر رضي الله عنه",
+   "en": "This report from 'Umar, may Allah be pleased with him,"
+  },
+  {
+   "s": 2434.5,
+   "e": 2438.1,
+   "ar": "عزاه المصنف إلى البخاري",
+   "en": "the author attributed to al-Bukhari."
+  },
+  {
+   "s": 2438.1,
+   "e": 2443.4,
+   "ar": "الصواب أن هذا اللطب ليس في البخاري",
+   "en": "The correct view is that this wording is not in al-Bukhari,"
+  },
+  {
+   "s": 2443.4,
+   "e": 2450.3,
+   "ar": "إنما هو عند أحمد وأبي داود",
+   "en": "it is only with Ahmad and Abu Dawud,"
+  },
+  {
+   "s": 2450.3,
+   "e": 2453.3,
+   "ar": "وعند ابن أبي فيبة أيضا",
+   "en": "and with Ibn Abi Shaybah also,"
+  },
+  {
+   "s": 2453.3,
+   "e": 2455.3,
+   "ar": "وغيرهم من أهل العلم",
+   "en": "and others of the people of knowledge,"
+  },
+  {
+   "s": 2455.3,
+   "e": 2458.8,
+   "ar": "وليس في البخاري",
+   "en": "and it is not in al-Bukhari."
+  },
+  {
+   "s": 2458.8,
+   "e": 2460.9,
+   "ar": "في البخاري",
+   "en": "In al-Bukhari"
+  },
+  {
+   "s": 2460.9,
+   "e": 2463.0,
+   "ar": "أصل هذا الأثر",
+   "en": "is the origin of this report,"
+  },
+  {
+   "s": 2463.0,
+   "e": 2464.8,
+   "ar": "وهو",
+   "en": "which is"
+  },
+  {
+   "s": 2464.8,
+   "e": 2466.0,
+   "ar": "مكاتبة",
+   "en": "a letter,"
+  },
+  {
+   "s": 2466.0,
+   "e": 2469.4,
+   "ar": "مكاتبة عمر رضي الله عنه",
+   "en": "a letter of 'Umar, may Allah be pleased with him,"
+  },
+  {
+   "s": 2469.4,
+   "e": 2470.1,
+   "ar": "لعماله",
+   "en": "to his governors,"
+  },
+  {
+   "s": 2470.1,
+   "e": 2471.9,
+   "ar": "لكن",
+   "en": "but"
+  },
+  {
+   "s": 2471.9,
+   "e": 2473.8,
+   "ar": "بأن يفرق",
+   "en": "that they separate"
+  },
+  {
+   "s": 2473.8,
+   "e": 2476.9,
+   "ar": "في المجوس بين",
+   "en": "among the Magians between"
+  },
+  {
+   "s": 2476.9,
+   "e": 2479.3,
+   "ar": "الرجل",
+   "en": "a man"
+  },
+  {
+   "s": 2479.3,
+   "e": 2480.9,
+   "ar": "ومن نكحه",
+   "en": "and the one he married"
+  },
+  {
+   "s": 2480.9,
+   "e": 2482.1,
+   "ar": "من محارمه",
+   "en": "of his close relatives,"
+  },
+  {
+   "s": 2482.1,
+   "e": 2483.9,
+   "ar": "مجوس",
+   "en": "the Magians,"
+  },
+  {
+   "s": 2483.9,
+   "e": 2487.8,
+   "ar": "لا يتورعون عن نكاح المحار والعياذ بالله",
+   "en": "who do not refrain from marrying close relatives, and we seek refuge in Allah."
+  },
+  {
+   "s": 2487.8,
+   "e": 2490.3,
+   "ar": "هذا الذي في صحيح ابو خالق",
+   "en": "This is what is in Sahih al-Bukhari."
+  },
+  {
+   "s": 2490.3,
+   "e": 2493.6,
+   "ar": "أما الأمر بقتل كل ساخر وساخرة",
+   "en": "As for the command to kill every male and female magician,"
+  },
+  {
+   "s": 2493.6,
+   "e": 2497.1,
+   "ar": "فهذا ثبت في غير الصحيح",
+   "en": "this is established outside the Sahih"
+  },
+  {
+   "s": 2497.1,
+   "e": 2499.7,
+   "ar": "في إسناج صحيح",
+   "en": "with a sound chain"
+  },
+  {
+   "s": 2499.7,
+   "e": 2501.9,
+   "ar": "عن عمر رضي الله عنه",
+   "en": "from 'Umar, may Allah be pleased with him."
+  },
+  {
+   "s": 2502.7,
+   "e": 2505.8,
+   "ar": "قال الموفق بن قدام رحمه الله في الموني",
+   "en": "Al-Muwaffaq ibn Qudamah, may Allah have mercy on him, said in al-Mughni:"
+  },
+  {
+   "s": 2505.8,
+   "e": 2509.6,
+   "ar": "ومثل هذا اشتهر ولم ينكر",
+   "en": "\"The like of this became well known and was not denied,"
+  },
+  {
+   "s": 2509.6,
+   "e": 2510.9,
+   "ar": "فكان إجماعا",
+   "en": "so it was a consensus.\""
+  },
+  {
+   "s": 2510.9,
+   "e": 2518.1,
+   "ar": "وقتل عمر رضي الله عنه",
+   "en": "And 'Umar's killing, may Allah be pleased with him,"
+  },
+  {
+   "s": 2518.1,
+   "e": 2518.9,
+   "ar": "او امره",
+   "en": "or his command"
+  },
+  {
+   "s": 2518.9,
+   "e": 2521.0,
+   "ar": "بقتل كل ساحر",
+   "en": "to kill every magician"
+  },
+  {
+   "s": 2521.0,
+   "e": 2526.5,
+   "ar": "دون استفصال فيه",
+   "en": "without asking for details in it"
+  },
+  {
+   "s": 2526.5,
+   "e": 2528.2,
+   "ar": "دليل",
+   "en": "is evidence"
+  },
+  {
+   "s": 2528.2,
+   "e": 2530.0,
+   "ar": "ايضا",
+   "en": "also,"
+  },
+  {
+   "s": 2530.0,
+   "e": 2532.5,
+   "ar": "او مما استدل به ايضا",
+   "en": "or among what is used as evidence also"
+  },
+  {
+   "s": 2532.5,
+   "e": 2533.3,
+   "ar": "على ان",
+   "en": "that"
+  },
+  {
+   "s": 2533.3,
+   "e": 2535.0,
+   "ar": "السحر كفر",
+   "en": "magic is disbelief,"
+  },
+  {
+   "s": 2535.0,
+   "e": 2537.0,
+   "ar": "لان",
+   "en": "because"
+  },
+  {
+   "s": 2537.0,
+   "e": 2539.8,
+   "ar": "الساحر ليس بقاتل",
+   "en": "the magician is not a murderer"
+  },
+  {
+   "s": 2539.8,
+   "e": 2541.0,
+   "ar": "ولا زان",
+   "en": "or an adulterer,"
+  },
+  {
+   "s": 2541.0,
+   "e": 2544.1,
+   "ar": "فما بقي الا انه مرتد",
+   "en": "so nothing remains except that he is an apostate:"
+  },
+  {
+   "s": 2544.1,
+   "e": 2546.1,
+   "ar": "بهذه الثلاثة",
+   "en": "through these three"
+  },
+  {
+   "s": 2546.1,
+   "e": 2551.6,
+   "ar": "يستباح دم المسلم",
+   "en": "the blood of a Muslim is made lawful."
+  },
+  {
+   "s": 2551.6,
+   "e": 2553.2,
+   "ar": "نعم",
+   "en": "Yes."
+  },
+  {
+   "s": 2553.2,
+   "e": 2558.8,
+   "ar": "قال رحمه الله تعالى وصحح عن حفصة رضي الله عنها",
+   "en": "He, may Allah the Exalted have mercy on him, said: \"And it is sound from Hafsah, may Allah be pleased with her,"
+  },
+  {
+   "s": 2558.8,
+   "e": 2563.1,
+   "ar": "انها امرت بقتل جارية لها سحرتها فقتلت",
+   "en": "that she commanded the killing of a slave girl of hers who had bewitched her, and she was killed.\""
+  },
+  {
+   "s": 2563.1,
+   "e": 2569.7,
+   "ar": "هذا الذي غوي عن حفصة رضي الله عنها",
+   "en": "This which is narrated from Hafsah, may Allah be pleased with her,"
+  },
+  {
+   "s": 2569.7,
+   "e": 2573.9,
+   "ar": "هو عند مالك في الموطة بلاغا",
+   "en": "is with Malik in al-Muwatta' as a report conveyed without a chain,"
+  },
+  {
+   "s": 2573.9,
+   "e": 2579.8,
+   "ar": "ووصله عبد الرزاق وغيره عنها رضي الله عنها",
+   "en": "and 'Abd al-Razzaq and others connected it from her, may Allah be pleased with her:"
+  },
+  {
+   "s": 2579.8,
+   "e": 2587.1,
+   "ar": "فجارية لها سحرتها فأمرت بها فقتلت",
+   "en": "a slave girl of hers bewitched her, so she ordered her and she was killed."
+  },
+  {
+   "s": 2587.1,
+   "e": 2595.9,
+   "ar": "وهذا يؤيد الحكم السابق عن عمر رضي الله عنه",
+   "en": "And this supports the previous ruling from 'Umar, may Allah be pleased with him,"
+  },
+  {
+   "s": 2596.9,
+   "e": 2602.7,
+   "ar": "بقتل السحرة وظاهر ذلك عدم استثابتهن",
+   "en": "of killing magicians, and its apparent meaning is not asking them to repent,"
+  },
+  {
+   "s": 2602.7,
+   "e": 2609.2,
+   "ar": "عدم استتابتهم أو استتابتهن سحرة أو سواهر",
+   "en": "not asking them to repent, whether male or female magicians,"
+  },
+  {
+   "s": 2609.2,
+   "e": 2614.0,
+   "ar": "وإنما القتل يكون بلا استتابة",
+   "en": "rather the killing is without asking for repentance."
+  },
+  {
+   "s": 2614.0,
+   "e": 2617.2,
+   "ar": "وهذه المسرة هي أخلاف بين أهل العلم",
+   "en": "And this question is one of disagreement among the people of knowledge,"
+  },
+  {
+   "s": 2617.2,
+   "e": 2621.4,
+   "ar": "والأقوال في ذلك ثلاثة",
+   "en": "and the sayings on it are three:"
+  },
+  {
+   "s": 2621.4,
+   "e": 2626.7,
+   "ar": "الأول أن الساحرة يقتل بلا استتابة",
+   "en": "The first is that the magician is killed without being asked to repent,"
+  },
+  {
+   "s": 2627.3,
+   "e": 2629.7,
+   "ar": "على هذا الجمهور أهل العلم",
+   "en": "and this is the view of the majority of the people of knowledge."
+  },
+  {
+   "s": 2629.7,
+   "e": 2634.3,
+   "ar": "والقول الثاني",
+   "en": "And the second saying"
+  },
+  {
+   "s": 2634.3,
+   "e": 2636.5,
+   "ar": "أنه يستكاب",
+   "en": "is that he is asked to repent,"
+  },
+  {
+   "s": 2636.5,
+   "e": 2638.4,
+   "ar": "فإن تاب وإلا فيقتل",
+   "en": "if he repents, well, and if not, he is killed,"
+  },
+  {
+   "s": 2638.4,
+   "e": 2640.5,
+   "ar": "وعلى هذا",
+   "en": "and this is the view of"
+  },
+  {
+   "s": 2640.5,
+   "e": 2642.2,
+   "ar": "الشافعي",
+   "en": "al-Shafi'i,"
+  },
+  {
+   "s": 2642.2,
+   "e": 2643.8,
+   "ar": "رحمه الله وعلى الله",
+   "en": "may Allah have mercy on him, and on Allah"
+  },
+  {
+   "s": 2643.8,
+   "e": 2644.5,
+   "ar": "وعلى الله أهل العلم",
+   "en": "and on Allah the people of knowledge."
+  },
+  {
+   "s": 2644.5,
+   "e": 2647.2,
+   "ar": "والقول الثالث أنه",
+   "en": "And the third saying is that he is"
+  },
+  {
+   "s": 2647.2,
+   "e": 2649.4,
+   "ar": "في حكن الزنديق",
+   "en": "in the ruling of the heretic (zindiq),"
+  },
+  {
+   "s": 2649.4,
+   "e": 2651.1,
+   "ar": "الذي",
+   "en": "whose"
+  },
+  {
+   "s": 2651.1,
+   "e": 2653.8,
+   "ar": "يرجع في",
+   "en": "killing"
+  },
+  {
+   "s": 2653.8,
+   "e": 2655.9,
+   "ar": "شان قتله إلى رأي الحاكم",
+   "en": "is referred"
+  },
+  {
+   "s": 2655.9,
+   "e": 2657.5,
+   "ar": "المسلم",
+   "en": "to the opinion of the Muslim ruler"
+  },
+  {
+   "s": 2657.5,
+   "e": 2659.3,
+   "ar": "الذي يراعي مقاصد الشرع",
+   "en": "who takes into account the objectives of the Shari'ah:"
+  },
+  {
+   "s": 2659.3,
+   "e": 2663.2,
+   "ar": "إن تحققت المصلحة لقتله ختل",
+   "en": "if the benefit is realized by killing him, he is killed"
+  },
+  {
+   "s": 2663.2,
+   "e": 2668.9,
+   "ar": "دون استثابه وإلا فإنه يستثاب فإن تابع وإلا فيقتل",
+   "en": "without being asked to repent, and otherwise he is asked to repent, and if he repents, well, and if not he is killed."
+  },
+  {
+   "s": 2668.9,
+   "e": 2670.9,
+   "ar": "الله عنه نعم",
+   "en": "May Allah be pleased with him. Yes."
+  },
+  {
+   "s": 2670.9,
+   "e": 2675.3,
+   "ar": "قال وكذا صح عن جندب رضي الله عنه",
+   "en": "He said: \"And likewise it is sound from Jundab, may Allah be pleased with him,\""
+  },
+  {
+   "s": 2675.3,
+   "e": 2678.5,
+   "ar": "جندب الأزدي كما سبق",
+   "en": "Jundab al-Azdi, as has passed."
+  },
+  {
+   "s": 2678.5,
+   "e": 2679.5,
+   "ar": "نعم",
+   "en": "Yes."
+  },
+  {
+   "s": 2679.5,
+   "e": 2685.6,
+   "ar": "قال أحمد رحمه الله تعالى عن ثلاثة من أصحاب النبي صلى الله عليه وسلم",
+   "en": "Ahmad, may Allah the Exalted have mercy on him, said, about three of the Companions of the Prophet, peace and blessings be upon him:"
+  },
+  {
+   "s": 2685.6,
+   "e": 2696.4,
+   "ar": "أي صح عن ثلاثة من أصحاب النبي صلى الله عليه وسلم ومراده عمر وحفصة وجندب الخير رضي الله عنهم",
+   "en": "that is, it is sound from three of the Companions of the Prophet, peace and blessings be upon him, and he means 'Umar, Hafsah and Jundab al-Khayr, may Allah be pleased with them."
+  },
+  {
+   "s": 2696.4,
+   "e": 2702.6,
+   "ar": "والصواب أن ذلك أيضا وارد عن ثلاثة آخرين من الصحابة",
+   "en": "And the correct view is that this is also narrated from three other Companions,"
+  },
+  {
+   "s": 2703.2,
+   "e": 2711.3,
+   "ar": "وهم عثمان وابن عمر وقيس بن سعد بن عبادة رضي الله عنهم",
+   "en": "who are 'Uthman, Ibn 'Umar and Qays ibn Sa'd ibn 'Ubadah, may Allah be pleased with them."
+  },
+  {
+   "s": 2711.3,
+   "e": 2721.1,
+   "ar": "إذن ورد قتل السحرة عن ستة من أصحاب النبي صلى الله عليه وسلم",
+   "en": "So the killing of magicians is narrated from six of the Companions of the Prophet, peace and blessings be upon him,"
+  },
+  {
+   "s": 2721.1,
+   "e": 2731.2,
+   "ar": "وهم عمر وعثمان وحفصة بن عمر وجند بلخير وقيس بن سعد بن عبادة رضي الله عن الجميع",
+   "en": "who are 'Umar, 'Uthman, Hafsah bint 'Umar, Jundab al-Khayr and Qays ibn Sa'd ibn 'Ubadah, may Allah be pleased with them all."
+  },
+  {
+   "s": 2731.2,
+   "e": 2736.3,
+   "ar": "ولا يشكل على هذا الحكم",
+   "en": "And it does not pose a problem for this ruling"
+  },
+  {
+   "s": 2736.3,
+   "e": 2740.2,
+   "ar": "ما روى البيهقي وأحمد",
+   "en": "what al-Bayhaqi and Ahmad narrated"
+  },
+  {
+   "s": 2740.2,
+   "e": 2742.8,
+   "ar": "عن عائشة رضي الله عنها",
+   "en": "from 'A'ishah, may Allah be pleased with her,"
+  },
+  {
+   "s": 2742.8,
+   "e": 2749.5,
+   "ar": "أنها قد سحرتها جارية مدبرة لها",
+   "en": "that a slave girl of hers, a mudabbarah, had bewitched her,"
+  },
+  {
+   "s": 2749.5,
+   "e": 2753.2,
+   "ar": "فباعتها ولم تقتلها",
+   "en": "so she sold her and did not kill her."
+  },
+  {
+   "s": 2753.2,
+   "e": 2760.4,
+   "ar": "أقول هذا لا يشكل على ما سبق",
+   "en": "I say this does not pose a problem for what preceded"
+  },
+  {
+   "s": 2760.4,
+   "e": 2763.1,
+   "ar": "من آثار الصحابة رضي الله عنهم",
+   "en": "of the reports of the Companions, may Allah be pleased with them,"
+  },
+  {
+   "s": 2763.1,
+   "e": 2768.3,
+   "ar": "وتوجيه ذلك كما قال الشافعي في الأم",
+   "en": "and the explanation of that is as al-Shafi'i said in al-Umm,"
+  },
+  {
+   "s": 2768.3,
+   "e": 2771.4,
+   "ar": "أن عائشة رضي الله عنها",
+   "en": "that 'A'ishah, may Allah be pleased with her,"
+  },
+  {
+   "s": 2771.4,
+   "e": 2774.1,
+   "ar": "لم يتبين لها",
+   "en": "did not become clear to her"
+  },
+  {
+   "s": 2774.1,
+   "e": 2777.3,
+   "ar": "أن سحر هذه الجارية",
+   "en": "that the magic of this slave girl"
+  },
+  {
+   "s": 2777.3,
+   "e": 2781.5,
+   "ar": "كان بما هو كفر",
+   "en": "was by what is disbelief,"
+  },
+  {
+   "s": 2781.5,
+   "e": 2786.6,
+   "ar": "ولو ثبت ذلك عندها",
+   "en": "and had that been established with her,"
+  },
+  {
+   "s": 2786.6,
+   "e": 2791.7,
+   "ar": "ما كانت لتتركها دون أن تقتلها",
+   "en": "she would not have left her without killing her"
+  },
+  {
+   "s": 2791.7,
+   "e": 2795.8,
+   "ar": "أو أن ترفع أمرها إلى الإمام ليقتلها",
+   "en": "or referring her matter to the Imam to kill her."
+  },
+  {
+   "s": 2795.8,
+   "e": 2800.1,
+   "ar": "وهذا هو الأوفق",
+   "en": "And this is the most fitting,"
+  },
+  {
+   "s": 2800.1,
+   "e": 2804.7,
+   "ar": "وهو الذي يتناسب مع الأدلة",
+   "en": "and it is what suits the evidences"
+  },
+  {
+   "s": 2804.7,
+   "e": 2809.4,
+   "ar": "ومع أتار من سبق من الصحابة رضي الله عنهم",
+   "en": "and the reports of the Companions before her, may Allah be pleased with them,"
+  },
+  {
+   "s": 2809.4,
+   "e": 2811.1,
+   "ar": "وهو أن يقال",
+   "en": "which is to say"
+  },
+  {
+   "s": 2811.1,
+   "e": 2815.5,
+   "ar": "إن هذا منها محمول",
+   "en": "that this is to be understood from her"
+  },
+  {
+   "s": 2815.5,
+   "e": 2818.6,
+   "ar": "على أن سحر هذه الجارية",
+   "en": "as meaning that the magic of this slave girl"
+  },
+  {
+   "s": 2818.6,
+   "e": 2822.3,
+   "ar": "إنما كان بغير الكفر",
+   "en": "was not by disbelief,"
+  },
+  {
+   "s": 2822.3,
+   "e": 2828.8,
+   "ar": "يعني عن طريق الأدوية والدهانات والتدخينات وما شكل ذلك",
+   "en": "that is, by way of medicines, perfumes, fumigations and the like,"
+  },
+  {
+   "s": 2828.8,
+   "e": 2833.8,
+   "ar": "أو أنه لم يتبين لها ذلك",
+   "en": "or that it did not become clear to her,"
+  },
+  {
+   "s": 2833.8,
+   "e": 2838.3,
+   "ar": "يعني لم يتبين لها هل هو من هذا أو من هذا",
+   "en": "meaning it did not become clear to her whether it was of this kind or that."
+  },
+  {
+   "s": 2838.3,
+   "e": 2844.3,
+   "ar": "وبعض أهل العلم احتملاً ثالثاً",
+   "en": "And some of the people of knowledge allowed a third possibility,"
+  },
+  {
+   "s": 2844.3,
+   "e": 2848.3,
+   "ar": "وهو أن لا تكون الجارية هي التي فعلت السحر",
+   "en": "which is that the slave girl was not the one who performed the magic,"
+  },
+  {
+   "s": 2848.3,
+   "e": 2854.6,
+   "ar": "وإنما أمرت به وجهل من هو الساحر",
+   "en": "rather she had ordered it and the magician was unknown,"
+  },
+  {
+   "s": 2854.6,
+   "e": 2860.6,
+   "ar": "وهذا لم تر فيه عائشة رضي الله عنها",
+   "en": "and 'A'ishah, may Allah be pleased with her, did not see in this"
+  },
+  {
+   "s": 2860.6,
+   "e": 2865.4,
+   "ar": "أنه موجب لقتل تلك الجارية فاكتفت ببيعها",
+   "en": "that it required killing that slave girl, so she was content with selling her."
+  },
+  {
+   "s": 2865.4,
+   "e": 2869.2,
+   "ar": "هذا الذي يظهر والله تعالى أعلم",
+   "en": "This is what appears, and Allah the Exalted knows best."
+  },
+  {
+   "s": 2869.2,
+   "e": 2872.7,
+   "ar": "وصلى الله عليه وسلم وضارك العبد ورسول نبينا محمد",
+   "en": "And may Allah send peace and blessings upon His servant and messenger, our Prophet Muhammad,"
+  },
+  {
+   "s": 2872.7,
+   "e": 2874.4,
+   "ar": "وعليه وصحبه أجمعين",
+   "en": "and upon him and all his Companions."
+  }
+ ]
+}
